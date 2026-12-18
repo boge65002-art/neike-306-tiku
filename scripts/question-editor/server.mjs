@@ -66,6 +66,7 @@ const SUBJECT_LABELS = {
 }
 const SUBJECT_ORDER = ['med', 'surgery', 'pathology', 'physiology', 'biochemistry', 'politics']
 const OS_LABELS = {
+  'four-focus': '四套卷重点',
   'xuecheng-37': '学成37选择题',
   'easy-review-2027': '2027易错回顾',
   'foundation-mock-exam': '基础模考',
@@ -93,6 +94,20 @@ const OS_LABELS = {
   'technique-completion': '技巧班（含答案）',
   'daily-selftest': '每日自测',
 }
+const SUBJECT_TAB_ORDER = ['med', 'pathology', 'surgery', 'physiology', 'biochemistry', 'politics']
+const SUBJECT_SECTION_LABELS = {
+  med: '内科章节',
+  pathology: '病理章节',
+  surgery: '外科章节',
+  physiology: '生理章节',
+  biochemistry: '生化知识目录',
+  politics: '政治专题',
+}
+const MNEMONIC_SUBJECT_ORDER = ['med', 'surgery', 'pathology', 'physiology', 'biochemistry']
+const NUMERIC_SUBJECT_ORDER = ['med', 'surgery']
+const MNEMONICS_FILE = 'mnemonics-data.json'
+const NUMERIC_FILE = 'numeric-memory-data.json'
+const TEST_CATALOG_FILES = ['supplement-tests-catalog.json', 'foundation-mock-exam-catalog.json']
 
 function subjectOf(file) {
   const prefix = file.split('-')[0]
@@ -264,8 +279,7 @@ function findArrayElementSpans(raw, arrayStart) {
   return spans
 }
 
-function findGroupsSpans(raw, isArrayRoot) {
-  if (isArrayRoot) return findArrayElementSpans(raw, 0)
+function findKeyArraySpans(raw, targetKey) {
   let i = skipWs(raw, 0)
   if (raw[i] !== '{') throw new Error('root is not an object')
   i++
@@ -278,14 +292,19 @@ function findGroupsSpans(raw, isArrayRoot) {
     i = skipWs(raw, keyEnd)
     if (raw[i] !== ':') throw new Error('expected colon')
     i = skipWs(raw, i + 1)
-    if (key === 'groups' && raw[i] === '[') return findArrayElementSpans(raw, i)
+    if (key === targetKey && raw[i] === '[') return findArrayElementSpans(raw, i)
     i = skipValue(raw, i)
     i = skipWs(raw, i)
     if (raw[i] === ',') { i++; continue }
     if (raw[i] === '}') break
     throw new Error('unexpected character in object')
   }
-  throw new Error('groups array not found')
+  throw new Error('array not found: ' + targetKey)
+}
+
+function findGroupsSpans(raw, isArrayRoot) {
+  if (isArrayRoot) return findArrayElementSpans(raw, 0)
+  return findKeyArraySpans(raw, 'groups')
 }
 
 // 与 Python json.dumps(ensure_ascii=False) 默认分隔符一致的紧凑输出
@@ -431,8 +450,10 @@ function searchFile(entry, terms, fileMeta) {
       if (where) break
     }
     results.push({
+      kind: 'question',
       file: entry.file,
       fileLabel: fileMeta.label,
+      subject: fileMeta.subject,
       subjectLabel: fileMeta.subjectLabel,
       index: doc.index,
       id: doc.id,
@@ -760,6 +781,517 @@ async function uploadModifiedToGithub() {
   }
 }
 
+// ---------- 分类浏览：学科 / 类型 / 章节 ----------
+
+const questionIndexCache = new Map()
+
+function fileQuestionDocs(entry) {
+  const hit = questionIndexCache.get(entry.file)
+  if (hit && hit.sig === entry.sig) return hit.docs
+  const docs = getGroups(entry.parsed).map((g, index) => ({ ...summarizeGroup(g, index), kind: String(g.kind || '') }))
+  questionIndexCache.set(entry.file, { sig: entry.sig, docs })
+  return docs
+}
+
+function kindNameOfDoc(doc) {
+  return doc.kindLabel || doc.kind || '未标注题型'
+}
+
+function safeQuestionDocs(file) {
+  try {
+    if (!isSafeFileName(file)) return null
+    const entry = readDataFile(file)
+    if (!isEditableParsed(entry.parsed)) return null
+    return fileQuestionDocs(entry)
+  } catch {
+    return null
+  }
+}
+
+const plainJsonCache = new Map()
+
+function readJsonCached(file) {
+  const abs = path.join(DATA_DIR, file)
+  let sig
+  try {
+    sig = statSig(abs)
+  } catch {
+    return null
+  }
+  const hit = plainJsonCache.get(file)
+  if (hit && hit.sig === sig) return hit.parsed
+  try {
+    const parsed = JSON.parse(fs.readFileSync(abs, 'utf8'))
+    plainJsonCache.set(file, { sig, parsed })
+    return parsed
+  } catch {
+    return null
+  }
+}
+
+function findItemIndex(items, id) {
+  const direct = items.findIndex(it => it && it.id === id)
+  if (direct !== -1) return direct
+  return items.findIndex(it => it && Array.isArray(it.alternateIds) && it.alternateIds.includes(id))
+}
+
+const mnemonicCache = new Map()
+
+function mnemonicDocs(entry) {
+  const hit = mnemonicCache.get(entry.file)
+  if (hit && hit.sig === entry.sig) return hit
+  const items = Array.isArray(entry.parsed && entry.parsed.items) ? entry.parsed.items : []
+  const docs = []
+  items.forEach((it, index) => {
+    if (!it || typeof it !== 'object') return
+    const blocks = Array.isArray(it.blocks) ? it.blocks : []
+    const pairs = []
+    const texts = []
+    for (const b of blocks) {
+      if (!b || !Array.isArray(b.parts)) continue
+      const joined = b.parts.map(p => (p && typeof p.text === 'string') ? p.text : '').join('')
+      if (b.kind === 'mapping') {
+        const sep = ' → '
+        const pos = joined.indexOf(sep)
+        if (pos >= 0) pairs.push([joined.slice(0, pos), joined.slice(pos + sep.length)])
+        else pairs.push([joined, ''])
+      } else if (b.kind === 'text') {
+        texts.push(joined)
+      }
+    }
+    const textFull = texts.join(' ')
+    docs.push({
+      index,
+      id: String(it.id || ''),
+      number: it.number != null ? it.number : index + 1,
+      subject: String(it.subject || ''),
+      chapter: String(it.chapter || ''),
+      section: String(it.section || ''),
+      title: String(it.title || ''),
+      scope: String(it.scope || ''),
+      pairs,
+      textFull,
+      textPreview: textFull.replace(/\s+/g, ' ').trim().slice(0, 140),
+      hay: [it.title, it.chapter, it.section, it.scope, ...pairs.flat(), ...texts].join('\n').toLowerCase(),
+    })
+  })
+  const result = { sig: entry.sig, docs }
+  mnemonicCache.set(entry.file, result)
+  return result
+}
+
+const numericCache = new Map()
+
+function maskNumericText(text, blanks) {
+  const t = String(text || '')
+  const list = Array.isArray(blanks)
+    ? blanks.filter(b => b && Number.isInteger(b.start) && Number.isInteger(b.end) && b.start >= 0 && b.end <= t.length && b.start < b.end).slice().sort((a, b) => a.start - b.start)
+    : []
+  let out = ''
+  let cur = 0
+  for (const b of list) {
+    if (b.start < cur) continue
+    out += t.slice(cur, b.start) + '____'
+    cur = b.end
+  }
+  out += t.slice(cur)
+  return out.replace(/\s+/g, ' ').trim()
+}
+
+function numericDocs(entry) {
+  const hit = numericCache.get(entry.file)
+  if (hit && hit.sig === entry.sig) return hit
+  const items = Array.isArray(entry.parsed && entry.parsed.items) ? entry.parsed.items : []
+  const docs = []
+  items.forEach((it, index) => {
+    if (!it || typeof it !== 'object') return
+    const text = String(it.text || '')
+    docs.push({
+      index,
+      id: String(it.id || ''),
+      subject: String(it.subject || ''),
+      chapter: String(it.chapter || ''),
+      section: String(it.section || ''),
+      title: String(it.title || ''),
+      category: String(it.category || ''),
+      blankCount: Array.isArray(it.blanks) ? it.blanks.length : 0,
+      preview: maskNumericText(text, it.blanks).slice(0, 160),
+      textFull: text,
+      hay: [it.title, it.chapter, it.section, it.category, text].join('\n').toLowerCase(),
+    })
+  })
+  const result = { sig: entry.sig, docs }
+  numericCache.set(entry.file, result)
+  return result
+}
+
+function loadTestPapers() {
+  const out = []
+  for (const file of TEST_CATALOG_FILES) {
+    const parsed = readJsonCached(file)
+    if (!Array.isArray(parsed)) continue
+    for (const p of parsed) {
+      if (!p || typeof p !== 'object' || typeof p.id !== 'string' || typeof p.sourceFile !== 'string' || !Array.isArray(p.groupIds)) continue
+      const subject = SUBJECT_LABELS[p.subject] ? p.subject : subjectOf(p.sourceFile)
+      out.push({
+        id: p.id,
+        subject,
+        subjectLabel: SUBJECT_LABELS[subject] || String(p.subjectLabel || ''),
+        title: String(p.title || p.id),
+        category: String(p.category || '未分类'),
+        sourceFile: p.sourceFile,
+        groupIds: p.groupIds.filter(id => typeof id === 'string'),
+      })
+    }
+  }
+  return out
+}
+
+let overviewCache = null
+
+function dataDirSignature() {
+  let names = []
+  try {
+    names = fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.json')).sort()
+  } catch {
+    return ''
+  }
+  return names.map(n => {
+    try {
+      const s = fs.statSync(path.join(DATA_DIR, n))
+      return n + ':' + s.mtimeMs + ':' + s.size
+    } catch {
+      return n
+    }
+  }).join('|')
+}
+
+function buildOverview() {
+  const sig = dataDirSignature()
+  if (overviewCache && overviewCache.sig === sig) return overviewCache.data
+  const files = editableFiles()
+  const totalGroups = files.reduce((n, f) => n + f.groups, 0)
+  const totalStems = files.reduce((n, f) => n + f.stems, 0)
+
+  const subjects = {}
+  for (const key of SUBJECT_TAB_ORDER) {
+    subjects[key] = { label: SUBJECT_LABELS[key], sectionLabel: SUBJECT_SECTION_LABELS[key] || (SUBJECT_LABELS[key] + '章节') }
+  }
+
+  // 题库：按学科聚合章节（topic）与题型（kindLabel / kind）
+  const qAcc = {}
+  for (const key of SUBJECT_TAB_ORDER) qAcc[key] = { groups: 0, stems: 0, files: 0, topics: new Map(), kinds: new Map() }
+  for (const meta of files) {
+    const acc = qAcc[meta.subject]
+    if (!acc) continue
+    acc.files++
+    let entry
+    try {
+      entry = readDataFile(meta.file)
+    } catch {
+      continue
+    }
+    for (const doc of fileQuestionDocs(entry)) {
+      acc.groups++
+      acc.stems += doc.stemCount
+      const topic = doc.topic || '未分类'
+      acc.topics.set(topic, (acc.topics.get(topic) || 0) + 1)
+      const kind = kindNameOfDoc(doc)
+      acc.kinds.set(kind, (acc.kinds.get(kind) || 0) + 1)
+    }
+  }
+  const questionsBySubject = {}
+  for (const key of SUBJECT_TAB_ORDER) {
+    const acc = qAcc[key]
+    const preferred = []
+    try {
+      const base = readDataFile(key + '-data.json')
+      if (base.parsed && Array.isArray(base.parsed.topics)) {
+        for (const t of base.parsed.topics) {
+          if (typeof t === 'string' && t !== '全部' && acc.topics.has(t) && !preferred.includes(t)) preferred.push(t)
+        }
+      }
+    } catch { /* 没有主文件时按题组数量排序 */ }
+    const rest = Array.from(acc.topics.keys())
+      .filter(t => !preferred.includes(t))
+      .sort((a, b) => acc.topics.get(b) - acc.topics.get(a) || a.localeCompare(b, 'zh-Hans-CN'))
+    const topics = preferred.concat(rest).map(name => ({ name, count: acc.topics.get(name) }))
+    const kinds = Array.from(acc.kinds.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hans-CN'))
+      .map(([name, count]) => ({ name, count }))
+    questionsBySubject[key] = { groups: acc.groups, stems: acc.stems, files: acc.files, topics, kinds }
+  }
+
+  // 速记：按学科聚合章节（保持数据中的原始顺序）
+  const mnAcc = {}
+  let mnTotal = 0
+  try {
+    const entry = readDataFile(MNEMONICS_FILE)
+    const docs = mnemonicDocs(entry).docs
+    mnTotal = docs.length
+    for (const doc of docs) {
+      const s = doc.subject || 'other'
+      const acc = mnAcc[s] || (mnAcc[s] = { count: 0, chapters: new Map() })
+      acc.count++
+      const ch = doc.chapter || '未分类'
+      acc.chapters.set(ch, (acc.chapters.get(ch) || 0) + 1)
+    }
+  } catch { /* 文件缺失 */ }
+  const mnemonicsBySubject = {}
+  for (const s of Object.keys(mnAcc)) {
+    mnemonicsBySubject[s] = {
+      count: mnAcc[s].count,
+      chapters: Array.from(mnAcc[s].chapters.entries()).map(([name, count]) => ({ name, count })),
+    }
+  }
+
+  // 数字填空：按学科聚合章节与类别
+  const numAcc = {}
+  const numCategories = new Map()
+  let numTotal = 0
+  let numBlanks = 0
+  try {
+    const entry = readDataFile(NUMERIC_FILE)
+    const docs = numericDocs(entry).docs
+    numTotal = docs.length
+    for (const doc of docs) {
+      const s = doc.subject || 'other'
+      const acc = numAcc[s] || (numAcc[s] = { count: 0, blanks: 0, chapters: new Map() })
+      acc.count++
+      acc.blanks += doc.blankCount
+      numBlanks += doc.blankCount
+      const ch = doc.chapter || '未分类'
+      acc.chapters.set(ch, (acc.chapters.get(ch) || 0) + 1)
+      const cat = doc.category || '未分类'
+      numCategories.set(cat, (numCategories.get(cat) || 0) + 1)
+    }
+  } catch { /* 文件缺失 */ }
+  const numbersBySubject = {}
+  for (const s of Object.keys(numAcc)) {
+    numbersBySubject[s] = {
+      count: numAcc[s].count,
+      blanks: numAcc[s].blanks,
+      chapters: Array.from(numAcc[s].chapters.entries()).map(([name, count]) => ({ name, count })),
+    }
+  }
+
+  // 补充测试：目录中的试卷按学科归类
+  const papers = loadTestPapers()
+  const testsBySubject = {}
+  for (const paper of papers) {
+    let groupCount = 0
+    let stemCount = 0
+    const docs = safeQuestionDocs(paper.sourceFile)
+    if (docs) {
+      const byId = new Map(docs.map(d => [d.id, d]))
+      for (const gid of paper.groupIds) {
+        const d = byId.get(gid)
+        if (d) {
+          groupCount++
+          stemCount += d.stemCount
+        }
+      }
+    } else {
+      groupCount = paper.groupIds.length
+    }
+    ;(testsBySubject[paper.subject] = testsBySubject[paper.subject] || []).push({
+      id: paper.id,
+      subject: paper.subject,
+      subjectLabel: paper.subjectLabel || SUBJECT_LABELS[paper.subject] || '',
+      title: paper.title,
+      category: paper.category,
+      sourceFile: paper.sourceFile,
+      sourceLabel: labelOf(paper.sourceFile),
+      groupCount,
+      stemCount,
+    })
+  }
+
+  const data = {
+    app: 'question-editor',
+    dataDir: DATA_DIR,
+    files,
+    order: { subjects: SUBJECT_TAB_ORDER, mnemonicSubjects: MNEMONIC_SUBJECT_ORDER, numericSubjects: NUMERIC_SUBJECT_ORDER },
+    subjects,
+    questions: { totalGroups, totalStems, totalFiles: files.length, bySubject: questionsBySubject },
+    mnemonics: { total: mnTotal, bySubject: mnemonicsBySubject },
+    numbers: {
+      total: numTotal,
+      blanks: numBlanks,
+      bySubject: numbersBySubject,
+      categories: Array.from(numCategories.entries()).map(([name, count]) => ({ name, count })),
+    },
+    tests: { total: papers.length, bySubject: testsBySubject },
+    stats: { files: files.length, groups: totalGroups, stems: totalStems, mnemonics: mnTotal, numbers: numTotal, blanks: numBlanks, papers: papers.length },
+  }
+  overviewCache = { sig, data }
+  return data
+}
+
+// ---------- 速记 / 数字填空：校验与保存 ----------
+
+function validateMnemonicItem(item, original) {
+  if (!item || typeof item !== 'object' || Array.isArray(item)) return '条目必须是一个 JSON 对象'
+  if (typeof item.id !== 'string' || !item.id) return '口诀缺少 id'
+  if (item.id !== original.id) return '不允许修改口诀 id'
+  for (const [key, label] of [['subject', '学科'], ['chapter', '章节'], ['section', '小节'], ['title', '标题']]) {
+    if (typeof item[key] !== 'string') return label + '必须是字符串'
+  }
+  if (!item.title.trim()) return '标题不能为空'
+  if (item.scope !== undefined && typeof item.scope !== 'string') return '适用范围必须是字符串'
+  if (item.number !== undefined && typeof item.number !== 'number') return 'number 必须是数字'
+  if (item.locations !== undefined && !Array.isArray(item.locations)) return 'locations 必须是数组'
+  if (!Array.isArray(item.blocks) || item.blocks.length === 0) return '至少需要一个口诀内容块'
+  for (let i = 0; i < item.blocks.length; i++) {
+    const b = item.blocks[i]
+    const no = `第 ${i + 1} 块`
+    if (!b || typeof b !== 'object' || Array.isArray(b)) return no + '格式错误'
+    if (b.kind !== 'text' && b.kind !== 'mapping') return no + '的 kind 只能是 text 或 mapping'
+    if (!Array.isArray(b.parts) || b.parts.length === 0) return no + '缺少 parts'
+    for (let j = 0; j < b.parts.length; j++) {
+      const p = b.parts[j]
+      if (!p || typeof p !== 'object' || Array.isArray(p)) return `${no}第 ${j + 1} 个片段格式错误`
+      if (typeof p.text !== 'string') return `${no}第 ${j + 1} 个片段的 text 必须是字符串`
+      if (p.color !== undefined && typeof p.color !== 'string') return `${no}第 ${j + 1} 个片段的 color 必须是字符串`
+      if (p.bold !== undefined && typeof p.bold !== 'boolean') return `${no}第 ${j + 1} 个片段的 bold 必须是布尔值`
+    }
+  }
+  return null
+}
+
+function validateNumericItem(item, original) {
+  if (!item || typeof item !== 'object' || Array.isArray(item)) return '条目必须是一个 JSON 对象'
+  if (typeof item.id !== 'string' || !item.id) return '条目缺少 id'
+  if (item.id !== original.id) return '不允许修改条目 id'
+  for (const [key, label] of [['subject', '学科'], ['chapter', '章节'], ['section', '小节'], ['title', '标题'], ['category', '类别'], ['text', '内容']]) {
+    if (typeof item[key] !== 'string') return label + '必须是字符串'
+  }
+  if (!item.text.trim()) return '内容不能为空'
+  if (!Array.isArray(item.blanks) || item.blanks.length === 0) return '至少需要一个填空'
+  const len = item.text.length
+  let prevEnd = 0
+  for (let i = 0; i < item.blanks.length; i++) {
+    const b = item.blanks[i]
+    const no = `第 ${i + 1} 空`
+    if (!b || typeof b !== 'object' || Array.isArray(b)) return no + '格式错误'
+    if (!Number.isInteger(b.start) || !Number.isInteger(b.end)) return no + '的 start / end 必须是整数'
+    if (b.start < 0 || b.end > len || b.start >= b.end) return no + '的范围超出原文范围'
+    if (b.start < prevEnd) return no + '与前面的空重叠或未按顺序排列'
+    if (typeof b.answer !== 'string' || !b.answer) return no + '的 answer 不能为空'
+    if (item.text.slice(b.start, b.end) !== b.answer) return `${no}的 answer 与原文 [${b.start}, ${b.end}) 不一致（原文为 "${item.text.slice(b.start, b.end)}"）`
+    prevEnd = b.end
+  }
+  const checkRange = (s, e) => Number.isInteger(s) && Number.isInteger(e) && s >= 0 && e <= len && s <= e
+  if (item.hints !== undefined) {
+    if (!Array.isArray(item.hints)) return 'hints 必须是数组'
+    for (let i = 0; i < item.hints.length; i++) {
+      const h = item.hints[i]
+      if (!h || !checkRange(h.start, h.end)) return `第 ${i + 1} 个提示（hints）的范围超出原文`
+    }
+  }
+  if (item.layout !== undefined) {
+    if (!Array.isArray(item.layout)) return 'layout 必须是数组'
+    for (let i = 0; i < item.layout.length; i++) {
+      const block = item.layout[i]
+      const no = `第 ${i + 1} 个排版块`
+      if (!block || typeof block !== 'object' || Array.isArray(block)) return no + '格式错误'
+      if (!checkRange(block.start, block.end)) return no + '的 start / end 范围超出原文'
+      if (block.type === 'table') {
+        if (!Array.isArray(block.rows)) return no + '缺少 rows'
+        for (const row of block.rows) {
+          if (!Array.isArray(row)) return no + '的 rows 格式错误'
+          for (const cell of row) {
+            if (!cell || typeof cell !== 'object' || Array.isArray(cell)) return no + '的单元格格式错误'
+            if (cell.ranges === undefined) continue
+            if (!Array.isArray(cell.ranges)) return no + '的单元格 ranges 格式错误'
+            for (const r of cell.ranges) {
+              if (!Array.isArray(r) || !checkRange(r[0], r[1])) return no + '的单元格 range 范围超出原文'
+            }
+          }
+        }
+      }
+    }
+  }
+  if (item.source !== undefined && (!item.source || typeof item.source !== 'object' || Array.isArray(item.source))) return 'source 格式错误'
+  return null
+}
+
+function writeTopLevelItemFile(file, raw, arrayKey, target, originalId, item) {
+  try {
+    const spans = findKeyArraySpans(raw, arrayKey)
+    const span = spans[target]
+    if (!span) throw new Error('span not found')
+    const sliceCheck = JSON.parse(raw.slice(span.start, span.end))
+    if (!sliceCheck || sliceCheck.id !== originalId) throw new Error('span mismatch')
+    const replacement = serializeGroupLikeOriginal(raw, span.start, span.end, item)
+    const candidate = raw.slice(0, span.start) + replacement + raw.slice(span.end)
+    const reparsed = JSON.parse(candidate)
+    const items = reparsed && Array.isArray(reparsed[arrayKey]) ? reparsed[arrayKey] : []
+    if (JSON.stringify(items[target]) !== JSON.stringify(item)) throw new Error('item mismatch')
+    return candidate
+  } catch {
+    const parsed = JSON.parse(raw)
+    parsed[arrayKey][target] = JSON.parse(JSON.stringify(item))
+    const newRaw = JSON.stringify(parsed, null, 2) + '\n'
+    const reparsed = JSON.parse(newRaw)
+    if (JSON.stringify(reparsed[arrayKey][target]) !== JSON.stringify(item)) throw httpError(500, '保存校验失败，未写入')
+    return newRaw
+  }
+}
+
+async function saveTopLevelItem(req, res, opts) {
+  const bodyText = await readBody(req)
+  let body
+  try {
+    body = JSON.parse(bodyText)
+  } catch {
+    throw httpError(400, '请求 JSON 解析失败')
+  }
+  const id = body && body.id
+  const item = body && body.item
+  if (typeof id !== 'string' || !id) throw httpError(400, '缺少条目 id')
+  if (!item || typeof item !== 'object' || Array.isArray(item)) throw httpError(400, '条目必须是一个 JSON 对象')
+  const abs = path.join(DATA_DIR, opts.file)
+  let raw
+  try {
+    raw = fs.readFileSync(abs, 'utf8')
+  } catch {
+    throw httpError(404, '数据文件不存在：' + opts.file)
+  }
+  const parsed = JSON.parse(raw)
+  const items = parsed && Array.isArray(parsed[opts.arrayKey]) ? parsed[opts.arrayKey] : null
+  if (!items) throw httpError(400, '数据文件格式异常：' + opts.file)
+  const target = findItemIndex(items, id)
+  if (target === -1) throw httpError(409, '该条目已不存在或已被外部修改，请刷新页面后重试')
+  const original = items[target]
+  if (item.id !== original.id) throw httpError(400, '不允许修改条目 id')
+  const error = opts.kind === 'mnemonic' ? validateMnemonicItem(item, original) : validateNumericItem(item, original)
+  if (error) throw httpError(400, error)
+  const newRaw = writeTopLevelItemFile(opts.file, raw, opts.arrayKey, target, original.id, item)
+  const backup = writeBackup(opts.file, raw)
+  const tmpPath = `${abs}.tmp-${process.pid}-${Date.now()}`
+  fs.writeFileSync(tmpPath, newRaw, 'utf8')
+  fs.renameSync(tmpPath, abs)
+  fileCache.delete(opts.file)
+  mnemonicCache.delete(opts.file)
+  numericCache.delete(opts.file)
+  overviewCache = null
+  const saved = JSON.parse(newRaw)[opts.arrayKey][target]
+  console.log(`[已保存] ${opts.file} #${target} ${saved.id}（备份: ${backup}）`)
+  sendJson(res, 200, { ok: true, backup, index: target, item: saved })
+}
+
+function pickSearchHit(fields, terms) {
+  for (const [label, value] of fields) {
+    const text = String(value || '')
+    if (!text) continue
+    const lower = text.toLowerCase()
+    const term = terms.find(t => lower.includes(t))
+    if (term) return { where: label, snippet: snippetAround(text, term), term }
+  }
+  return null
+}
+
 // ---------- HTTP ----------
 
 function sendJson(res, status, payload) {
@@ -902,9 +1434,154 @@ async function handleApi(req, res, url) {
 
     fileCache.delete(file)
     searchCache.delete(file)
+    questionIndexCache.delete(file)
+    overviewCache = null
     const savedGroup = getGroups(JSON.parse(newRaw))[target]
     console.log(`[已保存] ${file} #${target} ${group.id}（备份: ${backup}）`)
     sendJson(res, 200, { ok: true, backup, index: target, group: savedGroup })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/overview') {
+    sendJson(res, 200, buildOverview())
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/questions') {
+    const subject = url.searchParams.get('subject') || ''
+    if (!SUBJECT_LABELS[subject]) throw httpError(400, '未知学科：' + subject)
+    const topic = url.searchParams.get('topic') || ''
+    const kind = url.searchParams.get('kind') || ''
+    const summaries = []
+    for (const meta of editableFiles()) {
+      if (meta.subject !== subject) continue
+      let entry
+      try {
+        entry = readDataFile(meta.file)
+      } catch {
+        continue
+      }
+      for (const doc of fileQuestionDocs(entry)) {
+        if (topic && doc.topic !== topic) continue
+        if (kind && kindNameOfDoc(doc) !== kind) continue
+        summaries.push({ ...doc, file: meta.file, fileLabel: meta.label, subject: meta.subject, subjectLabel: meta.subjectLabel })
+      }
+    }
+    sendJson(res, 200, { subject, subjectLabel: SUBJECT_LABELS[subject], topic, kind, total: summaries.length, summaries })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/test') {
+    const id = url.searchParams.get('id') || ''
+    const paper = loadTestPapers().find(p => p.id === id)
+    if (!paper) throw httpError(404, '试卷不存在：' + id)
+    const summaries = []
+    const docs = safeQuestionDocs(paper.sourceFile)
+    if (docs) {
+      const byId = new Map(docs.map(d => [d.id, d]))
+      const subject = subjectOf(paper.sourceFile)
+      for (const gid of paper.groupIds) {
+        const doc = byId.get(gid)
+        if (!doc) continue
+        summaries.push({ ...doc, file: paper.sourceFile, fileLabel: labelOf(paper.sourceFile), subject, subjectLabel: SUBJECT_LABELS[subject] || '其他' })
+      }
+    }
+    sendJson(res, 200, {
+      paper: {
+        id: paper.id,
+        subject: paper.subject,
+        subjectLabel: paper.subjectLabel || SUBJECT_LABELS[paper.subject] || '',
+        title: paper.title,
+        category: paper.category,
+        sourceFile: paper.sourceFile,
+        sourceLabel: labelOf(paper.sourceFile),
+        groupCount: summaries.length,
+        stemCount: summaries.reduce((n, s) => n + s.stemCount, 0),
+      },
+      summaries,
+    })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/mnemonics') {
+    const subject = url.searchParams.get('subject') || ''
+    const chapter = url.searchParams.get('chapter') || ''
+    let entry
+    try {
+      entry = readDataFile(MNEMONICS_FILE)
+    } catch {
+      throw httpError(404, '速记数据文件不存在：' + MNEMONICS_FILE)
+    }
+    const items = []
+    for (const d of mnemonicDocs(entry).docs) {
+      if (subject && d.subject !== subject) continue
+      if (chapter && d.chapter !== chapter) continue
+      items.push({ id: d.id, number: d.number, subject: d.subject, chapter: d.chapter, section: d.section, title: d.title, scope: d.scope, pairs: d.pairs, textPreview: d.textPreview })
+    }
+    sendJson(res, 200, { subject, chapter, total: items.length, items })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/mnemonic') {
+    const id = url.searchParams.get('id') || ''
+    let entry
+    try {
+      entry = readDataFile(MNEMONICS_FILE)
+    } catch {
+      throw httpError(404, '速记数据文件不存在：' + MNEMONICS_FILE)
+    }
+    const items = Array.isArray(entry.parsed && entry.parsed.items) ? entry.parsed.items : null
+    if (!items) throw httpError(400, '速记数据格式异常')
+    const index = findItemIndex(items, id)
+    if (index === -1) throw httpError(404, '口诀不存在：' + id)
+    sendJson(res, 200, { index, item: items[index] })
+    return
+  }
+
+  if (req.method === 'PUT' && route === '/api/mnemonic') {
+    await saveTopLevelItem(req, res, { file: MNEMONICS_FILE, arrayKey: 'items', kind: 'mnemonic' })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/numbers') {
+    const subject = url.searchParams.get('subject') || ''
+    const chapter = url.searchParams.get('chapter') || ''
+    const category = url.searchParams.get('category') || ''
+    let entry
+    try {
+      entry = readDataFile(NUMERIC_FILE)
+    } catch {
+      throw httpError(404, '数字填空数据文件不存在：' + NUMERIC_FILE)
+    }
+    const items = []
+    for (const d of numericDocs(entry).docs) {
+      if (subject && d.subject !== subject) continue
+      if (chapter && d.chapter !== chapter) continue
+      if (category && d.category !== category) continue
+      items.push({ id: d.id, subject: d.subject, chapter: d.chapter, section: d.section, title: d.title, category: d.category, blankCount: d.blankCount, preview: d.preview })
+    }
+    sendJson(res, 200, { subject, chapter, category, total: items.length, items })
+    return
+  }
+
+  if (req.method === 'GET' && route === '/api/number') {
+    const id = url.searchParams.get('id') || ''
+    let entry
+    try {
+      entry = readDataFile(NUMERIC_FILE)
+    } catch {
+      throw httpError(404, '数字填空数据文件不存在：' + NUMERIC_FILE)
+    }
+    const items = Array.isArray(entry.parsed && entry.parsed.items) ? entry.parsed.items : null
+    if (!items) throw httpError(400, '数字填空数据格式异常')
+    const index = findItemIndex(items, id)
+    if (index === -1) throw httpError(404, '数字条目不存在：' + id)
+    sendJson(res, 200, { index, item: items[index] })
+    return
+  }
+
+  if (req.method === 'PUT' && route === '/api/number') {
+    await saveTopLevelItem(req, res, { file: NUMERIC_FILE, arrayKey: 'items', kind: 'numeric' })
     return
   }
 
@@ -914,13 +1591,51 @@ async function handleApi(req, res, url) {
       sendJson(res, 200, { results: [], total: 0 })
       return
     }
-    const onlyFile = url.searchParams.get('file') || ''
+    const type = url.searchParams.get('type') || 'questions'
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean)
+    const results = []
+    let total = 0
+    if (type === 'mnemonics' || type === 'numbers') {
+      const file = type === 'mnemonics' ? MNEMONICS_FILE : NUMERIC_FILE
+      let docs = []
+      try {
+        const entry = readDataFile(file)
+        docs = type === 'mnemonics' ? mnemonicDocs(entry).docs : numericDocs(entry).docs
+      } catch {
+        docs = []
+      }
+      const subjectFilter = url.searchParams.get('subject') || ''
+      for (const d of docs) {
+        if (subjectFilter && d.subject !== subjectFilter) continue
+        if (!terms.every(t => d.hay.includes(t))) continue
+        total++
+        if (results.length >= 120) continue
+        const hit = type === 'mnemonics'
+          ? pickSearchHit([['口诀', d.pairs.map(p => p[0]).join('\n')], ['释义', d.pairs.map(p => p[1]).join('\n')], ['说明', d.textFull], ['标题', d.title], ['小节', d.section], ['章节', d.chapter]], terms)
+          : pickSearchHit([['内容', d.textFull], ['标题', d.title], ['小节', d.section], ['章节', d.chapter], ['类别', d.category]], terms)
+        const base = {
+          kind: type === 'mnemonics' ? 'mnemonic' : 'number',
+          id: d.id,
+          subject: d.subject,
+          subjectLabel: SUBJECT_LABELS[d.subject] || d.subject,
+          chapter: d.chapter,
+          section: d.section,
+          title: d.title,
+          where: hit ? hit.where : '',
+          snippet: hit ? hit.snippet : '',
+          term: hit ? hit.term : terms[0],
+        }
+        if (type === 'mnemonics') base.number = d.number
+        else base.category = d.category
+        results.push(base)
+      }
+      sendJson(res, 200, { results, total })
+      return
+    }
+    const onlyFile = url.searchParams.get('file') || ''
     const metas = editableFiles()
     const metaByFile = new Map(metas.map(m => [m.file, m]))
     const targets = onlyFile ? metas.filter(m => m.file === onlyFile) : metas
-    const results = []
-    let total = 0
     for (const meta of targets) {
       let entry
       try {
@@ -995,6 +1710,12 @@ const server = http.createServer(async (req, res) => {
       const html = fs.readFileSync(UI_PATH, 'utf8')
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' })
       res.end(req.method === 'HEAD' ? undefined : html)
+      return
+    }
+    if ((req.method === 'GET' || req.method === 'HEAD') && url.pathname === '/editor.js') {
+      const js = fs.readFileSync(path.join(__dirname, 'editor.js'), 'utf8')
+      res.writeHead(200, { 'Content-Type': 'text/javascript; charset=utf-8', 'Cache-Control': 'no-store' })
+      res.end(req.method === 'HEAD' ? undefined : js)
       return
     }
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' })

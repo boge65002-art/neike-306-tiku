@@ -1,0 +1,1186 @@
+{
+  "meta": {
+    "title": "生物化学第 08 讲题库",
+    "sourceLabel": "生化第 08 讲学成选择题（蛋白质）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 14,
+    "stemCount": 33,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture7_8.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 08 讲《生化 蛋白质》范围内题目；选项已逐组打散，答案已按讲义复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "氨基酸与蛋白质",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质结构：层次定义 蛋白质结构：二级结构与模体"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质结构：维系作用力 α-螺旋：螺距与每圈残基数 α-螺旋：不利于稳定的氨基酸"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质疾病：分子病与构象病"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质：水解与变性的结构变化 蛋白质变性：理化性质"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质分离纯化：依据与方法"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质分离：影响分离行为的因素 血清蛋白电泳：迁移速度 蛋白质：pH与电荷"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "细胞内蛋白质降解：底物类型"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "血浆蛋白：性质与功能"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-08-01",
+      "page": 1,
+      "title": "蛋白质结构：层次定义",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "N→C端氨基酸组成和排列顺序"
+        },
+        {
+          "key": "B",
+          "label": "所有原子空间结构"
+        },
+        {
+          "key": "C",
+          "label": "局部主链空间结构"
+        },
+        {
+          "key": "D",
+          "label": "亚基之间"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "一级结构的概念",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "蛋白质二级结构的定义",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "三级结构的概念",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "四级结构的概念",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "蛋白质结构层次、模体与结构域",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-08-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-08-01-focus-2",
+      "page": 1,
+      "title": "蛋白质结构：二级结构与模体",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "锌指结构"
+        },
+        {
+          "key": "B",
+          "label": "α-螺旋-β-转角-α-螺旋"
+        },
+        {
+          "key": "C",
+          "label": "Ω环"
+        },
+        {
+          "key": "D",
+          "label": "β-折叠"
+        },
+        {
+          "key": "E",
+          "label": "β-转角"
+        },
+        {
+          "key": "F",
+          "label": "α-螺旋"
+        },
+        {
+          "key": "G",
+          "label": "亮氨酸拉链"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "属于常见二级结构的有",
+          "answer": [
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answerRaw": "C、D、E、F",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "属于模体的有",
+          "answer": [
+            "A",
+            "B",
+            "G"
+          ],
+          "answerRaw": "A、B、G",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "蛋白质结构层次、模体与结构域",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-08-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-08-02",
+      "page": 2,
+      "title": "蛋白质结构：维系作用力",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "离子键 / 盐键"
+        },
+        {
+          "key": "B",
+          "label": "二硫键"
+        },
+        {
+          "key": "C",
+          "label": "肽键 / 酰胺键"
+        },
+        {
+          "key": "D",
+          "label": "范德华力"
+        },
+        {
+          "key": "E",
+          "label": "疏水键"
+        },
+        {
+          "key": "F",
+          "label": "氢键"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "一级结构的维系键",
+          "answer": [
+            "C",
+            "B"
+          ],
+          "answerRaw": "C、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "二级结构的主要维系键",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第67页表中列出的蛋白质三级结构维系键",
+          "answer": [
+            "E",
+            "B"
+          ],
+          "answerRaw": "E、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "讲义第67页表中列出的蛋白质四级结构维系键",
+          "answer": [
+            "F",
+            "A"
+          ],
+          "answerRaw": "F、A",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "维系键与 α-螺旋特点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-02"
+    },
+    {
+      "id": "bio-08-02-focus-2",
+      "page": 2,
+      "title": "α-螺旋：螺距与每圈残基数",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "0.54 nm；3.6个"
+        },
+        {
+          "key": "B",
+          "label": "0.34 nm；3.6个"
+        },
+        {
+          "key": "C",
+          "label": "0.54 nm；10.5个"
+        },
+        {
+          "key": "D",
+          "label": "3.54 nm；10.5个"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "典型α-螺旋的螺距及每圈氨基酸残基数，哪组配对正确？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "维系键与 α-螺旋特点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-02"
+    },
+    {
+      "id": "bio-08-02-focus-3",
+      "page": 2,
+      "title": "α-螺旋：不利于稳定的氨基酸",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "甘氨酸"
+        },
+        {
+          "key": "B",
+          "label": "脯氨酸"
+        },
+        {
+          "key": "C",
+          "label": "丙氨酸"
+        },
+        {
+          "key": "D",
+          "label": "亮氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "过多时使 α-螺旋不稳定的氨基酸",
+          "answer": [
+            "B",
+            "A"
+          ],
+          "answerRaw": "B、A",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "维系键与 α-螺旋特点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-02"
+    },
+    {
+      "id": "bio-08-03",
+      "page": 3,
+      "title": "蛋白质疾病：分子病与构象病",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "亨廷顿舞蹈病"
+        },
+        {
+          "key": "B",
+          "label": "阿尔兹海默症"
+        },
+        {
+          "key": "C",
+          "label": "镰形红细胞贫血"
+        },
+        {
+          "key": "D",
+          "label": "人纹状体脊髓变性病"
+        },
+        {
+          "key": "E",
+          "label": "疯牛病"
+        },
+        {
+          "key": "F",
+          "label": "肌营养不良症"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "本讲义用于对比的分子病典型例子",
+          "answer": [
+            "C",
+            "F"
+          ],
+          "answerRaw": "C、F",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "本讲义用于对比的构象病典型例子",
+          "answer": [
+            "D",
+            "B",
+            "E",
+            "A"
+          ],
+          "answerRaw": "D、B、E、A",
+          "answerMode": "多选",
+          "explanation": "此处按讲义列举的典型例子匹配，不表示两类机制互斥：例如亨廷顿病既有遗传改变，也有异常蛋白折叠与聚集。"
+        }
+      ],
+      "sourceText": "分子病与构象病",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "分子病与构象病可能有交叉，改问讲义用于对比的典型例子。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-08-03",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-08-04",
+      "page": 4,
+      "title": "蛋白质：水解与变性的结构变化",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "破坏一级结构"
+        },
+        {
+          "key": "B",
+          "label": "破坏空间结构"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "蛋白质水解破坏的结构",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "蛋白质变性破坏",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "蛋白质水解与变性",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-04"
+    },
+    {
+      "id": "bio-08-04-focus-2",
+      "page": 4,
+      "title": "蛋白质变性：理化性质",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "结晶能力↓"
+        },
+        {
+          "key": "B",
+          "label": "黏度↑"
+        },
+        {
+          "key": "C",
+          "label": "溶解度↓"
+        },
+        {
+          "key": "D",
+          "label": "生物活性↓"
+        },
+        {
+          "key": "E",
+          "label": "易被蛋白酶水解"
+        },
+        {
+          "key": "F",
+          "label": "肽键大量断裂"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "蛋白质变性后的性质改变",
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "B"
+          ],
+          "answerRaw": "A、C、D、E、B",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "蛋白质水解与变性",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-04"
+    },
+    {
+      "id": "bio-08-05",
+      "page": 5,
+      "title": "蛋白质分离纯化：依据与方法",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "有机溶剂法"
+        },
+        {
+          "key": "B",
+          "label": "凝胶过滤 / 分子筛层析"
+        },
+        {
+          "key": "C",
+          "label": "盐析法"
+        },
+        {
+          "key": "D",
+          "label": "透析、超滤"
+        },
+        {
+          "key": "E",
+          "label": "超速离心"
+        },
+        {
+          "key": "F",
+          "label": "离子交换层析"
+        },
+        {
+          "key": "G",
+          "label": "等电点法"
+        },
+        {
+          "key": "H",
+          "label": "电泳"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "利用分子大小分离纯化蛋白质",
+          "answerRaw": "E、B、D",
+          "answer": [
+            "E",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "利用两性解离分离纯化蛋白质",
+          "answerRaw": "F、H",
+          "answer": [
+            "F",
+            "H"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "利用溶解度分离纯化蛋白质",
+          "answerRaw": "C、G、A",
+          "answer": [
+            "C",
+            "G",
+            "A"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "蛋白质分离纯化：依据与方法",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-08-06",
+      "page": 6,
+      "title": "蛋白质分离：影响分离行为的因素",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "分子量小"
+        },
+        {
+          "key": "B",
+          "label": "分子量大"
+        },
+        {
+          "key": "C",
+          "label": "球状"
+        },
+        {
+          "key": "D",
+          "label": "溶液离子强度小"
+        },
+        {
+          "key": "E",
+          "label": "电荷量小"
+        },
+        {
+          "key": "F",
+          "label": "电荷量大"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "凝胶过滤 / 分子筛层析中先洗脱的分子特点",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "在相同洗脱条件下，离子交换层析中与固定相结合较弱、先洗脱的蛋白质通常具有的特点",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "电泳中跑得较快的因素",
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "F"
+          ],
+          "answerRaw": "A、C、D、F",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "层析、电泳与等电点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-06"
+    },
+    {
+      "id": "bio-08-06-focus-2",
+      "page": 6,
+      "title": "血清蛋白电泳：迁移速度",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "γ球蛋白"
+        },
+        {
+          "key": "B",
+          "label": "白蛋白"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "血清蛋白电泳中跑得最快的蛋白",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "血清蛋白电泳中跑得最慢的蛋白",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "层析、电泳与等电点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-06"
+    },
+    {
+      "id": "bio-08-06-focus-3",
+      "page": 6,
+      "title": "蛋白质：pH与电荷",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "净电荷为零（不是分子中没有带电基团）"
+        },
+        {
+          "key": "B",
+          "label": "带正电"
+        },
+        {
+          "key": "C",
+          "label": "带负电"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "pH＜pI 时蛋白质所带电荷",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "pH＝pI 时蛋白质所带电荷",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "pH＞pI 时蛋白质所带电荷",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "层析、电泳与等电点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-08-06"
+    },
+    {
+      "id": "bio-08-07",
+      "page": 7,
+      "title": "细胞内蛋白质降解：底物类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "长寿蛋白质"
+        },
+        {
+          "key": "B",
+          "label": "短寿蛋白质"
+        },
+        {
+          "key": "C",
+          "label": "外源性蛋白质"
+        },
+        {
+          "key": "D",
+          "label": "膜蛋白"
+        },
+        {
+          "key": "E",
+          "label": "异常蛋白质"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "泛素-蛋白酶体途径主要降解哪些蛋白质？",
+          "answer": [
+            "B",
+            "E"
+          ],
+          "answerRaw": "B、E",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "溶酶体主要降解",
+          "answer": [
+            "D",
+            "C",
+            "A"
+          ],
+          "answerRaw": "D、C、A",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "蛋白质消化、体内降解与营养价值",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-08-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-08-08",
+      "page": 8,
+      "title": "血浆蛋白：性质与功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "正常血浆中的主要功能性蛋白多为分泌型蛋白质"
+        },
+        {
+          "key": "B",
+          "label": "γ球蛋白由浆细胞合成"
+        },
+        {
+          "key": "C",
+          "label": "维持血浆胶体渗透压（尤其白蛋白）"
+        },
+        {
+          "key": "D",
+          "label": "运输游离脂肪酸、游离胆红素、激素等"
+        },
+        {
+          "key": "E",
+          "label": "维持血浆正常pH"
+        },
+        {
+          "key": "F",
+          "label": "多数是糖蛋白"
+        },
+        {
+          "key": "G",
+          "label": "白蛋白 / 清蛋白不是糖蛋白"
+        },
+        {
+          "key": "H",
+          "label": "白蛋白"
+        },
+        {
+          "key": "I",
+          "label": "均为球蛋白"
+        },
+        {
+          "key": "J",
+          "label": "营养、免疫、催化等"
+        },
+        {
+          "key": "K",
+          "label": "大多数由肝合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "正常血浆中主要功能性蛋白的常见性质",
+          "answerRaw": "G、A、F、B、K",
+          "answer": [
+            "G",
+            "A",
+            "F",
+            "B",
+            "K"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "血浆蛋白的功能",
+          "answerRaw": "C、D、E、J",
+          "answer": [
+            "C",
+            "D",
+            "E",
+            "J"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "维持血浆胶体渗透压最重要的血浆蛋白",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "血浆蛋白：性质与功能",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "血浆可含细胞泄漏蛋白，删除所有血浆蛋白均为分泌型的绝对判断。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "lectureNumber": 8,
+        "lectureTitle": "生化 蛋白质",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-08-page-01.webp",
+        "title": "第 08 讲《生化 蛋白质》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 08 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-08",
+      "number": 8,
+      "title": "生化 蛋白质",
+      "pageCount": 5
+    }
+  ]
+}

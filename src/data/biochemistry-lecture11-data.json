@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "title": "生物化学第 11 讲题库",
+    "sourceLabel": "胆色素代谢与生物转化学成选择题（生物转化）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 8,
+    "stemCount": 29,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture10_11.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 11 讲《生化 生物转化》范围内题目；选项已逐组打散，答案按讲义与思维导图复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "胆色素代谢与生物转化",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "胆色素代谢与生物转化",
+      "searchText": "生物转化：反应类型 生物转化：作用特点"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "胆色素代谢与生物转化",
+      "searchText": "Ⅰ相反应的氧化酶类"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "胆色素代谢与生物转化",
+      "searchText": "Ⅱ相结合反应：供体 Ⅱ相结合反应：催化酶 Ⅱ相结合反应：细胞定位"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "胆色素代谢与生物转化",
+      "searchText": "苯巴比妥：酶诱导作用"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "胆色素代谢与生物转化",
+      "searchText": "黄曲霉毒素：DNA加合物"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-11-01",
+      "page": 1,
+      "title": "生物转化：反应类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "磷酸化反应"
+        },
+        {
+          "key": "B",
+          "label": "结合反应"
+        },
+        {
+          "key": "C",
+          "label": "还原反应"
+        },
+        {
+          "key": "D",
+          "label": "氧化反应"
+        },
+        {
+          "key": "E",
+          "label": "水解反应"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "属于Ⅰ相反应",
+          "answer": [
+            "E",
+            "C",
+            "D"
+          ],
+          "answerRaw": "E、C、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "Ⅰ相反应中最常见",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "Ⅱ相反应主要是",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "生物转化概述与Ⅰ相、Ⅱ相反应",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-11-01"
+    },
+    {
+      "id": "bio-11-01-focus-2",
+      "page": 1,
+      "title": "生物转化：作用特点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "使多数非营养物质水溶性增强"
+        },
+        {
+          "key": "B",
+          "label": "可产生解毒作用，也可能产生致毒作用"
+        },
+        {
+          "key": "C",
+          "label": "使多数非营养物质水溶性降低"
+        },
+        {
+          "key": "D",
+          "label": "所有物质均必须先经过Ⅰ相再经过Ⅱ相"
+        },
+        {
+          "key": "E",
+          "label": "可使某些激素灭活"
+        },
+        {
+          "key": "F",
+          "label": "使所有毒物完全失活"
+        },
+        {
+          "key": "G",
+          "label": "使多数非营养物质活性降低"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "关于生物转化，哪些说法错误？",
+          "answer": [
+            "C",
+            "D",
+            "F"
+          ],
+          "answerRaw": "C、D、F",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "生物转化概述与Ⅰ相、Ⅱ相反应",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-11-01"
+    },
+    {
+      "id": "bio-11-02",
+      "page": 2,
+      "title": "Ⅰ相反应的氧化酶类",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "细胞色素氧化酶"
+        },
+        {
+          "key": "B",
+          "label": "醛脱氢酶"
+        },
+        {
+          "key": "C",
+          "label": "葡萄糖醛酸结合"
+        },
+        {
+          "key": "D",
+          "label": "乙醇→乙醛"
+        },
+        {
+          "key": "E",
+          "label": "肝线粒体"
+        },
+        {
+          "key": "F",
+          "label": "单胺氧化酶"
+        },
+        {
+          "key": "G",
+          "label": "UDP-葡萄糖醛酸基转移酶"
+        },
+        {
+          "key": "H",
+          "label": "细胞核"
+        },
+        {
+          "key": "I",
+          "label": "谷胱甘肽过氧化物酶"
+        },
+        {
+          "key": "J",
+          "label": "肝内质网"
+        },
+        {
+          "key": "K",
+          "label": "细胞色素 P450"
+        },
+        {
+          "key": "L",
+          "label": "乙醛→乙酸"
+        },
+        {
+          "key": "M",
+          "label": "羟化酶/单加氧酶"
+        },
+        {
+          "key": "N",
+          "label": "醇脱氢酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "肝细胞中氧化非营养物质的主要酶类",
+          "answerRaw": "M",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "单加氧酶/羟化酶主要依靠的酶系统",
+          "answerRaw": "K",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "细胞色素P450单加氧酶系统主要位于哪里？",
+          "answerRaw": "J",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "肝线粒体中参与生物转化的氧化酶",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "催化乙醇→乙醛",
+          "answerRaw": "N",
+          "answer": [
+            "N"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "催化乙醛→乙酸",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "属于Ⅱ相结合反应的酶",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "Ⅰ相反应的氧化酶类",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-11-02"
+    },
+    {
+      "id": "bio-11-03",
+      "page": 3,
+      "title": "Ⅱ相结合反应：供体",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "UDPGA"
+        },
+        {
+          "key": "B",
+          "label": "乙酰 CoA"
+        },
+        {
+          "key": "C",
+          "label": "PAPS"
+        },
+        {
+          "key": "D",
+          "label": "SAM"
+        },
+        {
+          "key": "E",
+          "label": "甘氨酸"
+        },
+        {
+          "key": "F",
+          "label": "GSH"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "葡萄糖醛酸结合的供体",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "硫酸结合的供体",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "乙酰基结合的供体",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "谷胱甘肽结合的供体",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "甲基结合的供体",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "甘氨酸结合所需的氨基酸",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "Ⅱ相结合反应：供体、酶与定位",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-11-03",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-11-03-focus-2",
+      "page": 3,
+      "title": "Ⅱ相结合反应：催化酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "甲基转移酶"
+        },
+        {
+          "key": "B",
+          "label": "葡萄糖醛酸基转移酶"
+        },
+        {
+          "key": "C",
+          "label": "硫酸转移酶"
+        },
+        {
+          "key": "D",
+          "label": "酰基转移酶"
+        },
+        {
+          "key": "E",
+          "label": "乙酰基转移酶"
+        },
+        {
+          "key": "F",
+          "label": "谷胱甘肽-S-转移酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化葡萄糖醛酸结合的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "催化硫酸结合的酶",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "催化乙酰基结合的酶",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "催化谷胱甘肽结合的酶",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "催化甲基结合的酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "催化甘氨酸结合的酶",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "Ⅱ相结合反应：供体、酶与定位",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-11-03",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-11-03-focus-3",
+      "page": 3,
+      "title": "Ⅱ相结合反应：细胞定位",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "细胞核"
+        },
+        {
+          "key": "B",
+          "label": "细胞质"
+        },
+        {
+          "key": "C",
+          "label": "线粒体"
+        },
+        {
+          "key": "D",
+          "label": "内质网"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "葡萄糖醛酸结合的主要部位",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "硫酸结合的主要部位",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "甘氨酸结合的主要部位",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "Ⅱ相结合反应：供体、酶与定位",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-11-03",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-11-04",
+      "page": 4,
+      "title": "苯巴比妥：酶诱导作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "抑制肝微粒体单加氧酶"
+        },
+        {
+          "key": "B",
+          "label": "诱导肝微粒体 UDP-葡萄糖醛酸基转移酶合成"
+        },
+        {
+          "key": "C",
+          "label": "抑制细胞色素 P450 合成"
+        },
+        {
+          "key": "D",
+          "label": "诱导肝微粒体单加氧酶合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "长期应用苯巴比妥产生代谢性耐受的酶学机制",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "苯巴比妥促进胆红素结合的酶学机制",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "苯巴比妥",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-11-04"
+    },
+    {
+      "id": "bio-11-05",
+      "page": 5,
+      "title": "黄曲霉毒素：DNA加合物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "腺嘌呤"
+        },
+        {
+          "key": "B",
+          "label": "鸟嘌呤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "黄曲霉毒素B₁的活性环氧化代谢物主要与DNA中哪种碱基形成加合物？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "生物转化：解毒不等于一定无毒",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-11",
+        "lectureNumber": 11,
+        "lectureTitle": "生化 生物转化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-11-page-01.webp",
+        "title": "第 11 讲《生化 生物转化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 11 讲及思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-11-05",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-11",
+      "number": 11,
+      "title": "生化 生物转化",
+      "pageCount": 1
+    }
+  ]
+}

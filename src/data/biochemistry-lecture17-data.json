@@ -1,0 +1,1521 @@
+{
+  "meta": {
+    "title": "生物化学第 17 讲题库",
+    "sourceLabel": "生化第 17 讲学成题（转录及调控）",
+    "sourcePages": 8,
+    "lectureCount": 1,
+    "groupCount": 19,
+    "stemCount": 57,
+    "correctionGroupCount": 1,
+    "generatedBy": "scripts/build_biochemistry_lecture17.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "完整收录《转录及调控》8 组 52 题；选项已重新打散，答案以精编版讲义为主完成核对。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "核酸",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "复制与转录：合成原料 复制与转录：遗传信息传递 复制与转录：碱基配对 转录：模板链与编码链"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "原核RNA聚合酶：亚基功能 原核RNA聚合酶：组成"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "原核转录：起始事件 原核转录：终止信号 原核转录与翻译：两种多聚现象"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "真核RNA聚合酶：转录产物 真核RNA聚合酶：鹅膏蕈碱敏感性"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "前体mRNA加工：结构变化 mRNA加工：生理作用 前体mRNA加工：相关酶或复合物"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "前体tRNA加工：末端切除 45S前体rRNA：加工产物 自身剪接：内含子形状"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "mRNA质量监控：识别的异常"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "序列小结"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-17-01",
+      "page": 1,
+      "title": "复制与转录：合成原料",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "dNTP（A、G、C、T）"
+        },
+        {
+          "key": "B",
+          "label": "NTP（A、G、C、U）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "DNA复制的原料",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RNA转录的原料",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "DNA复制与转录",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "模板链、编码链、原料、方向及转录不对称性。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-01-focus-2",
+      "page": 1,
+      "title": "复制与转录：遗传信息传递",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "DNA→DNA"
+        },
+        {
+          "key": "B",
+          "label": "DNA→RNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "DNA复制的信息传递方向",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "转录的信息传递方向",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "DNA复制与转录",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "模板链、编码链、原料、方向及转录不对称性。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-01-focus-3",
+      "page": 1,
+      "title": "复制与转录：碱基配对",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "A-U、T-A、G-C、C-G"
+        },
+        {
+          "key": "B",
+          "label": "A-T、T-A、G-C、C-G"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "DNA复制的碱基配对关系",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "以DNA为模板转录RNA时的碱基配对关系",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "DNA复制与转录",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "模板链、编码链、原料、方向及转录不对称性。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-01-focus-4",
+      "page": 1,
+      "title": "转录：模板链与编码链",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "指导RNA合成的DNA单链"
+        },
+        {
+          "key": "B",
+          "label": "与初级转录本对应区段的序列一致（DNA的T对应RNA的U）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "转录模板链的定义",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "按同一5′→3′方向比较，编码链与初级转录本的序列关系",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "DNA复制与转录",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "编码链应与初级转录本对应区段比较，不能忽略成熟mRNA剪接。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "模板链、编码链、原料、方向及转录不对称性。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-01",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-17-02",
+      "page": 2,
+      "title": "原核RNA聚合酶：亚基功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "催化磷酸二酯键形成"
+        },
+        {
+          "key": "B",
+          "label": "参与β′亚基的折叠和稳定，募集σ亚基"
+        },
+        {
+          "key": "C",
+          "label": "与DNA结合并解开DNA双链局部"
+        },
+        {
+          "key": "D",
+          "label": "决定哪些基因被转录（决定转录特异性）"
+        },
+        {
+          "key": "E",
+          "label": "辨认启动子或转录起始点"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "讲义第147页表中，α亚基的作用",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "β亚基的主要催化功能",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第147页表中，β′亚基的作用",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "讲义第147页表中，ω亚基的作用",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "σ亚基的识别功能",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "原核RNA聚合酶",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "校正α、ω功能，避免与σ的启动子识别混淆。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "原核 RNA 聚合酶各亚基、核心酶与全酶。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-02",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "contentReviewReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/33205945/",
+        "https://pubmed.ncbi.nlm.nih.gov/11531998/"
+      ]
+    },
+    {
+      "id": "bio-17-02-focus-2",
+      "page": 2,
+      "title": "原核RNA聚合酶：组成",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "α₂ββ′ω"
+        },
+        {
+          "key": "B",
+          "label": "α₂ββ′ωσ"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RNA聚合酶核心酶的组成",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RNA聚合酶全酶的组成",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "原核RNA聚合酶",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "原核 RNA 聚合酶各亚基、核心酶与全酶。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-02",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-03",
+      "page": 3,
+      "title": "原核转录：起始事件",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "RNA聚合酶全酶使启动子局部DNA双链打开"
+        },
+        {
+          "key": "B",
+          "label": "RNA长度不足约10个核苷酸时可停止转录"
+        },
+        {
+          "key": "C",
+          "label": "完成最初核苷酸之间的磷酸二酯键形成"
+        },
+        {
+          "key": "D",
+          "label": "σ亚基辨认并结合启动子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "形成闭合转录复合物时的启动子识别事件",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "形成开放转录复合物时的DNA结构变化",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "转录起始复合物",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "流产式起始",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "原核转录过程",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "启动子DNA局部开放是全酶协同过程，不只归于β′亚基。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "原核转录起始、延长及两类终止机制。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-17-03"
+    },
+    {
+      "id": "bio-17-03-focus-2",
+      "page": 3,
+      "title": "原核转录：终止信号",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "形成茎环／发夹样二级结构"
+        },
+        {
+          "key": "B",
+          "label": "RNA 3′端的polyC转录终止信号"
+        },
+        {
+          "key": "C",
+          "label": "产生多聚U尾"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "讲义第149页中，ρ因子识别的转录终止信号是？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "内在终止时，新生RNA形成哪些结构？",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerRaw": "A、C",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "原核转录过程",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "原核转录起始、延长及两类终止机制。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-03"
+    },
+    {
+      "id": "bio-17-03-focus-3",
+      "page": 3,
+      "title": "原核转录与翻译：两种多聚现象",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "同一DNA上可有多个转录复合物同时工作"
+        },
+        {
+          "key": "B",
+          "label": "可观察到多聚核糖体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "转录过程中“羽毛状现象”对应什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "多个核糖体同时翻译一条mRNA，对应什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "原核转录过程",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273 页",
+        "description": "原核转录起始、延长及两类终止机制。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-03"
+    },
+    {
+      "id": "bio-17-04",
+      "page": 4,
+      "title": "真核RNA聚合酶：转录产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "hnRNA／前体mRNA等"
+        },
+        {
+          "key": "B",
+          "label": "U6 snRNA"
+        },
+        {
+          "key": "C",
+          "label": "前体tRNA"
+        },
+        {
+          "key": "D",
+          "label": "45S rRNA"
+        },
+        {
+          "key": "E",
+          "label": "5S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RNA聚合酶Ⅰ的主要转录产物",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RNA聚合酶Ⅱ的主要转录产物",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "RNA聚合酶Ⅲ的转录产物",
+          "answer": [
+            "B",
+            "C",
+            "E"
+          ],
+          "answerRaw": "B、C、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "真核RNA聚合酶",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "真核 RNA 聚合酶 I、II、III 的敏感性与产物。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-04-focus-2",
+      "page": 4,
+      "title": "真核RNA聚合酶：鹅膏蕈碱敏感性",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "极敏感"
+        },
+        {
+          "key": "B",
+          "label": "中度敏感"
+        },
+        {
+          "key": "C",
+          "label": "不敏感"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RNA聚合酶Ⅰ对鹅膏蕈碱的敏感性",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RNA聚合酶Ⅱ对鹅膏蕈碱的敏感性",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "RNA聚合酶Ⅲ对鹅膏蕈碱的敏感性",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "真核RNA聚合酶",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "真核 RNA 聚合酶 I、II、III 的敏感性与产物。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-05",
+      "page": 5,
+      "title": "前体mRNA加工：结构变化",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "3′端形成polyA"
+        },
+        {
+          "key": "B",
+          "label": "改变RNA编码信息"
+        },
+        {
+          "key": "C",
+          "label": "5′端形成m⁷GTP帽结构"
+        },
+        {
+          "key": "D",
+          "label": "内含子形成套索状结构"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "加帽形成的结构",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "加尾形成的结构",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "剪接时内含子形成的结构",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "RNA编辑对编码信息的影响",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "前体mRNA加工修饰",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 mRNA 的加帽、加尾、剪接、编辑及选择性剪接。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-05"
+    },
+    {
+      "id": "bio-17-05-focus-2",
+      "page": 5,
+      "title": "mRNA加工：生理作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "增加蛋白质多样性"
+        },
+        {
+          "key": "B",
+          "label": "提高基因利用率"
+        },
+        {
+          "key": "C",
+          "label": "尾部与poly(A)结合蛋白结合，可延缓mRNA降解"
+        },
+        {
+          "key": "D",
+          "label": "参与翻译的起始过程"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "5′帽结构可参与哪一翻译过程？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "poly(A)尾可发挥哪些作用？",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerRaw": "C、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "选择性剪接的主要意义",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "A、B",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "前体mRNA加工修饰",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 mRNA 的加帽、加尾、剪接、编辑及选择性剪接。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-05"
+    },
+    {
+      "id": "bio-17-05-focus-3",
+      "page": 5,
+      "title": "前体mRNA加工：相关酶或复合物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "甲基转移酶"
+        },
+        {
+          "key": "B",
+          "label": "snRNP／剪接体"
+        },
+        {
+          "key": "C",
+          "label": "加帽酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "加帽过程中参与的酶",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerRaw": "A、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "催化前体mRNA剪接的复合物",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "前体mRNA加工修饰",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 mRNA 的加帽、加尾、剪接、编辑及选择性剪接。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-05"
+    },
+    {
+      "id": "bio-17-06",
+      "page": 6,
+      "title": "前体tRNA加工：末端切除",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "切除3′端多余核苷酸"
+        },
+        {
+          "key": "B",
+          "label": "切除5′端多余核苷酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RNase P切除前体tRNA哪一端的多余核苷酸？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RNase Z等参与切除前体tRNA哪一端的多余核苷酸？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "前体tRNA、rRNA及自身剪接",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 6,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 tRNA、rRNA 加工及自身剪接内含子。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-06-focus-2",
+      "page": 6,
+      "title": "45S前体rRNA：加工产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "形成5.8S rRNA"
+        },
+        {
+          "key": "B",
+          "label": "形成18S rRNA"
+        },
+        {
+          "key": "C",
+          "label": "形成28S rRNA"
+        },
+        {
+          "key": "D",
+          "label": "5S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "45S前体rRNA加工生成哪些rRNA？",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerRaw": "A、B、C",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "前体tRNA、rRNA及自身剪接",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 6,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 tRNA、rRNA 加工及自身剪接内含子。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-06-focus-3",
+      "page": 6,
+      "title": "自身剪接：内含子形状",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "切除的内含子呈套索状"
+        },
+        {
+          "key": "B",
+          "label": "切除的内含子呈线状"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "Ⅰ组型内含子切除后的形状",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "Ⅱ组型内含子切除后的形状",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "前体tRNA、rRNA及自身剪接",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 6,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "前体 tRNA、rRNA 加工及自身剪接内含子。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-07",
+      "page": 7,
+      "title": "mRNA质量监控：识别的异常",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "非正常停滞"
+        },
+        {
+          "key": "B",
+          "label": "核糖体延伸异常相关"
+        },
+        {
+          "key": "C",
+          "label": "提前终止密码子PTC"
+        },
+        {
+          "key": "D",
+          "label": "无终止密码子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "NMD主要识别的异常",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "NSD主要识别的异常",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "NGD主要识别的异常",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "REMD对应的异常",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "真核mRNA降解与RNA干扰",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 7,
+        "image": "biochemistry/lecture-pages/lecture-17-page-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 274 页",
+        "description": "RNA 干扰与真核 mRNA 质量监控。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-17-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-17-08",
+      "page": 8,
+      "title": "序列小结",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "-10区启动子序列"
+        },
+        {
+          "key": "B",
+          "label": "TTGACA"
+        },
+        {
+          "key": "C",
+          "label": "TATAAT"
+        },
+        {
+          "key": "D",
+          "label": "茎环／发夹结构"
+        },
+        {
+          "key": "E",
+          "label": "多聚U"
+        },
+        {
+          "key": "F",
+          "label": "5′-GU……AG-3′"
+        },
+        {
+          "key": "G",
+          "label": "5′-GT……AG-3′"
+        },
+        {
+          "key": "H",
+          "label": "AAUAAA"
+        },
+        {
+          "key": "I",
+          "label": "RNA 3′端的polyC"
+        },
+        {
+          "key": "J",
+          "label": "富含GC和AT的区域"
+        },
+        {
+          "key": "K",
+          "label": "AATAAA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "原核启动子-35区",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "原核启动子-10区",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "讲义第149页标注的ρ因子识别序列",
+          "answerRaw": "I",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "不依赖ρ因子的DNA终止区",
+          "answerRaw": "J",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "不依赖ρ因子终止时RNA形成的结构",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "不依赖ρ因子终止时RNA的尾部",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "真核hnRNA加尾信号",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "DNA编码链上与加尾信号对应的序列",
+          "answerRaw": "K",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 10,
+          "text": "hnRNA剪接边界",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 11,
+          "text": "DNA编码链上与剪接边界对应的序列",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "序列小结",
+      "reviewState": "已按精编版生化合集、转录讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "lectureNumber": 17,
+        "lectureTitle": "生化 转录及调控",
+        "page": 8,
+        "image": "biochemistry/lecture-pages/lecture-17-page-01-02.webp",
+        "title": "第 17 讲《生化 转录及调控》· 思维导图第 273–274 页",
+        "description": "原核启动与终止序列、真核加尾及剪接边界。 点击可查看对应思维导图。",
+        "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-17-08"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-17",
+      "number": 17,
+      "title": "生化 转录及调控",
+      "pageCount": 2
+    }
+  ]
+}

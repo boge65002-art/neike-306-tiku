@@ -1,0 +1,1387 @@
+{
+  "meta": {
+    "title": "生物化学第 09 讲题库",
+    "sourceLabel": "生化第 09 讲学成选择题（核苷酸代谢）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 15,
+    "stemCount": 54,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture9.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 09 讲《核苷酸代谢》范围内题目；选项已重新打散，答案按讲义与思维导图复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "核苷酸代谢",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "从头合成原料：嘌呤 vs 嘧啶"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "嘌呤环原子来源"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "从头合成：方式、第一产物与分支调节"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "嘌呤代谢：反应与催化酶"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "嘧啶分解：产物 嘧啶核苷补救合成：相关酶 dTMP合成：一碳基团供体"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "CPSⅠ与Ⅱ：代谢途径 CPSⅠ与Ⅱ：氮源 CPSⅠ与Ⅱ：亚细胞定位 CPSⅠ与Ⅱ：NAG依赖性"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "核苷酸抗代谢物：类似物辨析"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "核苷酸代谢",
+      "searchText": "核苷酸抗代谢物：靶酶 核苷酸抗代谢物：受抑制的过程 6-MP：代谢活化酶"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-09-01",
+      "page": 1,
+      "title": "从头合成原料：嘌呤 vs 嘧啶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "CO₂"
+        },
+        {
+          "key": "B",
+          "label": "甘氨酸"
+        },
+        {
+          "key": "C",
+          "label": "一碳单位"
+        },
+        {
+          "key": "D",
+          "label": "磷酸核糖焦磷酸（PRPP）"
+        },
+        {
+          "key": "E",
+          "label": "天冬氨酸"
+        },
+        {
+          "key": "F",
+          "label": "谷氨酰胺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "嘌呤碱基从头合成的原料",
+          "answerRaw": "E、F、A、C、B",
+          "answer": [
+            "E",
+            "F",
+            "A",
+            "C",
+            "B"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "嘧啶碱基从头合成的原料",
+          "answerRaw": "E、F、A",
+          "answer": [
+            "E",
+            "F",
+            "A"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "嘌呤和嘧啶碱基共同的从头合成原料",
+          "answerRaw": "E、F、A",
+          "answer": [
+            "E",
+            "F",
+            "A"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "嘌呤核苷酸和嘧啶核苷酸共同的从头合成原料",
+          "answerRaw": "E、D、F、A",
+          "answer": [
+            "E",
+            "D",
+            "F",
+            "A"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "从头合成原料：嘌呤 vs 嘧啶",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-09-page-01.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-09-02",
+      "page": 2,
+      "title": "嘌呤环原子来源",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "N₉"
+        },
+        {
+          "key": "B",
+          "label": "C₂"
+        },
+        {
+          "key": "C",
+          "label": "C₅"
+        },
+        {
+          "key": "D",
+          "label": "C₄"
+        },
+        {
+          "key": "E",
+          "label": "C₈"
+        },
+        {
+          "key": "F",
+          "label": "N₇"
+        },
+        {
+          "key": "G",
+          "label": "N₃"
+        },
+        {
+          "key": "H",
+          "label": "C₆"
+        },
+        {
+          "key": "I",
+          "label": "N₁"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "一碳单位提供的嘌呤环原子",
+          "answerRaw": "E、B",
+          "answer": [
+            "E",
+            "B"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "甘氨酸提供的嘌呤环原子",
+          "answerRaw": "C、D、F",
+          "answer": [
+            "C",
+            "D",
+            "F"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "CO₂ 提供的嘌呤环原子",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "天冬氨酸提供的嘌呤环原子",
+          "answerRaw": "I",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "谷氨酰胺提供的嘌呤环原子",
+          "answerRaw": "A、G",
+          "answer": [
+            "A",
+            "G"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "嘌呤环原子来源",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-09-page-01.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-09-03",
+      "page": 3,
+      "title": "从头合成：方式、第一产物与分支调节",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "IMP"
+        },
+        {
+          "key": "B",
+          "label": "UMP"
+        },
+        {
+          "key": "C",
+          "label": "在 PRPP 基础上逐步合成嘌呤环"
+        },
+        {
+          "key": "D",
+          "label": "XMP"
+        },
+        {
+          "key": "E",
+          "label": "GTP 促进 AMP 合成"
+        },
+        {
+          "key": "F",
+          "label": "先合成含嘧啶环的乳清酸、再和 PRPP 相连"
+        },
+        {
+          "key": "G",
+          "label": "腺苷酸代琥珀酸"
+        },
+        {
+          "key": "H",
+          "label": "UTP"
+        },
+        {
+          "key": "I",
+          "label": "GMP 抑制 GMP 合成"
+        },
+        {
+          "key": "J",
+          "label": "AMP 抑制 AMP 合成"
+        },
+        {
+          "key": "K",
+          "label": "ATP 促进 GMP 合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "从头合成的第一个嘌呤核苷酸",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "从头合成的第一个嘧啶核苷酸",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "嘌呤核苷酸从头合成的方式",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "嘧啶核苷酸从头合成的方式",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "IMP → AMP 的重要中间产物",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "IMP → GMP 的重要中间产物",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "AMP合成分支的供能与反馈调节",
+          "answerRaw": "J、E",
+          "answer": [
+            "J",
+            "E"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 8,
+          "text": "GMP合成分支的供能与反馈调节",
+          "answerRaw": "I、K",
+          "answer": [
+            "I",
+            "K"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 9,
+          "text": "CTP 合成的直接前体",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "从头合成：方式、第一产物与分支调节",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "分支供能和自身反馈不应统称交叉调节。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-09-page-01.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-09-04",
+      "page": 4,
+      "title": "嘌呤代谢：反应与催化酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "APRT（腺嘌呤磷酸核糖转移酶）"
+        },
+        {
+          "key": "B",
+          "label": "黄嘌呤氧化酶"
+        },
+        {
+          "key": "C",
+          "label": "HGPRT（次黄嘌呤-鸟嘌呤磷酸核糖转移酶）"
+        },
+        {
+          "key": "D",
+          "label": "腺苷激酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化腺嘌呤与PRPP生成AMP的酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "催化次黄嘌呤、鸟嘌呤补救合成的酶",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "催化腺苷磷酸化为AMP的酶",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "催化次黄嘌呤、黄嘌呤氧化并生成尿酸的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "Lesch-Nyhan综合征缺陷的酶",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "嘌呤核苷酸：补救合成与分解",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-09-page-01.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-04"
+    },
+    {
+      "id": "bio-09-05",
+      "page": 5,
+      "title": "嘧啶分解：产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "β-丙氨酸"
+        },
+        {
+          "key": "B",
+          "label": "β-氨基异丁酸"
+        },
+        {
+          "key": "C",
+          "label": "NH₃"
+        },
+        {
+          "key": "D",
+          "label": "CO₂"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "胞嘧啶核苷酸的分解产物",
+          "answer": [
+            "D",
+            "A",
+            "C"
+          ],
+          "answerRaw": "D、A、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "胸腺嘧啶核苷酸的分解产物",
+          "answer": [
+            "D",
+            "B",
+            "C"
+          ],
+          "answerRaw": "D、B、C",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "嘧啶核苷酸：分解、补救合成与 dTMP",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-05"
+    },
+    {
+      "id": "bio-09-05-focus-2",
+      "page": 5,
+      "title": "嘧啶核苷补救合成：相关酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "嘧啶磷酸核糖转移酶"
+        },
+        {
+          "key": "B",
+          "label": "尿苷/胸苷激酶"
+        },
+        {
+          "key": "C",
+          "label": "胸苷酸合酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "尿苷或胸苷与ATP反应生成核苷酸时所需的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "嘧啶核苷酸：分解、补救合成与 dTMP",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-05"
+    },
+    {
+      "id": "bio-09-05-focus-3",
+      "page": 5,
+      "title": "dTMP合成：一碳基团供体",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "SAM"
+        },
+        {
+          "key": "B",
+          "label": "N⁵,N¹⁰-CH₂-FH₄"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "dUMP生成dTMP时的直接一碳基团供体",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "嘧啶核苷酸：分解、补救合成与 dTMP",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-05"
+    },
+    {
+      "id": "bio-09-06",
+      "page": 6,
+      "title": "CPSⅠ与Ⅱ：代谢途径",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "嘧啶核苷酸从头合成"
+        },
+        {
+          "key": "B",
+          "label": "尿素循环"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "CPSⅠ参与的代谢途径",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "CPSⅡ参与的代谢途径",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "氨基甲酰磷酸合成酶Ⅰ vs Ⅱ",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-09-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-09-06-focus-2",
+      "page": 6,
+      "title": "CPSⅠ与Ⅱ：氮源",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Gln"
+        },
+        {
+          "key": "B",
+          "label": "NH₃"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "CPSⅠ使用的氮源",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "CPSⅡ使用的氮源",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "氨基甲酰磷酸合成酶Ⅰ vs Ⅱ",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-09-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-09-06-focus-3",
+      "page": 6,
+      "title": "CPSⅠ与Ⅱ：亚细胞定位",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "胞质"
+        },
+        {
+          "key": "B",
+          "label": "线粒体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "肝细胞中CPSⅠ的定位",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "肝细胞中CPSⅡ的定位",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "氨基甲酰磷酸合成酶Ⅰ vs Ⅱ",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-09-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-09-06-focus-4",
+      "page": 6,
+      "title": "CPSⅠ与Ⅱ：NAG依赖性",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "不需要NAG激活"
+        },
+        {
+          "key": "B",
+          "label": "需要NAG激活"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "CPSⅠ对N-乙酰谷氨酸的依赖性",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "CPSⅡ对N-乙酰谷氨酸的依赖性",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "氨基甲酰磷酸合成酶Ⅰ vs Ⅱ",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-09-page-02.webp",
+        "title": "第 09 讲《生化 核苷酸代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 09 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-09-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-09-07",
+      "page": 7,
+      "title": "核苷酸抗代谢物：类似物辨析",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "胸腺嘧啶（T）"
+        },
+        {
+          "key": "B",
+          "label": "次黄嘌呤"
+        },
+        {
+          "key": "C",
+          "label": "叶酸"
+        },
+        {
+          "key": "D",
+          "label": "胞苷"
+        },
+        {
+          "key": "E",
+          "label": "谷氨酰胺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "6-巯基嘌呤（6-MP）类似于",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "别嘌呤醇类似于",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "阿糖胞苷类似于",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "按讲义抗代谢物表，5-氟尿嘧啶（5-FU）类似于",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "讲义书内第65页的核苷酸抗代谢物表将5-FU的类似物列为T（胸腺嘧啶）。"
+        },
+        {
+          "number": 5,
+          "text": "甲氨蝶呤（MTX）类似于",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "氮杂丝氨酸类似于",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "核苷酸抗代谢物：类似物辨析",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "第4小题按用户校正及讲义抗代谢物表，将A项改为胸腺嘧啶（T）。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 6,
+        "pageLabel": "书内第65页 · 合集PDF第80页",
+        "image": "biochemistry/lecture-pages/lecture-09-page-06.webp",
+        "title": "核苷酸抗代谢物 · 书内第65页",
+        "description": "六种抗代谢物的类似物、作用酶与抑制过程。",
+        "sourcePdfPage": 80,
+        "sourceBookPage": 65,
+        "sourceName": "27生化跟课版合集【带导图】.pdf",
+        "method": "按讲义表格的“类似”栏校对第4小题。"
+      },
+      "answerRevision": "bio-5fu-analogue-20261108-v2",
+      "reviewedAt": "2026-11-08"
+    },
+    {
+      "id": "bio-09-08",
+      "page": 8,
+      "title": "核苷酸抗代谢物：靶酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "胸苷酸合酶"
+        },
+        {
+          "key": "B",
+          "label": "CDP 还原酶"
+        },
+        {
+          "key": "C",
+          "label": "CPS-Ⅱ"
+        },
+        {
+          "key": "D",
+          "label": "PRPP酰胺转移酶"
+        },
+        {
+          "key": "E",
+          "label": "二氢叶酸还原酶（DHFR）"
+        },
+        {
+          "key": "F",
+          "label": "黄嘌呤氧化酶"
+        },
+        {
+          "key": "G",
+          "label": "APRT"
+        },
+        {
+          "key": "H",
+          "label": "HGPRT"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "讲义第80页抗代谢物表中，6-MP的“竞争”栏列出哪些酶？",
+          "answer": [
+            "D",
+            "H",
+            "G"
+          ],
+          "answerRaw": "D、H、G",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "别嘌呤醇降低尿酸生成的靶酶",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第80页抗代谢物表中，阿糖胞苷的“竞争”栏列出哪种酶？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "5-FU活性代谢物抑制dTMP生成的靶酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "甲氨蝶呤的主要靶酶",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "氮杂丝氨酸可抑制的酶",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerRaw": "C、D",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "核苷酸抗代谢物：作用酶与抑制过程",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 6,
+        "pageLabel": "书内第65页 · 合集PDF第80页",
+        "image": "biochemistry/lecture-pages/lecture-09-page-06.webp",
+        "title": "核苷酸抗代谢物 · 书内第65页",
+        "description": "六种抗代谢物的类似物、作用酶与抑制过程。",
+        "sourcePdfPage": 80,
+        "sourceBookPage": 65,
+        "sourceName": "27生化跟课版合集【带导图】.pdf",
+        "method": "从用户提供的合集PDF第80页提取原页；题目区分代谢活化酶和抑制靶酶，5-FU类似物及阿糖胞苷主要靶点沿用已核对的机制。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-08"
+    },
+    {
+      "id": "bio-09-08-focus-2",
+      "page": 8,
+      "title": "核苷酸抗代谢物：受抑制的过程",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "嘌呤核苷酸从头合成"
+        },
+        {
+          "key": "B",
+          "label": "嘌呤分解生成尿酸"
+        },
+        {
+          "key": "C",
+          "label": "合成 dCDP（CDP → dCDP）"
+        },
+        {
+          "key": "D",
+          "label": "dTMP合成（dUMP → dTMP）"
+        },
+        {
+          "key": "E",
+          "label": "嘧啶核苷酸从头合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "6-MP主要抑制哪一合成过程？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "别嘌呤醇降低尿酸时抑制哪一过程？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第80页抗代谢物表中，阿糖胞苷的“抑制”栏列出哪个过程？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "5-FU通过胸苷酸合酶主要抑制哪一过程？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "甲氨蝶呤使还原型叶酸不足，可抑制哪些过程？",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerRaw": "A、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 6,
+          "text": "氮杂丝氨酸可抑制哪些核苷酸从头合成过程？",
+          "answer": [
+            "A",
+            "E"
+          ],
+          "answerRaw": "A、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "核苷酸抗代谢物：作用酶与抑制过程",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 6,
+        "pageLabel": "书内第65页 · 合集PDF第80页",
+        "image": "biochemistry/lecture-pages/lecture-09-page-06.webp",
+        "title": "核苷酸抗代谢物 · 书内第65页",
+        "description": "六种抗代谢物的类似物、作用酶与抑制过程。",
+        "sourcePdfPage": 80,
+        "sourceBookPage": 65,
+        "sourceName": "27生化跟课版合集【带导图】.pdf",
+        "method": "从用户提供的合集PDF第80页提取原页；题目区分代谢活化酶和抑制靶酶，5-FU类似物及阿糖胞苷主要靶点沿用已核对的机制。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-08"
+    },
+    {
+      "id": "bio-09-08-focus-3",
+      "page": 8,
+      "title": "6-MP：代谢活化酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "HGPRT"
+        },
+        {
+          "key": "B",
+          "label": "PRPP酰胺转移酶"
+        },
+        {
+          "key": "C",
+          "label": "APRT"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "将6-MP转变为硫代IMP所需的补救合成酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "核苷酸抗代谢物：作用酶与抑制过程",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "lectureNumber": 9,
+        "lectureTitle": "生化 核苷酸代谢",
+        "page": 6,
+        "pageLabel": "书内第65页 · 合集PDF第80页",
+        "image": "biochemistry/lecture-pages/lecture-09-page-06.webp",
+        "title": "核苷酸抗代谢物 · 书内第65页",
+        "description": "六种抗代谢物的类似物、作用酶与抑制过程。",
+        "sourcePdfPage": 80,
+        "sourceBookPage": 65,
+        "sourceName": "27生化跟课版合集【带导图】.pdf",
+        "method": "从用户提供的合集PDF第80页提取原页；题目区分代谢活化酶和抑制靶酶，5-FU类似物及阿糖胞苷主要靶点沿用已核对的机制。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-09-08"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-09",
+      "number": 9,
+      "title": "生化 核苷酸代谢",
+      "pageCount": 9
+    }
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+  "meta": {
+    "title": "生化课后巩固",
+    "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+    "groupCount": 23,
+    "stemCount": 23,
+    "answerNote": "按文末参考答案录入，未冒称已按讲义逐项勘误",
+    "missingSourceQuestions": [
+      8,
+      9,
+      13,
+      18,
+      22,
+      24,
+      26
+    ],
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。"
+  },
+  "pages": [],
+  "lectures": [],
+  "groups": [
+    {
+      "id": "biochemistry-teacher-01-01",
+      "page": 0,
+      "title": "β-转角通常由四个氨基酸残基组成，第二个氨基酸残基常为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "缬氨酸"
+        },
+        {
+          "key": "B",
+          "label": "酪氨酸"
+        },
+        {
+          "key": "C",
+          "label": "脯氨酸"
+        },
+        {
+          "key": "D",
+          "label": "谷氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "β-转角通常由四个氨基酸残基组成，第二个氨基酸残基常为",
+          "sourceQuestion": 1,
+          "sourceParagraph": 4,
+          "lectureId": "lecture-08",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "β-转角常以四个氨基酸残基使肽链方向改变，第二位常为脯氨酸，其环状侧链限制构象并利于形成转折。甘氨酸常有助于适应转角处空间，但不在本题给出的四项中。",
+          "knowledgeConnections": [
+            "蛋白质二级结构包括α螺旋、β折叠、β转角等，主要联系肽链主链构象及氢键。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 1,
+      "sourceText": "β-转角通常由四个氨基酸残基组成，第二个氨基酸残基常为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-02",
+      "page": 0,
+      "title": "以下辅因子中不含核苷酸的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "FAD"
+        },
+        {
+          "key": "B",
+          "label": "FMN"
+        },
+        {
+          "key": "C",
+          "label": "CoA"
+        },
+        {
+          "key": "D",
+          "label": "FH4"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "以下辅因子中不含核苷酸的是",
+          "sourceQuestion": 2,
+          "sourceParagraph": 10,
+          "lectureId": "lecture-13",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "FAD含腺苷酸部分，FMN为黄素单核苷酸，CoA也含腺苷核苷酸结构；四氢叶酸由蝶啶、对氨基苯甲酸及谷氨酸部分构成，不含核苷酸，故选D。",
+          "knowledgeConnections": [
+            "辅酶不等于核苷酸：FH₄传递一碳单位，FAD／FMN传递氧化还原当量，CoA传递酰基。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 2,
+      "sourceText": "以下辅因子中不含核苷酸的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-03",
+      "page": 0,
+      "title": "磺胺类药物能竞争性抑制二氢蝶酸合酶，因为其结构类似于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "二氢蝶酸"
+        },
+        {
+          "key": "B",
+          "label": "二氢叶酸"
+        },
+        {
+          "key": "C",
+          "label": "谷氨酰胺"
+        },
+        {
+          "key": "D",
+          "label": "对氨基苯甲酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "磺胺类药物能竞争性抑制二氢蝶酸合酶，因为其结构类似于",
+          "sourceQuestion": 3,
+          "sourceParagraph": 16,
+          "lectureId": "lecture-12",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "磺胺结构类似对氨基苯甲酸PABA，可竞争细菌二氢蝶酸合酶的底物结合，抑制叶酸合成。不能与MTX抑制二氢叶酸还原酶或氮杂丝氨酸模拟谷氨酰胺混淆。",
+          "knowledgeConnections": [
+            "细菌自行合成叶酸而人体主要从食物获得，底物通路差异解释磺胺的选择性；甲氧苄啶可在下游另一个环节阻断。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 3,
+      "sourceText": "磺胺类药物能竞争性抑制二氢蝶酸合酶，因为其结构类似于",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-04",
+      "page": 0,
+      "title": "在无氧条件下，丙酮酸还原为乳酸的生理意义主要是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "糖代谢",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "防止丙酮酸的堆积"
+        },
+        {
+          "key": "B",
+          "label": "为糖异生提供原料"
+        },
+        {
+          "key": "C",
+          "label": "利于进行乳酸循环"
+        },
+        {
+          "key": "D",
+          "label": "利于3-磷酸甘油醛脱氢酶催化的反应持续进行"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "在无氧条件下，丙酮酸还原为乳酸的生理意义主要是",
+          "sourceQuestion": 4,
+          "sourceParagraph": 22,
+          "lectureId": "lecture-01",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "乳酸脱氢酶将丙酮酸还原为乳酸，同时把NADH氧化回NAD⁺，使3-磷酸甘油醛脱氢酶的反应能够持续，维持无氧糖酵解供能。主要意义不是避免丙酮酸堆积，也不只是把乳酸运回肝。",
+          "knowledgeConnections": [
+            "成熟红细胞无线粒体，依靠糖酵解供能；乳酸回肝的Cori循环需要肝脏额外消耗能量。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 4,
+      "sourceText": "在无氧条件下，丙酮酸还原为乳酸的生理意义主要是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-05",
+      "page": 0,
+      "title": "不能异生成葡萄糖的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "糖代谢",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "甘油"
+        },
+        {
+          "key": "B",
+          "label": "油酸"
+        },
+        {
+          "key": "C",
+          "label": "酪氨酸"
+        },
+        {
+          "key": "D",
+          "label": "丙酰CoA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "不能异生成葡萄糖的是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 28,
+          "lectureId": "lecture-03",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "油酸为偶数碳脂肪酸，β氧化主要生成乙酰CoA，人体不能由其实现净葡萄糖生成。甘油可进入磷酸二羟丙酮，生糖兼生酮的酪氨酸及丙酰CoA所形成的相关中间物可有生糖去路。",
+          "knowledgeConnections": [
+            "奇数碳脂肪酸的丙酰CoA可经琥珀酰CoA生糖；这与偶数碳脂肪酸不能净生糖不同。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 5,
+      "sourceText": "不能异生成葡萄糖的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-06",
+      "page": 0,
+      "title": "合成软脂酸时脂酰基的载体是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "生物素"
+        },
+        {
+          "key": "B",
+          "label": "辅酶A"
+        },
+        {
+          "key": "C",
+          "label": "TPP"
+        },
+        {
+          "key": "D",
+          "label": "ACP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "合成软脂酸时脂酰基的载体是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 34,
+          "lectureId": "lecture-06",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "胞质脂肪酸合成时，延长中的酰基由酰基载体蛋白ACP的磷酸泛酰巯基乙胺臂携带。CoA也可携带酰基，但不是脂肪酸合酶延长过程所问的载体；生物素主要参与羧化，TPP参与相关脱羧反应。",
+          "knowledgeConnections": [
+            "脂肪酸合成用ACP和NADPH，β氧化多在线粒体以脂酰CoA为底物并产生NADH、FADH₂。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 6,
+      "sourceText": "合成软脂酸时脂酰基的载体是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-07",
+      "page": 0,
+      "title": "与脂肪酸β氧化无关的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "FAD"
+        },
+        {
+          "key": "B",
+          "label": "NADP+"
+        },
+        {
+          "key": "C",
+          "label": "CoASH"
+        },
+        {
+          "key": "D",
+          "label": "肉碱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "与脂肪酸β氧化无关的是",
+          "sourceQuestion": 7,
+          "sourceParagraph": 40,
+          "lectureId": "lecture-06",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "脂肪酸β氧化的第一次脱氢需FAD，后续脱氢用NAD⁺，硫解用CoASH；长链脂酰基进入线粒体还联系肉碱穿梭。NADP⁺不是经典β氧化四步反应的辅酶，NADPH更主要用于合成供氢。",
+          "knowledgeConnections": [
+            "合成偏NADPH、氧化偏NAD⁺和FAD；肉碱转运与具体催化反应辅酶属于不同环节。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 7,
+      "sourceText": "与脂肪酸β氧化无关的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-10",
+      "page": 0,
+      "title": "联结尿素循环与三羧酸循环的中间代谢产物是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "延胡索酸和天冬氨酸"
+        },
+        {
+          "key": "B",
+          "label": "草酰乙酸和谷氨酸"
+        },
+        {
+          "key": "C",
+          "label": "瓜氨酸和天冬氨酸"
+        },
+        {
+          "key": "D",
+          "label": "鸟氨酸和精氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "联结尿素循环与三羧酸循环的中间代谢产物是",
+          "sourceQuestion": 10,
+          "sourceParagraph": 46,
+          "lectureId": "lecture-07",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "精氨酸代琥珀酸裂解释放延胡索酸，后者可经苹果酸、草酰乙酸进入三羧酸循环相关反应；草酰乙酸经转氨可形成天冬氨酸，后者再给尿素循环供氮，故A最完整。",
+          "knowledgeConnections": [
+            "尿素两个氮分别来自游离氨和天冬氨酸；代谢联系不仅是碳骨架，也包括氮转移。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 10,
+      "sourceText": "联结尿素循环与三羧酸循环的中间代谢产物是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-11",
+      "page": 0,
+      "title": "下列氨基酸的脱羧基产物可参与构成结合型胆汁酸的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "谷氨酸"
+        },
+        {
+          "key": "B",
+          "label": "色氨酸"
+        },
+        {
+          "key": "C",
+          "label": "鸟氨酸"
+        },
+        {
+          "key": "D",
+          "label": "半胱氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "下列氨基酸的脱羧基产物可参与构成结合型胆汁酸的是",
+          "sourceQuestion": 11,
+          "sourceParagraph": 52,
+          "lectureId": "lecture-07",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "半胱氨酸可经氧化、脱羧等过程形成牛磺酸，牛磺酸与胆汁酸结合形成结合型胆汁酸。不能把它写成半胱氨酸一步直接脱羧即生成牛磺酸；谷氨酸脱羧则主要得到GABA。",
+          "knowledgeConnections": [
+            "结合型胆汁酸常与甘氨酸或牛磺酸结合；GABA、组胺等则体现其他氨基酸脱羧产物。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 11,
+      "sourceText": "下列氨基酸的脱羧基产物可参与构成结合型胆汁酸的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-12",
+      "page": 0,
+      "title": "抑制黄嘌呤氧化酶的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "6-巯基嘌呤"
+        },
+        {
+          "key": "B",
+          "label": "氮杂丝氨酸"
+        },
+        {
+          "key": "C",
+          "label": "甲氨蝶呤"
+        },
+        {
+          "key": "D",
+          "label": "别嘌呤醇"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "text": "抑制黄嘌呤氧化酶的是",
+          "sourceQuestion": 12,
+          "sourceParagraph": 58,
+          "lectureId": "lecture-09",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "别嘌呤醇及其活性代谢物抑制黄嘌呤氧化酶，减少尿酸生成。6-MP、MTX及氮杂丝氨酸主要干扰核苷酸合成的其他环节，不能因均与嘌呤有关就等同降尿酸靶点。",
+          "knowledgeConnections": [
+            "黄嘌呤氧化酶还影响6-MP代谢，抑制该酶时合用硫嘌呤类要关注药物相互作用。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 12,
+      "sourceText": "抑制黄嘌呤氧化酶的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-14",
+      "page": 0,
+      "title": "具有3'→5'核酸外切酶和5'→3'核酸外切酶活性的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "DNA聚合酶Ⅰ"
+        },
+        {
+          "key": "B",
+          "label": "DNA聚合酶Ⅱ"
+        },
+        {
+          "key": "C",
+          "label": "DNA聚合酶Ⅲ"
+        },
+        {
+          "key": "D",
+          "label": "DNA聚合酶Ⅳ"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "text": "具有3'→5'核酸外切酶和5'→3'核酸外切酶活性的是",
+          "sourceQuestion": 14,
+          "sourceParagraph": 64,
+          "lectureId": "lecture-16",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "原核DNA聚合酶Ⅰ同时具有聚合、3′→5′校对外切和5′→3′外切活性，后者可去除前方引物等。DNA聚合酶Ⅲ是主要复制酶并可校对，但不具有题目所问的两种外切活性组合。",
+          "knowledgeConnections": [
+            "聚合方向均为5′→3′；3′→5′用于纠错，PolⅠ的5′→3′外切联系去引物和缺口平移。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 14,
+      "sourceText": "具有3'→5'核酸外切酶和5'→3'核酸外切酶活性的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-15",
+      "page": 0,
+      "title": "下列修复系统缺陷主要与遗传性乳腺癌有关的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "SOS修复系统"
+        },
+        {
+          "key": "B",
+          "label": "重组修复系统"
+        },
+        {
+          "key": "C",
+          "label": "错配修复系统"
+        },
+        {
+          "key": "D",
+          "label": "核苷酸切除修复系统"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "下列修复系统缺陷主要与遗传性乳腺癌有关的是",
+          "sourceQuestion": 15,
+          "sourceParagraph": 70,
+          "lectureId": "lecture-20",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "BRCA1、BRCA2参与DNA双链断裂的同源重组修复，缺陷与遗传性乳腺癌、卵巢癌易感相关。错配修复缺陷典型联系Lynch综合征，核苷酸切除修复缺陷典型联系着色性干皮病。",
+          "knowledgeConnections": [
+            "同源重组缺陷还与PARP抑制的合成致死机制相关；不能将所有DNA修复缺陷都对应同一癌症综合征。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 15,
+      "sourceText": "下列修复系统缺陷主要与遗传性乳腺癌有关的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-16",
+      "page": 0,
+      "title": "原核生物的ρ依赖性转录终止需要",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "信号肽"
+        },
+        {
+          "key": "B",
+          "label": "释放因子"
+        },
+        {
+          "key": "C",
+          "label": "AAUAAA"
+        },
+        {
+          "key": "D",
+          "label": "ρ因子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "text": "原核生物的ρ依赖性转录终止需要",
+          "sourceQuestion": 16,
+          "sourceParagraph": 76,
+          "lectureId": "lecture-17",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "ρ依赖性终止需要ρ因子结合新生RNA并发挥ATP依赖的解旋／转位作用，使转录复合物解离。释放因子参与翻译终止，AAUAAA参与典型真核mRNA加尾信号，信号肽用于蛋白分选。",
+          "knowledgeConnections": [
+            "原核转录可有ρ依赖与内在终止两种机制；转录终止与核糖体翻译终止的因子不同。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 16,
+      "sourceText": "原核生物的转录终止需要",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    },
+    {
+      "id": "biochemistry-teacher-01-17",
+      "page": 0,
+      "title": "以下关于真核生物mRNA的描述，正确的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "5'端有多聚腺苷酸"
+        },
+        {
+          "key": "B",
+          "label": "该mRNA为多顺反子"
+        },
+        {
+          "key": "C",
+          "label": "成熟过程中需进行甲基化修饰"
+        },
+        {
+          "key": "D",
+          "label": "转录时mRNA已开始作为模板合成多肽链"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "text": "以下关于真核生物mRNA的描述，正确的是",
+          "sourceQuestion": 17,
+          "sourceParagraph": 82,
+          "lectureId": "lecture-17",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "典型真核mRNA成熟要经历5′加帽及相关甲基化、3′加polyA尾和剪接。polyA主要在3′而不是5′；典型真核mRNA多单顺反子，核内转录与胞质翻译通常不直接耦联。",
+          "knowledgeConnections": [
+            "原核可边转录边翻译并多顺反子；真核帽、尾和剪接共同影响稳定、输出及翻译。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 17,
+      "sourceText": "以下关于真核生物mRNA的描述，正确的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-19",
+      "page": 0,
+      "title": "白喉毒素对蛋白质生物合成的抑制作用是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "对EF-T进行共价修饰"
+        },
+        {
+          "key": "B",
+          "label": "对RF3进行共价修饰"
+        },
+        {
+          "key": "C",
+          "label": "对eIF2进行共价修饰"
+        },
+        {
+          "key": "D",
+          "label": "对eEF2进行共价修饰"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "text": "白喉毒素对蛋白质生物合成的抑制作用是",
+          "sourceQuestion": 19,
+          "sourceParagraph": 88,
+          "lectureId": "lecture-18",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "白喉毒素使真核延长因子eEF2发生ADP-核糖基化失活，阻断核糖体转位及蛋白质延长。eIF2属于起始因子，原核EF-T和RF3也不是该毒素的经典靶点。",
+          "knowledgeConnections": [
+            "蓖麻毒蛋白作用于28S rRNA，白喉毒素作用于eEF2；干扰素相关PKR途径可抑制eIF2，靶层级不同。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 19,
+      "sourceText": "白喉毒素对蛋白质生物合成的抑制作用是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-20",
+      "page": 0,
+      "title": "真核基因组的高度重复序列是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "卫星DNA"
+        },
+        {
+          "key": "B",
+          "label": "长散在核元件"
+        },
+        {
+          "key": "C",
+          "label": "短散在核元件"
+        },
+        {
+          "key": "D",
+          "label": "rRNA的基因"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "text": "真核基因组的高度重复序列是",
+          "sourceQuestion": 20,
+          "sourceParagraph": 94,
+          "lectureId": "lecture-20",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "卫星DNA为典型串联高度重复序列。LINE、SINE为散在重复序列；rRNA基因虽可多拷贝重复排列，也不等同本题所问卫星DNA这一高度重复非编码类别。",
+          "knowledgeConnections": [
+            "重复序列的拷贝数、长度和分布方式为不同分类维度；微卫星多态性还可用于遗传标记。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 20,
+      "sourceText": "真核基因组的高度重复序列是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-21",
+      "page": 0,
+      "title": "阻遏蛋白在DNA的结合部位是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "操纵序列"
+        },
+        {
+          "key": "B",
+          "label": "启动序列"
+        },
+        {
+          "key": "C",
+          "label": "CAP结合位点"
+        },
+        {
+          "key": "D",
+          "label": "结构基因编码序列"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "text": "阻遏蛋白在DNA的结合部位是",
+          "sourceQuestion": 21,
+          "sourceParagraph": 100,
+          "lectureId": "lecture-19",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "阻遏蛋白结合操纵序列，影响RNA聚合酶转录结构基因。启动序列是聚合酶及相关因子结合的区域，CAP结合位点用于相应正调控，不能把不同调控蛋白的结合位点混用。",
+          "knowledgeConnections": [
+            "乳糖操纵子由阻遏蛋白负调控，也受cAMP-CAP正调控；乳糖和葡萄糖状态共同决定表达。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 21,
+      "sourceText": "阻遏蛋白在DNA的结合部位是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-23",
+      "page": 0,
+      "title": "与RAS蛋白活性无关的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "衔接蛋白"
+        },
+        {
+          "key": "B",
+          "label": "鸟苷三磷酸"
+        },
+        {
+          "key": "C",
+          "label": "鸟苷酸环化酶"
+        },
+        {
+          "key": "D",
+          "label": "鸟苷酸交换因子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 23,
+          "text": "与RAS蛋白活性无关的是",
+          "sourceQuestion": 23,
+          "sourceParagraph": 106,
+          "lectureId": "lecture-14",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "RAS是GDP／GTP分子开关，GEF促进交换而激活，衔接蛋白可将受体信号连接到该通路；鸟苷酸环化酶生成cGMP，与RAS结合GTP并非同一过程，故C无直接对应。",
+          "knowledgeConnections": [
+            "GEF促GDP释放、GAP促GTP水解；NO—sGC—cGMP与受体酪氨酸激酶—RAS—MAPK是不同信号轴。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 23,
+      "sourceText": "与RAS蛋白活性无关的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-25",
+      "page": 0,
+      "title": "尿中胆素原排泄减少常见于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "胆道阻塞"
+        },
+        {
+          "key": "B",
+          "label": "碱中毒"
+        },
+        {
+          "key": "C",
+          "label": "溶血"
+        },
+        {
+          "key": "D",
+          "label": "肝功能损伤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 25,
+          "text": "尿中胆素原排泄减少常见于",
+          "sourceQuestion": 25,
+          "sourceParagraph": 112,
+          "lectureId": "lecture-10",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "胆道阻塞使进入肠腔的结合胆红素减少，肠菌形成的尿胆素原减少，因此尿中尿胆素原排泄常减少。溶血时底物增加，反而常增多；“尿胆红素阳性”与“尿胆素原减少”可同时存在。",
+          "knowledgeConnections": [
+            "胆红素经肝结合后排胆汁，肠内代谢物再经肠肝循环与尿排出，两个尿试验所测不是同一种物质。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 25,
+      "sourceText": "尿中胆素原排泄减少常见于",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-27",
+      "page": 0,
+      "title": "PCR反应体系中，决定所扩增DNA序列特异性的关键因素是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "耐热Taq酶"
+        },
+        {
+          "key": "B",
+          "label": "特异RNA模板"
+        },
+        {
+          "key": "C",
+          "label": "特异RNA引物"
+        },
+        {
+          "key": "D",
+          "label": "特异DNA引物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 27,
+          "text": "PCR反应体系中，决定所扩增DNA序列特异性的关键因素是",
+          "sourceQuestion": 27,
+          "sourceParagraph": 118,
+          "lectureId": "lecture-14",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "PCR的序列特异性主要由一对DNA引物与模板两端的互补配对决定；Taq酶提供耐热的延伸能力，并不决定具体扩增哪段序列。普通PCR不用RNA引物或必须RNA模板。",
+          "knowledgeConnections": [
+            "反转录PCR先把RNA转为cDNA，再作DNA扩增；引物序列、退火温度与非特异扩增相关。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 27,
+      "sourceText": "利用聚合酶链反应扩增特异DNA序列的重要原因之一是反应体系内存在",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    },
+    {
+      "id": "biochemistry-teacher-01-28",
+      "page": 0,
+      "title": "用于研究蛋白质相互作用的GST pull-down技术，所用的亲和标签是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "6个连续排列组氨酸（6×His-Tag）"
+        },
+        {
+          "key": "B",
+          "label": "谷胱甘肽S-转移酶（GST-Tag）"
+        },
+        {
+          "key": "C",
+          "label": "转录终止/抗终止蛋白（NusA-Tag）"
+        },
+        {
+          "key": "D",
+          "label": "泛素样小分子修饰因子（SUMO-Tag）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 28,
+          "text": "用于研究蛋白质相互作用的GST pull-down技术，所用的亲和标签是",
+          "sourceQuestion": 28,
+          "sourceParagraph": 124,
+          "lectureId": "lecture-14",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "GST pull-down使用GST融合标签与固定化谷胱甘肽结合，捕获诱饵蛋白及与其相互作用的分子。His标签常用于金属亲和，NusA、SUMO还常用于改善表达／可溶性，不能与GST体系混写。",
+          "knowledgeConnections": [
+            "亲和纯化与相互作用验证相关但目的不同；pull-down需要相应阴性对照以排除非特异吸附。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 28,
+      "sourceText": "标签蛋白沉淀是研究蛋白质相互作用的技术，目前最常用的标签是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    },
+    {
+      "id": "biochemistry-teacher-01-29",
+      "page": 0,
+      "title": "在SDS-聚丙烯酰胺电泳中，蛋白质的泳动速度取决于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "蛋白质的分子量"
+        },
+        {
+          "key": "B",
+          "label": "蛋白质的电荷量"
+        },
+        {
+          "key": "C",
+          "label": "蛋白质的分子量和电荷量"
+        },
+        {
+          "key": "D",
+          "label": "溶液的pH值和离子强度"
+        }
+      ],
+      "stems": [
+        {
+          "number": 29,
+          "text": "在SDS-聚丙烯酰胺电泳中，蛋白质的泳动速度取决于",
+          "sourceQuestion": 29,
+          "sourceParagraph": 130,
+          "lectureId": "lecture-08",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "SDS使蛋白质带大量近似与质量成比例的负电荷，并在变性条件下减弱形状及原有电荷差异，分离主要按分子量。非变性电泳才更同时受电荷、大小和形状影响。",
+          "knowledgeConnections": [
+            "有无还原剂决定二硫键是否被切开；SDS-PAGE条带可用于估计亚基大小，不能直接证明完整蛋白四级结构。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 29,
+      "sourceText": "在SDS-聚丙烯酰胺电泳中，蛋白质的泳动速度取决于",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "biochemistry-teacher-01-30",
+      "page": 0,
+      "title": "将致病基因异常碱基进行纠正，而正常部分予以保留的基因治疗方法是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "基因置换"
+        },
+        {
+          "key": "B",
+          "label": "基因失活"
+        },
+        {
+          "key": "C",
+          "label": "基因矫正"
+        },
+        {
+          "key": "D",
+          "label": "自杀基因"
+        }
+      ],
+      "stems": [
+        {
+          "number": 30,
+          "text": "将致病基因异常碱基进行纠正，而正常部分予以保留的基因治疗方法是",
+          "sourceQuestion": 30,
+          "sourceParagraph": 136,
+          "lectureId": "lecture-14",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "基因矫正针对异常碱基或片段修复，保留其余正常部分，符合题意。基因置换是以正常序列替代相应病变基因，失活是关闭有害基因，自杀基因用于使目标细胞被特定机制杀伤。",
+          "knowledgeConnections": [
+            "补充表达、原位矫正和基因失活的目标不同，基因治疗方法应由致病机制决定。"
+          ]
+        }
+      ],
+      "sourceName": "生化课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "biochemistry-homework-2026-09",
+      "sourceSection": "生化课后巩固·第1组",
+      "sourceQuestion": 30,
+      "sourceText": "将致病基因异常碱基进行纠正，而正常部分予以保留的基因治疗方法是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "生化课后巩固_文字大留白笔记版.docx"
+    }
+  ]
+}

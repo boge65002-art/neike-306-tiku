@@ -1,0 +1,1917 @@
+[
+  {"id": "xuecheng-37-20261112-q01", "topic": "糖代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "耶课云冲刺班大群《11.12 横中有纵》8楼", "sourceSection": "11月12日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "肝细胞中存在己糖激酶的Ⅳ型同工酶"}, {"key": "B", "label": "肝细胞中葡萄糖激酶对葡萄糖的亲和力高，空腹血糖浓度下已接近饱和"}, {"key": "C", "label": "葡萄糖激酶受激素调控，且不会被产物G-6-P反馈抑制"}, {"key": "D", "label": "葡萄糖激酶的Km高"}], "stems": [{"text": "仅在餐后血糖升高时，肝细胞才会加快利用葡萄糖的原因有：（多选）", "answer": ["A", "C", "D"], "answerMode": "多选", "explanation": "选 A、C、D。肝细胞的葡萄糖激酶是己糖激酶Ⅳ型，Km 较高，对葡萄糖亲和力较低。餐后血糖升高时，其催化速率才明显增加。胰岛素可促进其表达，G-6-P 的反馈抑制适用于常见的其他己糖激酶同工型。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["葡萄糖激酶的分布、亲和力与调节"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["葡萄糖激酶的分布、亲和力与调节"]}]},
+  {"id": "xuecheng-37-20261112-q02", "topic": "糖代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "耶课云冲刺班大群《11.12 横中有纵》8楼", "sourceSection": "11月12日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "磷酸果糖激酶-1是糖酵解的首要调控点"}, {"key": "B", "label": "糖酵解中的三种关键酶均受ATP调节"}, {"key": "C", "label": "丙氨酸对丙酮酸激酶有别构抑制作用"}, {"key": "D", "label": "果糖1，6-二磷酸是磷酸果糖激酶-1的最强激活剂"}], "stems": [{"text": "以下关于糖酵解关键酶的说法正确的有：（多选）", "answer": ["A", "C"], "answerMode": "多选", "explanation": "选 A、C。磷酸果糖激酶-1是糖酵解的主要限速和调控点，丙氨酸可别构抑制丙酮酸激酶。讲义把 ATP 列作后两种酶的抑制剂，己糖激酶的反馈抑制物为 G-6-P。磷酸果糖激酶-1的最强激活剂是果糖-2,6-二磷酸，D 写成了果糖-1,6-二磷酸。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["糖酵解三种关键酶及其调节物"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["糖酵解三种关键酶及其调节物"]}]},
+  {"id": "xuecheng-37-20261112-q03", "topic": "糖代谢", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "耶课云冲刺班大群《11.12 横中有纵》8楼", "sourceSection": "11月12日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "丙酮酸激酶"}, {"key": "B", "label": "磷酸果糖激酶-1"}, {"key": "C", "label": "乳酸脱氢酶"}, {"key": "D", "label": "丙酮酸脱氢酶复合体"}], "stems": [{"text": "代表无氧氧化活性的是：", "answer": ["C"], "answerMode": "单选", "explanation": "选 C。乳酸脱氢酶催化丙酮酸与乳酸相互转化。在无氧糖代谢中，丙酮酸还原成乳酸的同时再生 NAD⁺，维持糖酵解继续进行。丙酮酸脱氢酶复合体则催化丙酮酸生成乙酰 CoA。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 7, "pageLabel": "带导图合集 · PDF第7页", "title": "生化带导图合集 · PDF第7页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-007.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["乳酸脱氢酶与糖无氧氧化"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 7, "pageLabel": "带导图合集 · PDF第7页", "title": "生化带导图合集 · PDF第7页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-007.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["乳酸脱氢酶与糖无氧氧化"]}]},
+  {"id": "xuecheng-37-20261112-q04", "topic": "糖代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "耶课云冲刺班大群《11.12 横中有纵》8楼", "sourceSection": "11月12日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "乙酰CoA"}, {"key": "B", "label": "果糖-2，6-二磷酸"}, {"key": "C", "label": "甘油酸-1，3-二磷酸"}, {"key": "D", "label": "葡萄糖-1-磷酸"}], "stems": [{"text": "以下属于高能化合物的有：（多选）", "answer": ["A", "C", "D"], "answerMode": "多选", "explanation": "选 A、C、D，按带导图合集第9页的列举判定。乙酰 CoA 有高能硫酯键，1,3-二磷酸甘油酸可在底物水平磷酸化中将磷酸基团转移给 ADP。该讲义在高能化合物条目下也列出葡萄糖-1-磷酸。果糖-2,6-二磷酸主要作为糖酵解的调节分子。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 9, "pageLabel": "带导图合集 · PDF第9页", "title": "生化带导图合集 · PDF第9页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-009.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["带导图合集列举的高能化合物"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 9, "pageLabel": "带导图合集 · PDF第9页", "title": "生化带导图合集 · PDF第9页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-009.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["带导图合集列举的高能化合物"]}]},
+  {"id": "xuecheng-37-20261113-q07", "topic": "氧化磷酸化调节与抑制", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "更新37 · 生化-氧化磷酸化", "sourceSection": "11月13日", "sourceQuestion": 7, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-02"], "chapterLectureIds": ["lecture-02"], "options": [{"key": "A", "label": "诱导钠钾泵利用ATP"}, {"key": "B", "label": "加速氧化磷酸化"}, {"key": "C", "label": "诱导解偶联蛋白"}, {"key": "D", "label": "促进ATP的合成"}], "stems": [{"text": "以下关于甲状腺激素在氧化磷酸化中的作用正确的有：（多选）", "answer": ["A", "B", "C"], "answerMode": "多选", "explanation": "甲状腺激素可诱导钠钾泵表达，使 ATP 消耗、ADP 生成增加，进而加快氧化磷酸化。它还可诱导解偶联蛋白，使部分质子不经 ATP 合酶回流，能量以热释放。氧化磷酸化速率和 ATP 生成效率要分别判断，题设据此不选 D。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 25, "pageLabel": "带导图合集 · PDF第25页", "title": "生化带导图合集 · PDF第25页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-025.avif", "lectureId": "lecture-02", "lectureNumber": 2, "knowledgePoints": ["甲状腺激素对钠钾泵、氧化磷酸化和解偶联蛋白的调节"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 25, "pageLabel": "带导图合集 · PDF第25页", "title": "生化带导图合集 · PDF第25页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-025.avif", "lectureId": "lecture-02", "lectureNumber": 2, "knowledgePoints": ["甲状腺激素对钠钾泵、氧化磷酸化和解偶联蛋白的调节"]}]},
+  {"id": "xuecheng-37-20261114-q01", "topic": "糖无氧氧化与糖有氧氧化", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "三磷酸甘油醛脱氢酶"}, {"key": "B", "label": "丙酮酸脱氢酶复合体"}, {"key": "C", "label": "异柠檬酸脱氢酶"}, {"key": "D", "label": "α-酮戊二酸脱氢酶复合体"}, {"key": "E", "label": "苹果酸脱氢酶"}, {"key": "F", "label": "琥珀酸脱氢酶"}, {"key": "G", "label": "G6PD"}], "stems": [{"text": "下面哪些酶催化的反应又脱氢又脱羧？（多选）", "answer": ["B", "C", "D"], "answerMode": "多选", "explanation": "丙酮酸、异柠檬酸和 α-酮戊二酸分别经对应的酶氧化脱羧，生成 NADH 并释放 CO₂。其余几项只催化各自的脱氢步骤。磷酸戊糖途径中释放 CO₂ 的是后续的 6-磷酸葡萄糖酸脱氢酶反应。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 5, "pageLabel": "带导图合集 · PDF第5页", "title": "生化带导图合集 · PDF第5页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-005.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["丙酮酸与三羧酸循环的氧化脱羧反应"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 5, "pageLabel": "带导图合集 · PDF第5页", "title": "生化带导图合集 · PDF第5页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-005.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["丙酮酸与三羧酸循环的氧化脱羧反应"]}]},
+  {"id": "xuecheng-37-20261114-q03", "topic": "呼吸链组成与 P/O 比值", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-02"], "chapterLectureIds": ["lecture-02"], "options": [{"key": "A", "label": "NADH-泛醌还原酶"}, {"key": "B", "label": "琥珀酸-泛醌还原酶"}, {"key": "C", "label": "泛醌-细胞色素c还原酶"}, {"key": "D", "label": "细胞色素c氧化酶"}], "stems": [{"text": "辅基中不含Fe-S的复合体是：", "answer": ["D"], "answerMode": "单选", "explanation": "复合体Ⅰ、Ⅱ、Ⅲ都含铁硫中心。复合体Ⅳ含血红素 a、a₃ 和铜中心，电子经这些中心传递给氧。"}, {"text": "辅基中含有血红素的复合体有：（多选）", "answer": ["C", "D"], "answerMode": "多选", "explanation": "原稿答案 C、D 对应合集第 24 页的简表，复合体Ⅲ含血红素 b 和 c₁，复合体Ⅳ含血红素 a 和 a₃。该表未列复合体Ⅱ膜内亚基的血红素 b，哺乳动物完整复合体Ⅱ的结构也可见该辅基。按完整结构理解，B 也成立。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 24, "pageLabel": "带导图合集 · PDF第24页", "title": "生化带导图合集 · PDF第24页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-024.avif", "lectureId": "lecture-02", "lectureNumber": 2, "knowledgePoints": ["呼吸链复合体的铁硫中心与血红素辅基"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 24, "pageLabel": "带导图合集 · PDF第24页", "title": "生化带导图合集 · PDF第24页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-024.avif", "lectureId": "lecture-02", "lectureNumber": 2, "knowledgePoints": ["呼吸链复合体的铁硫中心与血红素辅基"]}]},
+  {"id": "xuecheng-37-20261114-q04", "topic": "糖代谢关键酶与中间物", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-03", "lecture-01"], "chapterLectureIds": ["lecture-03", "lecture-01"], "options": [{"key": "A", "label": "丙酮酸激酶"}, {"key": "B", "label": "磷酸果糖激酶-1"}, {"key": "C", "label": "果糖双磷酸酶-1"}, {"key": "D", "label": "丙酮酸羧化酶"}], "stems": [{"text": "可被F-1，6-2P抑制的酶是：", "answer": ["C"], "answerMode": "单选", "explanation": "按合集，F-1,6-2P 是果糖双磷酸酶-1 的底物，浓度较高时可表现为底物抑制。它还可前馈激活糖酵解中的丙酮酸激酶。", "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 17, "pageLabel": "带导图合集 · PDF第17页", "title": "生化带导图合集 · PDF第17页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-017.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["果糖双磷酸酶-1的抑制"]}]}, {"text": "可被F-2,6-2P激活的酶是：", "answer": ["B"], "answerMode": "单选", "explanation": "F-2,6-2P 别构激活磷酸果糖激酶-1，促进糖酵解，同时抑制果糖双磷酸酶-1，减少糖异生。", "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["果糖-2,6-二磷酸激活磷酸果糖激酶-1"]}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 17, "pageLabel": "带导图合集 · PDF第17页", "title": "生化带导图合集 · PDF第17页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-017.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["果糖双磷酸酶-1的抑制"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 17, "pageLabel": "带导图合集 · PDF第17页", "title": "生化带导图合集 · PDF第17页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-017.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["果糖双磷酸酶-1的抑制"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["果糖-2,6-二磷酸激活磷酸果糖激酶-1"]}]},
+  {"id": "xuecheng-37-20261114-q05", "topic": "糖异生", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-03"], "chapterLectureIds": ["lecture-03"], "options": [{"key": "A", "label": "空腹饥饿时肝补充血糖"}, {"key": "B", "label": "通过三碳途径合成肝糖原和肌糖原"}, {"key": "C", "label": "长期饥饿时肾维持酸碱平衡"}, {"key": "D", "label": "避免乳酸堆积、损失能源物质"}], "stems": [{"text": "糖异生的意义包括：（多选）", "answer": ["A", "C"], "answerMode": "多选", "explanation": "空腹时肝糖异生补充血糖，长期饥饿时肾利用谷氨酰胺进行糖异生并排铵，有助于维持酸碱平衡。合集的三碳途径此处指补充肝糖原，B 把肌糖原也并列写入。D 描述的是乳酸循环的作用，合集放在乳酸作为糖异生原料一节。乳酸循环本身也包含肝糖异生，原稿按讲义条目取 A、C。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 17, "pageLabel": "带导图合集 · PDF第17页", "title": "生化带导图合集 · PDF第17页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-017.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["饥饿时的肝糖异生、肾泌氨与乳酸循环"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 17, "pageLabel": "带导图合集 · PDF第17页", "title": "生化带导图合集 · PDF第17页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-017.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["饥饿时的肝糖异生、肾泌氨与乳酸循环"]}]},
+  {"id": "xuecheng-37-20261114-q06", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-04"], "chapterLectureIds": ["lecture-04"], "options": [{"key": "A", "label": "乳糜微粒"}, {"key": "B", "label": "VLDL"}, {"key": "C", "label": "LDL"}, {"key": "D", "label": "HDL"}], "stems": [{"text": "蛋白质含量最多的脂蛋白是：", "answer": ["D"], "answerMode": "单选", "explanation": "按颗粒组成比例，HDL 的蛋白质占比最高，这也解释了它在四类脂蛋白中密度最高。"}, {"text": "胆固醇含量最多的脂蛋白是：", "answer": ["C"], "answerMode": "单选", "explanation": "按合集比较颗粒组成，LDL 富含胆固醇及胆固醇酯。乳糜微粒和 VLDL 的主要脂质成分为甘油三酯。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 33, "pageLabel": "带导图合集 · PDF第33页", "title": "生化带导图合集 · PDF第33页 · 血浆脂蛋白", "image": "site-assets/biochemistry-collection/page-033.avif", "lectureId": "lecture-04", "lectureNumber": 4, "knowledgePoints": ["血浆脂蛋白的蛋白质和胆固醇组成"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 33, "pageLabel": "带导图合集 · PDF第33页", "title": "生化带导图合集 · PDF第33页 · 血浆脂蛋白", "image": "site-assets/biochemistry-collection/page-033.avif", "lectureId": "lecture-04", "lectureNumber": 4, "knowledgePoints": ["血浆脂蛋白的蛋白质和胆固醇组成"]}]},
+  {"id": "xuecheng-37-20261114-q07", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 7, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-04"], "chapterLectureIds": ["lecture-04"], "options": [{"key": "A", "label": "apoAI"}, {"key": "B", "label": "apoB100"}, {"key": "C", "label": "apoB48"}, {"key": "D", "label": "apoE"}, {"key": "E", "label": "apoCⅡ"}], "stems": [{"text": "识别LDL受体的载脂蛋白有：（多选）", "answer": ["B", "D"], "answerMode": "多选", "explanation": "LDL 受体可结合 LDL 上的 apoB100，也可识别残粒上的 apoE。apoB48 缺少 apoB100 的 LDL 受体结合区域，apoCⅡ主要激活脂蛋白脂肪酶。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 33, "pageLabel": "带导图合集 · PDF第33页", "title": "生化带导图合集 · PDF第33页 · 血浆脂蛋白", "image": "site-assets/biochemistry-collection/page-033.avif", "lectureId": "lecture-04", "lectureNumber": 4, "knowledgePoints": ["apoB100、apoE与LDL受体识别"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 33, "pageLabel": "带导图合集 · PDF第33页", "title": "生化带导图合集 · PDF第33页 · 血浆脂蛋白", "image": "site-assets/biochemistry-collection/page-033.avif", "lectureId": "lecture-04", "lectureNumber": 4, "knowledgePoints": ["apoB100、apoE与LDL受体识别"]}]},
+  {"id": "xuecheng-37-20261114-q08", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "11月14日学成选择题", "sourceSection": "11月14日", "sourceQuestion": 8, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-05"], "chapterLectureIds": ["lecture-05"], "options": [{"key": "A", "label": "胆固醇的酯化在7号碳原子进行"}, {"key": "B", "label": "胆汁酸的生成在3号碳原子进行"}, {"key": "C", "label": "胆固醇的合成在肝和小肠的粗面内质网、胞浆"}, {"key": "D", "label": "苹果酸酶参与合成胆固醇的原料之一NADPH"}], "stems": [{"text": "以下关于胆固醇代谢正确的说法有：", "answer": ["D"], "answerMode": "单选", "explanation": "苹果酸酶将苹果酸转为丙酮酸时生成 NADPH，为合成胆固醇提供还原力。胆固醇酯化发生于 C3 羟基，经典胆汁酸合成途径的起始限速步骤是 C7α 羟化。胆固醇合成主要在胞质和滑面内质网进行。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 37, "pageLabel": "带导图合集 · PDF第37页", "title": "生化带导图合集 · PDF第37页 · 磷脂代谢、胆固醇代谢和胆汁酸", "image": "site-assets/biochemistry-collection/page-037.avif", "lectureId": "lecture-05", "lectureNumber": 5, "knowledgePoints": ["胆固醇酯化、合成部位及苹果酸酶生成NADPH"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 37, "pageLabel": "带导图合集 · PDF第37页", "title": "生化带导图合集 · PDF第37页 · 磷脂代谢、胆固醇代谢和胆汁酸", "image": "site-assets/biochemistry-collection/page-037.avif", "lectureId": "lecture-05", "lectureNumber": 5, "knowledgePoints": ["胆固醇酯化、合成部位及苹果酸酶生成NADPH"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 38, "pageLabel": "带导图合集 · PDF第38页", "title": "生化带导图合集 · PDF第38页 · 磷脂代谢、胆固醇代谢和胆汁酸", "image": "site-assets/biochemistry-collection/page-038.avif", "lectureId": "lecture-05", "lectureNumber": 5, "knowledgePoints": ["胆固醇7α-羟化与胆汁酸生成"]}]},
+  {"id": "xuecheng-37-20261115-q01", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-脂肪代谢", "sourceSection": "11月15日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-06", "lecture-05"], "chapterLectureIds": ["lecture-06"], "options": [{"key": "A", "label": "胆固醇的合成"}, {"key": "B", "label": "酮体的合成"}, {"key": "C", "label": "脂肪酸的合成"}, {"key": "D", "label": "胆固醇的分解"}, {"key": "E", "label": "酮体的分解"}, {"key": "F", "label": "脂肪酸的β-氧化"}], "stems": [{"text": "乙酰乙酰CoA硫解酶参与的过程有：（多选）", "answer": ["A", "B", "E", "F"], "answerMode": "多选", "explanation": "合成胆固醇或酮体时，硫解酶可将两分子乙酰 CoA 缩合为乙酰乙酰 CoA。利用酮体时，它将乙酰乙酰 CoA 裂解成两分子乙酰 CoA。脂肪酸 β-氧化最后一步也由硫解酶切下乙酰 CoA。不同途径可使用不同的硫解酶同工酶。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 46, "pageLabel": "带导图合集 · PDF第46页", "title": "生化带导图合集 · PDF第46页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-046.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["酮体合成与利用中的硫解酶"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 46, "pageLabel": "带导图合集 · PDF第46页", "title": "生化带导图合集 · PDF第46页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-046.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["酮体合成与利用中的硫解酶"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 37, "pageLabel": "带导图合集 · PDF第37页", "title": "生化带导图合集 · PDF第37页 · 磷脂代谢、胆固醇代谢和胆汁酸", "image": "site-assets/biochemistry-collection/page-037.avif", "lectureId": "lecture-05", "lectureNumber": 5, "knowledgePoints": ["胆固醇合成的起始缩合反应"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 45, "pageLabel": "带导图合集 · PDF第45页", "title": "生化带导图合集 · PDF第45页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-045.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["脂肪酸β-氧化的硫解步骤"]}]},
+  {"id": "xuecheng-37-20261115-q04", "topic": "糖无氧氧化与糖有氧氧化", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-脂肪代谢", "sourceSection": "11月15日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "草酰乙酸→柠檬酸"}, {"key": "B", "label": "柠檬酸→异柠檬酸"}, {"key": "C", "label": "异柠檬酸→α-酮戊二酸"}, {"key": "D", "label": "α-酮戊二酸→琥珀酰CoA"}, {"key": "E", "label": "琥珀酰CoA→琥珀酸"}, {"key": "F", "label": "琥珀酸→延胡索酸"}], "stems": [{"text": "三羧酸循环中的可逆反应有：（多选）", "answer": ["B", "E", "F"], "answerMode": "多选", "explanation": "B、E、F 分别由顺乌头酸酶、琥珀酰 CoA 合成酶和琥珀酸脱氢酶催化，按三羧酸循环的反应可逆性分类均为可逆。A 由柠檬酸合酶催化，C、D 是两步氧化脱羧，三者是循环中的主要不可逆步骤。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 8, "pageLabel": "带导图合集 · PDF第8页", "title": "生化带导图合集 · PDF第8页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-008.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["三羧酸循环的反应和关键酶"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 8, "pageLabel": "带导图合集 · PDF第8页", "title": "生化带导图合集 · PDF第8页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-008.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["三羧酸循环的反应和关键酶"]}]},
+  {"id": "xuecheng-37-20261115-q05", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-脂肪代谢", "sourceSection": "11月15日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-06"], "chapterLectureIds": ["lecture-06"], "options": [{"key": "A", "label": "3-磷酸甘油"}, {"key": "B", "label": "甘油"}, {"key": "C", "label": "乙酰CoA"}, {"key": "D", "label": "甘油二酯"}], "stems": [{"text": "骨骼肌细胞合成脂肪的基本原料有：（多选）", "answer": ["A", "C"], "answerMode": "多选", "explanation": "题目问基本原料，按合集选 A、C。骨骼肌甘油激酶活性很低，主要将糖酵解生成的磷酸二羟丙酮转为 3-磷酸甘油，提供甘油骨架。乙酰 CoA 可提供从头合成脂肪酸的碳源，脂酰 CoA 再参与甘油三酯合成。甘油二酯是合成途中形成的中间产物。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 43, "pageLabel": "带导图合集 · PDF第43页", "title": "生化带导图合集 · PDF第43页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-043.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["骨骼肌的3-磷酸甘油来源及脂肪酸合成原料"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 43, "pageLabel": "带导图合集 · PDF第43页", "title": "生化带导图合集 · PDF第43页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-043.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["骨骼肌的3-磷酸甘油来源及脂肪酸合成原料"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 44, "pageLabel": "带导图合集 · PDF第44页", "title": "生化带导图合集 · PDF第44页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-044.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["甘油二酯途径合成甘油三酯"]}]},
+  {"id": "xuecheng-37-20261116-q01", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07", "lecture-05"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "磷脂酰丝氨酸"}, {"key": "B", "label": "脑磷脂"}, {"key": "C", "label": "卵磷脂"}, {"key": "D", "label": "神经鞘磷脂"}], "stems": [{"text": "以下哪些物质与丝氨酸的代谢息息相关？（多选）", "answer": ["A", "B", "C", "D"], "answerMode": "多选", "explanation": "丝氨酸是磷脂酰丝氨酸的头基。磷脂酰丝氨酸脱羧可生成磷脂酰乙醇胺（脑磷脂），后者在肝可经甲基化生成磷脂酰胆碱（卵磷脂）。丝氨酸还可与棕榈酰 CoA 缩合，进入神经鞘磷脂的鞘氨醇骨架合成途径。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 54, "pageLabel": "带导图合集 · PDF第54页", "title": "生化带导图合集 · PDF第54页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-054.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["丝氨酸代谢与脑磷脂、卵磷脂及神经鞘磷脂"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 54, "pageLabel": "带导图合集 · PDF第54页", "title": "生化带导图合集 · PDF第54页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-054.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["丝氨酸代谢与脑磷脂、卵磷脂及神经鞘磷脂"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 38, "pageLabel": "带导图合集 · PDF第38页", "title": "生化带导图合集 · PDF第38页 · 磷脂代谢、胆固醇代谢和胆汁酸", "image": "site-assets/biochemistry-collection/page-038.avif", "lectureId": "lecture-05", "lectureNumber": 5, "knowledgePoints": ["甘油磷脂的合成及磷脂酰丝氨酸的原料"]}]},
+  {"id": "xuecheng-37-20261116-q02", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "磷酸化酶"}, {"key": "B", "label": "转氨酶"}, {"key": "C", "label": "氨基酸脱羧酶"}, {"key": "D", "label": "ALA合酶"}], "stems": [{"text": "以磷酸吡哆醛作为辅因子的关键酶有：（多选）", "answer": ["A", "C", "D"], "answerMode": "多选", "explanation": "按合集对“关键酶”的归纳选 A、C、D，分别对应糖原分解、氨基酸脱羧和血红素合成。转氨酶同样依赖磷酸吡哆醛（PLP，维生素 B₆ 的活性形式），本题因“关键酶”这一限定排除 B。", "explanationReferences": [{"title": "UniProt · 丙氨酸氨基转移酶的辅因子", "url": "https://www.uniprot.org/uniprotkb/P24298/entry"}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 53, "pageLabel": "带导图合集 · PDF第53页", "title": "生化带导图合集 · PDF第53页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-053.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["酶的磷酸吡哆醛辅因子与关键酶的归纳"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 53, "pageLabel": "带导图合集 · PDF第53页", "title": "生化带导图合集 · PDF第53页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-053.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["酶的磷酸吡哆醛辅因子与关键酶的归纳"]}]},
+  {"id": "xuecheng-37-20261116-q06", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "CPS合成酶Ⅰ"}, {"key": "B", "label": "OCT"}, {"key": "C", "label": "精氨酸酶"}, {"key": "D", "label": "精氨酸代琥珀酸合成酶"}, {"key": "E", "label": "精氨酸代琥珀酸裂解酶"}], "stems": [{"text": "尿素合成中催化单向反应的酶有：（多选）", "answer": ["A", "B", "D"], "answerMode": "多选", "explanation": "按原稿选 A、B、D。CPSⅠ消耗 ATP 制成氨基甲酰磷酸，OCT 将氨甲酰基转给鸟氨酸，合集将此步标为单向。精氨酸代琥珀酸合成酶将 ATP 转为 AMP 和焦磷酸，推动合成。裂解酶催化可逆反应。精氨酸酶水解精氨酸生成尿素和鸟氨酸，在肝尿素循环中也向生成尿素的方向进行，C 的取舍取决于题目对“单向”的口径。", "explanationReferences": [{"title": "Reactome · 人体尿素循环", "url": "https://www.reactome.org/content/detail/R-HSA-70635"}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 56, "pageLabel": "带导图合集 · PDF第56页", "title": "生化带导图合集 · PDF第56页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-056.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["鸟氨酸循环各反应及 OCT 单向反应的标注"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 56, "pageLabel": "带导图合集 · PDF第56页", "title": "生化带导图合集 · PDF第56页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-056.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["鸟氨酸循环各反应及 OCT 单向反应的标注"]}]},
+  {"id": "xuecheng-37-20261116-q07", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 7, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "苯丙氨酸羟化酶"}, {"key": "B", "label": "酪氨酸羟化酶"}, {"key": "C", "label": "酪氨酸酶"}, {"key": "D", "label": "尿黑酸氧化酶"}], "stems": [{"text": "白化病的发生是由于缺乏：", "answer": ["C"], "answerMode": "单选", "explanation": "经典的酪氨酸酶缺陷型白化病（OCA1）由酪氨酸酶活性缺失或降低所致，黑色素合成因而受阻。苯丙氨酸羟化酶缺陷与苯丙酮尿症相关，酪氨酸羟化酶参与儿茶酚胺合成，尿黑酸氧化酶缺陷可致尿黑酸尿症。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 62, "pageLabel": "带导图合集 · PDF第62页", "title": "生化带导图合集 · PDF第62页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-062.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["苯丙氨酸与酪氨酸的代谢及相关酶缺陷"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 62, "pageLabel": "带导图合集 · PDF第62页", "title": "生化带导图合集 · PDF第62页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-062.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["苯丙氨酸与酪氨酸的代谢及相关酶缺陷"]}]},
+  {"id": "xuecheng-37-20261116-q08", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-蛋白质", "sourceSection": "11月16日", "sourceQuestion": 8, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-08"], "chapterLectureIds": ["lecture-08"], "options": [{"key": "A", "label": "变性的蛋白质一定凝固"}, {"key": "B", "label": "变性的蛋白质不一定沉淀"}, {"key": "C", "label": "沉淀的蛋白质一定凝固"}, {"key": "D", "label": "凝固的蛋白质一定变性"}], "stems": [{"text": "以下说法正确的有：（多选）", "answer": ["B", "D"], "answerMode": "多选", "explanation": "变性主要使蛋白质原有空间结构和生物活性发生改变，变性后可以仍处于溶液中。盐析可使蛋白质沉淀，去盐后仍可复溶。按本题讲义，凝固指变性的蛋白质进一步聚集成不易复溶的凝块，如蛋白受热凝固。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 67, "pageLabel": "带导图合集 · PDF第67页", "title": "生化带导图合集 · PDF第67页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-067.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["蛋白质变性、沉淀与凝固的关系"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 67, "pageLabel": "带导图合集 · PDF第67页", "title": "生化带导图合集 · PDF第67页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-067.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["蛋白质变性、沉淀与凝固的关系"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 69, "pageLabel": "带导图合集 · PDF第69页", "title": "生化带导图合集 · PDF第69页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-069.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["变性与盐析沉淀的区别"]}]},
+  {"id": "xuecheng-37-20261116-q09", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-蛋白质", "sourceSection": "11月16日", "sourceQuestion": 9, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-08"], "chapterLectureIds": ["lecture-08"], "options": [{"key": "A", "label": "基因点突变"}, {"key": "B", "label": "Gly和Pro比例增高"}, {"key": "C", "label": "序列中连续同种电荷氨基酸"}, {"key": "D", "label": "过大R基"}], "stems": [{"text": "可造成α-螺旋不稳定的因素有：（多选）", "answer": ["A", "B", "C", "D"], "answerMode": "多选", "explanation": "改变关键残基的点突变可能降低螺旋稳定性。Gly 柔性大，Pro 的环状结构限制主链转角且缺少可供氢键的酰胺氢。相邻同号电荷可相斥，过大的侧链在拥挤的位置会产生位阻。各因素的实际影响取决于所在位置和序列。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 67, "pageLabel": "带导图合集 · PDF第67页", "title": "生化带导图合集 · PDF第67页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-067.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["α-螺旋不稳定因素及蛋白质一级结构的改变"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 67, "pageLabel": "带导图合集 · PDF第67页", "title": "生化带导图合集 · PDF第67页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-067.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["α-螺旋不稳定因素及蛋白质一级结构的改变"]}]},
+  {"id": "xuecheng-37-20261116-q10", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-蛋白质", "sourceSection": "11月16日", "sourceQuestion": 10, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-08"], "chapterLectureIds": ["lecture-08"], "options": [{"key": "A", "label": "凝胶过滤层析"}, {"key": "B", "label": "透析"}, {"key": "C", "label": "离子交换层析"}, {"key": "D", "label": "SDS-聚丙烯酰胺电泳"}], "stems": [{"text": "分离蛋白质方法中，有分子筛效应的有：（多选）", "answer": ["A", "D"], "answerMode": "多选", "explanation": "凝胶过滤中小分子能进入凝胶颗粒孔道，洗脱较晚。SDS-PAGE 中凝胶网络阻碍较大的蛋白质迁移，较小的蛋白质通常跑得更远。离子交换主要按电荷差异分离。透析膜也具有分子量截留特性，本题取胶粒或凝胶网络用于分离的狭义分子筛效应。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 69, "pageLabel": "带导图合集 · PDF第69页", "title": "生化带导图合集 · PDF第69页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-069.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["凝胶过滤的分子筛效应与蛋白质分离方法"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 69, "pageLabel": "带导图合集 · PDF第69页", "title": "生化带导图合集 · PDF第69页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-069.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["凝胶过滤的分子筛效应与蛋白质分离方法"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 74, "pageLabel": "带导图合集 · PDF第74页", "title": "生化带导图合集 · PDF第74页 · 蛋白质", "image": "site-assets/biochemistry-collection/page-074.avif", "lectureId": "lecture-08", "lectureNumber": 8, "knowledgePoints": ["凝胶过滤与离子交换的比较"]}]},
+  {"id": "xuecheng-37-20261116-q11", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 11, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "丙氨酸"}, {"key": "B", "label": "脯氨酸"}, {"key": "C", "label": "苏氨酸"}, {"key": "D", "label": "组氨酸"}, {"key": "E", "label": "赖氨酸"}], "stems": [{"text": "不能和α-酮戊二酸反应生成谷氨酸的有：（多选）", "answer": ["B", "C", "E"], "answerMode": "多选", "explanation": "按合集的常规转氨例外归纳，记脯氨酸、苏氨酸、赖氨酸，原稿也按 B、C、E 判分。丙氨酸可由 ALT 催化，把氨基转给 α-酮戊二酸，生成丙酮酸和谷氨酸。组氨酸未列入口诀的三项，实际能否生成谷氨酸还取决于所讨论的酶、受体和物种。", "explanationReferences": [{"title": "IUBMB · 组氨酸与 2-氧戊二酸的转氨反应（细菌酶）", "url": "https://iubmb.qmul.ac.uk/enzyme/EC2/6/1/38.html"}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 58, "pageLabel": "带导图合集 · PDF第58页", "title": "生化带导图合集 · PDF第58页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-058.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["常规转氨反应的例外"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 58, "pageLabel": "带导图合集 · PDF第58页", "title": "生化带导图合集 · PDF第58页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-058.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["常规转氨反应的例外"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 54, "pageLabel": "带导图合集 · PDF第54页", "title": "生化带导图合集 · PDF第54页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-054.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["丙氨酸转氨反应和谷氨酸的生成"]}]},
+  {"id": "xuecheng-37-20261116-q12", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-氨基酸代谢、氨基酸", "sourceSection": "11月16日", "sourceQuestion": 12, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "同型半胱氨酸"}, {"key": "B", "label": "胱氨酸"}, {"key": "C", "label": "半胱氨酸"}, {"key": "D", "label": "精氨酸代琥珀酸"}], "stems": [{"text": "无密码子的氨基酸有：（多选）", "answer": ["A", "B", "D"], "answerMode": "多选", "explanation": "半胱氨酸由 UGU、UGC 编码。胱氨酸由两个半胱氨酸经氧化形成二硫键，同型半胱氨酸和精氨酸代琥珀酸分别是甲硫氨酸代谢和尿素循环的中间产物，三者均无直接对应的密码子。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 58, "pageLabel": "带导图合集 · PDF第58页", "title": "生化带导图合集 · PDF第58页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-058.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["半胱氨酸、胱氨酸与非编码氨基酸的区分"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 58, "pageLabel": "带导图合集 · PDF第58页", "title": "生化带导图合集 · PDF第58页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-058.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["半胱氨酸、胱氨酸与非编码氨基酸的区分"]}]},
+  {"id": "xuecheng-37-20261117-q01", "topic": "核苷酸代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核苷酸代谢", "sourceSection": "11月17日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-09"], "chapterLectureIds": ["lecture-09"], "options": [{"key": "A", "label": "6-巯基嘌呤"}, {"key": "B", "label": "别嘌呤醇"}, {"key": "C", "label": "5-氟尿嘧啶"}, {"key": "D", "label": "甲氨蝶呤"}], "stems": [{"text": "脱氧尿嘧啶甲基化（dUMP→dTMP）的抑制剂有：（多选）", "answer": ["C", "D"], "answerMode": "多选", "explanation": "5-氟尿嘧啶的活性代谢物 FdUMP 抑制胸苷酸合酶。甲氨蝶呤抑制二氢叶酸还原酶，减少四氢叶酸再生，间接限制 dUMP 转为 dTMP 所需的一碳单位。6-巯基嘌呤主要影响嘌呤合成，别嘌呤醇主要抑制黄嘌呤氧化酶。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 80, "pageLabel": "带导图合集 · PDF第80页", "title": "生化带导图合集 · PDF第80页 · 核苷酸代谢", "image": "site-assets/biochemistry-collection/page-080.avif", "lectureId": "lecture-09", "lectureNumber": 9, "knowledgePoints": ["5-氟尿嘧啶和甲氨蝶呤抑制 dTMP 合成的不同作用点"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 80, "pageLabel": "带导图合集 · PDF第80页", "title": "生化带导图合集 · PDF第80页 · 核苷酸代谢", "image": "site-assets/biochemistry-collection/page-080.avif", "lectureId": "lecture-09", "lectureNumber": 9, "knowledgePoints": ["5-氟尿嘧啶和甲氨蝶呤抑制 dTMP 合成的不同作用点"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 77, "pageLabel": "带导图合集 · PDF第77页", "title": "生化带导图合集 · PDF第77页 · 核苷酸代谢", "image": "site-assets/biochemistry-collection/page-077.avif", "lectureId": "lecture-09", "lectureNumber": 9, "knowledgePoints": ["dUMP 甲基化与一碳单位"]}]},
+  {"id": "xuecheng-37-20261117-q02", "topic": "核苷酸代谢", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核苷酸代谢", "sourceSection": "11月17日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-09"], "chapterLectureIds": ["lecture-09"], "options": [{"key": "A", "label": "PRPP酰胺转移酶"}, {"key": "B", "label": "GMP合成酶"}, {"key": "C", "label": "CDP还原酶"}, {"key": "D", "label": "CPS-Ⅰ"}, {"key": "E", "label": "CPS-Ⅱ"}, {"key": "F", "label": "CTP合成酶"}, {"key": "G", "label": "胸苷酸合酶"}], "stems": [{"text": "可被氮杂丝氨酸竞争的酶有：（多选）", "answer": ["A", "B", "E", "F"], "answerMode": "多选", "explanation": "氮杂丝氨酸是谷氨酰胺类似物。按合集，这四种酶都使用谷氨酰胺供氮，分别参与 PRPP→PRA、XMP→GMP、嘧啶合成中氨甲酰磷酸的生成，以及 UTP→CTP。尿素循环的 CPS-Ⅰ 使用游离氨。"}, {"text": "可被6-巯基嘌呤竞争的酶有：（多选）", "answer": ["A", "B"], "answerMode": "多选", "explanation": "本问按原稿选 A、B。6-巯基嘌呤经细胞内活化后，其代谢物可抑制嘌呤从头合成及核苷酸之间的转化，涉及 PRPP 酰胺转移反应和由 IMP 通往 GMP 的支路。题干的“竞争”是对通路抑制的概括，药理上需区分原药的底物竞争与活性代谢物的作用。", "explanationReferences": [{"title": "FDA · 6-巯基嘌呤的活化和作用机制", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/009053s044lbl.pdf"}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 80, "pageLabel": "带导图合集 · PDF第80页", "title": "生化带导图合集 · PDF第80页 · 核苷酸代谢", "image": "site-assets/biochemistry-collection/page-080.avif", "lectureId": "lecture-09", "lectureNumber": 9, "knowledgePoints": ["氮杂丝氨酸抑制的四种谷氨酰胺依赖酶及 6-巯基嘌呤的作用途径"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 80, "pageLabel": "带导图合集 · PDF第80页", "title": "生化带导图合集 · PDF第80页 · 核苷酸代谢", "image": "site-assets/biochemistry-collection/page-080.avif", "lectureId": "lecture-09", "lectureNumber": 9, "knowledgePoints": ["氮杂丝氨酸抑制的四种谷氨酰胺依赖酶及 6-巯基嘌呤的作用途径"]}]},
+  {"id": "xuecheng-37-20261117-q03", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核苷酸代谢、生物转化、胆色素代谢", "sourceSection": "11月17日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-06", "lecture-07"], "chapterLectureIds": ["lecture-06"], "options": [{"key": "A", "label": "NAD"}, {"key": "B", "label": "NADP"}, {"key": "C", "label": "FAD"}, {"key": "D", "label": "CoA"}], "stems": [{"text": "既参与脂肪酸分解又参与氨基酸脱氨基的是：", "answer": ["A"], "answerMode": "单选", "explanation": "脂肪酸 β-氧化第二次脱氢由 β-羟脂酰 CoA 脱氢酶催化，NAD⁺ 接受还原当量。谷氨酸氧化脱氨也可使用 NAD⁺，还可使用 NADP⁺。FAD 参与 β-氧化第一次脱氢，CoA 参与脂酰基转移和硫解。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 45, "pageLabel": "带导图合集 · PDF第45页", "title": "生化带导图合集 · PDF第45页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-045.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["脂肪酸 β-氧化第二次脱氢使用 NAD⁺"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 45, "pageLabel": "带导图合集 · PDF第45页", "title": "生化带导图合集 · PDF第45页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-045.avif", "lectureId": "lecture-06", "lectureNumber": 6, "knowledgePoints": ["脂肪酸 β-氧化第二次脱氢使用 NAD⁺"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 54, "pageLabel": "带导图合集 · PDF第54页", "title": "生化带导图合集 · PDF第54页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-054.avif", "lectureId": "lecture-07", "lectureNumber": 7, "knowledgePoints": ["谷氨酸氧化脱氨的辅酶"]}]},
+  {"id": "xuecheng-37-20261117-q04", "topic": "胆色素代谢与生物转化", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-胆色素代谢", "sourceSection": "11月17日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-10"], "chapterLectureIds": ["lecture-10"], "options": [{"key": "A", "label": "ALA脱水酶"}, {"key": "B", "label": "ALA合成酶"}, {"key": "C", "label": "血红素合成酶"}, {"key": "D", "label": "血红素加氧酶"}, {"key": "E", "label": "粪卟啉原氧化酶"}], "stems": [{"text": "铅中毒/卟啉症时被抑制的酶有：（多选）", "answer": ["A", "C", "E"], "answerMode": "多选", "explanation": "按合集的铅中毒考点，ALA 脱水酶、亚铁螯合酶（血红素合成酶）和粪卟啉原氧化酶的活性可降低。ALA 合酶催化血红素合成的起始反应，血红素加氧酶催化血红素分解。不同类型卟啉症涉及的酶可不同，本题按讲义所列铅中毒影响作答。", "explanationReferences": [{"title": "铅中毒与不同卟啉病的血红素合成酶活性", "url": "https://pubmed.ncbi.nlm.nih.gov/913057/"}]}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 89, "pageLabel": "带导图合集 · PDF第89页", "title": "生化带导图合集 · PDF第89页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-089.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["胆色素代谢第3页 · 血红素合成中受铅影响的酶"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 89, "pageLabel": "带导图合集 · PDF第89页", "title": "生化带导图合集 · PDF第89页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-089.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["胆色素代谢第3页 · 血红素合成中受铅影响的酶"]}], "promptContext": "【ttg说此考点今年超级无敌重要，可回顾讲义“生化-胆色素代谢P3-血红素的合成”】"},
+  {"id": "xuecheng-37-20261117-q05", "topic": "胆色素代谢与生物转化", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-生物转化", "sourceSection": "11月17日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-11"], "chapterLectureIds": ["lecture-11"], "options": [{"key": "A", "label": "细胞色素加氧酶"}, {"key": "B", "label": "细胞色素氧化酶"}, {"key": "C", "label": "磷酸甘油醛脱氢酶"}, {"key": "D", "label": "单胺氧化酶"}], "stems": [{"text": "参与肝生物转化Ⅰ相反应的酶有：（多选）", "answer": ["A", "D"], "answerMode": "多选", "explanation": "A 指细胞色素 P450 单加氧酶，可催化羟化等反应。单胺氧化酶可催化胺类氧化脱氨，同属Ⅰ相。细胞色素 c 氧化酶是呼吸链复合体Ⅳ，磷酸甘油醛脱氢酶参与糖酵解。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 93, "pageLabel": "带导图合集 · PDF第93页", "title": "生化带导图合集 · PDF第93页 · 生物转化", "image": "site-assets/biochemistry-collection/page-093.avif", "lectureId": "lecture-11", "lectureNumber": 11, "knowledgePoints": ["肝生物转化Ⅰ相反应及 P450 单加氧酶、单胺氧化酶"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 93, "pageLabel": "带导图合集 · PDF第93页", "title": "生化带导图合集 · PDF第93页 · 生物转化", "image": "site-assets/biochemistry-collection/page-093.avif", "lectureId": "lecture-11", "lectureNumber": 11, "knowledgePoints": ["肝生物转化Ⅰ相反应及 P450 单加氧酶、单胺氧化酶"]}]},
+  {"id": "xuecheng-37-20261117-q06", "topic": "胆色素代谢与生物转化", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-胆色素代谢、生物转化", "sourceSection": "11月17日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-10", "lecture-11"], "chapterLectureIds": ["lecture-10"], "options": [{"key": "A", "label": "尿液颜色"}, {"key": "B", "label": "粪便颜色"}, {"key": "C", "label": "苯巴比妥"}, {"key": "D", "label": "CB/TB"}], "stems": [{"text": "可用于区分梗阻性黄疸和溶血性黄疸的有：（多选）", "answer": ["B", "C", "D"], "answerMode": "多选", "explanation": "按原稿选 B、C、D。合集表中，梗阻性黄疸的粪色可变浅，结合胆红素占总胆红素的比例（CB/TB）通常较高，溶血性黄疸主要升高的是非结合胆红素。两类尿色均可加深，尿胆红素和尿胆素原有助于进一步区分。苯巴比妥是讲义中的肝药酶诱导剂示例，临床通常依据胆红素分型和病因检查区分机械性梗阻与溶血。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 87, "pageLabel": "带导图合集 · PDF第87页", "title": "生化带导图合集 · PDF第87页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-087.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["梗阻性与溶血性黄疸的粪色、尿色及 CB/TB 比较"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 87, "pageLabel": "带导图合集 · PDF第87页", "title": "生化带导图合集 · PDF第87页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-087.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["梗阻性与溶血性黄疸的粪色、尿色及 CB/TB 比较"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 92, "pageLabel": "带导图合集 · PDF第92页", "title": "生化带导图合集 · PDF第92页 · 生物转化", "image": "site-assets/biochemistry-collection/page-092.avif", "lectureId": "lecture-11", "lectureNumber": 11, "knowledgePoints": ["苯巴比妥作为肝药酶诱导剂的讲义示例"]}]},
+  {"id": "xuecheng-37-20261117-q07", "topic": "胆色素代谢与生物转化", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-胆色素代谢", "sourceSection": "11月17日", "sourceQuestion": 7, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-10", "lecture-01"], "chapterLectureIds": ["lecture-10"], "options": [{"key": "A", "label": "延胡索酸"}, {"key": "B", "label": "琥珀酰CoA"}, {"key": "C", "label": "琥珀酸"}, {"key": "D", "label": "α-酮戊二酸"}], "stems": [{"text": "将血红素的合成与三羧酸循环联系起来的是：", "answer": ["B"], "answerMode": "单选", "explanation": "三羧酸循环中的琥珀酰 CoA 在线粒体内和甘氨酸缩合，经 ALA 合酶催化生成 δ-氨基酮戊酸（ALA），启动血红素合成。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 89, "pageLabel": "带导图合集 · PDF第89页", "title": "生化带导图合集 · PDF第89页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-089.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["琥珀酰 CoA 与甘氨酸是 ALA 合成的原料"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 89, "pageLabel": "带导图合集 · PDF第89页", "title": "生化带导图合集 · PDF第89页 · 胆色素代谢", "image": "site-assets/biochemistry-collection/page-089.avif", "lectureId": "lecture-10", "lectureNumber": 10, "knowledgePoints": ["琥珀酰 CoA 与甘氨酸是 ALA 合成的原料"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 8, "pageLabel": "带导图合集 · PDF第8页", "title": "生化带导图合集 · PDF第8页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-008.avif", "lectureId": "lecture-01", "lectureNumber": 1, "knowledgePoints": ["三羧酸循环中的琥珀酰 CoA"]}]},
+  {"id": "xuecheng-37-20261118-q01", "topic": "糖无氧氧化与糖有氧氧化", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-酶、维生素、氧化磷酸化（等）", "sourceSection": "11月18日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "己糖激酶"}, {"key": "B", "label": "磷酸果糖激酶-1"}, {"key": "C", "label": "丙酮酸激酶"}, {"key": "D", "label": "3-磷酸甘油醛脱氢酶"}], "stems": [{"text": "协调糖酵解同氧化磷酸化、三羧酸循环过程的酶是：", "answer": ["B"], "answerMode": "单选", "explanation": "PFK-1 是糖酵解的重要调节酶。ATP 和柠檬酸可抑制其活性，AMP、ADP 可促进其活性，从而使糖酵解速率与细胞能量状态及三羧酸循环相协调。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 6, "pageLabel": "带导图合集 · PDF第6页", "title": "生化带导图合集 · PDF第6页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-006.avif", "lectureId": "lecture-01", "lectureNumber": 1}]},
+  {"id": "xuecheng-37-20261118-q02", "topic": "糖无氧氧化与糖有氧氧化", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-酶、维生素、氧化磷酸化（等）", "sourceSection": "11月18日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-01"], "chapterLectureIds": ["lecture-01"], "options": [{"key": "A", "label": "0"}, {"key": "B", "label": "2"}, {"key": "C", "label": "5"}, {"key": "D", "label": "7"}], "stems": [{"text": "氧气不充足时，葡萄糖生成丙酮酸的过程产生ATP：", "answer": ["B"], "answerMode": "单选", "explanation": "按每分子葡萄糖计算，糖酵解消耗 2 个 ATP，底物水平磷酸化生成 4 个 ATP，净得 2 个 ATP。缺氧时产生的 NADH 通常用于将丙酮酸还原为乳酸，维持 NAD⁺ 再生。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 4, "pageLabel": "带导图合集 · PDF第4页", "title": "生化带导图合集 · PDF第4页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-004.avif", "lectureId": "lecture-01", "lectureNumber": 1}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 4, "pageLabel": "带导图合集 · PDF第4页", "title": "生化带导图合集 · PDF第4页 · 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物", "image": "site-assets/biochemistry-collection/page-004.avif", "lectureId": "lecture-01", "lectureNumber": 1}]},
+  {"id": "xuecheng-37-20261118-q03", "topic": "氧化磷酸化调节与抑制", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-酶、维生素、氧化磷酸化（等）", "sourceSection": "11月18日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-02"], "chapterLectureIds": ["lecture-02"], "options": [{"key": "A", "label": "CN"}, {"key": "B", "label": "CO"}, {"key": "C", "label": "抗霉素"}, {"key": "D", "label": "异戊巴比妥"}], "stems": [{"text": "抑制还原性Cyta₃的是：", "answer": ["B"], "answerMode": "单选", "explanation": "CO 可与还原型细胞色素 a₃ 的亚铁结合，干扰氧的结合。按合集，CN 主要作用于氧化型 a₃，抗霉素抑制复合体Ⅲ，异戊巴比妥抑制复合体Ⅰ。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 25, "pageLabel": "带导图合集 · PDF第25页", "title": "生化带导图合集 · PDF第25页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-025.avif", "lectureId": "lecture-02", "lectureNumber": 2}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 25, "pageLabel": "带导图合集 · PDF第25页", "title": "生化带导图合集 · PDF第25页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-025.avif", "lectureId": "lecture-02", "lectureNumber": 2}]},
+  {"id": "xuecheng-37-20261118-q05", "topic": "氨基酸与蛋白质", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-酶、维生素、氧化磷酸化（等）", "sourceSection": "11月18日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-07", "lecture-13"], "chapterLectureIds": ["lecture-07"], "options": [{"key": "A", "label": "苯丙酮酸氧化酶"}, {"key": "B", "label": "四氢生物喋呤"}, {"key": "C", "label": "酪氨酸酶"}, {"key": "D", "label": "酪氨酸羟化酶"}], "stems": [{"text": "苯丙酮尿症患者缺乏：", "answer": ["B"], "answerMode": "单选", "explanation": "本题给定选项按原稿选 B。四氢生物蝶呤（BH₄）是苯丙氨酸羟化酶的辅因子，其合成或再生障碍可导致高苯丙氨酸血症。经典苯丙酮尿症多由苯丙氨酸羟化酶缺陷引起，该酶未列入本题选项。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 62, "pageLabel": "带导图合集 · PDF第62页", "title": "生化带导图合集 · PDF第62页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-062.avif", "lectureId": "lecture-07", "lectureNumber": 7}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 62, "pageLabel": "带导图合集 · PDF第62页", "title": "生化带导图合集 · PDF第62页 · 氨基酸代谢与氨基酸", "image": "site-assets/biochemistry-collection/page-062.avif", "lectureId": "lecture-07", "lectureNumber": 7}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 105, "pageLabel": "带导图合集 · PDF第105页", "title": "生化带导图合集 · PDF第105页 · 维生素", "image": "site-assets/biochemistry-collection/page-105.avif", "lectureId": "lecture-13", "lectureNumber": 13}]},
+  {"id": "xuecheng-37-20261118-q06", "topic": "呼吸链组成与 P/O 比值", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-酶、维生素、氧化磷酸化（等）", "sourceSection": "11月18日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-02"], "chapterLectureIds": ["lecture-02"], "options": [{"key": "A", "label": "NAD"}, {"key": "B", "label": "NADP"}, {"key": "C", "label": "VitB2"}, {"key": "D", "label": "CoQ"}, {"key": "E", "label": "Cyt"}, {"key": "F", "label": "FeS"}], "stems": [{"text": "下列可以作为辅酶在呼吸链中转移氢原子的有：（多选 ）", "answer": ["A", "C", "D"], "answerMode": "多选", "explanation": "NAD⁺/NADH、维生素 B₂ 衍生的 FMN 和 FAD，以及辅酶 Q 均参与氢或还原当量的传递。细胞色素和铁硫中心主要传递电子。NADPH 主要用于还原性合成等过程。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 23, "pageLabel": "带导图合集 · PDF第23页", "title": "生化带导图合集 · PDF第23页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-023.avif", "lectureId": "lecture-02", "lectureNumber": 2}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 23, "pageLabel": "带导图合集 · PDF第23页", "title": "生化带导图合集 · PDF第23页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-023.avif", "lectureId": "lecture-02", "lectureNumber": 2}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 24, "pageLabel": "带导图合集 · PDF第24页", "title": "生化带导图合集 · PDF第24页 · 氧化磷酸化", "image": "site-assets/biochemistry-collection/page-024.avif", "lectureId": "lecture-02", "lectureNumber": 2}]},
+  {"id": "xuecheng-37-20261119-q01", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-小基因、分子生物学技术", "sourceSection": "11月19日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "Northern blotting"}, {"key": "B", "label": "Southern blotting"}, {"key": "C", "label": "Western blotting"}, {"key": "D", "label": "PCR"}], "stems": [{"text": "研究基因表达的分子生物学技术有：（多选）", "answer": ["A", "C", "D"], "answerMode": "多选", "explanation": "Northern blotting 检测 RNA，Western blotting 检测蛋白质。研究 RNA 表达时，PCR 通常需先逆转录为 cDNA，再用 RT-PCR 或 RT-qPCR 检测。Southern blotting 主要检测 DNA。"}, {"text": "最基本的基因诊断方法包括：（多选）", "answer": ["A", "B"], "answerMode": "多选", "explanation": "按本题讲义对核酸分子杂交方法的归纳，选择检测 RNA 的 Northern blotting 和检测 DNA 的 Southern blotting。PCR 也广泛用于实际基因诊断，本问按原稿限定的分类取 A、B。"}, {"text": "分子生物学技术中的印迹法包括：（多选）", "answer": ["A", "B", "C"], "answerMode": "多选", "explanation": "Northern、Southern 和 Western blotting 分别以 RNA、DNA 和蛋白质为主要检测对象，均属于印迹技术。PCR 是核酸扩增技术。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 110, "pageLabel": "带导图合集 · PDF第110页", "title": "生化带导图合集 · PDF第110页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-110.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 110, "pageLabel": "带导图合集 · PDF第110页", "title": "生化带导图合集 · PDF第110页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-110.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261119-q03", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-小基因、分子生物学技术", "sourceSection": "11月19日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "基因插入表达"}, {"key": "B", "label": "PCR"}, {"key": "C", "label": "核酸杂交"}, {"key": "D", "label": "抗原抗体反应"}], "stems": [{"text": "借助序列特异性对表达产物进行筛选的方法有：（多选）", "answer": ["B", "C"], "answerMode": "多选", "explanation": "PCR 利用引物与目标核酸序列特异配对，核酸杂交利用探针与互补序列结合。抗原抗体反应依赖抗原表位识别，本问“序列特异性”按核酸序列的识别归纳。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 114, "pageLabel": "带导图合集 · PDF第114页", "title": "生化带导图合集 · PDF第114页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-114.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261119-q04", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-小基因、分子生物学技术", "sourceSection": "11月19日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "限制性核酸内切酶"}, {"key": "B", "label": "DNA聚合酶"}, {"key": "C", "label": "DNA连接酶"}, {"key": "D", "label": "多聚核苷酸激酶"}], "stems": [{"text": "可用于制作探针的工具酶有：（多选）", "answer": ["B", "D"], "answerMode": "多选", "explanation": "DNA 聚合酶可在合成核酸链时掺入标记核苷酸，用于探针标记。多聚核苷酸激酶可将标记磷酸基团转移到核酸的 5′ 端，进行末端标记。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261119-q05", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-小基因、分子生物学技术", "sourceSection": "11月19日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14", "lecture-16"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "Kelnow片段"}, {"key": "B", "label": "逆转录酶"}, {"key": "C", "label": "RE"}, {"key": "D", "label": "DNA连接酶"}], "stems": [{"text": "合成cDNA的工具酶有：（多选）", "answer": ["A", "B"], "answerMode": "多选", "explanation": "逆转录酶以 RNA 为模板合成 cDNA 第一链，DNA 聚合酶Ⅰ的 Klenow 大片段可用于合成第二链。原稿选项中的“Kelnow”按通常所指的 Klenow 片段理解。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 142, "pageLabel": "带导图合集 · PDF第142页", "title": "生化带导图合集 · PDF第142页 · DNA 的合成", "image": "site-assets/biochemistry-collection/page-142.avif", "lectureId": "lecture-16", "lectureNumber": 16}]},
+  {"id": "xuecheng-37-20261119-q06", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-小基因、分子生物学技术", "sourceSection": "11月19日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "质粒"}, {"key": "B", "label": "大肠杆菌"}, {"key": "C", "label": "病毒"}, {"key": "D", "label": "酵母人工染色体"}], "stems": [{"text": "基因治疗载体常用：", "answer": ["C"], "answerMode": "单选", "explanation": "病毒载体可将目的遗传物质递送到靶细胞，常见类型包括腺相关病毒、腺病毒和慢病毒载体。质粒也可作为非病毒载体使用，本题问常用类别，按原稿选 C。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 115, "pageLabel": "带导图合集 · PDF第115页", "title": "生化带导图合集 · PDF第115页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-115.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 115, "pageLabel": "带导图合集 · PDF第115页", "title": "生化带导图合集 · PDF第115页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-115.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261120-q01", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核酸、脂代谢", "sourceSection": "11月20日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-15"], "chapterLectureIds": ["lecture-15"], "options": [{"key": "A", "label": "CUA"}, {"key": "B", "label": "CAU"}, {"key": "C", "label": "AUC"}, {"key": "D", "label": "AUU"}], "stems": [{"text": "如果tRNA的反密码子为GAU，其识别的密码子为：（多选）", "answer": ["C", "D"], "answerMode": "多选", "explanation": "按序列均以 5′→3′ 书写，反密码子 5′-GAU-3′ 与密码子反向配对。反密码子首位 G 可与密码子第三位 C 或 U 摆动配对，因此识别 5′-AUC-3′ 和 5′-AUU-3′。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 124, "pageLabel": "带导图合集 · PDF第124页", "title": "生化带导图合集 · PDF第124页 · 核酸", "image": "site-assets/biochemistry-collection/page-124.avif", "lectureId": "lecture-15", "lectureNumber": 15}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 124, "pageLabel": "带导图合集 · PDF第124页", "title": "生化带导图合集 · PDF第124页 · 核酸", "image": "site-assets/biochemistry-collection/page-124.avif", "lectureId": "lecture-15", "lectureNumber": 15}]},
+  {"id": "xuecheng-37-20261120-q02", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核酸、脂代谢", "sourceSection": "11月20日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-15"], "chapterLectureIds": ["lecture-15"], "options": [{"key": "A", "label": "AUU"}, {"key": "B", "label": "AUC"}, {"key": "C", "label": "GUC"}, {"key": "D", "label": "CUA"}], "stems": [{"text": "如果mRNA的密码子为GAU，其对应的反密码子为：（多选）", "answer": ["B", "C"], "answerMode": "多选", "explanation": "按反密码子也以 5′→3′ 书写，密码子 5′-GAU-3′ 可配对反密码子 5′-AUC-3′。密码子第三位 U 还可与反密码子首位 G 摆动配对，因此 GUC 也可识别。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 124, "pageLabel": "带导图合集 · PDF第124页", "title": "生化带导图合集 · PDF第124页 · 核酸", "image": "site-assets/biochemistry-collection/page-124.avif", "lectureId": "lecture-15", "lectureNumber": 15}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 124, "pageLabel": "带导图合集 · PDF第124页", "title": "生化带导图合集 · PDF第124页 · 核酸", "image": "site-assets/biochemistry-collection/page-124.avif", "lectureId": "lecture-15", "lectureNumber": 15}]},
+  {"id": "xuecheng-37-20261120-q03", "topic": "脂代谢", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-核酸、脂代谢", "sourceSection": "11月20日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-06"], "chapterLectureIds": ["lecture-06"], "options": [{"key": "A", "label": "胰岛素"}, {"key": "B", "label": "胰高血糖素"}, {"key": "C", "label": "前列腺素"}, {"key": "D", "label": "儿茶酚胺"}], "stems": [{"text": "以下可通过磷酸化激活HSL的物质是：（多选）", "answer": ["B", "D"], "answerMode": "多选", "explanation": "按合集，胰高血糖素和儿茶酚胺属于脂解激素，可经 cAMP-PKA 信号促进激素敏感性脂肪酶 HSL 磷酸化激活。胰岛素和讲义所列前列腺素属于抗脂解因素。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 44, "pageLabel": "带导图合集 · PDF第44页", "title": "生化带导图合集 · PDF第44页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-044.avif", "lectureId": "lecture-06", "lectureNumber": 6}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 44, "pageLabel": "带导图合集 · PDF第44页", "title": "生化带导图合集 · PDF第44页 · 脂肪代谢", "image": "site-assets/biochemistry-collection/page-044.avif", "lectureId": "lecture-06", "lectureNumber": 6}]},
+  {"id": "xuecheng-37-20261121-q02", "topic": "酶", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-DNA合成、维生素、酶", "sourceSection": "11月21日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-12"], "chapterLectureIds": ["lecture-12"], "options": [{"key": "A", "label": "非竞争性抑制"}, {"key": "B", "label": "反竞争性抑制"}, {"key": "C", "label": "二者均可"}, {"key": "D", "label": "二者均非"}], "stems": [{"text": "酶促动力学特点表现为Vmax降低，其抑制作用属于：", "answer": ["C"], "answerMode": "单选", "explanation": "纯非竞争性抑制使 Vmax 降低而 Km 不变，反竞争性抑制使 Vmax 和表观 Km 同时降低。题目只给出 Vmax 降低，两种抑制均可能，故选 C。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 98, "pageLabel": "带导图合集 · PDF第98页", "title": "生化带导图合集 · PDF第98页 · 酶", "image": "site-assets/biochemistry-collection/page-098.avif", "lectureId": "lecture-12", "lectureNumber": 12, "knowledgePoints": ["可逆性抑制的动力学特点"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 98, "pageLabel": "带导图合集 · PDF第98页", "title": "生化带导图合集 · PDF第98页 · 酶", "image": "site-assets/biochemistry-collection/page-098.avif", "lectureId": "lecture-12", "lectureNumber": 12, "knowledgePoints": ["可逆性抑制的动力学特点"]}]},
+  {"id": "xuecheng-37-20261121-q03", "topic": "维生素", "title": "37不yy老师的学成选择题", "kindLabel": "B型题", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-DNA合成、维生素、酶", "sourceSection": "11月21日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-13", "lecture-03", "lecture-12"], "chapterLectureIds": ["lecture-13"], "options": [{"key": "A", "label": "VitB2"}, {"key": "B", "label": "VitB3"}, {"key": "C", "label": "VitB5"}, {"key": "D", "label": "VitB6"}], "stems": [{"text": "G6PD的辅酶含：", "answer": ["B"], "answerMode": "单选", "explanation": "G6PD 是葡糖-6-磷酸脱氢酶，其辅酶为 NADP⁺，含烟酰胺，来自维生素 PP（此题记作 VitB3）。", "lectureEvidencePages": [{"lectureId": "lecture-13", "sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 106, "pageLabel": "带导图合集 · PDF第106页", "lectureNumber": 13, "title": "生化带导图合集 · PDF第106页 · 维生素", "image": "site-assets/biochemistry-collection/page-106.avif", "knowledgePoints": ["维生素 B₂、维生素 PP 与辅酶"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 15, "pageLabel": "带导图合集 · PDF第15页", "title": "生化带导图合集 · PDF第15页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-015.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["G6PD 使用 NADP⁺"]}]}, {"text": "磷酸甘油脱氢酶的辅酶含：（多选）", "answer": ["A", "B"], "answerMode": "多选", "explanation": "胞浆磷酸甘油脱氢酶使用 NAD⁺/NADH，线粒体同工酶使用 FAD。二者分别对应维生素 PP（本题 VitB3）和维生素 B₂，题目合并两种同工酶，选 A、B。", "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 105, "pageLabel": "带导图合集 · PDF第105页", "title": "生化带导图合集 · PDF第105页 · 维生素", "image": "site-assets/biochemistry-collection/page-105.avif", "lectureId": "lecture-13", "lectureNumber": 13, "knowledgePoints": ["胞浆及线粒体磷酸甘油脱氢酶的辅酶"]}, {"lectureId": "lecture-13", "sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 106, "pageLabel": "带导图合集 · PDF第106页", "lectureNumber": 13, "title": "生化带导图合集 · PDF第106页 · 维生素", "image": "site-assets/biochemistry-collection/page-106.avif", "knowledgePoints": ["维生素 B₂、维生素 PP 与辅酶"]}]}, {"text": "丙酮酸脱氢酶复合体的辅酶含：（多选）", "answer": ["A", "B", "C"], "answerMode": "多选", "explanation": "丙酮酸脱氢酶复合体需要 TPP、硫辛酸、CoA、FAD 和 NAD⁺。给定选项中，FAD 含 VitB2，NAD⁺ 含 VitB3，CoA 含 VitB5。TPP 所含的 VitB1 未列入选项。", "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 99, "pageLabel": "带导图合集 · PDF第99页", "title": "生化带导图合集 · PDF第99页 · 酶", "image": "site-assets/biochemistry-collection/page-099.avif", "lectureId": "lecture-12", "lectureNumber": 12, "knowledgePoints": ["丙酮酸脱氢酶复合体的辅因子"]}, {"lectureId": "lecture-13", "sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 106, "pageLabel": "带导图合集 · PDF第106页", "lectureNumber": 13, "title": "生化带导图合集 · PDF第106页 · 维生素", "image": "site-assets/biochemistry-collection/page-106.avif", "knowledgePoints": ["维生素 B₂、维生素 PP 与辅酶"]}]}], "lectureEvidence": {"lectureId": "lecture-13", "sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 106, "pageLabel": "带导图合集 · PDF第106页", "lectureNumber": 13, "title": "生化带导图合集 · PDF第106页 · 维生素", "image": "site-assets/biochemistry-collection/page-106.avif", "knowledgePoints": ["维生素 B₂、维生素 PP 与辅酶"]}, "lectureEvidencePages": [{"lectureId": "lecture-13", "sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 106, "pageLabel": "带导图合集 · PDF第106页", "lectureNumber": 13, "title": "生化带导图合集 · PDF第106页 · 维生素", "image": "site-assets/biochemistry-collection/page-106.avif", "knowledgePoints": ["维生素 B₂、维生素 PP 与辅酶"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 15, "pageLabel": "带导图合集 · PDF第15页", "title": "生化带导图合集 · PDF第15页 · 磷酸戊糖途径、糖原、糖异生", "image": "site-assets/biochemistry-collection/page-015.avif", "lectureId": "lecture-03", "lectureNumber": 3, "knowledgePoints": ["G6PD 使用 NADP⁺"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 105, "pageLabel": "带导图合集 · PDF第105页", "title": "生化带导图合集 · PDF第105页 · 维生素", "image": "site-assets/biochemistry-collection/page-105.avif", "lectureId": "lecture-13", "lectureNumber": 13, "knowledgePoints": ["胞浆及线粒体磷酸甘油脱氢酶的辅酶"]}, {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 99, "pageLabel": "带导图合集 · PDF第99页", "title": "生化带导图合集 · PDF第99页 · 酶", "image": "site-assets/biochemistry-collection/page-099.avif", "lectureId": "lecture-12", "lectureNumber": 12, "knowledgePoints": ["丙酮酸脱氢酶复合体的辅因子"]}]},
+  {"id": "xuecheng-37-20261121-q04", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-DNA合成、维生素、酶", "sourceSection": "11月21日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-16"], "chapterLectureIds": ["lecture-16"], "options": [{"key": "A", "label": "半保留复制"}, {"key": "B", "label": "体内复制叉的复杂结构"}, {"key": "C", "label": "DNA聚合酶遵循严格的碱基配对原则"}, {"key": "D", "label": "DNA聚合酶的核酸内切酶活性和校对功能、修复系统"}], "stems": [{"text": "DNA复制具有高保真性的机制有：（多选）", "answer": ["A", "B", "C"], "answerMode": "多选", "explanation": "按本题讲义的归纳，半保留复制、复制叉结构及严格的碱基配对参与维持复制保真性。DNA 聚合酶的校对依赖 3′→5′ 核酸外切酶活性。D 项把“外切酶”写成“内切酶”，因此按原稿排除 D。复制后的错配修复同样有助于提高准确性。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 134, "pageLabel": "带导图合集 · PDF第134页", "title": "生化带导图合集 · PDF第134页 · DNA 的合成", "image": "site-assets/biochemistry-collection/page-134.avif", "lectureId": "lecture-16", "lectureNumber": 16, "knowledgePoints": ["DNA 复制保真性及核酸外切酶校对"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 134, "pageLabel": "带导图合集 · PDF第134页", "title": "生化带导图合集 · PDF第134页 · DNA 的合成", "image": "site-assets/biochemistry-collection/page-134.avif", "lectureId": "lecture-16", "lectureNumber": 16, "knowledgePoints": ["DNA 复制保真性及核酸外切酶校对"]}]},
+  {"id": "xuecheng-37-20261121-q05", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-DNA合成、维生素、酶", "sourceSection": "11月21日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-16"], "chapterLectureIds": ["lecture-16"], "options": [{"key": "A", "label": "DnaA蛋白"}, {"key": "B", "label": "DnaB蛋白"}, {"key": "C", "label": "DnaC蛋白"}, {"key": "D", "label": "DnaG蛋白"}], "stems": [{"text": "原核生物DNA复制开始并合成引物的过程需要：（多选）", "answer": ["A", "B", "C", "D"], "answerMode": "多选", "explanation": "在大肠杆菌模型中，DnaA 识别复制起点并促进起始区解链，DnaC 帮助装载 DnaB 解旋酶，DnaB 继续解旋，DnaG 引物酶合成 RNA 引物。本题涵盖复制起始到引物形成的整个过程，四者均选。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 135, "pageLabel": "带导图合集 · PDF第135页", "title": "生化带导图合集 · PDF第135页 · DNA 的合成", "image": "site-assets/biochemistry-collection/page-135.avif", "lectureId": "lecture-16", "lectureNumber": 16, "knowledgePoints": ["原核 DNA 复制的起始与引物合成"]}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 135, "pageLabel": "带导图合集 · PDF第135页", "title": "生化带导图合集 · PDF第135页 · DNA 的合成", "image": "site-assets/biochemistry-collection/page-135.avif", "lectureId": "lecture-16", "lectureNumber": 16, "knowledgePoints": ["原核 DNA 复制的起始与引物合成"]}]},
+  {"id": "xuecheng-37-20261122-q01", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 1, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "sis"}, {"key": "B", "label": "FGF"}, {"key": "C", "label": "FMS"}, {"key": "D", "label": "ERBB1"}, {"key": "E", "label": "CyclinD"}, {"key": "F", "label": "MYC"}], "stems": [{"text": "产物自带酪氨酸激酶活性的原癌基因有：（多选）", "answer": ["C", "D"], "answerMode": "多选", "explanation": "FMS 和 ERBB1 编码具有内在酪氨酸激酶活性的受体。sis、FGF 编码生长因子，CyclinD 参与细胞周期调控，MYC 编码转录因子。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 108, "pageLabel": "带导图合集 · PDF第108页", "title": "生化带导图合集 · PDF第108页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-108.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 108, "pageLabel": "带导图合集 · PDF第108页", "title": "生化带导图合集 · PDF第108页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-108.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261122-q02", "topic": "小基因", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 2, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-14"], "chapterLectureIds": ["lecture-14"], "options": [{"key": "A", "label": "Klenow片段"}, {"key": "B", "label": "多聚核苷酸激酶"}, {"key": "C", "label": "末端转移酶"}, {"key": "D", "label": "碱性磷酸酶"}], "stems": [{"text": "常用于磷酸化核酸5’端的酶是：", "answer": ["B"], "answerMode": "单选", "explanation": "多聚核苷酸激酶将磷酸基团转移到核酸的 5′ 羟基，可用于核酸末端标记。末端转移酶在 3′ 端添加核苷酸，碱性磷酸酶可去除末端磷酸基团。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 109, "pageLabel": "带导图合集 · PDF第109页", "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术", "image": "site-assets/biochemistry-collection/page-109.avif", "lectureId": "lecture-14", "lectureNumber": 14}]},
+  {"id": "xuecheng-37-20261122-q03", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 3, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-17"], "chapterLectureIds": ["lecture-17"], "options": [{"key": "A", "label": "RNA polⅡ"}, {"key": "B", "label": "RNA polⅢ"}, {"key": "C", "label": "RNA聚合酶的β亚基"}, {"key": "D", "label": "RNA聚合酶的β’亚基"}], "stems": [{"text": "对鹅膏蕈碱敏感的是：", "answer": ["A"], "answerMode": "单选", "explanation": "按合集，RNA 聚合酶Ⅱ对 α-鹅膏蕈碱最敏感，RNA 聚合酶Ⅲ在较高浓度下也可受抑制，RNA 聚合酶Ⅰ不敏感。本题按给定选项取 A。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 150, "pageLabel": "带导图合集 · PDF第150页", "title": "生化带导图合集 · PDF第150页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-150.avif", "lectureId": "lecture-17", "lectureNumber": 17}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 150, "pageLabel": "带导图合集 · PDF第150页", "title": "生化带导图合集 · PDF第150页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-150.avif", "lectureId": "lecture-17", "lectureNumber": 17}]},
+  {"id": "xuecheng-37-20261122-q04", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 4, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-17"], "chapterLectureIds": ["lecture-17"], "options": [{"key": "A", "label": "闭合转录复合物的形成"}, {"key": "B", "label": "开放转录复合物的形成"}, {"key": "C", "label": "转录起始复合物的形成"}, {"key": "D", "label": "起始复合物的形成"}], "stems": [{"text": "可被利福平抑制的是：", "answer": ["C"], "answerMode": "单选", "explanation": "利福平作用于细菌 RNA 聚合酶的 β 亚基，阻碍转录早期短 RNA 链的合成。按本题讲义对转录起始过程的归纳，选“转录起始复合物的形成”。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 148, "pageLabel": "带导图合集 · PDF第148页", "title": "生化带导图合集 · PDF第148页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-148.avif", "lectureId": "lecture-17", "lectureNumber": 17}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 148, "pageLabel": "带导图合集 · PDF第148页", "title": "生化带导图合集 · PDF第148页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-148.avif", "lectureId": "lecture-17", "lectureNumber": 17}]},
+  {"id": "xuecheng-37-20261122-q05", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 5, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-17"], "chapterLectureIds": ["lecture-17"], "options": [{"key": "A", "label": "磷酸二酯酶"}, {"key": "B", "label": "解旋酶"}, {"key": "C", "label": "RNA聚合酶"}, {"key": "D", "label": "核酸酶"}], "stems": [{"text": "ρ因子具有的酶活性是：", "answer": ["B"], "answerMode": "单选", "explanation": "ρ 因子为依赖 ATP 的 RNA 转位酶，并具有解旋活性。它沿新生 RNA 移动，在依赖 ρ 的转录终止过程中帮助解离转录复合物。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 149, "pageLabel": "带导图合集 · PDF第149页", "title": "生化带导图合集 · PDF第149页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-149.avif", "lectureId": "lecture-17", "lectureNumber": 17}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 149, "pageLabel": "带导图合集 · PDF第149页", "title": "生化带导图合集 · PDF第149页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-149.avif", "lectureId": "lecture-17", "lectureNumber": 17}]},
+  {"id": "xuecheng-37-20261122-q06", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "多项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 6, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-17"], "chapterLectureIds": ["lecture-17"], "options": [{"key": "A", "label": "其长度与mRNA寿命正相关"}, {"key": "B", "label": "参与翻译起始过程"}, {"key": "C", "label": "形成稀有碱基"}, {"key": "D", "label": "防止脱腺苷酸化酶攻击"}], "stems": [{"text": "前体mRNA 3端多聚腺苷酸polyA的意义有：（多选）", "answer": ["A", "B", "D"], "answerMode": "多选", "explanation": "按原稿选 A、B、D。poly(A) 尾及其结合蛋白参与 mRNA 稳定性和翻译起始调控，保护 3′ 端。脱腺苷酸化仍是正常 mRNA 降解的重要起始步骤，尾长与寿命的关系也依细胞和转录本而异。稀有碱基形成属于其他 RNA 加工内容。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 151, "pageLabel": "带导图合集 · PDF第151页", "title": "生化带导图合集 · PDF第151页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-151.avif", "lectureId": "lecture-17", "lectureNumber": 17}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 151, "pageLabel": "带导图合集 · PDF第151页", "title": "生化带导图合集 · PDF第151页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-151.avif", "lectureId": "lecture-17", "lectureNumber": 17}]},
+  {"id": "xuecheng-37-20261122-q07", "topic": "核酸", "title": "37不yy老师的学成选择题", "kindLabel": "单项选择", "sourceLabel": "37不yy老师的学成选择题", "sourceName": "生化-转录、原癌基因抑癌基因、小基因", "sourceSection": "11月22日", "sourceQuestion": 7, "questionAuthor": "37不yy", "supplement": true, "hideSource": true, "answerSourceLabel": "原稿答案", "lectureIds": ["lecture-17"], "chapterLectureIds": ["lecture-17"], "options": [{"key": "A", "label": "RNA编辑"}, {"key": "B", "label": "RNA自身剪接"}, {"key": "C", "label": "RNA加帽"}, {"key": "D", "label": "RNA加多聚A尾"}], "stems": [{"text": "体内存在两种apoB蛋白的可能原因是：", "answer": ["A"], "answerMode": "单选", "explanation": "小肠中的 apoB mRNA 可经 C→U 编辑产生提前终止密码子，生成较短的 apoB48。肝脏表达未在该位点编辑的转录本，生成 apoB100。"}], "lectureEvidence": {"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 152, "pageLabel": "带导图合集 · PDF第152页", "title": "生化带导图合集 · PDF第152页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-152.avif", "lectureId": "lecture-17", "lectureNumber": 17}, "lectureEvidencePages": [{"sourceSubject": "biochemistry", "sourceFile": "27生化跟课版合集【带导图】.pdf", "page": 152, "pageLabel": "带导图合集 · PDF第152页", "title": "生化带导图合集 · PDF第152页 · 转录及调控", "image": "site-assets/biochemistry-collection/page-152.avif", "lectureId": "lecture-17", "lectureNumber": 17}]},
+  {
+    "id": "xuecheng-37-20261123-q01",
+    "topic": "氨基酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 1,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-07"
+    ],
+    "chapterLectureIds": [
+      "lecture-07"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "线粒体"
+      },
+      {
+        "key": "B",
+        "label": "胞浆"
+      },
+      {
+        "key": "C",
+        "label": "两者都对"
+      },
+      {
+        "key": "D",
+        "label": "两者都不对"
+      }
+    ],
+    "stems": [
+      {
+        "text": "尿素合成中尿素的合成部位在：",
+        "answer": [
+          "B"
+        ],
+        "answerMode": "单选",
+        "explanation": "本题问尿素分子最终生成的位置。精氨酸酶在胞浆中催化精氨酸水解生成尿素与鸟氨酸，因此选B。若问整个尿素循环的进行部位，则前段在线粒体、后段在胞浆，须与本题的最终产物生成步骤区分。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 56,
+            "pageLabel": "带导图合集 · PDF第56页",
+            "title": "生化带导图合集 · PDF第56页 · 氨基酸代谢与氨基酸",
+            "image": "site-assets/biochemistry-collection/page-056.avif",
+            "lectureId": "lecture-07",
+            "lectureNumber": 7
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 56,
+      "pageLabel": "带导图合集 · PDF第56页",
+      "title": "生化带导图合集 · PDF第56页 · 氨基酸代谢与氨基酸",
+      "image": "site-assets/biochemistry-collection/page-056.avif",
+      "lectureId": "lecture-07",
+      "lectureNumber": 7
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 56,
+        "pageLabel": "带导图合集 · PDF第56页",
+        "title": "生化带导图合集 · PDF第56页 · 氨基酸代谢与氨基酸",
+        "image": "site-assets/biochemistry-collection/page-056.avif",
+        "lectureId": "lecture-07",
+        "lectureNumber": 7
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q02",
+    "topic": "小基因",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 2,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-14"
+    ],
+    "chapterLectureIds": [
+      "lecture-14"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "标记双联DNA3’端"
+      },
+      {
+        "key": "B",
+        "label": "DNA5’磷酸化"
+      },
+      {
+        "key": "C",
+        "label": "DNA3’加尾"
+      },
+      {
+        "key": "D",
+        "label": "切除末端磷酸基团"
+      }
+    ],
+    "stems": [
+      {
+        "text": "末端转移酶的作用是：",
+        "answer": [
+          "C"
+        ],
+        "answerMode": "单选",
+        "explanation": "末端转移酶可在DNA的3′端添加核苷酸，讲义对应“3′端加尾”。讲义中标记双链DNA 3′端列于DNA聚合酶Ⅰ/Klenow片段；核酸5′端磷酸化由多聚核苷酸激酶完成，切除末端磷酸基团则对应碱性磷酸酶。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 109,
+            "pageLabel": "带导图合集 · PDF第109页",
+            "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+            "image": "site-assets/biochemistry-collection/page-109.avif",
+            "lectureId": "lecture-14",
+            "lectureNumber": 14
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 109,
+      "pageLabel": "带导图合集 · PDF第109页",
+      "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+      "image": "site-assets/biochemistry-collection/page-109.avif",
+      "lectureId": "lecture-14",
+      "lectureNumber": 14
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 109,
+        "pageLabel": "带导图合集 · PDF第109页",
+        "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+        "image": "site-assets/biochemistry-collection/page-109.avif",
+        "lectureId": "lecture-14",
+        "lectureNumber": 14
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q03",
+    "topic": "小基因",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 3,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-14"
+    ],
+    "chapterLectureIds": [
+      "lecture-14"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "同一RE的黏性末端连接"
+      },
+      {
+        "key": "B",
+        "label": "不同RE的黏性末端连接"
+      },
+      {
+        "key": "C",
+        "label": "平端连接"
+      },
+      {
+        "key": "D",
+        "label": "黏-平端连接"
+      }
+    ],
+    "stems": [
+      {
+        "text": "可定向克隆的重组DNA连接策略是：",
+        "answer": [
+          "B"
+        ],
+        "answerMode": "单选",
+        "explanation": "按讲义的连接策略，使用两种不同限制性核酸内切酶形成不同黏性末端，可使目的片段按特定方向插入载体，减少载体自连、片段反向插入和多拷贝串连。原稿选B。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 109,
+            "pageLabel": "带导图合集 · PDF第109页",
+            "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+            "image": "site-assets/biochemistry-collection/page-109.avif",
+            "lectureId": "lecture-14",
+            "lectureNumber": 14
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 109,
+      "pageLabel": "带导图合集 · PDF第109页",
+      "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+      "image": "site-assets/biochemistry-collection/page-109.avif",
+      "lectureId": "lecture-14",
+      "lectureNumber": 14
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 109,
+        "pageLabel": "带导图合集 · PDF第109页",
+        "title": "生化带导图合集 · PDF第109页 · 原癌基因、抑癌基因、基因重组与分子生物学技术",
+        "image": "site-assets/biochemistry-collection/page-109.avif",
+        "lectureId": "lecture-14",
+        "lectureNumber": 14
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q04",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 4,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "A位"
+      },
+      {
+        "key": "B",
+        "label": "P位"
+      },
+      {
+        "key": "C",
+        "label": "E位"
+      },
+      {
+        "key": "D",
+        "label": "RBS"
+      }
+    ],
+    "stems": [
+      {
+        "text": "mRNA与核糖体准确定位在：",
+        "answer": [
+          "D"
+        ],
+        "answerMode": "单选",
+        "explanation": "原核mRNA起始密码子AUG上游的核糖体结合位点RBS，即S-D序列，可与小亚基16S rRNA互补配对，使mRNA与核糖体小亚基准确定位。A、P、E分别是核糖体上与氨酰tRNA、肽酰tRNA和空载tRNA相关的功能位点。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 159,
+            "pageLabel": "带导图合集 · PDF第159页",
+            "title": "生化带导图合集 · PDF第159页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-159.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 159,
+      "pageLabel": "带导图合集 · PDF第159页",
+      "title": "生化带导图合集 · PDF第159页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-159.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 159,
+        "pageLabel": "带导图合集 · PDF第159页",
+        "title": "生化带导图合集 · PDF第159页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-159.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q05",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 5,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "一条mRNA上有多个核糖体同时合成多条肽链"
+      },
+      {
+        "key": "B",
+        "label": "一条mRNA上有多个核糖体同时合成同一条肽链"
+      },
+      {
+        "key": "C",
+        "label": "缩短了合成每条肽链的时间"
+      },
+      {
+        "key": "D",
+        "label": "提高了合成肽链的效率"
+      }
+    ],
+    "stems": [
+      {
+        "text": "以下关于多聚核糖体说法正确的有：（多选）",
+        "answer": [
+          "B",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "按原稿选B、D。讲义将多聚核糖体概括为多个核糖体合成“同一条多肽链”，结合页下注释应理解为同种多肽链：每个核糖体分别合成自己的肽链，所得肽链序列相同。同时合成提高总体产量和效率，但不缩短合成每一条肽链所需的时间。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 161,
+            "pageLabel": "带导图合集 · PDF第161页",
+            "title": "生化带导图合集 · PDF第161页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-161.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 161,
+      "pageLabel": "带导图合集 · PDF第161页",
+      "title": "生化带导图合集 · PDF第161页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-161.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 161,
+        "pageLabel": "带导图合集 · PDF第161页",
+        "title": "生化带导图合集 · PDF第161页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-161.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q06",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 6,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "酶原激活"
+      },
+      {
+        "key": "B",
+        "label": "丝氨酸的乙酰化"
+      },
+      {
+        "key": "C",
+        "label": "半胱氨酸生成胱氨酸"
+      },
+      {
+        "key": "D",
+        "label": "二硫键异构酶"
+      }
+    ],
+    "stems": [
+      {
+        "text": "以下属于翻译后加工修饰一级结构的有：（多选）",
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answerMode": "多选",
+        "explanation": "酶原激活通过切除部分肽段修饰一级结构；丝氨酸乙酰化属于氨基酸的化学修饰；两个半胱氨酸氧化形成胱氨酸及二硫键，讲义列为可修饰一级结构或空间结构。二硫键异构酶在讲义中归于协助正确折叠的异构酶条目，因此本题按原稿选A、B、C。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 165,
+            "pageLabel": "带导图合集 · PDF第165页",
+            "title": "生化带导图合集 · PDF第165页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-165.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 165,
+      "pageLabel": "带导图合集 · PDF第165页",
+      "title": "生化带导图合集 · PDF第165页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-165.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 165,
+        "pageLabel": "带导图合集 · PDF第165页",
+        "title": "生化带导图合集 · PDF第165页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-165.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q07",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 7,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "scRNA"
+      },
+      {
+        "key": "B",
+        "label": "snRNA"
+      },
+      {
+        "key": "C",
+        "label": "snoRNA"
+      },
+      {
+        "key": "D",
+        "label": "5srRNA"
+      }
+    ],
+    "stems": [
+      {
+        "text": "参与靶向输送蛋白质的是：",
+        "answer": [
+          "A"
+        ],
+        "answerMode": "单选",
+        "explanation": "胞质小RNA scRNA与蛋白质组成信号识别颗粒SRP；SRP识别新生肽链的信号肽，引导相关蛋白进入内质网继续合成。snRNA主要与剪接有关，snoRNA参与核仁中的rRNA加工，5S rRNA是核糖体组成成分。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 167,
+      "pageLabel": "带导图合集 · PDF第167页",
+      "title": "生化带导图合集 · PDF第167页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-167.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 167,
+        "pageLabel": "带导图合集 · PDF第167页",
+        "title": "生化带导图合集 · PDF第167页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-167.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q08",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 8,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "取代酪氨酰tRNA进位"
+      },
+      {
+        "key": "B",
+        "label": "使真核60s亚基失活"
+      },
+      {
+        "key": "C",
+        "label": "抑制翻译起始复合物"
+      },
+      {
+        "key": "D",
+        "label": "结合原核50s亚基抑制成肽"
+      }
+    ],
+    "stems": [
+      {
+        "text": "嘌呤霉素的作用机制是：",
+        "answer": [
+          "A"
+        ],
+        "answerMode": "单选",
+        "explanation": "嘌呤霉素与酪氨酰tRNA结构相似，可取代其进位，干扰肽链延长并使肽链提前释放，原稿选A。使真核60S亚基失活对应蓖麻毒蛋白；抑制起始复合物对应伊短菌素；结合原核50S亚基抑制成肽对应氯霉素、林可霉素、红霉素等。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 167,
+      "pageLabel": "带导图合集 · PDF第167页",
+      "title": "生化带导图合集 · PDF第167页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-167.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 167,
+        "pageLabel": "带导图合集 · PDF第167页",
+        "title": "生化带导图合集 · PDF第167页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-167.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261123-q09",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "B型题",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-氨基酸代谢、小基因、翻译",
+    "sourceSection": "11月23日",
+    "sourceQuestion": 9,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-18"
+    ],
+    "chapterLectureIds": [
+      "lecture-18"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "粉霉素"
+      },
+      {
+        "key": "B",
+        "label": "干扰素"
+      },
+      {
+        "key": "C",
+        "label": "微球菌素"
+      },
+      {
+        "key": "D",
+        "label": "白喉毒素"
+      }
+    ],
+    "stems": [
+      {
+        "text": "糖基化失活eEF2的是：",
+        "answer": [
+          "D"
+        ],
+        "answerMode": "单选",
+        "explanation": "白喉毒素使真核延长因子eEF2失活，阻断翻译延长；讲义对应“糖基化失活”，选D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      },
+      {
+        "text": "磷酸化失活eIF2的是：",
+        "answer": [
+          "B"
+        ],
+        "answerMode": "单选",
+        "explanation": "干扰素可通过诱导eIF2磷酸化使其失活，抑制翻译起始；讲义还列出其可间接激活核酸内切酶而降解病毒mRNA，选B。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      },
+      {
+        "text": "抑制EF-TU的是：",
+        "answer": [
+          "A"
+        ],
+        "answerMode": "单选",
+        "explanation": "粉霉素与黄色霉素抑制原核延长因子EF-Tu，干扰氨酰tRNA进位，选A。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      },
+      {
+        "text": "抑制EF-G的是：",
+        "answer": [
+          "C"
+        ],
+        "answerMode": "单选",
+        "explanation": "微球菌素与夫西地酸抑制原核延长因子EF-G，干扰核糖体转位，选C。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 167,
+            "pageLabel": "带导图合集 · PDF第167页",
+            "title": "生化带导图合集 · PDF第167页 · 翻译",
+            "image": "site-assets/biochemistry-collection/page-167.avif",
+            "lectureId": "lecture-18",
+            "lectureNumber": 18
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 167,
+      "pageLabel": "带导图合集 · PDF第167页",
+      "title": "生化带导图合集 · PDF第167页 · 翻译",
+      "image": "site-assets/biochemistry-collection/page-167.avif",
+      "lectureId": "lecture-18",
+      "lectureNumber": 18
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 167,
+        "pageLabel": "带导图合集 · PDF第167页",
+        "title": "生化带导图合集 · PDF第167页 · 翻译",
+        "image": "site-assets/biochemistry-collection/page-167.avif",
+        "lectureId": "lecture-18",
+        "lectureNumber": 18
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q01",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "B型题",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 1,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-17",
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-17",
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "microRNA"
+      },
+      {
+        "key": "B",
+        "label": "rRNA"
+      },
+      {
+        "key": "C",
+        "label": "tRNA"
+      },
+      {
+        "key": "D",
+        "label": "DNA polδ"
+      }
+    ],
+    "stems": [
+      {
+        "text": "以下物质的基因受真核启动子调控的有：（多选）",
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "真核启动子分Ⅰ、Ⅱ、Ⅲ类，分别对应不同RNA聚合酶及转录产物。microRNA、rRNA、tRNA以及编码DNA polδ的基因均涉及真核转录调控，因此第一问按原稿全选。不要将“真核启动子”直接等同于“Ⅱ类启动子”。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 148,
+            "pageLabel": "带导图合集 · PDF第148页",
+            "title": "生化带导图合集 · PDF第148页 · 转录及调控",
+            "image": "site-assets/biochemistry-collection/page-148.avif",
+            "lectureId": "lecture-17",
+            "lectureNumber": 17
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 181,
+            "pageLabel": "带导图合集 · PDF第181页",
+            "title": "生化带导图合集 · PDF第181页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-181.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      },
+      {
+        "text": "以下物质的基因受Ⅱ类启动子调控的有：（多选）",
+        "answer": [
+          "A",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "microRNA主要由RNA polⅡ转录；DNA polδ是蛋白质，其编码基因先转录为mRNA，也由Ⅱ类启动子调控。45S rRNA前体对应RNA polⅠ，5S rRNA和tRNA对应RNA polⅢ，因此第二问按原稿选A、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 148,
+            "pageLabel": "带导图合集 · PDF第148页",
+            "title": "生化带导图合集 · PDF第148页 · 转录及调控",
+            "image": "site-assets/biochemistry-collection/page-148.avif",
+            "lectureId": "lecture-17",
+            "lectureNumber": 17
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 181,
+            "pageLabel": "带导图合集 · PDF第181页",
+            "title": "生化带导图合集 · PDF第181页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-181.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 148,
+      "pageLabel": "带导图合集 · PDF第148页",
+      "title": "生化带导图合集 · PDF第148页 · 转录及调控",
+      "image": "site-assets/biochemistry-collection/page-148.avif",
+      "lectureId": "lecture-17",
+      "lectureNumber": 17
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 148,
+        "pageLabel": "带导图合集 · PDF第148页",
+        "title": "生化带导图合集 · PDF第148页 · 转录及调控",
+        "image": "site-assets/biochemistry-collection/page-148.avif",
+        "lectureId": "lecture-17",
+        "lectureNumber": 17
+      },
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 181,
+        "pageLabel": "带导图合集 · PDF第181页",
+        "title": "生化带导图合集 · PDF第181页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-181.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q02",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 2,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-20",
+      "lecture-17",
+      "lecture-16"
+    ],
+    "chapterLectureIds": [
+      "lecture-20",
+      "lecture-17",
+      "lecture-16"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "存在双向启动子、假基因"
+      },
+      {
+        "key": "B",
+        "label": "转录产物是多顺反子"
+      },
+      {
+        "key": "C",
+        "label": "基因转录的不对称性"
+      },
+      {
+        "key": "D",
+        "label": "富含G四联体的端粒DNA"
+      }
+    ],
+    "stems": [
+      {
+        "text": "原核生物基因组的特点有：（多选）",
+        "answer": [
+          "B",
+          "C"
+        ],
+        "answerMode": "多选",
+        "explanation": "按讲义的原核与真核典型特点对照，原核操纵子可转录出多顺反子mRNA；转录具有不对称性，一个转录单位仅以DNA的一条链为模板。讲义将双向启动子、假基因列在真核基因特点中，富含G四联体的端粒属于真核线性染色体相关结构，本题按原稿选B、C。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 187,
+            "pageLabel": "带导图合集 · PDF第187页",
+            "title": "生化带导图合集 · PDF第187页 · 真核基因",
+            "image": "site-assets/biochemistry-collection/page-187.avif",
+            "lectureId": "lecture-20",
+            "lectureNumber": 20
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 146,
+            "pageLabel": "带导图合集 · PDF第146页",
+            "title": "生化带导图合集 · PDF第146页 · 转录及调控",
+            "image": "site-assets/biochemistry-collection/page-146.avif",
+            "lectureId": "lecture-17",
+            "lectureNumber": 17
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 140,
+            "pageLabel": "带导图合集 · PDF第140页",
+            "title": "生化带导图合集 · PDF第140页 · DNA 的合成",
+            "image": "site-assets/biochemistry-collection/page-140.avif",
+            "lectureId": "lecture-16",
+            "lectureNumber": 16
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 187,
+      "pageLabel": "带导图合集 · PDF第187页",
+      "title": "生化带导图合集 · PDF第187页 · 真核基因",
+      "image": "site-assets/biochemistry-collection/page-187.avif",
+      "lectureId": "lecture-20",
+      "lectureNumber": 20
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 187,
+        "pageLabel": "带导图合集 · PDF第187页",
+        "title": "生化带导图合集 · PDF第187页 · 真核基因",
+        "image": "site-assets/biochemistry-collection/page-187.avif",
+        "lectureId": "lecture-20",
+        "lectureNumber": 20
+      },
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 146,
+        "pageLabel": "带导图合集 · PDF第146页",
+        "title": "生化带导图合集 · PDF第146页 · 转录及调控",
+        "image": "site-assets/biochemistry-collection/page-146.avif",
+        "lectureId": "lecture-17",
+        "lectureNumber": 17
+      },
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 140,
+        "pageLabel": "带导图合集 · PDF第140页",
+        "title": "生化带导图合集 · PDF第140页 · DNA 的合成",
+        "image": "site-assets/biochemistry-collection/page-140.avif",
+        "lectureId": "lecture-16",
+        "lectureNumber": 16
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q03",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 3,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "对核酸酶高度敏感的超敏位点"
+      },
+      {
+        "key": "B",
+        "label": "组蛋白发生泛素化、磷酸化等修饰"
+      },
+      {
+        "key": "C",
+        "label": "CpG岛乙酰化减少"
+      },
+      {
+        "key": "D",
+        "label": "组蛋白与DNA亲和力下降"
+      }
+    ],
+    "stems": [
+      {
+        "text": "活性染色质的特点有：（多选）",
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "活性染色质较松弛，DNA更易接触核酸酶和调节蛋白，故出现核酸酶超敏位点。讲义列出组蛋白乙酰化、磷酸化、泛素化等修饰，并指出组蛋白与DNA亲和力下降。CpG岛在这里讨论的是DNA甲基化降低，不能写成“CpG岛乙酰化减少”，因此选A、B、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 172,
+            "pageLabel": "带导图合集 · PDF第172页",
+            "title": "生化带导图合集 · PDF第172页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-172.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 172,
+      "pageLabel": "带导图合集 · PDF第172页",
+      "title": "生化带导图合集 · PDF第172页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-172.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 172,
+        "pageLabel": "带导图合集 · PDF第172页",
+        "title": "生化带导图合集 · PDF第172页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-172.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q04",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "B型题",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 4,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "阻遏蛋白与操纵序列结合"
+      },
+      {
+        "key": "B",
+        "label": "RNApol与启动子结合"
+      },
+      {
+        "key": "C",
+        "label": "诱导型操纵子关闭"
+      },
+      {
+        "key": "D",
+        "label": "诱导性操纵子开放"
+      },
+      {
+        "key": "E",
+        "label": "操纵子转录活性低"
+      },
+      {
+        "key": "F",
+        "label": "衰减子表达的肽不完整"
+      },
+      {
+        "key": "G",
+        "label": "前导mRNA序列3/4形成发卡结构"
+      }
+    ],
+    "stems": [
+      {
+        "text": "原核生物乳糖含量不足，葡萄糖含量较充足时：（多选）",
+        "answer": [
+          "A",
+          "C"
+        ],
+        "answerMode": "多选",
+        "explanation": "按本题设置，乳糖不足时缺少有效诱导，阻遏蛋白结合操纵序列，乳糖操纵子关闭；葡萄糖充足也不利于cAMP-CAP的正性调节。原稿答案为A、C。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 174,
+            "pageLabel": "带导图合集 · PDF第174页",
+            "title": "生化带导图合集 · PDF第174页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-174.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      },
+      {
+        "text": "原核生物乳糖含量充足，葡萄糖含量不足时：（多选）",
+        "answer": [
+          "B",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "乳糖充足可使阻遏蛋白解除对操纵序列的抑制；葡萄糖不足时cAMP-CAP正性调节增强，有利于RNA聚合酶结合启动子、提高乳糖操纵子的转录，原稿选B、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 174,
+            "pageLabel": "带导图合集 · PDF第174页",
+            "title": "生化带导图合集 · PDF第174页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-174.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      },
+      {
+        "text": "原核生物内色氨酸含量充足时：（多选）",
+        "answer": [
+          "A",
+          "G"
+        ],
+        "answerMode": "多选",
+        "explanation": "高色氨酸时，色氨酸与阻遏蛋白结合，使其结合操纵序列，抑制转录起始；对于已经开始的转录，前导肽可完整合成，前导mRNA形成3/4终止发卡结构，发生衰减。粗调与精调分别对应A、G。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 175,
+            "pageLabel": "带导图合集 · PDF第175页",
+            "title": "生化带导图合集 · PDF第175页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-175.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 176,
+            "pageLabel": "带导图合集 · PDF第176页",
+            "title": "生化带导图合集 · PDF第176页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-176.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      },
+      {
+        "text": "原核生物内色氨酸含量不足时：（多选）",
+        "answer": [
+          "B",
+          "F"
+        ],
+        "answerMode": "多选",
+        "explanation": "低色氨酸时阻遏作用解除，RNA聚合酶可结合启动子。核糖体在前导肽的色氨酸密码子处停顿，前导肽不完整，有利于形成2/3反终止结构，使下游转录继续，因此原稿选B、F。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 175,
+            "pageLabel": "带导图合集 · PDF第175页",
+            "title": "生化带导图合集 · PDF第175页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-175.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          },
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 176,
+            "pageLabel": "带导图合集 · PDF第176页",
+            "title": "生化带导图合集 · PDF第176页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-176.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 174,
+      "pageLabel": "带导图合集 · PDF第174页",
+      "title": "生化带导图合集 · PDF第174页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-174.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 174,
+        "pageLabel": "带导图合集 · PDF第174页",
+        "title": "生化带导图合集 · PDF第174页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-174.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      },
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 175,
+        "pageLabel": "带导图合集 · PDF第175页",
+        "title": "生化带导图合集 · PDF第175页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-175.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      },
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 176,
+        "pageLabel": "带导图合集 · PDF第176页",
+        "title": "生化带导图合集 · PDF第176页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-176.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q05",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 5,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "Hogness盒"
+      },
+      {
+        "key": "B",
+        "label": "Pribnow盒"
+      },
+      {
+        "key": "C",
+        "label": "CAAT盒"
+      },
+      {
+        "key": "D",
+        "label": "SP1"
+      }
+    ],
+    "stems": [
+      {
+        "text": "真核生物转录出mRNA的对应启动子的核心序列是：",
+        "answer": [
+          "A"
+        ],
+        "answerMode": "单选",
+        "explanation": "RNA polⅡ对应的Ⅱ类启动子核心序列是TATA盒，也称Hogness盒。Pribnow盒为原核启动子-10区；CAAT盒是Ⅱ类启动子上游元件；SP1是可结合GC盒的转录因子，均不属于本题所问核心序列。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 177,
+            "pageLabel": "带导图合集 · PDF第177页",
+            "title": "生化带导图合集 · PDF第177页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-177.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 177,
+      "pageLabel": "带导图合集 · PDF第177页",
+      "title": "生化带导图合集 · PDF第177页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-177.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 177,
+        "pageLabel": "带导图合集 · PDF第177页",
+        "title": "生化带导图合集 · PDF第177页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-177.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q06",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 6,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "对启动子没有严格专一性"
+      },
+      {
+        "key": "B",
+        "label": "属于远端调控元件，但发挥作用距离所调控基因可近可远"
+      },
+      {
+        "key": "C",
+        "label": "决定基因时空特异性最重要的反式作用因子"
+      },
+      {
+        "key": "D",
+        "label": "与序列方向无关"
+      }
+    ],
+    "stems": [
+      {
+        "text": "增强子的特点包括：（多选）",
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "讲义列出增强子对启动子没有严格专一性、作用位置可近可远、与序列方向无关。增强子是DNA上的顺式作用元件；“决定时空特异性最重要的反式作用因子”对应特异转录因子，不能把增强子称为反式作用因子，因此选A、B、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 178,
+            "pageLabel": "带导图合集 · PDF第178页",
+            "title": "生化带导图合集 · PDF第178页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-178.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 178,
+      "pageLabel": "带导图合集 · PDF第178页",
+      "title": "生化带导图合集 · PDF第178页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-178.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 178,
+        "pageLabel": "带导图合集 · PDF第178页",
+        "title": "生化带导图合集 · PDF第178页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-178.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q07",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 7,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "TAF"
+      },
+      {
+        "key": "B",
+        "label": "TFⅠ"
+      },
+      {
+        "key": "C",
+        "label": "可诱导因子"
+      },
+      {
+        "key": "D",
+        "label": "中介子"
+      },
+      {
+        "key": "E",
+        "label": "GC盒"
+      }
+    ],
+    "stems": [
+      {
+        "text": "参与RNApolⅡ结合启动子过程的蛋白质有：（多选）",
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "TAF与中介子在调节因子和RNA polⅡ-TFⅡ复合物之间发挥辅助、桥梁作用；可诱导因子属于转录激活因子，可参与调控该过程。RNA polⅡ对应的是TFⅡ，而选项B写的是TFⅠ。GC盒是DNA顺式元件，不是蛋白质，所以选A、C、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 180,
+            "pageLabel": "带导图合集 · PDF第180页",
+            "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-180.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 180,
+      "pageLabel": "带导图合集 · PDF第180页",
+      "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-180.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 180,
+        "pageLabel": "带导图合集 · PDF第180页",
+        "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-180.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q08",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 8,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-19"
+    ],
+    "chapterLectureIds": [
+      "lecture-19"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "DnaB蛋白"
+      },
+      {
+        "key": "B",
+        "label": "TFⅡH"
+      },
+      {
+        "key": "C",
+        "label": "TFⅡF"
+      },
+      {
+        "key": "D",
+        "label": "RNA聚合酶的β亚基"
+      },
+      {
+        "key": "E",
+        "label": "ρ因子"
+      }
+    ],
+    "stems": [
+      {
+        "text": "有解旋酶活性的包括：（多选）",
+        "answer": [
+          "A",
+          "B",
+          "E"
+        ],
+        "answerMode": "多选",
+        "explanation": "DnaB参与原核DNA复制时的解链；TFⅡH参与真核转录起始，具有ATP酶、解旋酶及蛋白激酶活性；ρ因子参与原核转录终止。TFⅡF主要结合、募集RNA polⅡ；选项D的β亚基与讲义列出的β′亚基不同，β亚基主要催化磷酸二酯键生成，因此原稿选A、B、E。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 180,
+            "pageLabel": "带导图合集 · PDF第180页",
+            "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+            "image": "site-assets/biochemistry-collection/page-180.avif",
+            "lectureId": "lecture-19",
+            "lectureNumber": 19
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 180,
+      "pageLabel": "带导图合集 · PDF第180页",
+      "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+      "image": "site-assets/biochemistry-collection/page-180.avif",
+      "lectureId": "lecture-19",
+      "lectureNumber": 19
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 180,
+        "pageLabel": "带导图合集 · PDF第180页",
+        "title": "生化带导图合集 · PDF第180页 · 基因表达的调控",
+        "image": "site-assets/biochemistry-collection/page-180.avif",
+        "lectureId": "lecture-19",
+        "lectureNumber": 19
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q09",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "多项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 9,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-21"
+    ],
+    "chapterLectureIds": [
+      "lecture-21"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "光裂合酶直接修复"
+      },
+      {
+        "key": "B",
+        "label": "链的共价交联"
+      },
+      {
+        "key": "C",
+        "label": "p53参与的碱基切除修复"
+      },
+      {
+        "key": "D",
+        "label": "核苷酸切除修复"
+      },
+      {
+        "key": "E",
+        "label": "末端连接修复"
+      }
+    ],
+    "stems": [
+      {
+        "text": "嘧啶二聚体的修复方式有：（多选）",
+        "answer": [
+          "A",
+          "D"
+        ],
+        "answerMode": "多选",
+        "explanation": "讲义将光裂合酶/光复活酶修复嘧啶二聚体列为直接修复；核苷酸切除修复可识别双螺旋扭曲并切除含损伤的片段，再补缺、连接。链的共价交联是损伤形式；碱基切除修复和末端连接修复分别对应其他损伤处理，因此原稿选A、D。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 193,
+            "pageLabel": "带导图合集 · PDF第193页",
+            "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+            "image": "site-assets/biochemistry-collection/page-193.avif",
+            "lectureId": "lecture-21",
+            "lectureNumber": 21
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 193,
+      "pageLabel": "带导图合集 · PDF第193页",
+      "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+      "image": "site-assets/biochemistry-collection/page-193.avif",
+      "lectureId": "lecture-21",
+      "lectureNumber": 21
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 193,
+        "pageLabel": "带导图合集 · PDF第193页",
+        "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+        "image": "site-assets/biochemistry-collection/page-193.avif",
+        "lectureId": "lecture-21",
+        "lectureNumber": 21
+      }
+    ]
+  },
+  {
+    "id": "xuecheng-37-20261124-q10",
+    "topic": "核酸",
+    "title": "37不yy老师的学成选择题",
+    "kindLabel": "单项选择",
+    "sourceLabel": "37不yy老师的学成选择题",
+    "sourceName": "生化-基因表达调控、真核基因、DNA 损伤",
+    "sourceSection": "11月24日",
+    "sourceQuestion": 10,
+    "questionAuthor": "37不yy",
+    "supplement": true,
+    "hideSource": true,
+    "answerSourceLabel": "原稿答案",
+    "lectureIds": [
+      "lecture-21"
+    ],
+    "chapterLectureIds": [
+      "lecture-21"
+    ],
+    "options": [
+      {
+        "key": "A",
+        "label": "核苷酸切除修复缺陷"
+      },
+      {
+        "key": "B",
+        "label": "错配修复缺陷"
+      },
+      {
+        "key": "C",
+        "label": "重组修复缺陷"
+      },
+      {
+        "key": "D",
+        "label": "跨越损伤DNA合成修复"
+      }
+    ],
+    "stems": [
+      {
+        "text": "着色性干皮病XP的发生机制是：",
+        "answer": [
+          "A"
+        ],
+        "answerMode": "单选",
+        "explanation": "按本题和配套讲义的缺陷-疾病对应表，着色性干皮病XP对应核苷酸切除修复缺陷。错配修复缺陷对应遗传性非息肉病性结肠癌等；重组修复属于另一类DNA损伤修复机制。本题原稿选A。",
+        "lectureEvidencePages": [
+          {
+            "sourceSubject": "biochemistry",
+            "sourceFile": "27生化跟课版合集【带导图】.pdf",
+            "page": 193,
+            "pageLabel": "带导图合集 · PDF第193页",
+            "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+            "image": "site-assets/biochemistry-collection/page-193.avif",
+            "lectureId": "lecture-21",
+            "lectureNumber": 21
+          }
+        ]
+      }
+    ],
+    "lectureEvidence": {
+      "sourceSubject": "biochemistry",
+      "sourceFile": "27生化跟课版合集【带导图】.pdf",
+      "page": 193,
+      "pageLabel": "带导图合集 · PDF第193页",
+      "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+      "image": "site-assets/biochemistry-collection/page-193.avif",
+      "lectureId": "lecture-21",
+      "lectureNumber": 21
+    },
+    "lectureEvidencePages": [
+      {
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 193,
+        "pageLabel": "带导图合集 · PDF第193页",
+        "title": "生化带导图合集 · PDF第193页 · DNA 损伤",
+        "image": "site-assets/biochemistry-collection/page-193.avif",
+        "lectureId": "lecture-21",
+        "lectureNumber": 21
+      }
+    ]
+  }
+
+]

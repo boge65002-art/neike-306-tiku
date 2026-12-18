@@ -1,0 +1,3418 @@
+{
+  "meta": {
+    "title": "病理学·阶段考试",
+    "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+    "sourcePages": 8,
+    "sourceSha256": "61362276724e5495c97877b3e4a13c85b93d74a45fd90fddc65c4990982cc49b",
+    "groupCount": 51,
+    "stemCount": 51,
+    "answerRows": [
+      "DBAAD DDAAA ADCAA",
+      "BDDAD BCACC BDCAD",
+      "DCDAA ABABC BBCBD",
+      "DCAAA B"
+    ],
+    "answerNote": "按用户提供的答案图逐题对应，不代表已进行讲义答案勘误。"
+  },
+  "topics": [
+    "淋巴造血系统",
+    "泌尿系统"
+  ],
+  "groups": [
+    {
+      "id": "pathology-stage-exam-2026-09-q001",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "1",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第1题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "卵巢畸胎瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肾透明细胞癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "子宫内膜腺癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肺鳞癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "sourceQuestion": 1,
+          "sourcePage": 1,
+          "text": "以下肿瘤与化生有关的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-23",
+          "explanation": "肺鳞癌可发生于支气管柱状上皮鳞状化生基础上，选D。卵巢畸胎瘤来自生殖细胞，肾透明细胞癌来自肾小管上皮，子宫内膜腺癌主要联系腺上皮增生-癌变序列，均非本题最典型化生相关肿瘤。",
+          "knowledgeConnections": [
+            "吸烟、慢性刺激→支气管鳞化→异型增生→鳞癌，化生本身仍属适应性改变。",
+            "Barrett食管的肠化生联系食管腺癌，说明化生类型与后续肿瘤类型相关。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q002",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "2",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第2题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "血栓"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肾小管"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "心瓣膜"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "动脉硬化斑块"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "sourceQuestion": 2,
+          "sourcePage": 1,
+          "text": "转移性钙化常发生于",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-23",
+          "explanation": "转移性钙化源于全身钙磷代谢异常，可沉积于正常肾小管等组织，选B。血栓、病变心瓣膜及粥样硬化斑块多因局部组织损伤发生营养不良性钙化。",
+          "knowledgeConnections": [
+            "甲旁亢、维生素D过量或骨破坏可致高钙，正常胃、肺、肾等易沉积钙盐。",
+            "营养不良性钙化血钙可正常，关键是局部坏死或损伤，而非全身缺钙。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q003",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "3",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第3题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "脑"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "阑尾"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胆囊"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "子宫"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "sourceQuestion": 3,
+          "sourcePage": 1,
+          "text": "以下不发生坏疽的脏器是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-23",
+          "explanation": "脑组织缺血后主要发生液化性坏死、形成软化灶，不是典型坏疽，选A。阑尾、胆囊、子宫坏死后可合并腐败菌等感染，形成湿性坏疽。",
+          "knowledgeConnections": [
+            "脑富水、富脂质、可凝固蛋白相对少→坏死组织易液化。",
+            "坏疽强调坏死后继发腐败改变；心肾脾的缺血性坏死则多保留组织轮廓。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q004",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "4",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第4题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "小肠黏膜被覆上皮细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肝细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "纤维细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血管内皮细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "sourceQuestion": 4,
+          "sourcePage": 1,
+          "text": "属于不稳定细胞的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-22",
+          "explanation": "小肠黏膜上皮持续更新，属于不稳定细胞，选A。肝细胞、成纤维细胞及血管内皮细胞平时多静止，损伤后可进入细胞周期，归为稳定细胞。",
+          "knowledgeConnections": [
+            "不稳定细胞持续分裂；稳定细胞受到刺激后再生；永久性细胞再生能力有限。",
+            "肠隐窝干细胞更新表面上皮，化疗损伤增殖细胞可致黏膜炎、腹泻。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q005",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "5",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第5题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "浆细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肌纤维母细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "新生内皮细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Langhans 巨细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "sourceQuestion": 5,
+          "sourcePage": 1,
+          "text": "肉芽组织中常见的细胞不包括",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-22",
+          "explanation": "肉芽组织由新生毛细血管、成纤维及肌纤维母细胞、炎细胞等构成；Langhans巨细胞不是其常规组成，选D。该多核巨细胞典型联系结核等肉芽肿，不能混淆“肉芽组织”和“肉芽肿”。",
+          "knowledgeConnections": [
+            "肉芽组织用于修复、机化，逐渐转为胶原丰富的瘢痕。",
+            "肉芽肿以活化巨噬细胞及其衍生细胞聚集为主，是特殊慢性炎症形态。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q006",
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "6",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1,
+        2
+      ],
+      "title": "阶段考试 · 第6题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "小静脉"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "小动脉"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "微动脉"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "毛细血管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "sourceQuestion": 6,
+          "sourcePage": 1,
+          "text": "以出芽方式再生的血管是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-22",
+          "explanation": "毛细血管再生时内皮细胞增殖迁移形成芽、再形成管腔，选D。较大血管损伤涉及平滑肌、弹力结构等，不能简单以其整体出芽描述。",
+          "knowledgeConnections": [
+            "低氧及VEGF促进血管生成；新生血管通透性较高，使早期肉芽组织红、软、易出血。",
+            "成熟修复时部分毛细血管退化、胶原增多，瘢痕由红变白。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q007",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "7",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第7题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "特发性肺纤维化"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肺肉质变"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "病毒性肺炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "慢性左心衰"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "sourceQuestion": 7,
+          "sourcePage": 2,
+          "text": "肺褐色硬化常见于",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-24",
+          "explanation": "慢性左心衰使肺静脉回流受阻，肺淤血、红细胞漏出及含铁血黄素蓄积，伴纤维化形成肺褐色硬化，选D。肺肉质变是肺泡纤维素性渗出物机化，不是慢性淤血的同义词。",
+          "knowledgeConnections": [
+            "肺泡巨噬细胞吞噬红细胞→含铁血黄素→心衰细胞。",
+            "静脉压升高可有水肿、呼吸困难及粉红泡沫痰；长期淤血则增加纤维化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q008",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "8",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第8题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "心、脾、脑"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "心、肾、肺"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肾、脑、肠"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "脾、肺、肠"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "sourceQuestion": 8,
+          "sourcePage": 2,
+          "text": "易发生贫血性梗死的脏器是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-24",
+          "explanation": "心、脾及脑更易发生贫血性梗死，选A。肺、肠因双重血供或组织结构疏松等更常出血性梗死，其他选项均混入肺或肠。脑虽为贫血性梗死，但其坏死方式是液化性，不能据梗死颜色推断都为凝固性。",
+          "knowledgeConnections": [
+            "“贫血或出血”描述血液含量，“凝固或液化”描述坏死形态，是两套分类。",
+            "肾为经典贫血性凝固性梗死，肺为经典出血性梗死。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q009",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "9",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第9题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "红细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "淋巴细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "嗜碱性粒细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "嗜酸性粒细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "sourceQuestion": 9,
+          "sourcePage": 2,
+          "text": "炎症时经被动过程从血管内到血管外组织的细胞是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-25",
+          "explanation": "红细胞没有白细胞式的主动游出能力，炎症中主要随血管通透性改变或损伤被动漏出，选A。淋巴细胞及粒细胞可通过黏附、穿出、趋化主动进入组织。",
+          "knowledgeConnections": [
+            "白细胞募集由选择素滚动、整合素牢固黏附、CD31相关穿出等环节完成。",
+            "大量红细胞外渗形成出血性炎症，可见于严重血管损伤。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q010",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "10",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第10题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "猫抓病"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "淋病"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "阿米巴病"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "细菌性痢疾"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "sourceQuestion": 10,
+          "sourcePage": 2,
+          "text": "以下属于肉芽肿的疾病是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-25",
+          "explanation": "猫抓病可形成中央坏死、化脓并有类上皮细胞等围绕的肉芽肿，选A。淋病、菌痢主要为急性炎症，阿米巴病以组织坏死、溃疡为突出，不是本题典型肉芽肿病。",
+          "knowledgeConnections": [
+            "猫抓病由巴尔通体感染引起，常表现为引流区淋巴结肿大。",
+            "肉芽肿可干酪性、非干酪性或化脓性，不能把肉芽肿等同结核。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q011",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "11",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第11题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "猫抓病"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "结核性淋巴结炎"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "急性阑尾炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "风湿性心内膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "sourceQuestion": 11,
+          "sourcePage": 2,
+          "text": "病理表现为中性粒细胞浸润的感染性肉芽肿是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-25",
+          "explanation": "猫抓病是化脓性肉芽肿的经典例，可有中性粒细胞参与，选A。结核性肉芽肿以干酪坏死、类上皮细胞及巨细胞为典型；急性阑尾炎虽中性粒细胞多但不是肉芽肿性炎；风湿心内膜病变也不属此型。",
+          "knowledgeConnections": [
+            "“中性粒细胞浸润”与“形成肉芽肿”须同时满足题干，不能只看其中一项。",
+            "星芒状坏死或小脓肿伴肉芽肿反应可提示猫抓病等感染。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q012",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "12",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第12题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "动脉瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "迷离瘤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "室壁瘤"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "绿色瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "sourceQuestion": 12,
+          "sourcePage": 2,
+          "text": "以下病变中属于真性肿瘤的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "绿色瘤是髓系肿瘤细胞形成的实体肿块，即髓系肉瘤，属于真性肿瘤，选D。动脉瘤、室壁瘤是壁结构的异常膨出；迷离瘤为正常组织异位，不是真性肿瘤。",
+          "knowledgeConnections": [
+            "髓系肉瘤可伴随、先于或继发于急性髓系白血病，需结合髓系标记及骨髓检查。",
+            "“瘤”的名称不决定本质，来源与是否克隆性肿瘤增生更重要。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q013",
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "13",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第13题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肿瘤发生于实体腺"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "癌细胞异型性明显"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肿瘤细胞呈腺样排列"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "浸润性生长和淋巴转移"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "sourceQuestion": 13,
+          "sourcePage": 2,
+          "text": "诊断腺癌最重要的指标是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "腺癌最重要的是癌细胞具有腺样结构或腺分化，题中选C。发生于腺体不保证是腺癌，异型性及浸润转移只能支持恶性，不能特异区分腺癌、鳞癌等组织类型。",
+          "knowledgeConnections": [
+            "肿瘤良恶性与组织学分型是不同判断层面。",
+            "分化差的癌可需黏液染色、免疫标记辅助确认腺分化，不能单靠原发器官。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q014",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "14",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第14题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "林奇综合征"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "着色性干皮病"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "纤维瘤病"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "先天性再生障碍性贫血"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "sourceQuestion": 14,
+          "sourcePage": 3,
+          "text": "属于常染色体显性遗传的肿瘤病变是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "Lynch综合征由错配修复相关基因胚系异常导致，通常呈常染色体显性遗传，选A。着色性干皮病通常为常染色体隐性；纤维瘤病不是统一的显性遗传病名；Fanconi相关先天再障也不符合本题。",
+          "knowledgeConnections": [
+            "错配修复缺陷→微卫星不稳定→结直肠癌、子宫内膜癌等风险增加。",
+            "家族性APC异常也可显性遗传，但机制是腺瘤性息肉通路，不等于Lynch。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q015",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "15",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第15题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "食管"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胃"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肝"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "sourceQuestion": 15,
+          "sourcePage": 3,
+          "text": "男性，62 岁。体检时发现左锁骨上淋巴结肿大，无压痛。淋巴结切除送检，病理诊断：淋巴结内可见鳞癌浸润。肿瘤原发部位最可能是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "左锁骨上淋巴结提示需查消化道等原发灶，但本题病理已确定为鳞癌，在选项中食管鳞癌最吻合，选A。胃癌常为腺癌、肝癌多非鳞癌；肺鳞癌也可能转移，实际不能只凭这一部位绝对排除肺原发。",
+          "knowledgeConnections": [
+            "Virchow结节是转移部位线索，组织学类型可进一步收窄原发灶。",
+            "腺癌与鳞癌的形态区别可改变对同一淋巴结转移的原发部位推断。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q016",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "16",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第16题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "癌实质与间质多分界清楚"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "癌细胞间多有网状纤维"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "癌细胞常表达角蛋白"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "癌来源于上皮组织"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "sourceQuestion": 16,
+          "sourcePage": 3,
+          "text": "以下关于癌与肉瘤的区别，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "癌细胞间通常少有网状纤维，肉瘤细胞间更常有网状纤维，B把两者颠倒，故选B。癌来自上皮，多表达角蛋白，癌巢与间质常分界较清。",
+          "knowledgeConnections": [
+            "癌偏淋巴转移、肉瘤偏血行转移是常见规律，但存在例外。",
+            "角蛋白支持上皮分化，vimentin等支持间叶分化，需结合形态和标记谱。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q017",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "17",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第17题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "CD4+ T 细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "小胶质细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "B 淋巴细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "滤泡树突状细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "sourceQuestion": 17,
+          "sourcePage": 3,
+          "text": "可受到 HIV 感染、并成为其储备池的细胞是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-17",
+          "explanation": "滤泡树突状细胞可保留大量感染性HIV，成为病毒储备池，选D。CD4 T细胞是HIV的主要靶细胞，小胶质细胞属于中枢受累细胞；B淋巴细胞不是本题所考的典型感染储备细胞。",
+          "knowledgeConnections": [
+            "FDC在淋巴滤泡保留病毒颗粒、可传递给CD4 T细胞；潜伏感染T细胞是另一类病毒储库。",
+            "单核-巨噬细胞及中枢小胶质细胞联系HIV持续存在与神经损害。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q018",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "18",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第18题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "纤维素样坏死物"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "浆细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "类上皮细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "多核巨细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 18,
+          "sourceQuestion": 18,
+          "sourcePage": 3,
+          "text": "不属于类风湿小结的成分是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-17",
+          "explanation": "类风湿小结的中心为纤维素样坏死，周围有栅栏状或放射状排列的类上皮细胞，外围为肉芽组织及慢性炎细胞。多核巨细胞不属于所列典型组成，选D；不要与结核肉芽肿的Langhans巨细胞混淆。",
+          "knowledgeConnections": [
+            "类风湿小结与风湿小体均可有纤维素样坏死，但细胞排列、临床背景不同。",
+            "结核肉芽肿常见Langhans巨细胞及干酪坏死，不能因见巨细胞就直接判结核。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q019",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "19",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第19题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "急性排斥反应细胞型"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "支气管哮喘"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "系统性红斑狼疮"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "类风湿关节炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "sourceQuestion": 19,
+          "sourcePage": 3,
+          "text": "以下属于迟发型超敏反应的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-17",
+          "explanation": "急性排斥反应的细胞型由T细胞识别移植物抗原并造成组织损伤，属Ⅳ型超敏反应，选A。哮喘经典为Ⅰ型；SLE为Ⅲ型；类风湿可涉及多种免疫机制，本题不作为典型单一迟发型选择。",
+          "knowledgeConnections": [
+            "CD8 T细胞可直接杀伤，CD4 T细胞可通过细胞因子募集、激活效应细胞。",
+            "急性排斥还有抗体介导类型，不能见“急性排斥”就全部归细胞型。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q020",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "20",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第20题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "泡沫细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "内皮细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "成纤维细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "平滑肌细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "sourceQuestion": 20,
+          "sourcePage": 3,
+          "text": "引起动脉粥样硬化病灶中纤维增生的主要细胞是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-09",
+          "explanation": "平滑肌细胞由中膜迁入内膜并合成胶原、蛋白聚糖等细胞外基质，是粥样硬化纤维增生的重要来源，选D。泡沫细胞以脂质蓄积为突出，成纤维细胞虽能产胶原，但不是此病灶的主要经典答案。",
+          "knowledgeConnections": [
+            "平滑肌细胞迁移、增殖及基质合成→纤维帽形成。",
+            "巨噬细胞炎症及蛋白酶作用可削弱纤维帽，促斑块破裂与血栓形成。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q021",
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "21",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3,
+        4
+      ],
+      "title": "阶段考试 · 第21题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Aschoff 小体具有诊断意义"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "风湿性关节炎为纤维素性炎"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "可引起缩窄性心包炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "风湿细胞为吞噬纤维素样坏死物的巨噬细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "sourceQuestion": 21,
+          "sourcePage": 3,
+          "text": "以下有关风湿病的描述，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-07",
+          "explanation": "风湿性关节炎典型为浆液性渗出性炎，常游走、可消退而不遗留明显畸形，B误写纤维素性，故选B。Aschoff小体有诊断价值，风湿细胞为活化巨噬细胞；心包纤维素性炎机化后可遗留粘连，题中C描述可能结局。",
+          "knowledgeConnections": [
+            "风湿性关节炎以可吸收渗出为主；类风湿慢性增生性滑膜炎可破坏软骨、形成畸形。",
+            "风湿全心炎须分清关节、心内膜、心肌及心包各自的主要病变。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q022",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "22",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第22题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "心内膜下结缔组织"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "心肌细胞内"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "心肌间质血管旁"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "心包脏层"
+        }
+      ],
+      "stems": [
+        {
+          "number": 22,
+          "sourceQuestion": 22,
+          "sourcePage": 4,
+          "text": "风湿性心肌炎的 Aschoff 小体最多见于",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-07",
+          "explanation": "Aschoff小体最常见于心肌间质小血管周围，选C，不在心肌细胞内。心内膜及心包也可受累，但本题问风湿性心肌炎的典型位置。",
+          "knowledgeConnections": [
+            "病变由纤维素样坏死、风湿细胞及少量淋巴浆细胞组成。",
+            "风湿细胞核横切可呈枭眼样、纵切呈毛虫样，区别于普通心肌细胞肥大核。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q023",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "23",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第23题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肥厚型心肌病"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "限制型心肌病"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "病毒性心肌炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "风湿性心肌炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 23,
+          "sourceQuestion": 23,
+          "sourcePage": 4,
+          "text": "男性，17 岁。在体育课上打篮球时突然死亡。尸检提示患者室间隔呈不对称性增厚，光镜下心肌细胞核大、畸形、深染，心肌纤维明显走行紊乱。该患者最可能的死因是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-10",
+          "explanation": "青年运动中猝死、不对称室间隔肥厚及心肌纤维明显紊乱是肥厚型心肌病的组合线索，选A。限制型强调充盈受限、常有浸润或心内膜病变；病毒及风湿性心肌炎应有相应炎性病变。",
+          "knowledgeConnections": [
+            "肌小节异常→心肌肥厚及舒张障碍，室间隔肥厚可致流出道梗阻。",
+            "心肌排列紊乱与纤维化形成心律失常基质，解释运动诱发猝死。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q024",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "24",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第24题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "主要病因是肺炎链球菌感染"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "纤维蛋白渗出为主的炎症"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "支气管常受累"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "可合并肺脓肿及脓胸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 24,
+          "sourceQuestion": 24,
+          "sourcePage": 4,
+          "text": "大叶性肺炎的病理特点不包括",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-14",
+          "explanation": "大叶性肺炎主要累及肺泡，为纤维素性炎，支气管常不受累，故不包括C。肺炎链球菌是经典病因；少数可合并肺脓肿、脓胸，虽非最常见，也不能据此排除D。",
+          "knowledgeConnections": [
+            "大叶性病灶经肺泡间交通扩散，可整叶实变；小叶性从细支气管向周围肺泡扩散。",
+            "红色、灰色肝样变的区别主要看红细胞与中性粒细胞、纤维素比例。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q025",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "25",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第25题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "腺癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "类癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "小细胞癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "大细胞癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 25,
+          "sourceQuestion": 25,
+          "sourcePage": 4,
+          "text": "肺癌中恶性程度最高的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-15",
+          "explanation": "小细胞癌生长快、早期广泛转移，属高度恶性神经内分泌癌，选C。类癌一般分化较好；大细胞癌及腺癌也可恶性，但不是经典“最高”答案。",
+          "knowledgeConnections": [
+            "小细胞癌常见核模塑、坏死及高增殖，神经内分泌标记可阳性。",
+            "可伴异位ACTH、ADH等副肿瘤综合征，治疗策略不同于可手术的早期非小细胞癌。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q026",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "26",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第26题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "腺癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "细支气管肺泡细胞癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "小细胞癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "大细胞癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 26,
+          "sourceQuestion": 26,
+          "sourcePage": 4,
+          "text": "呈肺炎样外观的肺癌组织学类型是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-15",
+          "explanation": "细支气管肺泡细胞癌沿肺泡壁生长，可表现为弥漫浸润、肺炎样外观，选B。小细胞癌突出高度恶性的神经内分泌形态，大细胞癌为低分化癌，均不是此肺炎样外观的典型对应。",
+          "knowledgeConnections": [
+            "肿瘤细胞沿原有肺泡壁生长可相对保留肺结构，影像可似肺炎。",
+            "黏液性肺腺癌可表现为肺炎型实变，需结合病程与病理区别感染。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q027",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "27",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第27题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "列兵样排列"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "形成乳头状结构"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "有角化珠"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "有假菊形团结构"
+        }
+      ],
+      "stems": [
+        {
+          "number": 27,
+          "sourceQuestion": 27,
+          "sourcePage": 4,
+          "text": "最符合肺小细胞癌组织学特点的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-15",
+          "explanation": "肺小细胞癌可形成假菊形团等神经内分泌结构，选D。乳头结构指向腺分化，角化珠指向鳞癌；“列兵样”不是小细胞癌最具代表性的组织结构。",
+          "knowledgeConnections": [
+            "小细胞癌常细胞小、胞质少、核深染、核模塑，核分裂与坏死多。",
+            "神经内分泌标记如Syn、CgA、CD56等辅助诊断，须结合形态而非单项阳性。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q028",
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "28",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "title": "阶段考试 · 第28题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "完全型肠上皮化生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "不完全型胃型肠上皮化生"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "不完全型结肠型肠上皮化生"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "假幽门腺化生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 28,
+          "sourceQuestion": 28,
+          "sourcePage": 4,
+          "text": "慢性萎缩性胃炎与胃腺癌关系最密切的病变是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-01",
+          "explanation": "不完全型结肠型肠上皮化生与肠型胃癌关系最密切，选C。完全型更接近小肠上皮，假幽门腺化生是腺体表型替代，均非本题最高风险类型。",
+          "knowledgeConnections": [
+            "慢性Hp相关炎症→萎缩→肠化生→异型增生→肠型胃癌。",
+            "“化生”与“异型增生”不同：前者是成熟表型改变，后者出现结构、细胞异型。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q029",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "29",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第29题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "内质网"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "线粒体"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "溶酶体"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "细胞核"
+        }
+      ],
+      "stems": [
+        {
+          "number": 29,
+          "sourceQuestion": 29,
+          "sourcePage": 5,
+          "text": "慢性肝炎时出现的毛玻璃样肝细胞，HBsAg 颗粒主要位于",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-02",
+          "explanation": "毛玻璃样肝细胞因HBsAg在内质网内大量蓄积而形成，选A，不是线粒体、溶酶体或细胞核内蓄积。不能与浆细胞Russell小体或肝细胞Mallory小体混淆。",
+          "knowledgeConnections": [
+            "慢性乙肝可见毛玻璃样改变；包涵物位置有助区分不同病变。",
+            "HBsAg存在不等于肝细胞已癌变，需结合炎症、纤维化及肿瘤形态。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q030",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "30",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第30题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肉眼见肝内大小不等的结节"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "再生的肝细胞所形成的结节"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "异型增生的肝细胞所形成的结节"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "增生的纤维组织包绕的肝细胞结节"
+        }
+      ],
+      "stems": [
+        {
+          "number": 30,
+          "sourceQuestion": 30,
+          "sourcePage": 5,
+          "text": "假小叶是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-03",
+          "explanation": "假小叶是增生纤维组织分割包绕形成的肝细胞结节，选D。单有再生结节还未描述纤维分隔，肉眼结节也不能替代组织学定义；并非必须由异型增生肝细胞组成。",
+          "knowledgeConnections": [
+            "肝细胞损伤坏死＋再生＋弥漫纤维化→正常小叶结构及血流重建。",
+            "假小叶可中央静脉缺如、偏位或多个，并出现门静脉高压相关后果。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q031",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "31",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第31题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "亚硝胺与其发生无关"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "好发于食管上段"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "黏膜下癌属于病变中晚期"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "早期食管癌可有淋巴转移"
+        }
+      ],
+      "stems": [
+        {
+          "number": 31,
+          "sourceQuestion": 31,
+          "sourcePage": 5,
+          "text": "以下关于食管癌的描述，正确的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-05",
+          "explanation": "早期食管癌可发生淋巴结转移，D正确。亚硝胺等与发生有关，好发中段，黏膜下浸润仍可属于早期，ABC均错误。",
+          "knowledgeConnections": [
+            "食管黏膜下淋巴管丰富，局限深度小不等于转移风险为零。",
+            "早期胃癌同样按黏膜、黏膜下层定义，不能借“早期”推断N0。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q032",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "32",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第32题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "淋巴造血系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "B 细胞来源"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "与 EBV 感染有关"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "多累及颈部淋巴结"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "化学治疗效果好"
+        }
+      ],
+      "stems": [
+        {
+          "number": 32,
+          "sourceQuestion": 32,
+          "sourcePage": 5,
+          "text": "不符合 Burkitt 淋巴瘤的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "Burkitt淋巴瘤为高度增殖B细胞肿瘤，可与EBV有关，对规范化疗敏感，选不符合项C。地方流行型常累及颌面，散发型常腹部，不能把颈淋巴结为主作为典型分布。",
+          "knowledgeConnections": [
+            "MYC易位导致强增殖信号，常见星空样外观及极高Ki-67。",
+            "星空由吞噬凋亡碎片的巨噬细胞形成，不是肿瘤细胞本身变成星星。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q033",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "33",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第33题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "淋巴造血系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "淋巴细胞减少型-混合细胞型-结节硬化型"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "富于淋巴细胞型-结节性淋巴细胞为主型-淋巴细胞减少型"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "结节硬化型-混合细胞型-富于淋巴细胞型"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "结节性淋巴细胞为主型-混合细胞型-淋巴细胞减少型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 33,
+          "sourceQuestion": 33,
+          "sourcePage": 5,
+          "text": "按预后的好坏，霍奇金淋巴瘤的排列顺序为",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "霍奇金淋巴瘤按预后由好至坏：结节性淋巴细胞为主型、富于淋巴细胞型、结节硬化型、混合细胞型、淋巴细胞减少型。D列出的三个类型顺序正确；A、C方向相反，B颠倒了前两类的先后。",
+          "knowledgeConnections": [
+            "经典型霍奇金淋巴瘤常CD30、CD15阳性；结节性淋巴细胞为主型常保留B细胞标记。",
+            "组织亚型与临床分期是不同层面的预后因素，不能仅凭类型确定个人结局。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q034",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "34",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第34题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "内皮细胞增生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "成纤维细胞增生"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脏层上皮细胞增生"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "壁层上皮细胞增生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 34,
+          "sourceQuestion": 34,
+          "sourcePage": 5,
+          "text": "急性弥漫增生性肾小球肾炎的主要病理变化是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "急性弥漫增生性肾小球肾炎以肾小球内皮细胞及系膜细胞增生、炎细胞浸润为主，选A是所列中最佳。脏层上皮异常联系足细胞病，壁层上皮增生则形成新月体。",
+          "knowledgeConnections": [
+            "感染后免疫复合物→补体激活→毛细血管腔狭窄→血尿、少尿及GFR下降。",
+            "电镜上皮下驼峰样沉积、免疫荧光颗粒状，与抗GBM线性沉积对照。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q035",
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "35",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5,
+        6
+      ],
+      "title": "阶段考试 · 第35题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "单核细胞构成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "中性粒细胞构成"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "淋巴细胞构成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "浆细胞构成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 35,
+          "sourceQuestion": 35,
+          "sourcePage": 5,
+          "text": "新月体主要由增生的壁层上皮细胞和渗出的",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "新月体位于肾小囊腔，主要由增生壁层上皮细胞及渗出的单核-巨噬细胞组成，选A。中性粒、淋巴及浆细胞不是其最主要组成。",
+          "knowledgeConnections": [
+            "毛细血管壁严重破裂→纤维蛋白等进入囊腔→新月体形成。",
+            "新月体压迫肾小球，联系快速进展性肾炎；后期纤维性新月体提示不可逆损伤较重。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q036",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "36",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第36题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "基膜致密层"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "系膜区"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "内皮下"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "上皮下"
+        }
+      ],
+      "stems": [
+        {
+          "number": 36,
+          "sourceQuestion": 36,
+          "sourcePage": 6,
+          "text": "系膜毛细血管性肾炎Ⅱ型的块状电子致密物主要沉积在",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "系膜毛细血管性肾炎Ⅱ型的高电子密度物主要沉积在基膜致密层，选A。Ⅰ型常突出内皮下沉积；上皮下驼峰样沉积典型联系急性弥漫增生性肾炎，不能将各型沉积位置互换。",
+          "knowledgeConnections": [
+            "Ⅱ型又称致密物沉积病，特点是肾小球基膜致密层内条带状高电子密度沉积。",
+            "肾小球双轨征反映基膜重建、分层，需与具体沉积位置一起区分肾炎类型。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q037",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "37",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第37题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "血源性感染为主"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "间质化脓性炎"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "双肾弥漫受累"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "中性粒细胞浸润为主"
+        }
+      ],
+      "stems": [
+        {
+          "number": 37,
+          "sourceQuestion": 37,
+          "sourcePage": 6,
+          "text": "慢性肾盂肾炎",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "explanation": "慢性肾盂肾炎是以肾盂、肾间质和肾小管病变为主的慢性化脓性炎，选B。多为上行感染，病灶不均匀；慢性期以淋巴浆细胞浸润、纤维化及小管萎缩为主，故ACD不符合。",
+          "knowledgeConnections": [
+            "小管内胶样管型、扩张萎缩形成甲状腺样改变。",
+            "反流或梗阻促反复感染→不规则瘢痕及肾盏变形，区别于慢性肾小球病双肾较均匀缩小。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q038",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "38",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第38题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "属于良性肿瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "属于生殖细胞肿瘤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "常形成嗜酸性小体"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "常有甲胎蛋白阳性"
+        }
+      ],
+      "stems": [
+        {
+          "number": 38,
+          "sourceQuestion": 38,
+          "sourcePage": 6,
+          "text": "卵巢内胚窦瘤的病理特点不包括",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-18",
+          "explanation": "卵黄囊瘤又称内胚窦瘤，属于恶性生殖细胞肿瘤，因此“不包括”为A。可见嗜酸性透明小体、AFP阳性及S-D小体，BCD符合。",
+          "knowledgeConnections": [
+            "S-D小体呈中央血管、周围肿瘤细胞及外层包绕的肾小球样结构。",
+            "AFP也可见于肝细胞癌，须结合年龄、部位及组织形态判断来源。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q039",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "39",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第39题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "由单一中间滋养叶细胞构成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "常有绒毛结构"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "一般无明显出血、坏死"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "免疫组化 hCG 常为阴性"
+        }
+      ],
+      "stems": [
+        {
+          "number": 39,
+          "sourceQuestion": 39,
+          "sourcePage": 6,
+          "text": "胎盘部位滋养细胞肿瘤区别于绒毛膜癌的病理特点不包括",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-18",
+          "explanation": "胎盘部位滋养细胞肿瘤与绒癌均无绒毛，B所说“常有绒毛”错误，故选B。前者由单一中间型滋养细胞构成，主要表达hPL，多数hCG阴性，出血坏死一般较绒癌轻；绒癌由两类滋养细胞构成、hCG高。",
+          "knowledgeConnections": [
+            "绒癌由细胞滋养层与合体滋养层等构成，常hCG高、大片出血坏死。",
+            "有绒毛且侵肌层或血管应想到侵袭性葡萄胎，区别于无绒毛的两类恶性滋养细胞肿瘤。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q040",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "40",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第40题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "滋养层细胞异常增生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "组织坏死、大片出血"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "可见胎盘绒毛"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "hCG 含量高于正常妊娠"
+        }
+      ],
+      "stems": [
+        {
+          "number": 40,
+          "sourceQuestion": 40,
+          "sourcePage": 6,
+          "text": "绒毛膜癌的病理变化不包括",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-18",
+          "explanation": "绒毛膜癌由恶性滋养细胞增生构成，常有大片出血坏死及明显hCG升高，但不形成胎盘绒毛，因此选C。若病变内保留水肿绒毛，应首先区别葡萄胎相关病变。",
+          "knowledgeConnections": [
+            "绒癌早期侵犯血管、经血行转移，肺和阴道为重要转移部位。",
+            "无绒毛是绒癌与侵袭性葡萄胎的关键组织学鉴别，hCG高低本身不能替代形态。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q041",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "41",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第41题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "乳腺疾病",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "癌细胞呈巢状分布"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "癌细胞呈单排分布"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "间质大量淋巴细胞浸润"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "间质有淀粉样物质沉积"
+        }
+      ],
+      "stems": [
+        {
+          "number": 41,
+          "sourceQuestion": 41,
+          "sourcePage": 6,
+          "text": "乳腺浸润性小叶癌的主要病理学特征是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-19",
+          "explanation": "浸润性小叶癌细胞黏附性低，常以单列“排队”样浸润间质，选B。巢状分布更常见于导管型等癌，大量淋巴细胞或淀粉样间质不是其主要定义特征。",
+          "knowledgeConnections": [
+            "E-cadherin缺失解释细胞散在、单列及靶环样排列。",
+            "小叶癌可多中心、双侧，并有腹膜、胃肠、软脑膜等特殊转移倾向。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q042",
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "42",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第42题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "部分病例肿瘤呈囊状"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "癌细胞核染色质增多"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "局部淋巴结转移较早"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "检测 BRAF 突变可预测预后"
+        }
+      ],
+      "stems": [
+        {
+          "number": 42,
+          "sourceQuestion": 42,
+          "sourcePage": 6,
+          "text": "下列有关甲状腺乳头状癌的描述，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-16",
+          "explanation": "乳头状癌核典型染色质稀疏、呈透明或毛玻璃样，B说染色质增多错误。可见囊性改变、较早局部淋巴转移；BRAF等分子改变有风险评估意义，但不能独立预测每个病例结局。",
+          "knowledgeConnections": [
+            "核沟、核内包涵体、核重叠是乳头状癌重要核特征。",
+            "砂粒体可见于甲状腺乳头状癌和部分卵巢浆液性癌，需结合部位鉴别。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q043",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "43",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第43题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "乳头状癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "滤泡癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "髓样癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "未分化癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 43,
+          "sourceQuestion": 43,
+          "sourcePage": 7,
+          "text": "以下哪种甲状腺肿瘤是由 APUD 细胞发生的",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-16",
+          "explanation": "甲状腺髓样癌来自神经内分泌性质的滤泡旁C细胞，符合旧称APUD细胞来源，选C。乳头状癌、滤泡癌来自滤泡上皮；未分化癌也不以C细胞分化为特征。",
+          "knowledgeConnections": [
+            "髓样癌表达降钙素、Syn等，间质可见淀粉样物。",
+            "滤泡上皮来源肿瘤多表达TG，C细胞肿瘤通常不表达TG。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q044",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "44",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第44题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "滤泡上皮呈高柱状增生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "滤泡上皮增生、复旧不一致"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "结节多发，包膜完整"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "周围甲状腺有压迫现象"
+        }
+      ],
+      "stems": [
+        {
+          "number": 44,
+          "sourceQuestion": 44,
+          "sourcePage": 7,
+          "text": "结节性甲状腺肿的病理特点是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-16",
+          "explanation": "结节性甲状腺肿因各区域增生、复旧不一致形成大小不等结节，选B。结节通常无完整包膜，C错误；高柱状增生不能概括混合阶段，周围压迫更典型用于腺瘤等边界清楚肿物。",
+          "knowledgeConnections": [
+            "长期刺激与反复增生-胶质贮积→多结节、出血、囊变及钙化。",
+            "甲状腺腺瘤常单发、有完整包膜，滤泡癌则需证实包膜或血管侵犯。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q045",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "45",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第45题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "神经元"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "神经胶质细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "硬脑膜"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "软脑膜"
+        }
+      ],
+      "stems": [
+        {
+          "number": 45,
+          "sourceQuestion": 45,
+          "sourcePage": 7,
+          "text": "流脑的病变主要累及",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "流行性脑脊髓膜炎为脑膜炎球菌引起的化脓性软脑膜炎，主要累及软脑膜及蛛网膜下腔，选D。神经元损伤为主更提示脑炎；硬脑膜不是典型主要病变位置。",
+          "knowledgeConnections": [
+            "蛛网膜下腔脓性渗出→脑膜刺激征、脑脊液中性粒细胞增多及糖降低。",
+            "乙脑主要累及脑实质神经元，和流脑的受累部位、脑脊液变化对照。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q046",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "46",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第46题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "干酪性肺炎"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "局灶性肺结核"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "空洞性肺结核"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "急性粟粒性肺结核"
+        }
+      ],
+      "stems": [
+        {
+          "number": 46,
+          "sourceQuestion": 46,
+          "sourcePage": 7,
+          "text": "以下由原发性肺结核引起的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-20",
+          "explanation": "原发性肺结核可在免疫控制不足时经血行播散形成急性粟粒性肺结核，选D。局灶型、浸润进展至干酪性肺炎及慢性空洞型更常放在继发性肺结核演变中考查；血行播散并非仅原发病绝对专有。",
+          "knowledgeConnections": [
+            "原发复合体包括肺原发灶、引流淋巴管炎及肺门淋巴结病变。",
+            "粟粒性病变为大量细小、分布较均匀的结核结节，反映血行播散。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q047",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "47",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第47题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "病变上重下轻"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "属于开放性肺结核"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "空洞壁外层由干酪样坏死物构成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "病变多沿支气管在肺内进行播散"
+        }
+      ],
+      "stems": [
+        {
+          "number": 47,
+          "sourceQuestion": 47,
+          "sourcePage": 7,
+          "text": "男性，31 岁。1 年来低热、乏力、盗汗，并有咳嗽。X 线见两肺上叶多个大小不等的厚壁空洞，结核菌素试验阳性。以下不符合该患者疾病描述的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-20",
+          "explanation": "长期结核症状、上叶厚壁多发空洞提示慢性纤维空洞型肺结核。空洞壁由内向外为干酪坏死、结核性肉芽组织、纤维组织，故C把内外层颠倒。开放性空洞可沿支气管播散，病变常上重下轻。",
+          "knowledgeConnections": [
+            "空洞与支气管相通→痰中排菌、传染性增加。",
+            "外层纤维组织牵拉肺及胸膜，可造成胸廓塌陷、纵隔向患侧移位。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q048",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "48",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第48题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "颈部"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "支气管"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肠系膜"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "腹股沟"
+        }
+      ],
+      "stems": [
+        {
+          "number": 48,
+          "sourceQuestion": 48,
+          "sourcePage": 7,
+          "text": "淋巴结结核病最常见的部位是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-20",
+          "explanation": "淋巴结结核总体以颈部最常见，选A。支气管淋巴结常见于原发肺结核复合体，肠系膜淋巴结可随肠结核受累，但不改变本题总体好发部位。",
+          "knowledgeConnections": [
+            "结核淋巴结可肿大融合、中央干酪坏死，继而形成冷脓肿及窦道。",
+            "无痛性颈部结节也需鉴别淋巴瘤和转移癌，应结合病理及病原证据。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q049",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "49",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第49题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "凝固性坏死"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "液化性坏死"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "干酪样坏死"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "脂肪坏死"
+        }
+      ],
+      "stems": [
+        {
+          "number": 49,
+          "sourceQuestion": 49,
+          "sourcePage": 7,
+          "text": "伤寒的蜡样变性是指膈肌、腹直肌等发生的",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "伤寒时膈肌、腹直肌等横纹肌的蜡样变性属于凝固性坏死，选A，名称虽含“变性”却是不可逆坏死。液化性见脑软化等，干酪样多见结核，脂肪坏死见酶性或创伤性脂肪损伤。",
+          "knowledgeConnections": [
+            "凝固性坏死由蛋白变性占优势，早期可保留组织轮廓。",
+            "病理命名不能仅按字面，“蜡样变性”与可逆细胞水肿不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q050",
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "50",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7,
+        8
+      ],
+      "title": "阶段考试 · 第50题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "虫卵"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "尾蚴"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "童虫"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "成虫"
+        }
+      ],
+      "stems": [
+        {
+          "number": 50,
+          "sourceQuestion": 50,
+          "sourcePage": 7,
+          "text": "血吸虫病引起机体严重损害的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "血吸虫病主要组织损害由虫卵及其释放抗原引起，选A。尾蚴入皮可致皮炎，童虫移行及成虫也有作用，但不如虫卵肉芽肿和后续纤维化对慢性器官损伤重要。",
+          "knowledgeConnections": [
+            "虫卵沉积→急性嗜酸性脓肿样反应→肉芽肿→纤维化。",
+            "肠壁和肝门管区病变可致肠症状、窦前性门静脉高压，区别于肝细胞广泛坏死性肝硬化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-stage-exam-2026-09-q051",
+      "page": 8,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "sourceName": "【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf",
+      "sourceSection": "病理学",
+      "sourceQuestion": "51",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第51题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-30提供的病理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "均为性传播"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "血管炎和树胶肿是基本病变"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "梅毒肉芽肿内可见大量类上皮细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "病变常累及主动脉，不累及骨骼"
+        }
+      ],
+      "stems": [
+        {
+          "number": 51,
+          "sourceQuestion": 51,
+          "sourcePage": 8,
+          "text": "以下关于梅毒的描述，正确的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "梅毒基本病变包括血管炎及树胶肿，选B。除性传播还可母婴传播；树胶肿不以大量类上皮细胞为主要定义；晚期梅毒既可累及主动脉也可累及骨骼，ACD均错误。",
+          "knowledgeConnections": [
+            "闭塞性血管内膜炎及浆细胞浸润是重要线索；树胶肿为三期特征。",
+            "主动脉滋养血管受累→中膜损伤、主动脉瘤或瓣环扩张性主动脉瓣关闭不全。"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-01.webp"
+    },
+    {
+      "page": 2,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-02.webp"
+    },
+    {
+      "page": 3,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-03.webp"
+    },
+    {
+      "page": 4,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-04.webp"
+    },
+    {
+      "page": 5,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-05.webp"
+    },
+    {
+      "page": 6,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-06.webp"
+    },
+    {
+      "page": 7,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-07.webp"
+    },
+    {
+      "page": 8,
+      "sourceKey": "pathology-stage-exam-2026-09",
+      "image": "pathology/pathology-stage-exam-2026-09/page-08.webp"
+    }
+  ]
+}

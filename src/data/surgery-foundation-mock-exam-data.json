@@ -1,0 +1,4512 @@
+{
+  "meta": {
+    "title": "基础强化摸底考试·外科",
+    "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+    "sourcePages": 28,
+    "answerNote": "答案依据用户提供的答案图；每题附解析、讲义要点和对应讲义原页。",
+    "groupCount": 32,
+    "stemCount": 32,
+    "lectureCount": 18
+  },
+  "groups": [
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q057",
+      "page": 10,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "57",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第57题 · 外科 输血",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "外科总论",
+      "lectureIds": [
+        "foundation-surgery-30"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "辐照血小板"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "新鲜冰冻血浆"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "去白红细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "洗涤红细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 57,
+          "sourceQuestion": 57,
+          "sourcePage": 10,
+          "text": "女性，28 岁。妊娠 38 周， 拟行剖宫产术。4 年前曾因外伤住院，接受输血后出现严重过敏反应。患者需要预订的血液成分是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-30",
+          "explanation": "正确答案：D。\n\n既往输血后严重过敏，宜用洗涤红细胞以去除大部分血浆蛋白，D正确。辐照主要预防输血相关移植物抗宿主病；去白主要减少白细胞相关反应；新鲜冰冻血浆仍含血浆蛋白，不能用于避免此类过敏。",
+          "knowledgeConnections": [
+            "洗涤红细胞针对严重过敏或血浆蛋白相关反应。",
+            "辐照、去白和洗涤处理的目的不同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-30",
+              "sourceSubject": "surgery",
+              "sourceFile": "30 27考研：外科 输血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 30,
+              "title": "外科 输血 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-b48eb2cd7a-p002.webp",
+              "questionNumbers": [
+                57
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "洗涤红细胞用于减少血浆成分相关过敏，去白与辐照处理目的不同。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "既往输血后严重过敏，宜用洗涤红细胞以去除大部分血浆蛋白，D正确。",
+        "洗涤红细胞针对严重过敏或血浆蛋白相关反应。",
+        "辐照、去白和洗涤处理的目的不同。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-30",
+        "sourceSubject": "surgery",
+        "sourceFile": "30 27考研：外科 输血 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 30,
+        "title": "外科 输血 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/surgery-b48eb2cd7a-p002.webp",
+        "questionNumbers": [
+          57
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "洗涤红细胞用于减少血浆成分相关过敏，去白与辐照处理目的不同。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-30",
+          "sourceSubject": "surgery",
+          "sourceFile": "30 27考研：外科 输血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 30,
+          "title": "外科 输血 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-b48eb2cd7a-p002.webp",
+          "questionNumbers": [
+            57
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "洗涤红细胞用于减少血浆成分相关过敏，去白与辐照处理目的不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q058",
+      "page": 10,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "58",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第58题 · 外科 颈部疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "颈胸与乳房疾病",
+      "lectureIds": [
+        "foundation-surgery-01"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "甲状腺高功能腺瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "甲状腺乳头状癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "亚急性甲状腺炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "青少年原发性甲亢"
+        }
+      ],
+      "stems": [
+        {
+          "number": 58,
+          "sourceQuestion": 58,
+          "sourcePage": 10,
+          "text": "下列疾病应及时行甲状腺患侧腺叶大部分切除术的是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-01",
+          "explanation": "正确答案：A。\n\n甲状腺高功能腺瘤可自主分泌激素，患侧腺叶大部切除符合本题术式，A正确。乳头状癌应按恶性肿瘤范围选择规范切除；亚急性甲状腺炎主要内科治疗；青少年原发甲亢一般先药物治疗。",
+          "knowledgeConnections": [
+            "自主性高功能腺瘤属于继发性甲亢病因。",
+            "甲亢的手术指征与甲状腺癌的根治范围不能混用。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-01",
+              "sourceSubject": "surgery",
+              "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 1,
+              "title": "外科 颈部疾病 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p001.webp",
+              "questionNumbers": [
+                58
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "甲亢、高功能腺瘤的手术适应证需结合病因与全身状态。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-01",
+              "sourceSubject": "surgery",
+              "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 1,
+              "title": "外科 颈部疾病 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.webp",
+              "questionNumbers": [
+                58
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "＜55岁分化型甲状腺癌：任何T、N，M0为Ⅰ期，M1为Ⅱ期。",
+                "原发性甲亢与自主性高功能腺瘤的术前用药不同。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-01",
+              "sourceSubject": "surgery",
+              "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 1,
+              "title": "外科 颈部疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+              "questionNumbers": [
+                58
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "甲状腺癌切除范围与肿瘤大小、转移、侵犯及病理高危因素有关。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "甲状腺高功能腺瘤可自主分泌激素，患侧腺叶大部切除符合本题术式，A正确。",
+        "自主性高功能腺瘤属于继发性甲亢病因。",
+        "甲亢的手术指征与甲状腺癌的根治范围不能混用。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-01",
+        "sourceSubject": "surgery",
+        "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 1,
+        "title": "外科 颈部疾病 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p001.webp",
+        "questionNumbers": [
+          58
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "甲亢、高功能腺瘤的手术适应证需结合病因与全身状态。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-01",
+          "sourceSubject": "surgery",
+          "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 1,
+          "title": "外科 颈部疾病 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p001.webp",
+          "questionNumbers": [
+            58
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "甲亢、高功能腺瘤的手术适应证需结合病因与全身状态。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-01",
+          "sourceSubject": "surgery",
+          "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 1,
+          "title": "外科 颈部疾病 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.webp",
+          "questionNumbers": [
+            58
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "＜55岁分化型甲状腺癌：任何T、N，M0为Ⅰ期，M1为Ⅱ期。",
+            "原发性甲亢与自主性高功能腺瘤的术前用药不同。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-01",
+          "sourceSubject": "surgery",
+          "sourceFile": "1 27考研：外科 颈部疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 1,
+          "title": "外科 颈部疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+          "questionNumbers": [
+            58
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "甲状腺癌切除范围与肿瘤大小、转移、侵犯及病理高危因素有关。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q059",
+      "page": 11,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "59",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第59题 · 外科 胃肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "吻合口梗阻"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "输入袢梗阻"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "输出袢梗阻"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "倾倒综合征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 59,
+          "sourceQuestion": 59,
+          "sourcePage": 11,
+          "text": "女性，39 岁。因十二指肠溃疡行毕Ⅱ式胃大部切除术，术后恢复尚可。术后 3 周进食奶茶 20 分钟后出现头晕，心悸，出汗，面色苍白，伴恶心、呕吐，呕吐物含食物和胆汁。该患者首先考虑的诊断是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-05",
+          "explanation": "正确答案：D。\n\n胃大部切除后进食高渗饮料20分钟出现心悸、出汗、苍白，符合早期倾倒综合征，D正确。吻合口梗阻多持续潴留呕吐；输入袢梗阻有特定胆汁性呕吐规律；输出袢梗阻多呕吐食物与胆汁但不能以本题短时血管舒缩症状为典型。",
+          "knowledgeConnections": [
+            "早期倾倒多餐后约半小时，晚期倾倒常餐后2～4小时、与低血糖有关。",
+            "少量多餐、避免高糖高渗饮食可减轻倾倒症状。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-05",
+              "sourceSubject": "med",
+              "sourceFile": "16 27考研：内科含诊断+外科 消化性溃疡 & 消化道出血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 16,
+              "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p006.webp",
+              "questionNumbers": [
+                59
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胃大部切除后进食高渗饮料20分钟出现心悸、出汗、苍白，符合早期倾倒综合征，D正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "胃大部切除后进食高渗饮料20分钟出现心悸、出汗、苍白，符合早期倾倒综合征，D正确。",
+        "早期倾倒多餐后约半小时，晚期倾倒常餐后2～4小时、与低血糖有关。",
+        "少量多餐、避免高糖高渗饮食可减轻倾倒症状。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-05",
+        "sourceSubject": "med",
+        "sourceFile": "16 27考研：内科含诊断+外科 消化性溃疡 & 消化道出血 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 6,
+        "pageLabel": "PDF第6页",
+        "lectureNumber": 16,
+        "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第6页",
+        "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p006.webp",
+        "questionNumbers": [
+          59
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胃大部切除后进食高渗饮料20分钟出现心悸、出汗、苍白，符合早期倾倒综合征，D正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-05",
+          "sourceSubject": "med",
+          "sourceFile": "16 27考研：内科含诊断+外科 消化性溃疡 & 消化道出血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 16,
+          "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p006.webp",
+          "questionNumbers": [
+            59
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胃大部切除后进食高渗饮料20分钟出现心悸、出汗、苍白，符合早期倾倒综合征，D正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q060",
+      "page": 11,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "60",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第60题 · 外科 腹部损伤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "横结肠造口"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "降结肠穿孔修补术"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "降结肠穿孔处切除，断端吻合术"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "单纯腹腔引流术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 60,
+          "sourceQuestion": 60,
+          "sourcePage": 11,
+          "text": "男性， 35 岁。左下腹外伤后 24 小时。入院时有弥漫性腹膜炎，行剖腹探查，术中见腹腔内有黄色脓液及粪便，降结肠下段有一 0.5cm 穿孔，有粪便溢出。该患者最合适的术式是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-07",
+          "explanation": "正确答案：A。\n\n左侧结肠伤后24小时且已有粪便性弥漫性腹膜炎，污染重，不宜直接修补或一期吻合。本组选项中宜用横结肠造口转流，A正确；B、C有漏及感染风险，D单纯引流不能控制粪便持续污染。",
+          "knowledgeConnections": [
+            "结肠损伤的修补或吻合选择取决于时间、污染程度和全身状态。",
+            "延迟就诊、左半结肠严重污染时常需分期或造口处理。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-07",
+              "sourceSubject": "surgery",
+              "sourceFile": "7 27考研：外科 腹部损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 7,
+              "title": "外科 腹部损伤 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-ea90fe5044-p003.webp",
+              "questionNumbers": [
+                60
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "左侧结肠伤后24小时且已有粪便性弥漫性腹膜炎，污染重，不宜直接修补或一期吻合。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "左侧结肠伤后24小时且已有粪便性弥漫性腹膜炎，污染重，不宜直接修补或一期吻合。",
+        "结肠损伤的修补或吻合选择取决于时间、污染程度和全身状态。",
+        "延迟就诊、左半结肠严重污染时常需分期或造口处理。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-07",
+        "sourceSubject": "surgery",
+        "sourceFile": "7 27考研：外科 腹部损伤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 7,
+        "title": "外科 腹部损伤 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-ea90fe5044-p003.webp",
+        "questionNumbers": [
+          60
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "左侧结肠伤后24小时且已有粪便性弥漫性腹膜炎，污染重，不宜直接修补或一期吻合。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-07",
+          "sourceSubject": "surgery",
+          "sourceFile": "7 27考研：外科 腹部损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 7,
+          "title": "外科 腹部损伤 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-ea90fe5044-p003.webp",
+          "questionNumbers": [
+            60
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "左侧结肠伤后24小时且已有粪便性弥漫性腹膜炎，污染重，不宜直接修补或一期吻合。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q061",
+      "page": 11,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "61",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第61题 · 外科 其它大肠与肛管疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-11"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肛门周围脓肿"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "坐骨肛门窝脓肿"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "骨盆直肠窝脓肿"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "括约肌间隙脓肿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 61,
+          "sourceQuestion": 61,
+          "sourcePage": 11,
+          "text": "男性，37 岁。肛门持续性胀痛、跳痛，排便及行走时加重，伴发热、畏寒 2 天。查体： T 38.8 度。膝胸位直肠指检于直肠右侧壁扪及一柔软有波动感、压痛的肿块，穿刺抽出少量脓液。该患者最可能的诊断是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-11",
+          "explanation": "正确答案：B。\n\n直肠侧方低位波动性肿块伴明显跳痛及发热，符合坐骨肛门窝脓肿，B正确。肛周脓肿更表浅、肛缘局部体征突出；骨盆直肠窝脓肿位置更高、全身症状重而局部体征轻；括约肌间隙脓肿位于括约肌间。",
+          "knowledgeConnections": [
+            "低位脓肿疼痛和局部体征明显，高位脓肿可全身症状突出。",
+            "肛周脓肿切开引流后可遗留肛瘘。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-11",
+              "sourceSubject": "surgery",
+              "sourceFile": "11 27考研：外科 其它大肠与肛管疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 11,
+              "title": "外科 其它大肠与肛管疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-c8eb7a908e-p003.webp",
+              "questionNumbers": [
+                61
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "直肠侧方低位波动性肿块伴明显跳痛及发热，符合坐骨肛门窝脓肿，B正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "直肠侧方低位波动性肿块伴明显跳痛及发热，符合坐骨肛门窝脓肿，B正确。",
+        "低位脓肿疼痛和局部体征明显，高位脓肿可全身症状突出。",
+        "肛周脓肿切开引流后可遗留肛瘘。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-11",
+        "sourceSubject": "surgery",
+        "sourceFile": "11 27考研：外科 其它大肠与肛管疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 11,
+        "title": "外科 其它大肠与肛管疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-c8eb7a908e-p003.webp",
+        "questionNumbers": [
+          61
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "直肠侧方低位波动性肿块伴明显跳痛及发热，符合坐骨肛门窝脓肿，B正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-11",
+          "sourceSubject": "surgery",
+          "sourceFile": "11 27考研：外科 其它大肠与肛管疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 11,
+          "title": "外科 其它大肠与肛管疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-c8eb7a908e-p003.webp",
+          "questionNumbers": [
+            61
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "直肠侧方低位波动性肿块伴明显跳痛及发热，符合坐骨肛门窝脓肿，B正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q062",
+      "page": 11,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "62",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第62题 · 外科 门脉高压症",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "腹腔穿刺"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "腹部 B 超"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "腹部 X 线"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "腹部 CT"
+        }
+      ],
+      "stems": [
+        {
+          "number": 62,
+          "sourceQuestion": 62,
+          "sourcePage": 11,
+          "text": "男性，60 岁。突发剧烈腹痛，腹胀。既往乙型病毒性肝炎病史 25 年，肝硬化病史 13 年。查体：BP 86/50mmHg，心率 120 次/分，消瘦，肝肋下 3cm，移动性浊音阳性。该患者确诊的检查方法是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-14",
+          "explanation": "正确答案：A。\n\n长期肝炎肝硬化者突发剧痛、低血压、心动过速及腹水体征，需考虑肝癌破裂腹腔出血。腹腔穿刺抽出不凝血可迅速证实腹腔出血，选A。B超、CT可定位病灶，X线不直接证实出血。",
+          "knowledgeConnections": [
+            "肝癌破裂可表现为急腹症和失血性休克。",
+            "检查与抗休克处理应同时推进，先明确是否有腹腔出血。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-14",
+              "sourceSubject": "med",
+              "sourceFile": "21 27考研：内科+外科 原发性肝癌 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 21,
+              "title": "内科+外科 原发性肝癌 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/med-9224640d04-p002.webp",
+              "questionNumbers": [
+                62
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "长期肝炎肝硬化者突发剧痛、低血压、心动过速及腹水体征，需考虑肝癌破裂腹腔出血。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "长期肝炎肝硬化者突发剧痛、低血压、心动过速及腹水体征，需考虑肝癌破裂腹腔出血。",
+        "肝癌破裂可表现为急腹症和失血性休克。",
+        "检查与抗休克处理应同时推进，先明确是否有腹腔出血。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-14",
+        "sourceSubject": "med",
+        "sourceFile": "21 27考研：内科+外科 原发性肝癌 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 21,
+        "title": "内科+外科 原发性肝癌 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/med-9224640d04-p002.webp",
+        "questionNumbers": [
+          62
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "长期肝炎肝硬化者突发剧痛、低血压、心动过速及腹水体征，需考虑肝癌破裂腹腔出血。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-14",
+          "sourceSubject": "med",
+          "sourceFile": "21 27考研：内科+外科 原发性肝癌 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 21,
+          "title": "内科+外科 原发性肝癌 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/med-9224640d04-p002.webp",
+          "questionNumbers": [
+            62
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "长期肝炎肝硬化者突发剧痛、低血压、心动过速及腹水体征，需考虑肝癌破裂腹腔出血。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q063",
+      "page": 11,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "63",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第63题 · 外科 胆系疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肝总管"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胆总管"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胆囊管"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肝内胆管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 63,
+          "sourceQuestion": 63,
+          "sourcePage": 11,
+          "text": "女性，56 岁。突发右上腹痛 1 天，巩膜无黄染。曾经体检发现胆囊泥沙样结石。B 超提示胆囊明显肿大 。最可能的梗阻部位在",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-16",
+          "explanation": "正确答案：C。\n\n胆囊明显肿大而无黄疸，说明胆囊出口受阻而主胆管仍可排泄，最符合胆囊管梗阻，C正确。肝总管、胆总管或肝内胆管梗阻更易出现不同程度梗阻性黄疸。",
+          "knowledgeConnections": [
+            "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。",
+            "胆总管结石常以腹痛、黄疸、发热组合表现。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p004.webp",
+              "questionNumbers": [
+                63
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p005.webp",
+              "questionNumbers": [
+                63
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "胆囊明显肿大而无黄疸，说明胆囊出口受阻而主胆管仍可排泄，最符合胆囊管梗阻，C正确。",
+        "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。",
+        "胆总管结石常以腹痛、黄疸、发热组合表现。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-16",
+        "sourceSubject": "surgery",
+        "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 16,
+        "title": "外科 胆系疾病 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p004.webp",
+        "questionNumbers": [
+          63
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p004.webp",
+          "questionNumbers": [
+            63
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p005.webp",
+          "questionNumbers": [
+            63
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆囊管梗阻→胆囊积液、肿大或急性胆囊炎。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q064",
+      "page": 12,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "64",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第64题 · 外科 泌外感染和肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿外科",
+      "lectureIds": [
+        "foundation-surgery-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "根治性前列腺切除"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "放射治疗"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "药物去势+抗雄激素制剂"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "切除一侧睾丸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 64,
+          "sourceQuestion": 64,
+          "sourcePage": 12,
+          "text": "男性，78 岁 。直肠指检触及前列腺增大，并触及质地坚硬的结节，血清 PSA 70.5ng/ml。前列腺穿刺活检诊断为前列腺癌，MRI 提示肿瘤突破前列腺包膜。该患者的最佳治疗是",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-18",
+          "explanation": "正确答案：C。\n\n高龄、前列腺癌突破包膜，按讲义选内分泌治疗中的药物去势联合抗雄激素，C正确。A局限癌的根治手术不适合直接套用；B单用放疗不如该组选项的内分泌方案；D仅切一侧睾丸不能完成去势。",
+          "knowledgeConnections": [
+            "去势治疗需充分降低雄激素。",
+            "前列腺癌治疗取决于分期、寿命预期及全身状态。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-18",
+              "sourceSubject": "surgery",
+              "sourceFile": "18 27考研：外科 泌外感染和肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 18,
+              "title": "外科 泌外感染和肿瘤 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-10b283b001-p003.webp",
+              "questionNumbers": [
+                64
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "高龄、前列腺癌突破包膜，按讲义选内分泌治疗中的药物去势联合抗雄激素，C正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "高龄、前列腺癌突破包膜，按讲义选内分泌治疗中的药物去势联合抗雄激素，C正确。",
+        "去势治疗需充分降低雄激素。",
+        "前列腺癌治疗取决于分期、寿命预期及全身状态。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-18",
+        "sourceSubject": "surgery",
+        "sourceFile": "18 27考研：外科 泌外感染和肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 18,
+        "title": "外科 泌外感染和肿瘤 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-10b283b001-p003.webp",
+        "questionNumbers": [
+          64
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "高龄、前列腺癌突破包膜，按讲义选内分泌治疗中的药物去势联合抗雄激素，C正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-18",
+          "sourceSubject": "surgery",
+          "sourceFile": "18 27考研：外科 泌外感染和肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 18,
+          "title": "外科 泌外感染和肿瘤 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-10b283b001-p003.webp",
+          "questionNumbers": [
+            64
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "高龄、前列腺癌突破包膜，按讲义选内分泌治疗中的药物去势联合抗雄激素，C正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q065",
+      "page": 12,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "65",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第65题 · 外科 四肢骨折和脱位",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-28"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "手法复位，后侧石膏托外固定"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "切开复位，钢板内固定"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "持续尺骨鹰嘴牵引"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "切开前臂深筋膜减压"
+        }
+      ],
+      "stems": [
+        {
+          "number": 65,
+          "sourceQuestion": 65,
+          "sourcePage": 12,
+          "text": "女性，8 岁 。1 小时前跌倒，手掌着地，肘部明显肿胀，疼痛，活动受限。查体：肘关节半屈位，桡动脉搏动消失，肘后三角存在，被动伸直时有剧烈疼痛。该患者首选的治疗是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-28",
+          "explanation": "正确答案：D。\n\n肱骨髁上骨折后桡动脉消失、被动伸指或伸展剧痛提示缺血及骨筋膜室综合征危险，按本卷应立即切开深筋膜减压，D正确。A、C延误缺血处理；B钢板固定不是处理急性筋膜室高压的首要措施。",
+          "knowledgeConnections": [
+            "骨筋膜室综合征早期可有持续剧痛及被动牵拉痛。",
+            "不能等待苍白、无脉等晚期体征全部出现后才处理。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-28",
+              "sourceSubject": "surgery",
+              "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 28,
+              "title": "外科 四肢骨折和脱位 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p004.webp",
+              "questionNumbers": [
+                65
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肱骨髁上骨折可并发前臂筋膜室综合征，出现缺血需立即切开减压。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "肱骨髁上骨折后桡动脉消失、被动伸指或伸展剧痛提示缺血及骨筋膜室综合征危险，按本卷应立即切开深筋膜减压，D正确。",
+        "骨筋膜室综合征早期可有持续剧痛及被动牵拉痛。",
+        "不能等待苍白、无脉等晚期体征全部出现后才处理。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-28",
+        "sourceSubject": "surgery",
+        "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 28,
+        "title": "外科 四肢骨折和脱位 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p004.webp",
+        "questionNumbers": [
+          65
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "肱骨髁上骨折可并发前臂筋膜室综合征，出现缺血需立即切开减压。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-28",
+          "sourceSubject": "surgery",
+          "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 28,
+          "title": "外科 四肢骨折和脱位 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p004.webp",
+          "questionNumbers": [
+            65
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肱骨髁上骨折可并发前臂筋膜室综合征，出现缺血需立即切开减压。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q066",
+      "page": 12,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "66",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第66题 · 外科 四肢骨折和脱位",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-28"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "三角巾悬吊固定"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "手法复位、石膏外固定"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "切开复位、内固定"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肱骨头置换术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 66,
+          "sourceQuestion": 66,
+          "sourcePage": 12,
+          "text": "男性，70 岁。摔倒后右肩部着地受伤，肩部肿胀、疼痛，肩关节活动障碍。X 线示右侧肱骨外科颈骨皮质连续性中断，无明显移位 。该患者首选的治疗方法是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-28",
+          "explanation": "正确答案：A。\n\n无明显移位的肱骨外科颈骨折可三角巾悬吊固定，A正确。B适用于需要复位的移位骨折；C内固定和D肱骨头置换对本例均过度。",
+          "knowledgeConnections": [
+            "肱骨外科颈骨折多见于骨质疏松的中老年人。",
+            "是否移位、骨块数及头部血供决定保守固定或手术方案。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-28",
+              "sourceSubject": "surgery",
+              "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 28,
+              "title": "外科 四肢骨折和脱位 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p003.webp",
+              "questionNumbers": [
+                66
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "无移位或轻度移位的肱骨近端骨折可三角巾悬吊。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "无明显移位的肱骨外科颈骨折可三角巾悬吊固定，A正确。",
+        "肱骨外科颈骨折多见于骨质疏松的中老年人。",
+        "是否移位、骨块数及头部血供决定保守固定或手术方案。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-28",
+        "sourceSubject": "surgery",
+        "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 28,
+        "title": "外科 四肢骨折和脱位 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p003.webp",
+        "questionNumbers": [
+          66
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "无移位或轻度移位的肱骨近端骨折可三角巾悬吊。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-28",
+          "sourceSubject": "surgery",
+          "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 28,
+          "title": "外科 四肢骨折和脱位 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p003.webp",
+          "questionNumbers": [
+            66
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "无移位或轻度移位的肱骨近端骨折可三角巾悬吊。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q067",
+      "page": 12,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "67",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第67题 · 外科 骨肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "刮除植骨"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "根治性手术"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "根治性手术+化疗"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "根治性手术+放疗"
+        }
+      ],
+      "stems": [
+        {
+          "number": 67,
+          "sourceQuestion": 67,
+          "sourcePage": 12,
+          "text": "女性，16 岁。6 小时前打乒乓球后出现左大臂近端疼痛，肿胀，伴活动受限。查体：左上臂近端畸形，异常活动，可触及骨擦音、骨擦感，压痛阳性。X 线见左肱骨近端骨折，紧邻骺板见一椭圆形透光区，边界清楚，骨皮质变薄。该患者首选的治疗是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-25",
+          "explanation": "正确答案：A。\n\n青少年长骨干骺端边界清楚的椭圆透亮区、皮质变薄并病理骨折，提示骨囊肿，选刮除植骨A。B根治手术及C、D联合放化疗是恶性或侵袭性病变的治疗，不能用于该良性囊性病变。",
+          "knowledgeConnections": [
+            "骨囊肿常见于肱骨、股骨近端。",
+            "明确边界的透亮灶与恶性骨肿瘤的侵袭性骨破坏、骨膜反应鉴别。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-25",
+              "sourceSubject": "surgery",
+              "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 25,
+              "title": "外科 骨肿瘤 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p003.webp",
+              "questionNumbers": [
+                67
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "青少年长骨干骺端边界清楚的椭圆透亮区、皮质变薄并病理骨折，提示骨囊肿，选刮除植骨A。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "青少年长骨干骺端边界清楚的椭圆透亮区、皮质变薄并病理骨折，提示骨囊肿，选刮除植骨A。",
+        "骨囊肿常见于肱骨、股骨近端。",
+        "明确边界的透亮灶与恶性骨肿瘤的侵袭性骨破坏、骨膜反应鉴别。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-25",
+        "sourceSubject": "surgery",
+        "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 25,
+        "title": "外科 骨肿瘤 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p003.webp",
+        "questionNumbers": [
+          67
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "青少年长骨干骺端边界清楚的椭圆透亮区、皮质变薄并病理骨折，提示骨囊肿，选刮除植骨A。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-25",
+          "sourceSubject": "surgery",
+          "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 25,
+          "title": "外科 骨肿瘤 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p003.webp",
+          "questionNumbers": [
+            67
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "青少年长骨干骺端边界清楚的椭圆透亮区、皮质变薄并病理骨折，提示骨囊肿，选刮除植骨A。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q095",
+      "page": 17,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "95",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第95题 · 外科 大肠癌",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "大便培养，血 CEA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "腹部 MRI"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "全消化道钡剂造影"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "结肠镜"
+        }
+      ],
+      "stems": [
+        {
+          "number": 95,
+          "sourceQuestion": 95,
+          "sourcePage": 17,
+          "text": "为明确诊断，最佳的检查是",
+          "sharedText": "男性，68 岁。半年来每天排便 4-5 次，便中带血及黏液。当地社区按 “细菌性痢疾”治疗，排便次数稍减少，仍可见脓血。既往冠心病 10 年，长期服用阿司匹林。患者突发腹胀、腹痛、停止排气排便 2 天。查体：T 37.2 度，消瘦，全腹轻微压痛， 腹胀，左侧腹部平脐可触及包块，腹部叩诊鼓音，肠鸣音 6-7 次/分， 直肠指诊未触及肿物。实验室检查：Hb 90g/L，WBC 6.7×10⁹/L，Plt 280×10⁹/L。X 线平片见全腹多个气液平。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-10",
+          "explanation": "正确答案：D。\n\n老年持续便血、黏液便、消瘦及左腹包块提示结肠癌，结肠镜可直视并活检确诊，D正确。A培养和CEA不能确诊；MRI主要评价范围；C梗阻情境下不宜贸然行全消化道钡剂造影。",
+          "knowledgeConnections": [
+            "结肠癌警报包括排便习惯改变、便血及缺铁性贫血。",
+            "CEA用于辅助判断、随访复发，不能代替内镜病理。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-10",
+              "sourceSubject": "surgery",
+              "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 10,
+              "title": "外科 大肠癌 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+              "questionNumbers": [
+                95
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+                "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "老年持续便血、黏液便、消瘦及左腹包块提示结肠癌，结肠镜可直视并活检确诊，D正确。",
+        "结肠癌警报包括排便习惯改变、便血及缺铁性贫血。",
+        "CEA用于辅助判断、随访复发，不能代替内镜病理。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-10",
+        "sourceSubject": "surgery",
+        "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 10,
+        "title": "外科 大肠癌 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+        "questionNumbers": [
+          95
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+          "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-10",
+          "sourceSubject": "surgery",
+          "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 10,
+          "title": "外科 大肠癌 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+          "questionNumbers": [
+            95
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+            "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q096",
+      "page": 17,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "96",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第96题 · 外科 大肠癌",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "降结肠切除术"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "回肠横结肠侧侧吻合"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "置入支架，限期手术"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "须待二期根治性手术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 96,
+          "sourceQuestion": 96,
+          "sourcePage": 17,
+          "text": "目前的处理措施是",
+          "sharedText": "男性，68 岁。半年来每天排便 4-5 次，便中带血及黏液。当地社区按 “细菌性痢疾”治疗，排便次数稍减少，仍可见脓血。既往冠心病 10 年，长期服用阿司匹林。患者突发腹胀、腹痛、停止排气排便 2 天。查体：T 37.2 度，消瘦，全腹轻微压痛， 腹胀，左侧腹部平脐可触及包块，腹部叩诊鼓音，肠鸣音 6-7 次/分， 直肠指诊未触及肿物。实验室检查：Hb 90g/L，WBC 6.7×10⁹/L，Plt 280×10⁹/L。X 线平片见全腹多个气液平。",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-10",
+          "explanation": "正确答案：C。\n\n左半结肠癌并急性梗阻，可先置入支架解除梗阻，再限期切除，C正确。A未处理急性梗阻状态下的手术条件；B旁路吻合不属本例优选；D“须待二期”过于绝对，讲义还允许支架桥接手术。",
+          "knowledgeConnections": [
+            "右半结肠癌梗阻常可切除后一期吻合。",
+            "左半若扩张水肿明显，可切除、近端造口、远端封闭。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-10",
+              "sourceSubject": "surgery",
+              "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 10,
+              "title": "外科 大肠癌 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+              "questionNumbers": [
+                96
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+                "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-10",
+              "sourceSubject": "surgery",
+              "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 10,
+              "title": "外科 大肠癌 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p002.webp",
+              "questionNumbers": [
+                96
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "急性梗阻而不适合一期直肠吻合时，可选择Hartmann术。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "左半结肠癌并急性梗阻，可先置入支架解除梗阻，再限期切除，C正确。",
+        "右半结肠癌梗阻常可切除后一期吻合。",
+        "左半若扩张水肿明显，可切除、近端造口、远端封闭。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-10",
+        "sourceSubject": "surgery",
+        "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 10,
+        "title": "外科 大肠癌 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+        "questionNumbers": [
+          96
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+          "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-10",
+          "sourceSubject": "surgery",
+          "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 10,
+          "title": "外科 大肠癌 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+          "questionNumbers": [
+            96
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+            "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-10",
+          "sourceSubject": "surgery",
+          "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 10,
+          "title": "外科 大肠癌 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p002.webp",
+          "questionNumbers": [
+            96
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "急性梗阻而不适合一期直肠吻合时，可选择Hartmann术。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q097",
+      "page": 17,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "97",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第97题 · 外科 大肠癌",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "术前 7 天停用阿司匹林"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "术前 1-2 天进流食"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "术前需进行两次灌肠"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "术前需预防性口服肠道制菌剂"
+        }
+      ],
+      "stems": [
+        {
+          "number": 97,
+          "sourceQuestion": 97,
+          "sourcePage": 17,
+          "text": "关于该患者术前准备的说法， 错误的是",
+          "sharedText": "男性，68 岁。半年来每天排便 4-5 次，便中带血及黏液。当地社区按 “细菌性痢疾”治疗，排便次数稍减少，仍可见脓血。既往冠心病 10 年，长期服用阿司匹林。患者突发腹胀、腹痛、停止排气排便 2 天。查体：T 37.2 度，消瘦，全腹轻微压痛， 腹胀，左侧腹部平脐可触及包块，腹部叩诊鼓音，肠鸣音 6-7 次/分， 直肠指诊未触及肿物。实验室检查：Hb 90g/L，WBC 6.7×10⁹/L，Plt 280×10⁹/L。X 线平片见全腹多个气液平。",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-10",
+          "explanation": "正确答案：B。\n\n讲义术前肠道准备为术前2～3天进流食，B的1～2天与讲义标准不符。A阿司匹林停药、C术前1天及当日晨两次肠道准备、D预防性肠道抗菌准备按本卷作为正确项。",
+          "knowledgeConnections": [
+            "结直肠手术准备同时涉及营养、抗菌药与肠道清洁。",
+            "肠梗阻者灌肠和机械肠道准备需结合梗阻程度，不能机械照搬择期流程。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-10",
+              "sourceSubject": "surgery",
+              "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 10,
+              "title": "外科 大肠癌 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+              "questionNumbers": [
+                97
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+                "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "讲义术前肠道准备为术前2～3天进流食，B的1～2天与讲义标准不符。",
+        "结直肠手术准备同时涉及营养、抗菌药与肠道清洁。",
+        "肠梗阻者灌肠和机械肠道准备需结合梗阻程度，不能机械照搬择期流程。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-10",
+        "sourceSubject": "surgery",
+        "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 10,
+        "title": "外科 大肠癌 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+        "questionNumbers": [
+          97
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+          "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-10",
+          "sourceSubject": "surgery",
+          "sourceFile": "10 27考研：外科 大肠癌 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 10,
+          "title": "外科 大肠癌 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-53deea77ab-p001.webp",
+          "questionNumbers": [
+            97
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "结肠癌确诊靠结肠镜，CEA用于辅助诊断及随访。",
+            "左半结肠癌急性梗阻可置支架、限期切除；肠道准备讲义为术前2～3天流食。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q098",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "98",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第98题 · 外科 胆系疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "B 超"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "CT"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "MRCP"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "X 线"
+        }
+      ],
+      "stems": [
+        {
+          "number": 98,
+          "sourceQuestion": 98,
+          "sourcePage": 18,
+          "text": "首选的检查为",
+          "sharedText": "男性，68 岁。反复上腹部不适，轻度黄疸 3 个月，既往胆囊结石病史。 2 天前腹痛，黄疸加重伴高热。查体：T 39.5℃，P 122 次/分，BP 85/50mmHg，意识淡漠，右上腹压痛，肌紧张。",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-16",
+          "explanation": "正确答案：A。\n\n腹痛、发热、黄疸加休克与意识改变提示急性梗阻性化脓性胆管炎。B超便捷、无创，可先判断结石及胆管扩张，A正确。CT、MRCP用于补充解剖判断，X线对胆道梗阻敏感性低。",
+          "knowledgeConnections": [
+            "Charcot三联征：腹痛、发热、黄疸。",
+            "合并休克、精神症状为Reynolds五联征，提示重症。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p002.webp",
+              "questionNumbers": [
+                98
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Charcot三联征：腹痛、发热、黄疸。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+              "questionNumbers": [
+                98
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Charcot三联征：腹痛、发热、黄疸。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "腹痛、发热、黄疸加休克与意识改变提示急性梗阻性化脓性胆管炎。",
+        "Charcot三联征：腹痛、发热、黄疸。",
+        "合并休克、精神症状为Reynolds五联征，提示重症。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-16",
+        "sourceSubject": "surgery",
+        "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 16,
+        "title": "外科 胆系疾病 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p002.webp",
+        "questionNumbers": [
+          98
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "Charcot三联征：腹痛、发热、黄疸。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p002.webp",
+          "questionNumbers": [
+            98
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Charcot三联征：腹痛、发热、黄疸。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+          "questionNumbers": [
+            98
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Charcot三联征：腹痛、发热、黄疸。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q099",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "99",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第99题 · 外科 胆系疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "禁食补液，胃肠减压"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "腹腔镜胆囊切除术"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胆总管切开取石，T 管引流"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "ENBD"
+        }
+      ],
+      "stems": [
+        {
+          "number": 99,
+          "sourceQuestion": 99,
+          "sourcePage": 18,
+          "text": "该患者最佳的处理措施是",
+          "sharedText": "男性，68 岁。反复上腹部不适，轻度黄疸 3 个月，既往胆囊结石病史。 2 天前腹痛，黄疸加重伴高热。查体：T 39.5℃，P 122 次/分，BP 85/50mmHg，意识淡漠，右上腹压痛，肌紧张。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-16",
+          "explanation": "正确答案：D。\n\n本例重症胆管炎需迅速解除梗阻引流，鼻胆管引流ENBD可经内镜减压，D正确。A仅支持治疗不能解决梗阻；B单切胆囊未解除胆总管梗阻；C开腹探查创伤较大，不如本例优先内镜引流。",
+          "knowledgeConnections": [
+            "胆道感染的关键是抗感染与充分引流并行。",
+            "先控制脓毒症和减压，再处理结石及后续根治方案。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+              "questionNumbers": [
+                99
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆道感染的关键是抗感染与充分引流并行。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+              "questionNumbers": [
+                99
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆道感染的关键是抗感染与充分引流并行。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "本例重症胆管炎需迅速解除梗阻引流，鼻胆管引流ENBD可经内镜减压，D正确。",
+        "胆道感染的关键是抗感染与充分引流并行。",
+        "先控制脓毒症和减压，再处理结石及后续根治方案。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-16",
+        "sourceSubject": "surgery",
+        "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 16,
+        "title": "外科 胆系疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+        "questionNumbers": [
+          99
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胆道感染的关键是抗感染与充分引流并行。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+          "questionNumbers": [
+            99
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆道感染的关键是抗感染与充分引流并行。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+          "questionNumbers": [
+            99
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆道感染的关键是抗感染与充分引流并行。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q100",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "100",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第100题 · 外科 胰腺肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "ALP 和 γ-GT 升高"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "CA19-9 升高"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "尿胆素原升高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "凝血酶原时间延长"
+        }
+      ],
+      "stems": [
+        {
+          "number": 100,
+          "sourceQuestion": 100,
+          "sourcePage": 18,
+          "text": "该患者最不可能出现的实验室检查结果是",
+          "sharedText": "男性，50 岁，体重 60kg。近 1 个月皮肤、巩膜黄染并进行性加重， 尿色黄。 查体：肝脾未触及，深呼吸时于右肋缘下触及半球形肿物，Murphy 征(-)。腹部增强 MRI 示胆总管末端管壁不规则增厚并强化，管腔狭窄、截断，胰管未见明显扩张。",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-15",
+          "explanation": "正确答案：C。\n\n胆总管远端恶性梗阻时胆汁入肠减少，尿胆素原通常减少，C所写升高最不可能。ALP、γ-GT可升高；胆管肿瘤可使CA19-9升高；胆汁缺乏影响维生素K吸收可延长PT。",
+          "knowledgeConnections": [
+            "梗阻性黄疸：直接胆红素升高、尿胆红素阳性、尿胆素原减少。",
+            "无痛进行性黄疸伴无痛肿大胆囊提示低位恶性胆道梗阻。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-15",
+              "sourceSubject": "surgery",
+              "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 15,
+              "title": "外科 胰腺肿瘤 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+              "questionNumbers": [
+                100
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胰肠吻合口漏可使腹腔引流液淀粉酶明显升高。",
+                "梗阻性黄疸使尿、粪胆素原减少；壶腹癌黄疸可波动。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "胆总管远端恶性梗阻时胆汁入肠减少，尿胆素原通常减少，C所写升高最不可能。",
+        "梗阻性黄疸：直接胆红素升高、尿胆红素阳性、尿胆素原减少。",
+        "无痛进行性黄疸伴无痛肿大胆囊提示低位恶性胆道梗阻。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-15",
+        "sourceSubject": "surgery",
+        "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 15,
+        "title": "外科 胰腺肿瘤 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+        "questionNumbers": [
+          100
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胰肠吻合口漏可使腹腔引流液淀粉酶明显升高。",
+          "梗阻性黄疸使尿、粪胆素原减少；壶腹癌黄疸可波动。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-15",
+          "sourceSubject": "surgery",
+          "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 15,
+          "title": "外科 胰腺肿瘤 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+          "questionNumbers": [
+            100
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胰肠吻合口漏可使腹腔引流液淀粉酶明显升高。",
+            "梗阻性黄疸使尿、粪胆素原减少；壶腹癌黄疸可波动。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q101",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "101",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第101题 · 外科 胰腺肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "1200 kcal"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "1350 kcal"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "1500 kcal"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "1700 kcal"
+        }
+      ],
+      "stems": [
+        {
+          "number": 101,
+          "sourceQuestion": 101,
+          "sourcePage": 18,
+          "text": "患者经 ERCP 确诊后行手术治疗，术后每日需要最合适的热量是",
+          "sharedText": "男性，50 岁，体重 60kg。近 1 个月皮肤、巩膜黄染并进行性加重， 尿色黄。 查体：肝脾未触及，深呼吸时于右肋缘下触及半球形肿物，Murphy 征(-)。腹部增强 MRI 示胆总管末端管壁不规则增厚并强化，管腔狭窄、截断，胰管未见明显扩张。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-15",
+          "explanation": "正确答案：D。\n\n按术后每日约30kcal/kg估算，60kg约需1800kcal；所列数值中1700kcal最接近，故选D。1200、1350和1500kcal均偏低。热量计算应依据体重与应激状态，不依据胆管肿瘤标志物。",
+          "knowledgeConnections": [
+            "术后一般供能常按25～30kcal/(kg·d)估算。",
+            "过高供能可加重高血糖、脂肪肝及代谢负担。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-15",
+              "sourceSubject": "surgery",
+              "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 32,
+              "title": "外科 营养代谢 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+              "questionNumbers": [
+                101
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-15",
+              "sourceSubject": "surgery",
+              "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 32,
+              "title": "外科 营养代谢 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+              "questionNumbers": [
+                101
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "短肠、高位小肠瘘、严重感染、重症胰腺炎等不能经肠满足需要时可用肠外营养。",
+                "甲亢术后呛咳、脑外伤昏迷本身不代表肠道不能使用。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "按术后每日约30kcal/kg估算，60kg约需1800kcal；所列数值中1700kcal最接近，故选D。",
+        "术后一般供能常按25～30kcal/(kg·d)估算。",
+        "过高供能可加重高血糖、脂肪肝及代谢负担。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-15",
+        "sourceSubject": "surgery",
+        "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 32,
+        "title": "外科 营养代谢 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+        "questionNumbers": [
+          101
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-15",
+          "sourceSubject": "surgery",
+          "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 32,
+          "title": "外科 营养代谢 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+          "questionNumbers": [
+            101
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-15",
+          "sourceSubject": "surgery",
+          "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 32,
+          "title": "外科 营养代谢 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+          "questionNumbers": [
+            101
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "短肠、高位小肠瘘、严重感染、重症胰腺炎等不能经肠满足需要时可用肠外营养。",
+            "甲亢术后呛咳、脑外伤昏迷本身不代表肠道不能使用。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q102",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "102",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第102题 · 外科 胰腺肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "急性胰腺炎"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胆肠吻合口狭窄"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胰肠吻合口漏"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胃肠吻合口漏"
+        }
+      ],
+      "stems": [
+        {
+          "number": 102,
+          "sourceQuestion": 102,
+          "sourcePage": 18,
+          "text": "患者术后第 5 天突发上腹剧烈疼痛，腹腔引流量明显增加，引流液淀粉酶 15000 U/L。 最可能发生的并发症是",
+          "sharedText": "男性，50 岁，体重 60kg。近 1 个月皮肤、巩膜黄染并进行性加重， 尿色黄。 查体：肝脾未触及，深呼吸时于右肋缘下触及半球形肿物，Murphy 征(-)。腹部增强 MRI 示胆总管末端管壁不规则增厚并强化，管腔狭窄、截断，胰管未见明显扩张。",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-15",
+          "explanation": "正确答案：C。\n\n术后第5天腹痛、引流量突增且引流液淀粉酶极高，直接提示胰液外漏，即胰肠吻合口漏，C正确。急性胰腺炎不能单独解释吻合口相关高淀粉酶引流；胆肠狭窄偏黄疸；胃肠吻合口漏偏消化道内容物。",
+          "knowledgeConnections": [
+            "胰肠吻合口漏常靠引流液性质与淀粉酶判断。",
+            "胆漏关注胆汁样液体，胃肠漏关注肠内容物及腹膜炎。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-15",
+              "sourceSubject": "surgery",
+              "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 15,
+              "title": "外科 胰腺肿瘤 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p001.webp",
+              "questionNumbers": [
+                102
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胰头癌可有进行性梗阻性黄疸及无痛性胆囊肿大。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-15",
+              "sourceSubject": "surgery",
+              "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 15,
+              "title": "外科 胰腺肿瘤 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+              "questionNumbers": [
+                102
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胰肠吻合口漏可使腹腔引流液淀粉酶明显升高。",
+                "梗阻性黄疸使尿、粪胆素原减少；壶腹癌黄疸可波动。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "术后第5天腹痛、引流量突增且引流液淀粉酶极高，直接提示胰液外漏，即胰肠吻合口漏，C正确。",
+        "胰肠吻合口漏常靠引流液性质与淀粉酶判断。",
+        "胆漏关注胆汁样液体，胃肠漏关注肠内容物及腹膜炎。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-15",
+        "sourceSubject": "surgery",
+        "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 15,
+        "title": "外科 胰腺肿瘤 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p001.webp",
+        "questionNumbers": [
+          102
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胰头癌可有进行性梗阻性黄疸及无痛性胆囊肿大。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-15",
+          "sourceSubject": "surgery",
+          "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 15,
+          "title": "外科 胰腺肿瘤 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p001.webp",
+          "questionNumbers": [
+            102
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胰头癌可有进行性梗阻性黄疸及无痛性胆囊肿大。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-15",
+          "sourceSubject": "surgery",
+          "sourceFile": "15 27考研：外科 胰腺肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 15,
+          "title": "外科 胰腺肿瘤 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+          "questionNumbers": [
+            102
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胰肠吻合口漏可使腹腔引流液淀粉酶明显升高。",
+            "梗阻性黄疸使尿、粪胆素原减少；壶腹癌黄疸可波动。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q103",
+      "page": 18,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "103",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第103题 · 外科 骨肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "T₉肿瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "T₉结核"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "T₉转移瘤"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "T₉骨髓炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 103,
+          "sourceQuestion": 103,
+          "sourcePage": 18,
+          "text": "该患者最可能的诊断为",
+          "sharedText": "男性，53 岁。双下肢无力，行走受限 2 月。检查：T₉压痛，叩痛明显，脐以下痛觉减退，下肢不能自主活动，足趾可微动，病理征阳性。X 线片示 T₉椎弓根及椎体后缘显影不清，未见软组织肿大阴影。",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-25",
+          "explanation": "正确答案：C。\n\n中老年胸椎破坏、椎弓根和后缘受累并脊髓压迫，首先考虑转移瘤，C正确。结核常伴椎间隙及椎旁寒性脓肿；骨髓炎常有感染表现；A笼统原发肿瘤不如转移瘤符合年龄及破坏部位。",
+          "knowledgeConnections": [
+            "脊柱转移瘤可先破坏椎弓根。",
+            "胸椎病变出现感觉平面、病理征及瘫痪需评估脊髓受压。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-25",
+              "sourceSubject": "surgery",
+              "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 25,
+              "title": "外科 骨肿瘤 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+              "questionNumbers": [
+                103
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "中老年胸椎破坏、椎弓根和后缘受累并脊髓压迫，首先考虑转移瘤，C正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "中老年胸椎破坏、椎弓根和后缘受累并脊髓压迫，首先考虑转移瘤，C正确。",
+        "脊柱转移瘤可先破坏椎弓根。",
+        "胸椎病变出现感觉平面、病理征及瘫痪需评估脊髓受压。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-25",
+        "sourceSubject": "surgery",
+        "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 25,
+        "title": "外科 骨肿瘤 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+        "questionNumbers": [
+          103
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "中老年胸椎破坏、椎弓根和后缘受累并脊髓压迫，首先考虑转移瘤，C正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-25",
+          "sourceSubject": "surgery",
+          "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 25,
+          "title": "外科 骨肿瘤 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+          "questionNumbers": [
+            103
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "中老年胸椎破坏、椎弓根和后缘受累并脊髓压迫，首先考虑转移瘤，C正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q104",
+      "page": 19,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "104",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第104题 · 外科 骨肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "胸椎 CT"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胸椎正、侧、斜位 X 线片"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "全身骨骼同位素扫描"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胸椎 MRI"
+        }
+      ],
+      "stems": [
+        {
+          "number": 104,
+          "sourceQuestion": 104,
+          "sourcePage": 19,
+          "text": "为明确诊断，首选的影像学检查为",
+          "sharedText": "男性，53 岁。双下肢无力，行走受限 2 月。检查：T₉压痛，叩痛明显，脐以下痛觉减退，下肢不能自主活动，足趾可微动，病理征阳性。X 线片示 T₉椎弓根及椎体后缘显影不清，未见软组织肿大阴影。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-25",
+          "explanation": "正确答案：D。\n\n已有脊髓压迫体征，MRI最适合显示骨髓、椎管内软组织及脊髓受压范围，D正确。CT更长于骨性结构；普通X线信息有限；骨扫描适合筛查多发骨病灶但不能替代局部MRI。",
+          "knowledgeConnections": [
+            "MRI评估神经组织与软组织，CT评估骨皮质破坏。",
+            "骨转移筛查与压迫节段定位是不同检查目的。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-25",
+              "sourceSubject": "surgery",
+              "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 25,
+              "title": "外科 骨肿瘤 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+              "questionNumbers": [
+                104
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "已有脊髓压迫体征，MRI最适合显示骨髓、椎管内软组织及脊髓受压范围，D正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "已有脊髓压迫体征，MRI最适合显示骨髓、椎管内软组织及脊髓受压范围，D正确。",
+        "MRI评估神经组织与软组织，CT评估骨皮质破坏。",
+        "骨转移筛查与压迫节段定位是不同检查目的。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-25",
+        "sourceSubject": "surgery",
+        "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 25,
+        "title": "外科 骨肿瘤 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+        "questionNumbers": [
+          104
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "已有脊髓压迫体征，MRI最适合显示骨髓、椎管内软组织及脊髓受压范围，D正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-25",
+          "sourceSubject": "surgery",
+          "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 25,
+          "title": "外科 骨肿瘤 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+          "questionNumbers": [
+            104
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "已有脊髓压迫体征，MRI最适合显示骨髓、椎管内软组织及脊髓受压范围，D正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q105",
+      "page": 19,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "105",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第105题 · 外科 骨肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "开胸探查取活组织病理"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胸椎后外侧入路探查活检"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "CT 引导下穿刺活检"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "B 超引导下穿刺活检"
+        }
+      ],
+      "stems": [
+        {
+          "number": 105,
+          "sourceQuestion": 105,
+          "sourcePage": 19,
+          "text": "如经上述影像学检查仍不能确诊，应进一步采取的检查方法为",
+          "sharedText": "男性，53 岁。双下肢无力，行走受限 2 月。检查：T₉压痛，叩痛明显，脐以下痛觉减退，下肢不能自主活动，足趾可微动，病理征阳性。X 线片示 T₉椎弓根及椎体后缘显影不清，未见软组织肿大阴影。",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-25",
+          "explanation": "正确答案：C。\n\n影像仍不能确诊时需组织学证据，CT引导穿刺活检定位准确且创伤较小，C正确。开胸或后外侧探查取材创伤更大；B超难以清楚定位胸椎骨内病灶。",
+          "knowledgeConnections": [
+            "骨肿瘤确诊依赖病理并结合影像。",
+            "活检通道需兼顾后续手术，避免污染额外组织间隙。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-25",
+              "sourceSubject": "surgery",
+              "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 25,
+              "title": "外科 骨肿瘤 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+              "questionNumbers": [
+                105
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "影像仍不能确诊时需组织学证据，CT引导穿刺活检定位准确且创伤较小，C正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "影像仍不能确诊时需组织学证据，CT引导穿刺活检定位准确且创伤较小，C正确。",
+        "骨肿瘤确诊依赖病理并结合影像。",
+        "活检通道需兼顾后续手术，避免污染额外组织间隙。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-25",
+        "sourceSubject": "surgery",
+        "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 25,
+        "title": "外科 骨肿瘤 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+        "questionNumbers": [
+          105
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "影像仍不能确诊时需组织学证据，CT引导穿刺活检定位准确且创伤较小，C正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-25",
+          "sourceSubject": "surgery",
+          "sourceFile": "25 27考研：外科 骨肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 25,
+          "title": "外科 骨肿瘤 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p001.webp",
+          "questionNumbers": [
+            105
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "影像仍不能确诊时需组织学证据，CT引导穿刺活检定位准确且创伤较小，C正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q106",
+      "page": 19,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "106",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第106题 · 外科 颈腰椎退行性病（含损伤平面判断）",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-27"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "L₂–L₃"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "L₃–L₄"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "L₄–L₅"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "L₅–S₁"
+        }
+      ],
+      "stems": [
+        {
+          "number": 106,
+          "sourceQuestion": 106,
+          "sourcePage": 19,
+          "text": "该患者最可能累及的节段是",
+          "sharedText": "男性，36 岁。间断发作腰痛伴右下肢麻木 3 年，2 小时前搬重物时症状加重，伴右下肢放射痛。查体：下腰部压痛，右下肢直腿抬高试验(+)，右足背外侧感觉减弱，右足趾跖屈肌力减弱，Babinski征(-)。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-27",
+          "explanation": "正确答案：D。\n\n足外侧感觉减退、跖屈无力提示S1神经根受压，对应L5～S1椎间盘突出，D正确。L4～L5常压L5根，偏足背拇趾区感觉与背伸无力；更高节段不能解释本例远端分布。",
+          "knowledgeConnections": [
+            "L4～L5突出多压L5根，L5～S1突出多压S1根。",
+            "S1受累可伴跟腱反射减弱及踮足无力。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-27",
+              "sourceSubject": "surgery",
+              "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 27,
+              "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+              "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+              "questionNumbers": [
+                106
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "L4～L5突出多压L5根，L5～S1突出多压S1根。",
+                "S1受累可伴跟腱反射减弱及踮足无力。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "足外侧感觉减退、跖屈无力提示S1神经根受压，对应L5～S1椎间盘突出，D正确。",
+        "L4～L5突出多压L5根，L5～S1突出多压S1根。",
+        "S1受累可伴跟腱反射减弱及踮足无力。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-27",
+        "sourceSubject": "surgery",
+        "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 27,
+        "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+        "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+        "questionNumbers": [
+          106
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "L4～L5突出多压L5根，L5～S1突出多压S1根。",
+          "S1受累可伴跟腱反射减弱及踮足无力。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-27",
+          "sourceSubject": "surgery",
+          "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 27,
+          "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+          "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+          "questionNumbers": [
+            106
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "L4～L5突出多压L5根，L5～S1突出多压S1根。",
+            "S1受累可伴跟腱反射减弱及踮足无力。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q107",
+      "page": 19,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "107",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第107题 · 外科 颈腰椎退行性病（含损伤平面判断）",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-27"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "绝对卧床休息"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "持续牵引"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "糖皮质激素硬膜外注射"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "髓核摘除术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 107,
+          "sourceQuestion": 107,
+          "sourcePage": 19,
+          "text": "患者近 1 个月症状逐渐加重，2 小时前出现大小便障碍。该患者首选的治疗方法是",
+          "sharedText": "男性，36 岁。间断发作腰痛伴右下肢麻木 3 年，2 小时前搬重物时症状加重，伴右下肢放射痛。查体：下腰部压痛，右下肢直腿抬高试验(+)，右足背外侧感觉减弱，右足趾跖屈肌力减弱，Babinski征(-)。",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-27",
+          "explanation": "正确答案：D。\n\n腰椎间盘突出后出现新发大小便障碍提示马尾神经受压，应手术减压、摘除髓核，D正确。卧床、牵引和硬膜外注射均不能替代该急迫手术指征。",
+          "knowledgeConnections": [
+            "马尾受压可有会阴感觉异常、二便障碍。",
+            "进行性肌力下降或马尾综合征是需要及时手术的重要条件。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-27",
+              "sourceSubject": "surgery",
+              "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 27,
+              "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+              "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+              "questionNumbers": [
+                107
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "马尾受压可有会阴感觉异常、二便障碍。",
+                "进行性肌力下降或马尾综合征是需要及时手术的重要条件。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "腰椎间盘突出后出现新发大小便障碍提示马尾神经受压，应手术减压、摘除髓核，D正确。",
+        "马尾受压可有会阴感觉异常、二便障碍。",
+        "进行性肌力下降或马尾综合征是需要及时手术的重要条件。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-27",
+        "sourceSubject": "surgery",
+        "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 27,
+        "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+        "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+        "questionNumbers": [
+          107
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "马尾受压可有会阴感觉异常、二便障碍。",
+          "进行性肌力下降或马尾综合征是需要及时手术的重要条件。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-27",
+          "sourceSubject": "surgery",
+          "sourceFile": "27 27考研：外科 颈腰椎退行性病（含损伤平面判断） 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 27,
+          "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第4页",
+          "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p004.webp",
+          "questionNumbers": [
+            107
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "马尾受压可有会阴感觉异常、二便障碍。",
+            "进行性肌力下降或马尾综合征是需要及时手术的重要条件。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q134",
+      "page": 22,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "134",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第134题 · 外科 周围血管疾病",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "周围血管疾病",
+      "lectureIds": [
+        "foundation-surgery-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Perthes 试验"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Buerger 试验"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Pratt 试验"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Trendelenburg 试验"
+        }
+      ],
+      "stems": [
+        {
+          "number": 134,
+          "sourceQuestion": 134,
+          "sourcePage": 22,
+          "text": "男性，55 岁。左下肢麻木胀痛 3 年，间歇性跛行 1 年，左下肢疼痛逐渐加重，夜间疼痛更甚，吸烟 30 年。查体：屈膝位，左小腿皮温较对侧降低，左足背动脉搏动消失。对该患者最有助于诊断的试验是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-17",
+          "explanation": "正确答案：B。\n\n吸烟、间歇跛行、夜间静息痛、皮温低及足背动脉消失提示下肢动脉缺血，Buerger试验有助判断，B正确。Perthes评估深静脉通畅，Pratt及Trendelenburg主要评估静脉系统功能。",
+          "knowledgeConnections": [
+            "动脉缺血表现为跛行、静息痛、皮温下降与脉搏减弱。",
+            "静脉回流障碍突出肿胀、淤血，试验选择不同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-17",
+              "sourceSubject": "surgery",
+              "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 17,
+              "title": "外科 周围血管疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+              "questionNumbers": [
+                134
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Buerger试验判断动脉供血不足；Perthes判断深静脉通畅；Pratt判断交通支；Trendelenburg判断大隐静脉瓣。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "吸烟、间歇跛行、夜间静息痛、皮温低及足背动脉消失提示下肢动脉缺血，Buerger试验有助判断，B正确。",
+        "动脉缺血表现为跛行、静息痛、皮温下降与脉搏减弱。",
+        "静脉回流障碍突出肿胀、淤血，试验选择不同。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-17",
+        "sourceSubject": "surgery",
+        "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 17,
+        "title": "外科 周围血管疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+        "questionNumbers": [
+          134
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "Buerger试验判断动脉供血不足；Perthes判断深静脉通畅；Pratt判断交通支；Trendelenburg判断大隐静脉瓣。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-17",
+          "sourceSubject": "surgery",
+          "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 17,
+          "title": "外科 周围血管疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+          "questionNumbers": [
+            134
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Buerger试验判断动脉供血不足；Perthes判断深静脉通畅；Pratt判断交通支；Trendelenburg判断大隐静脉瓣。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q135",
+      "page": 22,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "135",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第135题 · 外科 周围血管疾病",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "周围血管疾病",
+      "lectureIds": [
+        "foundation-surgery-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Perthes 试验"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Buerger 试验"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Pratt 试验"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Trendelenburg 试验"
+        }
+      ],
+      "stems": [
+        {
+          "number": 135,
+          "sourceQuestion": 135,
+          "sourcePage": 22,
+          "text": "女性，29 岁。产后 1 周，左腰部酸痛不适 3 天，伴左下肢突发肿胀 2 天。查体：左下肢全肢肿胀，小腿屈肌部位张力高，足背水肿，左大腿和小腿皮肤青紫，足部皮温降低，足背动脉搏动极微弱。对该患者最有助于诊断的试验是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-17",
+          "explanation": "正确答案：A。\n\n产后突发全肢肿胀、青紫、剧痛及动脉搏动受影响提示严重深静脉血栓。选项中Perthes试验评价深静脉通畅，A正确；Buerger针对动脉缺血；Pratt、Trendelenburg偏交通支和浅静脉瓣功能。",
+          "knowledgeConnections": [
+            "深静脉血栓严重时可有股青肿，甚至继发动脉灌注障碍。",
+            "检查深静脉通畅的临床首选是超声，本题仅比较所列体格试验。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-17",
+              "sourceSubject": "surgery",
+              "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 17,
+              "title": "外科 周围血管疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+              "questionNumbers": [
+                135
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "股青肿可有全肢青紫、动脉搏动消失、皮温下降；Perthes用于深静脉阻塞判断。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "产后突发全肢肿胀、青紫、剧痛及动脉搏动受影响提示严重深静脉血栓。",
+        "深静脉血栓严重时可有股青肿，甚至继发动脉灌注障碍。",
+        "检查深静脉通畅的临床首选是超声，本题仅比较所列体格试验。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-17",
+        "sourceSubject": "surgery",
+        "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 17,
+        "title": "外科 周围血管疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+        "questionNumbers": [
+          135
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "股青肿可有全肢青紫、动脉搏动消失、皮温下降；Perthes用于深静脉阻塞判断。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-17",
+          "sourceSubject": "surgery",
+          "sourceFile": "17 27考研：外科 周围血管疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 17,
+          "title": "外科 周围血管疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-65aa03af1b-p003.webp",
+          "questionNumbers": [
+            135
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "股青肿可有全肢青紫、动脉搏动消失、皮温下降；Perthes用于深静脉阻塞判断。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q160",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "160",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第160题 · 外科 营养代谢",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "外科总论",
+      "lectureIds": [
+        "foundation-surgery-32"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "结肠外瘘"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "短肠综合征"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "重症胰腺炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "甲亢术后饮水呛咳"
+        }
+      ],
+      "stems": [
+        {
+          "number": 160,
+          "sourceQuestion": 160,
+          "sourcePage": 27,
+          "text": "全胃肠外营养的适应证有",
+          "sharedText": null,
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-32",
+          "explanation": "正确答案：BC。\n\n短肠综合征吸收面积不足，重症胰腺炎在不能有效经肠供能时需肠外营养，BC符合讲义适应证。结肠外瘘不必然妨碍小肠吸收；甲亢术后呛咳只限制口服，不代表整个胃肠道无法利用，故不选AD。",
+          "knowledgeConnections": [
+            "肠道有功能时优先经肠供能。",
+            "不能口服不等于必须全肠外，可评估鼻肠管等途径。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-32",
+              "sourceSubject": "surgery",
+              "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 32,
+              "title": "外科 营养代谢 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+              "questionNumbers": [
+                160
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-32",
+              "sourceSubject": "surgery",
+              "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 32,
+              "title": "外科 营养代谢 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+              "questionNumbers": [
+                160
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "短肠、高位小肠瘘、严重感染、重症胰腺炎等不能经肠满足需要时可用肠外营养。",
+                "甲亢术后呛咳、脑外伤昏迷本身不代表肠道不能使用。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "短肠综合征吸收面积不足，重症胰腺炎在不能有效经肠供能时需肠外营养，BC符合讲义适应证。",
+        "肠道有功能时优先经肠供能。",
+        "不能口服不等于必须全肠外，可评估鼻肠管等途径。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-32",
+        "sourceSubject": "surgery",
+        "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 32,
+        "title": "外科 营养代谢 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+        "questionNumbers": [
+          160
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-32",
+          "sourceSubject": "surgery",
+          "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 32,
+          "title": "外科 营养代谢 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+          "questionNumbers": [
+            160
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "一般供能常按每日25～30kcal/kg估算，营养途径需评估肠道功能。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-32",
+          "sourceSubject": "surgery",
+          "sourceFile": "32 27考研：外科 营养代谢 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 32,
+          "title": "外科 营养代谢 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+          "questionNumbers": [
+            160
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "短肠、高位小肠瘘、严重感染、重症胰腺炎等不能经肠满足需要时可用肠外营养。",
+            "甲亢术后呛咳、脑外伤昏迷本身不代表肠道不能使用。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q161",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "161",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第161题 · 外科 其它颈胸部疾病",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "颈胸与乳房疾病",
+      "lectureIds": [
+        "foundation-surgery-04"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "如胸膜腔内为气体，引流选在锁骨中线第 2 肋间"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "如胸膜腔内为液体，引流选在腋前线的第 6-8 肋间"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "为保持管腔通畅，要经常挤压引流管"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "拔管时待病人深吸气后屏气，再迅速拔除引流管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 161,
+          "sourceQuestion": 161,
+          "sourcePage": 27,
+          "text": "关于闭式胸膜腔引流术的叙述中，正确的有",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-04",
+          "explanation": "正确答案：ACD。\n\n引气可选锁骨中线第2肋间；保持通畅需要观察并按要求挤压管道；拔管可于深吸气后屏气迅速拔除，ACD正确。引流液体一般取腋中线或腋后线低位肋间，B的腋前线位置不符合讲义。",
+          "knowledgeConnections": [
+            "气体引流位置高，液体引流位置低。",
+            "水封瓶低于胸部并维持密闭，防止空气倒流。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-04",
+              "sourceSubject": "surgery",
+              "sourceFile": "4 27考研：外科 其它颈胸部疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 4,
+              "title": "外科 其它颈胸部疾病 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p001.webp",
+              "questionNumbers": [
+                161
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "引气可选锁骨中线第2肋间；保持通畅需要观察并按要求挤压管道；拔管可于深吸气后屏气迅速拔除，ACD正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "引气可选锁骨中线第2肋间；保持通畅需要观察并按要求挤压管道；拔管可于深吸气后屏气迅速拔除，ACD正确。",
+        "气体引流位置高，液体引流位置低。",
+        "水封瓶低于胸部并维持密闭，防止空气倒流。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-04",
+        "sourceSubject": "surgery",
+        "sourceFile": "4 27考研：外科 其它颈胸部疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 4,
+        "title": "外科 其它颈胸部疾病 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p001.webp",
+        "questionNumbers": [
+          161
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "引气可选锁骨中线第2肋间；保持通畅需要观察并按要求挤压管道；拔管可于深吸气后屏气迅速拔除，ACD正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-04",
+          "sourceSubject": "surgery",
+          "sourceFile": "4 27考研：外科 其它颈胸部疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 4,
+          "title": "外科 其它颈胸部疾病 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p001.webp",
+          "questionNumbers": [
+            161
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "引气可选锁骨中线第2肋间；保持通畅需要观察并按要求挤压管道；拔管可于深吸气后屏气迅速拔除，ACD正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q162",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "162",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第162题 · 外科 阑尾炎",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "腹部疾病",
+      "lectureIds": [
+        "foundation-surgery-09"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "阑尾充盈不全"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "阑尾不充盈"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "阑尾腔不规则"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "阑尾排空延迟至 3 天以上"
+        }
+      ],
+      "stems": [
+        {
+          "number": 162,
+          "sourceQuestion": 162,
+          "sourcePage": 27,
+          "text": "慢性阑尾炎 X 线钡灌肠的表现有",
+          "sharedText": null,
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-09",
+          "explanation": "正确答案：ABCD。\n\n慢性阑尾炎可因粘连、狭窄而出现充盈不全或不充盈、管腔不规则及排空延迟超过3天，ABCD均正确。各项反映阑尾通畅与排空功能异常，不是互斥分类。",
+          "knowledgeConnections": [
+            "慢性阑尾炎常有反复右下腹痛与固定压痛。",
+            "钡剂检查需结合病史，排除其他右下腹疾病。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-09",
+              "sourceSubject": "surgery",
+              "sourceFile": "9 27考研：外科 阑尾炎 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 9,
+              "title": "外科 阑尾炎 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/surgery-3a5371f081-p002.webp",
+              "questionNumbers": [
+                162
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "慢性阑尾炎可因粘连、狭窄而出现充盈不全或不充盈、管腔不规则及排空延迟超过3天，ABCD均正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "慢性阑尾炎可因粘连、狭窄而出现充盈不全或不充盈、管腔不规则及排空延迟超过3天，ABCD均正确。",
+        "慢性阑尾炎常有反复右下腹痛与固定压痛。",
+        "钡剂检查需结合病史，排除其他右下腹疾病。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-09",
+        "sourceSubject": "surgery",
+        "sourceFile": "9 27考研：外科 阑尾炎 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 9,
+        "title": "外科 阑尾炎 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/surgery-3a5371f081-p002.webp",
+        "questionNumbers": [
+          162
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "慢性阑尾炎可因粘连、狭窄而出现充盈不全或不充盈、管腔不规则及排空延迟超过3天，ABCD均正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-09",
+          "sourceSubject": "surgery",
+          "sourceFile": "9 27考研：外科 阑尾炎 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 9,
+          "title": "外科 阑尾炎 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/surgery-3a5371f081-p002.webp",
+          "questionNumbers": [
+            162
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "慢性阑尾炎可因粘连、狭窄而出现充盈不全或不充盈、管腔不规则及排空延迟超过3天，ABCD均正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q163",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "163",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第163题 · 外科 胆系疾病",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "foundation-surgery-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "有胰腺炎病史"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "术中扪及胆总管内有 蛔虫"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胆总管直径＞0.5cm"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "米粒样的胆囊结石"
+        }
+      ],
+      "stems": [
+        {
+          "number": 163,
+          "sourceQuestion": 163,
+          "sourcePage": 27,
+          "text": "胆囊结石行胆囊切除术，需同时进行胆总管探查的有",
+          "sharedText": null,
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-16",
+          "explanation": "正确答案：ABD。\n\n胰腺炎病史提示结石曾经下行；术中触及蛔虫及米粒样易移行结石均支持探查胆总管，ABD正确。胆总管直径＞0.5cm本身未达讲义扩张＞1cm的指征，C错误。",
+          "knowledgeConnections": [
+            "探查指征还包括胆总管结石、梗阻性黄疸、脓性胆汁等。",
+            "“胆囊切除”与“同时胆总管探查”取决于胆总管受累证据。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-16",
+              "sourceSubject": "surgery",
+              "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 16,
+              "title": "外科 胆系疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+              "questionNumbers": [
+                163
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胰腺炎病史提示结石曾经下行；术中触及蛔虫及米粒样易移行结石均支持探查胆总管，ABD正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "胰腺炎病史提示结石曾经下行；术中触及蛔虫及米粒样易移行结石均支持探查胆总管，ABD正确。",
+        "探查指征还包括胆总管结石、梗阻性黄疸、脓性胆汁等。",
+        "“胆囊切除”与“同时胆总管探查”取决于胆总管受累证据。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-16",
+        "sourceSubject": "surgery",
+        "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 16,
+        "title": "外科 胆系疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+        "questionNumbers": [
+          163
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胰腺炎病史提示结石曾经下行；术中触及蛔虫及米粒样易移行结石均支持探查胆总管，ABD正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-16",
+          "sourceSubject": "surgery",
+          "sourceFile": "16 27考研：外科 胆系疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 16,
+          "title": "外科 胆系疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p003.webp",
+          "questionNumbers": [
+            163
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胰腺炎病史提示结石曾经下行；术中触及蛔虫及米粒样易移行结石均支持探查胆总管，ABD正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q164",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "164",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第164题 · 外科 四肢骨折和脱位",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-28"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "若桡骨为横形骨折，尺骨为斜形骨折，手法复位时先复位桡骨"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "若尺桡骨均为斜形骨折，骨折发生在中段，先复位桡骨"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "需警惕骨筋膜室综合征的发生"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "X 线证实骨折愈合前，禁止前臂旋转活动"
+        }
+      ],
+      "stems": [
+        {
+          "number": 164,
+          "sourceQuestion": 164,
+          "sourcePage": 27,
+          "text": "关于前臂双骨折的治疗，正确的有",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-28",
+          "explanation": "正确答案：ACD。\n\n先复位较稳定的横形骨折，故A正确；两骨均斜形且位于中段时一般先复位尺骨，B错误。前臂双骨折需警惕筋膜室高压；愈合前避免旋转防再移位，CD正确。",
+          "knowledgeConnections": [
+            "横形较斜形稳定，先复位稳定骨可为另一骨提供支撑。",
+            "前臂旋转功能依赖尺桡骨长度和轴线恢复。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-28",
+              "sourceSubject": "surgery",
+              "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 28,
+              "title": "外科 四肢骨折和脱位 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p005.webp",
+              "questionNumbers": [
+                164
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "前臂双骨折需注意血管、神经损伤及骨筋膜室综合征。"
+              ]
+            },
+            {
+              "lectureId": "foundation-surgery-28",
+              "sourceSubject": "surgery",
+              "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 28,
+              "title": "外科 四肢骨折和脱位 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p006.webp",
+              "questionNumbers": [
+                164
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "尺桡骨复位一般先较稳定者；两骨均不稳定且位于中上段时先复位尺骨。",
+                "X线证实愈合前禁止前臂旋转锻炼。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "先复位较稳定的横形骨折，故A正确；两骨均斜形且位于中段时一般先复位尺骨，B错误。",
+        "横形较斜形稳定，先复位稳定骨可为另一骨提供支撑。",
+        "前臂旋转功能依赖尺桡骨长度和轴线恢复。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-28",
+        "sourceSubject": "surgery",
+        "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 28,
+        "title": "外科 四肢骨折和脱位 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p005.webp",
+        "questionNumbers": [
+          164
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "前臂双骨折需注意血管、神经损伤及骨筋膜室综合征。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-28",
+          "sourceSubject": "surgery",
+          "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 28,
+          "title": "外科 四肢骨折和脱位 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p005.webp",
+          "questionNumbers": [
+            164
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "前臂双骨折需注意血管、神经损伤及骨筋膜室综合征。"
+          ]
+        },
+        {
+          "lectureId": "foundation-surgery-28",
+          "sourceSubject": "surgery",
+          "sourceFile": "28 27考研：外科 四肢骨折和脱位 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 28,
+          "title": "外科 四肢骨折和脱位 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p006.webp",
+          "questionNumbers": [
+            164
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "尺桡骨复位一般先较稳定者；两骨均不稳定且位于中上段时先复位尺骨。",
+            "X线证实愈合前禁止前臂旋转锻炼。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surgery-foundation-mock-exam-20260907-q165",
+      "page": 27,
+      "sourceKey": "surgery-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "外科",
+      "sourceQuestion": "165",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第165题 · 外科 运动系统畸形",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "骨科",
+      "lectureIds": [
+        "foundation-surgery-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "髋臼发育不良"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "股骨颈前倾角增大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "关节韧带松弛症"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "股骨头发育不良"
+        }
+      ],
+      "stems": [
+        {
+          "number": 165,
+          "sourceQuestion": 165,
+          "sourcePage": 27,
+          "text": "典型性发育性髋关节脱位的主要病因有",
+          "sharedText": null,
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-surgery-20",
+          "explanation": "正确答案：AC。\n\n典型发育性髋关节脱位主要与髋臼发育不良及关节韧带松弛有关，AC正确。股骨颈前倾角增大和股骨头发育异常可伴随出现，但不是本题所列主要原发病因。",
+          "knowledgeConnections": [
+            "站立前可见Allis征及Barlow、Ortolani试验异常。",
+            "行走后可出现跛行、摇摆步态及Trendelenburg征。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-surgery-20",
+              "sourceSubject": "surgery",
+              "sourceFile": "20 27考研：外科 运动系统畸形 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 20,
+              "title": "外科 运动系统畸形 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+              "questionNumbers": [
+                165
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "典型发育性髋关节脱位主要与髋臼发育不良及关节韧带松弛有关，AC正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "典型发育性髋关节脱位主要与髋臼发育不良及关节韧带松弛有关，AC正确。",
+        "站立前可见Allis征及Barlow、Ortolani试验异常。",
+        "行走后可出现跛行、摇摆步态及Trendelenburg征。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-surgery-20",
+        "sourceSubject": "surgery",
+        "sourceFile": "20 27考研：外科 运动系统畸形 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 20,
+        "title": "外科 运动系统畸形 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+        "questionNumbers": [
+          165
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "典型发育性髋关节脱位主要与髋臼发育不良及关节韧带松弛有关，AC正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-surgery-20",
+          "sourceSubject": "surgery",
+          "sourceFile": "20 27考研：外科 运动系统畸形 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 20,
+          "title": "外科 运动系统畸形 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+          "questionNumbers": [
+            165
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "典型发育性髋关节脱位主要与髋臼发育不良及关节韧带松弛有关，AC正确。"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [],
+  "lectures": [
+    {
+      "id": "foundation-surgery-30",
+      "number": 30,
+      "title": "外科 输血",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-01",
+      "number": 1,
+      "title": "外科 颈部疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-05",
+      "number": 5,
+      "title": "外科 胃肿瘤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-07",
+      "number": 7,
+      "title": "外科 腹部损伤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-11",
+      "number": 11,
+      "title": "外科 其它大肠与肛管疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-14",
+      "number": 14,
+      "title": "外科 门脉高压症",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-16",
+      "number": 16,
+      "title": "外科 胆系疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-18",
+      "number": 18,
+      "title": "外科 泌外感染和肿瘤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-28",
+      "number": 28,
+      "title": "外科 四肢骨折和脱位",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-25",
+      "number": 25,
+      "title": "外科 骨肿瘤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-10",
+      "number": 10,
+      "title": "外科 大肠癌",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-15",
+      "number": 15,
+      "title": "外科 胰腺肿瘤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-27",
+      "number": 27,
+      "title": "外科 颈腰椎退行性病（含损伤平面判断）",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-17",
+      "number": 17,
+      "title": "外科 周围血管疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-32",
+      "number": 32,
+      "title": "外科 营养代谢",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-04",
+      "number": 4,
+      "title": "外科 其它颈胸部疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-09",
+      "number": 9,
+      "title": "外科 阑尾炎",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-surgery-20",
+      "number": 20,
+      "title": "外科 运动系统畸形",
+      "pageCount": 1
+    }
+  ],
+  "topics": [
+    "外科总论",
+    "颈胸与乳房疾病",
+    "腹部疾病",
+    "肝胆胰疾病",
+    "泌尿外科",
+    "骨科",
+    "周围血管疾病"
+  ]
+}

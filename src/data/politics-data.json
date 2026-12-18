@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "title": "政治 · 专题一匹配自测",
+    "lectureCount": 1,
+    "sourceLabel": "27腿姐《冲刺背诵手册》专题一（改编匹配自测）",
+    "sourcePages": 2,
+    "groupCount": 7,
+    "stemCount": 30,
+    "answerNote": "逐项对照书内第3—4页；这是根据手册改编的自测，非原版试题。"
+  },
+  "topics": [
+    "专题一 · 马、恩、列经典著作和标志理论"
+  ],
+  "groups": [
+    {
+      "id": "politics-01-foundations",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "01 思想前提、第一部著作与公开问世",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "《德意志意识形态》"
+        },
+        {
+          "key": "B",
+          "label": "《神圣家族》"
+        },
+        {
+          "key": "C",
+          "label": "《共产党宣言》"
+        },
+        {
+          "key": "D",
+          "label": "《德法年鉴》"
+        },
+        {
+          "key": "E",
+          "label": "《关于费尔巴哈的提纲》"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "完成从唯心主义向唯物主义、从革命民主主义向共产主义的转变，为创立马克思主义奠定思想前提。",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "D · 《德法年鉴》",
+          "explanation": "思想前提与两个转变对应《德法年鉴》；不要与公开问世或首次系统阐述混淆。"
+        },
+        {
+          "number": 2,
+          "text": "马克思、恩格斯合著的第一部著作。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 《神圣家族》",
+          "explanation": "关键词是“合著的第一部著作”。"
+        },
+        {
+          "number": 3,
+          "text": "包含新世界观天才萌芽的第一个文件；阐述实践观点，指出社会生活在本质上是实践的。",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "E · 《关于费尔巴哈的提纲》",
+          "explanation": "“新世界观的天才萌芽”“社会生活本质上是实践的”对应《提纲》。"
+        },
+        {
+          "number": 4,
+          "text": "首次系统阐述历史唯物主义的基本观点，实现历史观上的伟大变革。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 《德意志意识形态》",
+          "explanation": "区分《提纲》的实践观点与《形态》的历史唯物主义系统阐述。"
+        },
+        {
+          "number": 5,
+          "text": "标志马克思主义公开问世和科学社会主义诞生，是共产主义者同盟的党纲。",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 《共产党宣言》",
+          "explanation": "“公开问世”“科学社会主义诞生”“党纲”对应《宣言》。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "完成从唯心主义向唯物主义、从革命民主主义向共产主义的转变，为创立马克思主义奠定思想前提。 马克思、恩格斯合著的第一部著作。 包含新世界观天才萌芽的第一个文件；阐述实践观点，指出社会生活在本质上是实践的。 首次系统阐述历史唯物主义的基本观点，实现历史观上的伟大变革。 标志马克思主义公开问世和科学社会主义诞生，是共产主义者同盟的党纲。",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-02-classics",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "02 剩余价值、巴黎公社与理论体系",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "《反杜林论》"
+        },
+        {
+          "key": "B",
+          "label": "《资本论》"
+        },
+        {
+          "key": "C",
+          "label": "《唯物主义和经验批判主义》"
+        },
+        {
+          "key": "D",
+          "label": "《法兰西内战》"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "系统阐述剩余价值学说，揭示资本主义生产关系的秘密，被称为工人阶级的圣经。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 《资本论》",
+          "explanation": "“剩余价值”“生产关系的秘密”“工人阶级的圣经”对应《资本论》。"
+        },
+        {
+          "number": 2,
+          "text": "科学总结巴黎公社的历史经验。",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "D · 《法兰西内战》",
+          "explanation": "巴黎公社的历史经验对应《法兰西内战》。"
+        },
+        {
+          "number": 3,
+          "text": "全面阐述马克思主义理论体系。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 《反杜林论》",
+          "explanation": "“全面阐述理论体系”对应《反杜林论》，与《形态》的历史唯物主义、《资本论》的剩余价值区分。"
+        },
+        {
+          "number": 4,
+          "text": "明确提出生活、实践的观点应当是认识论的首要的和基本的观点。",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 《唯物主义和经验批判主义》",
+          "explanation": "题干限定“认识论的首要和基本观点”，对应列宁这部著作；不要仅看到“实践”就选《提纲》。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "系统阐述剩余价值学说，揭示资本主义生产关系的秘密，被称为工人阶级的圣经。 科学总结巴黎公社的历史经验。 全面阐述马克思主义理论体系。 明确提出生活、实践的观点应当是认识论的首要的和基本的观点。",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-03-revolution",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "03 同时革命论与一国胜利论",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "唯物史观和剩余价值学说"
+        },
+        {
+          "key": "B",
+          "label": "一国胜利论"
+        },
+        {
+          "key": "C",
+          "label": "同时革命论"
+        },
+        {
+          "key": "D",
+          "label": "自由而全面的发展"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "马克思、恩格斯在自由竞争资本主义时代提出的革命观点。",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 同时革命论",
+          "explanation": "自由竞争阶段、几个主要国家同时发生 → 同时革命论。"
+        },
+        {
+          "number": 2,
+          "text": "列宁基于帝国主义阶段的新变化提出的革命观点。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 一国胜利论",
+          "explanation": "帝国主义阶段、经济政治发展不平衡 → 一国胜利论。"
+        },
+        {
+          "number": 3,
+          "text": "认为无产阶级革命至少会在几个主要资本主义国家同时发生。",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 同时革命论",
+          "explanation": "自由竞争阶段、几个主要国家同时发生 → 同时革命论。"
+        },
+        {
+          "number": 4,
+          "text": "以资本主义经济政治发展不平衡为理论依据。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 一国胜利论",
+          "explanation": "帝国主义阶段、经济政治发展不平衡 → 一国胜利论。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "马克思、恩格斯在自由竞争资本主义时代提出的革命观点。 列宁基于帝国主义阶段的新变化提出的革命观点。 认为无产阶级革命至少会在几个主要资本主义国家同时发生。 以资本主义经济政治发展不平衡为理论依据。",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-04-discoveries",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "04 两大发现、两大基石与人的发展",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "自由而全面的发展"
+        },
+        {
+          "key": "B",
+          "label": "唯物史观和剩余价值学说"
+        },
+        {
+          "key": "C",
+          "label": "生活、实践的观点"
+        },
+        {
+          "key": "D",
+          "label": "经济政治发展不平衡"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "马克思一生的两个伟大发现。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 唯物史观和剩余价值学说",
+          "explanation": "两个伟大发现与两大基石都对应唯物史观和剩余价值学说；书中口诀为“盛世”。"
+        },
+        {
+          "number": 2,
+          "text": "奠定社会主义从空想到科学的两大基石。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 唯物史观和剩余价值学说",
+          "explanation": "两个伟大发现与两大基石都对应唯物史观和剩余价值学说；书中口诀为“盛世”。"
+        },
+        {
+          "number": 3,
+          "text": "马克思主义追求的根本价值目标。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 自由而全面的发展",
+          "explanation": "人的自由而全面的发展是价值目标和根本特征；不等于无差别发展。"
+        },
+        {
+          "number": 4,
+          "text": "共产主义社会的根本特征。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 自由而全面的发展",
+          "explanation": "人的自由而全面的发展是价值目标和根本特征；不等于无差别发展。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 4,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "马克思一生的两个伟大发现。 奠定社会主义从空想到科学的两大基石。 马克思主义追求的根本价值目标。 共产主义社会的根本特征。",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 4 页",
+        "page": 4,
+        "pageLabel": "书内第 4 页 / PDF 第 8 页",
+        "image": "4"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-05-reverse-foundations",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "05 反向匹配 · 著作找核心表述",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "包含新世界观天才萌芽的第一个文件；阐述实践观点，指出社会生活在本质上是实践的。"
+        },
+        {
+          "key": "B",
+          "label": "标志马克思主义公开问世和科学社会主义诞生，是共产主义者同盟的党纲。"
+        },
+        {
+          "key": "C",
+          "label": "马克思、恩格斯合著的第一部著作。"
+        },
+        {
+          "key": "D",
+          "label": "首次系统阐述历史唯物主义的基本观点，实现历史观上的伟大变革。"
+        },
+        {
+          "key": "E",
+          "label": "完成从唯心主义向唯物主义、从革命民主主义向共产主义的转变，为创立马克思主义奠定思想前提。"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "《德法年鉴》对应的关键表述是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "E · 完成从唯心主义向唯物主义、从革命民主主义向共产主义的转变，为创立马克思主义奠定思想前提。",
+          "explanation": "思想前提与两个转变对应《德法年鉴》；不要与公开问世或首次系统阐述混淆。"
+        },
+        {
+          "number": 2,
+          "text": "《神圣家族》对应的关键表述是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 马克思、恩格斯合著的第一部著作。",
+          "explanation": "关键词是“合著的第一部著作”。"
+        },
+        {
+          "number": 3,
+          "text": "《关于费尔巴哈的提纲》对应的关键表述是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 包含新世界观天才萌芽的第一个文件；阐述实践观点，指出社会生活在本质上是实践的。",
+          "explanation": "“新世界观的天才萌芽”“社会生活本质上是实践的”对应《提纲》。"
+        },
+        {
+          "number": 4,
+          "text": "《德意志意识形态》对应的关键表述是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "D · 首次系统阐述历史唯物主义的基本观点，实现历史观上的伟大变革。",
+          "explanation": "区分《提纲》的实践观点与《形态》的历史唯物主义系统阐述。"
+        },
+        {
+          "number": 5,
+          "text": "《共产党宣言》对应的关键表述是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 标志马克思主义公开问世和科学社会主义诞生，是共产主义者同盟的党纲。",
+          "explanation": "“公开问世”“科学社会主义诞生”“党纲”对应《宣言》。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "《德法年鉴》对应的关键表述是？ 《神圣家族》对应的关键表述是？ 《关于费尔巴哈的提纲》对应的关键表述是？ 《德意志意识形态》对应的关键表述是？ 《共产党宣言》对应的关键表述是？",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-06-reverse-classics",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "06 反向匹配 · 四部著作辨析",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "科学总结巴黎公社的历史经验。"
+        },
+        {
+          "key": "B",
+          "label": "明确提出生活、实践的观点应当是认识论的首要的和基本的观点。"
+        },
+        {
+          "key": "C",
+          "label": "系统阐述剩余价值学说，揭示资本主义生产关系的秘密，被称为工人阶级的圣经。"
+        },
+        {
+          "key": "D",
+          "label": "全面阐述马克思主义理论体系。"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "《资本论》对应的关键表述是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 系统阐述剩余价值学说，揭示资本主义生产关系的秘密，被称为工人阶级的圣经。",
+          "explanation": "“剩余价值”“生产关系的秘密”“工人阶级的圣经”对应《资本论》。"
+        },
+        {
+          "number": 2,
+          "text": "《法兰西内战》对应的关键表述是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 科学总结巴黎公社的历史经验。",
+          "explanation": "巴黎公社的历史经验对应《法兰西内战》。"
+        },
+        {
+          "number": 3,
+          "text": "《反杜林论》对应的关键表述是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "D · 全面阐述马克思主义理论体系。",
+          "explanation": "“全面阐述理论体系”对应《反杜林论》，与《形态》的历史唯物主义、《资本论》的剩余价值区分。"
+        },
+        {
+          "number": 4,
+          "text": "《唯物主义和经验批判主义》对应的关键表述是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 明确提出生活、实践的观点应当是认识论的首要的和基本的观点。",
+          "explanation": "题干限定“认识论的首要和基本观点”，对应列宁这部著作；不要仅看到“实践”就选《提纲》。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "《资本论》对应的关键表述是？ 《法兰西内战》对应的关键表述是？ 《反杜林论》对应的关键表述是？ 《唯物主义和经验批判主义》对应的关键表述是？",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    },
+    {
+      "id": "politics-07-confusions",
+      "topic": "专题一 · 马、恩、列经典著作和标志理论",
+      "title": "07 易混关键词 · 不只记一个“实践”",
+      "kindLabel": "匹配 / 归类",
+      "options": [
+        {
+          "key": "A",
+          "label": "《关于费尔巴哈的提纲》"
+        },
+        {
+          "key": "B",
+          "label": "《唯物主义和经验批判主义》"
+        },
+        {
+          "key": "C",
+          "label": "《德意志意识形态》"
+        },
+        {
+          "key": "D",
+          "label": "《反杜林论》"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "“包含新世界观天才萌芽的第一个文件”对应哪部著作？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "A · 《关于费尔巴哈的提纲》",
+          "explanation": "“新世界观的天才萌芽”“社会生活本质上是实践的”对应《提纲》。"
+        },
+        {
+          "number": 2,
+          "text": "“认识论的首要的和基本的观点”对应哪部著作？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "B · 《唯物主义和经验批判主义》",
+          "explanation": "题干限定“认识论的首要和基本观点”，对应列宁这部著作；不要仅看到“实践”就选《提纲》。"
+        },
+        {
+          "number": 3,
+          "text": "“首次系统阐述历史唯物主义基本观点”对应哪部著作？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "C · 《德意志意识形态》",
+          "explanation": "区分《提纲》的实践观点与《形态》的历史唯物主义系统阐述。"
+        },
+        {
+          "number": 4,
+          "text": "“全面阐述马克思主义理论体系”对应哪部著作？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已核对",
+          "answerDisplay": "D · 《反杜林论》",
+          "explanation": "“全面阐述理论体系”对应《反杜林论》，与《形态》的历史唯物主义、《资本论》的剩余价值区分。"
+        }
+      ],
+      "lectureIds": [
+        "politics-topic-01"
+      ],
+      "page": 3,
+      "sourcePages": [
+        3
+      ],
+      "sourceKey": "politics-leg-topic01",
+      "hideSource": true,
+      "answerLayout": "rows",
+      "answerSourceLabel": "手册对应答案",
+      "sourceLabel": "根据手册专题一改编",
+      "sourceText": "“包含新世界观天才萌芽的第一个文件”对应哪部著作？ “认识论的首要的和基本的观点”对应哪部著作？ “首次系统阐述历史唯物主义基本观点”对应哪部著作？ “全面阐述马克思主义理论体系”对应哪部著作？",
+      "lectureEvidence": {
+        "lectureId": "politics-topic-01",
+        "title": "专题一原文 · 书内第 3 页",
+        "page": 3,
+        "pageLabel": "书内第 3 页 / PDF 第 7 页",
+        "image": "3"
+      },
+      "studyNotice": "专题一试用 · 每组共用选项，选项可以重复使用；先匹配，提交后核对答案与易混提示。"
+    }
+  ],
+  "pages": [],
+  "lectures": [
+    {
+      "id": "politics-topic-01",
+      "number": 1,
+      "title": "马、恩、列经典著作和标志理论",
+      "pageCount": 2,
+      "topic": "专题一 · 马、恩、列经典著作和标志理论"
+    }
+  ],
+  "referenceImages": {
+    "3": "/politics/reference-pages/799a0798763256dbc803a49f.webp",
+    "4": "/politics/reference-pages/9ca94fa2aba1d93541085f93.webp"
+  }
+}

@@ -1,0 +1,3375 @@
+{
+  "meta": {
+    "groupCount": 20,
+    "stemCount": 172,
+    "judgementCount": 152,
+    "fillCount": 19,
+    "selfReviewCount": 1,
+    "sourcePages": 0
+  },
+  "topics": [],
+  "groups": [
+    {
+      "id": "politics-selftest-complete-p014-judgement",
+      "topic": "背诵自测 · 马原",
+      "title": "专题一～专题五",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题一～专题五",
+      "page": 10,
+      "pdfPage": 14,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 1,
+      "lectureIds": [
+        "politics-selftest-p015"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p014-judgement-s01",
+          "number": 1,
+          "text": "意识是人脑的分泌物。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。意识是人脑的机能和属性。（P6）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s02",
+          "number": 2,
+          "text": "条件始终能支持事物的发展。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。条件对事物发展和人的活动具有支持或制约作用。（P8）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s03",
+          "number": 3,
+          "text": "联系都是人为的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。联系分为自在事物的联系和人为事物的联系，但都是客观的。（P8）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s04",
+          "number": 4,
+          "text": "主观联系是普遍存在的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。联系具有客观性：事物的联系是事物本身所固有的、不以人的意志为转移的。（P8）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s05",
+          "number": 5,
+          "text": "判断一个事物是新事物还是旧事物，取决于其形式的新旧与出现时间的先后。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。新事物＝新生事物≠新出现的事物。新事物是指合乎历史前进方向、具有远大前途的东西。（P8）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s06",
+          "number": 6,
+          "text": "现存的事物都是合理的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。凡是现存的事物都是应该灭亡的，因为事物的现存状态只是暂时的，新状态会取代旧状态。（P9）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s07",
+          "number": 7,
+          "text": "相对静止是人们认识和利用事物的前提。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s08",
+          "number": 8,
+          "text": "人工智能可以延伸和拓展人类能力。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s09",
+          "number": 9,
+          "text": "时空的具体特性是绝对的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。时空的客观实在性是绝对的，时空的具体特性是相对的。（P6）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p014-judgement-s10",
+          "number": 10,
+          "text": "发展是前进上升的直线性运动过程。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。事物的发展呈现出周期性，不同周期的交替使事物的发展呈现出波浪式前进或螺旋式上升的总趋势。（P9）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题一～专题五 · 原书第10页",
+        "page": 10,
+        "pageLabel": "原书第 10 页 · PDF 第 14 页",
+        "image": "book-complete-014"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p026-judgement",
+      "topic": "背诵自测 · 马原",
+      "title": "专题六～专题十",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题六～专题十",
+      "page": 22,
+      "pdfPage": 26,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-selftest-p026"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p026-judgement-s01",
+          "number": 1,
+          "text": "人们可以改造、创造规律作用的方式、条件。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s02",
+          "number": 2,
+          "text": "人们可以发挥主观能动性，摆脱必然的束缚。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。自由是对必然的认识和对客观世界的改造。人不能摆脱必然性的制约。只有在认识必然性的基础上才有自由的活动。（P12）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s03",
+          "number": 3,
+          "text": "社会形态的更替可以是跨越式向前发展，也可以是停滞、倒退和反复。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s04",
+          "number": 4,
+          "text": "矛盾的同一是绝对同一、和谐是无差别的同一。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。矛盾的同一是包含差别的同一。和谐是矛盾的一种特殊表现形式。（P13）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s05",
+          "number": 5,
+          "text": "事物的性质是由主要矛盾的主要方面所决定的。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s06",
+          "number": 6,
+          "text": "质与事物的存在是直接同一的。认识质是认识和实践的起点和基础。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s07",
+          "number": 7,
+          "text": "单纯的量变会永远持续下去。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。单纯的量变不会永远持续下去，量变达到一定程度必然引起质变。（P17）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s08",
+          "number": 8,
+          "text": "一切真知都是从直接经验发源的。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s09",
+          "number": 9,
+          "text": "事物的发展是周期性的线性发展过程。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。事物的发展呈现出周期性，不同周期的交替使事物的发展呈现出波浪式前进或螺旋式上升的总趋势。（P9）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p026-judgement-s10",
+          "number": 10,
+          "text": "实践同认识的区别、实践高于认识之处是实践的自觉能动性。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。客观实在性是实践同认识的区别之处，体现实践高于认识。实践的这一特征，把它同人的主观认识活动区别开来。（P20）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题六～专题十 · 原书第22页",
+        "page": 22,
+        "pageLabel": "原书第 22 页 · PDF 第 26 页",
+        "image": "book-complete-026"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p033-judgement",
+      "topic": "背诵自测 · 马原",
+      "title": "专题十一、专题十二",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题十一、专题十二",
+      "page": 29,
+      "pdfPage": 33,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-selftest-p033"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p033-judgement-s01",
+          "number": 1,
+          "text": "价值评价结果的正确与否依赖于客体的现实存在。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。评价结果的正确与否依赖于对客体状况和主体需要的认识。（P26）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s02",
+          "number": 2,
+          "text": "认识和评价可以反映价值，但不能创造也不能消灭价值。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s03",
+          "number": 3,
+          "text": "认识是无限发展的，真理与谬误之间没有原则的界限。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。真理与谬误的对立只是在非常有限的范围内才具有绝对的意义。（P24）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s04",
+          "number": 4,
+          "text": "感性认识是不可靠的，理性认识是可靠的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。感性认识是可靠的，但是有局限的。感性认识有待于发展和深化为理性认识。（P27）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s05",
+          "number": 5,
+          "text": "任何真理的相对性之中都包含着真理绝对性的颗粒。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s06",
+          "number": 6,
+          "text": "非理性因素在认识活动中起主导作用。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。理性因素在认识活动中的作用主要有指导、解释、预见等；非理性因素对于人的认识能力和认识活动具有激活、驱动作用。（P28）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s07",
+          "number": 7,
+          "text": "现象是多变易逝的，无法直接为人的感官所感知。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。现象是个别的、具体的、多变易逝的、表面外显的，可以直接为人的感官所感知。（P26）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s08",
+          "number": 8,
+          "text": "感觉、知觉和表象是最基本的思维形式。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。感性认识包括感觉、知觉和表象三种形式；理性认识包括概念、判断、推理三种形式。（P27）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p033-judgement-s09",
+          "number": 9,
+          "text": "事物的本质存在某些无法表现为现象的部分。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。不表现为现象的本质和不表现本质的现象都是不存在的。（P26）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题十一、专题十二 · 原书第29页",
+        "page": 29,
+        "pageLabel": "原书第 29 页 · PDF 第 33 页",
+        "image": "book-complete-033"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p038-judgement",
+      "topic": "背诵自测 · 马原",
+      "title": "专题十三～专题十五",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题十三～专题十五",
+      "page": 34,
+      "pdfPage": 38,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-selftest-p038"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p038-judgement-s01",
+          "number": 1,
+          "text": "人的本质是一切社会关系的总和。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p038-judgement-s02",
+          "number": 2,
+          "text": "人人创造历史。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。人民群众是社会历史的主体，是历史的创造者。每一个人对社会历史都会有影响，历史是每一个人合力作用的结果；不能说人人创造历史。（P32-P33）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p038-judgement-s03",
+          "number": 3,
+          "text": "科学技术已经成为社会历史发展的决定力量。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。物质生产方式是社会存在和发展的基础及决定力量。科技革命是推动经济和社会发展的强大杠杆。（P17、P30）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p038-judgement-s04",
+          "number": 4,
+          "text": "只有代表先进阶级的杰出人物能够改变历史发展的总方向。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。不管什么样的历史人物，都不能决定和改变历史发展的总进程和总方向。（P33）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p038-judgement-s05",
+          "number": 5,
+          "text": "人民群众的社会实践最终决定历史发展的结局。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p038-judgement-s06",
+          "number": 6,
+          "text": "物质生产方式是人类社会生存和发展永恒的、必要的条件。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。自然地理环境是人们生活和生产的自然基础，是人类社会生存和发展永恒的、必要的条件。（P31）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题十三～专题十五 · 原书第34页",
+        "page": 34,
+        "pageLabel": "原书第 34 页 · PDF 第 38 页",
+        "image": "book-complete-038"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p053-judgement",
+      "topic": "背诵自测 · 马原",
+      "title": "专题十九～专题二十",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题十九～专题二十",
+      "page": 49,
+      "pdfPage": 53,
+      "sourceQuestion": 2,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-selftest-p053"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p053-judgement-s01",
+          "number": 1,
+          "text": "不变资本不会发生增殖，不能创造剩余价值，也不会发生物质形态变化。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。不变资本不会发生增殖，不能创造剩余价值，但会发生物质形态变化。（P46）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p053-judgement-s02",
+          "number": 2,
+          "text": "资本积累是资本有机构成呈现不断降低趋势的根本原因。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。资本有机构成提高的一般趋势、规律，由资本的本性决定。当技术水平不断提高，资本有机构成必然提高。（P47）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p053-judgement-s03",
+          "number": 3,
+          "text": "经济危机实际上是资本主义条件下以强制的方式解决社会再生产的实现问題的途径。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p053-judgement-s04",
+          "number": 4,
+          "text": "资本主义经济危机的抽象的一般的可能性、形式可能性是货币流通手段和支付手段。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p053-judgement-s05",
+          "number": 5,
+          "text": "可变资本的价值在生产过程中是由工人的抽象劳动再生产出来。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题十九～专题二十 · 原书第49页",
+        "page": 49,
+        "pageLabel": "原书第 49 页 · PDF 第 53 页",
+        "image": "book-complete-053"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p080-judgement",
+      "topic": "背诵自测 · 毛中特",
+      "title": "专题一～专题三",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "毛中特",
+      "sourceRange": "专题一～专题三",
+      "page": 77,
+      "pdfPage": 80,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 6,
+      "lectureIds": [
+        "politics-selftest-p081"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p080-judgement-s01",
+          "number": 1,
+          "text": "标志着“马克思主义的中国化”这一命题的正式提出的，是1938年毛泽东同志在党的六届六中全会上作的《论新阶段》的报告。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s02",
+          "number": 2,
+          "text": "毛泽东思想和中国特色社会主义理论体系都是集体智慧的结晶，是党和国家的一切工作都必须长期坚持的指导思想。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s03",
+          "number": 3,
+          "text": "毛泽东思想和中国特色社会主义理论体系都是对中国革命、建设、改革的正确经验总结。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。毛泽东思想对应革命和建设的实践基础；中国特色社会主义理论体系对应改革的实践基础。（P68）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s04",
+          "number": 4,
+          "text": "没收封建地主阶级的土地归农民所有，是新民主主义革命的主要内容。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s05",
+          "number": 5,
+          "text": "新民主主义革命极具特色的一项内容，是保护所有的民族资本主义经济。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。保护的是不能操纵国计民生的私人资本主义经济。（P74）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s06",
+          "number": 6,
+          "text": "三大法宝中，排在首位的是党的领导。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。新民主主义革命的基本经验是统一战线、武装斗争、党的建设，排在首位的是统一战线。（P75）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s07",
+          "number": 7,
+          "text": "三大作风中，排在首位的是艰苦奋斗。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。三大优良作风是理论联系实际、密切联系群众、批评与自我批评相结合，排在首位的是理论联系实际。（P76）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s08",
+          "number": 8,
+          "text": "官僚资本主义是资本主义，因此是中国革命的对象。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。反对官僚资本主义是因为它是一种买办的封建的国家垄断资本主义；是因为这种资本主义是国民党统治的经济基础；是因为这种资本主义对中国的经济发展和社会进步起着严重的阻碍作用，严重束缚了中国社会生产力的发展。（P72）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s09",
+          "number": 9,
+          "text": "近代中国半殖民地半封建社会的性质和中国革命的历史任务，决定了新民主主义革命的性质是资产阶级民主主义革命。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p080-judgement-s10",
+          "number": 10,
+          "text": "统一战线基本的、主要的联盟是工人阶级同资产阶级的联盟。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。统一战线基本的、主要的联盟是工人阶级同农民阶级、广大知识分子及其他劳动者的联盟，主要是工农联盟。（P75）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "毛中特自测 · 专题一～专题三 · 原书第77页",
+        "page": 77,
+        "pageLabel": "原书第 77 页 · PDF 第 80 页",
+        "image": "book-complete-080"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p092-judgement",
+      "topic": "背诵自测 · 毛中特",
+      "title": "专题四～专题九",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "毛中特",
+      "sourceRange": "专题四～专题九",
+      "page": 89,
+      "pdfPage": 92,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 7,
+      "lectureIds": [
+        "politics-selftest-p093"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p092-judgement-s01",
+          "number": 1,
+          "text": "国家资本主义是一种特殊的、独立的经济形态。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。国家资本主义是一种特殊的资本主义经济，其性质取决于所在国家的性质，不是一种独立的经济形态。（P85）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s02",
+          "number": 2,
+          "text": "国家资本主义是新式的国家资本主义经济，带着很大的社会主义性质。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s03",
+          "number": 3,
+          "text": "新民主主义社会是一个独立的社会形态。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。新民主主义社会是由新民主主义向社会主义转变、逐步过渡到社会主义社会的过渡性质的社会。（P81）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s04",
+          "number": 4,
+          "text": "经过1949年到1952年三年的努力，我国国民经济得以恢复，民主革命遗留任务已经完成，经济、政治及社会面貌发生巨大变化。我国已经有了相对强大和迅速发展的社会主义国营经济，这为党提出向社会主义过渡的总路线提供了物质基础。国营经济已经在国民经济中起领导作用，国家已经掌握国民经济的命脉。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s05",
+          "number": 5,
+          "text": "社会主义制度确立后，中国从此进入了社会主义初级阶段、进入了全面建设社会主义的历史阶段。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s06",
+          "number": 6,
+          "text": "社会主义制度的确立，实现了中国从几千年封建专制政治向人民民主的伟大飞跃。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。新中国成立实现了中国从几千年封建专制政治向人民民主的伟大飞跃。（P79）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s07",
+          "number": 7,
+          "text": "赎买的具体形式是由国家支付一笔巨额补偿资金。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。赎买的具体方式是让资本家在一定年限内从企业经营所得中获取一部分利润。（P85）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s08",
+          "number": 8,
+          "text": "赎买的目的是将资本主义私有制改变为半社会主义性质的集体所有制。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。赎买是国家有偿地将私营企业改变为国营企业，将资本主义私有制改变为社会主义公有制。（P85）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s09",
+          "number": 9,
+          "text": "毛泽东同志完成了马克思主义同中国实际的“第二次结合”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。1956年4月，毛泽东同志提出把马列主义的基本原理同中国革命和建设的具体实际进行“第二次结合”，为探索适合中国情况的社会主义建设道路提供了基本的指导原则，指明了正确的方向。（P87）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p092-judgement-s10",
+          "number": 10,
+          "text": "中国特色社会主义理论体系实现了马克思主义中国化时代化新的飞跃。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "毛中特自测 · 专题四～专题九 · 原书第89页",
+        "page": 89,
+        "pageLabel": "原书第 89 页 · PDF 第 92 页",
+        "image": "book-complete-092"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p111-judgement",
+      "topic": "背诵自测 · 习思想",
+      "title": "专题一～专题三",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "习思想",
+      "sourceRange": "专题一～专题三",
+      "page": 110,
+      "pdfPage": 111,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 8,
+      "lectureIds": [
+        "politics-selftest-p112"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p111-judgement-s01",
+          "number": 1,
+          "text": "中国特色社会主义独具的发展优势是中华5000多年文明。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。中国特色社会主义独具的发展优势是更为完善的制度保证、更为坚实的物质基础、更为主动的精神力量。（P103）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s02",
+          "number": 2,
+          "text": "党的领导直接关系中国式现代化的根本方向、前途命运、最终成败。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s03",
+          "number": 3,
+          "text": "中国式现代化作为科学社会主义的最新成果，打破了只有走资本主义道路才能实现现代化的神话，有效避免了西方现代化的矛盾弊端，是对西方式现代化理论和实践的重大超越。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s04",
+          "number": 4,
+          "text": "中国式现代化借鉴吸收一切人类优秀文明成果，代表人类文明进步的发展方向，是一种全新的人类文明形态。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s05",
+          "number": 5,
+          "text": "社会主义革命和建设时期，党领导人民完成了社会主义革命，推进了社会主义建设，为中国式现代化提供了充满新的活力的体制保证和快速发展的物质条件。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。社会主义革命和建设时期，为现代化建设奠定了根本政治前提和制度基础，提供了宝贵经验、理论准备、物质基础；改革开放和社会主义现代化建设新时期，为中国式现代化提供了充满新的活力的体制保证和快速发展的物质条件。（P106-P107）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s06",
+          "number": 6,
+          "text": "中国式现代化是强国建设、民族复兴的唯一正确道路。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s07",
+          "number": 7,
+          "text": "改革开放使中华民族实现了从大幅落后于时代到大踏步赶上时代的新跨越。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。全面建成小康社会，中华民族实现了从大幅度落后于时代到大踏步赶上时代的新跨越。（P106）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p111-judgement-s08",
+          "number": 8,
+          "text": "全面建成小康社会，使全体人民共同富裕取得了更为明显的实质性进展。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。人的全面发展、全体人民共同富裕取得更为明显的实质性进展，是2035年基本实现社会主义现代化的目标要求。（P106、P116）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "习思想自测 · 专题一～专题三 · 原书第110页",
+        "page": 110,
+        "pageLabel": "原书第 110 页 · PDF 第 111 页",
+        "image": "book-complete-111"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p123-judgement",
+      "topic": "背诵自测 · 习思想",
+      "title": "专题四～专题六",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "习思想",
+      "sourceRange": "专题四～专题六",
+      "page": 122,
+      "pdfPage": 123,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 9,
+      "lectureIds": [
+        "politics-selftest-p124"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p123-judgement-s01",
+          "number": 1,
+          "text": "党的领导是党和国家的根本所在、命脉所在，是全国各族人民的利益所系、命运所系。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s02",
+          "number": 2,
+          "text": "群众路线是国家的生命线、人民的幸福线。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：错误。党的基本路线是国家的生命线、人民的幸福线。群众路线是我们党的生命线和根本工作路线。(P93、P115）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s03",
+          "number": 3,
+          "text": "民心是最大的政治，决定事业兴衰成败。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s04",
+          "number": 4,
+          "text": "坚持以人民为中心，是新时代坚持和发展中国特色社会主义的根本立场，是贯穿党治国理政全部活动的一条红线。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s05",
+          "number": 5,
+          "text": "全体人民共同富裕的现代化是中国式现代化区别于西方现代化的显著标志。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s06",
+          "number": 6,
+          "text": "高水平对外开放是对接国际高标准的制度型开放，是更加积极主动的自主开放和单边开放。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s07",
+          "number": 7,
+          "text": "全面深化改革开放，是新时代坚持和发展中国特色社会主义的根本动力。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s08",
+          "number": 8,
+          "text": "进一步全面深化改革，为中国式现代化提供强大动力和制度保障。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s09",
+          "number": 9,
+          "text": "稳定是解决一切经济社会问题的关键。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：错误。发展是解决一切经济社会问题的关键，稳定是改革发展的前提。（P120）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p123-judgement-s10",
+          "number": 10,
+          "text": "国家治理体系越完善，国家治理能力就越强。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：错误。国家治理体系和治理能力是一个有机整体；通过好的国家治理体系提高治理能力，通过提高国家治理能力充分发挥国家治理体系的效能。（P119）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "习思想自测 · 专题四～专题六 · 原书第122页",
+        "page": 122,
+        "pageLabel": "原书第 122 页 · PDF 第 123 页",
+        "image": "book-complete-123"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p135-judgement",
+      "topic": "背诵自测 · 习思想",
+      "title": "专题七～专题十",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "习思想",
+      "sourceRange": "专题七～专题十",
+      "page": 134,
+      "pdfPage": 135,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 10,
+      "lectureIds": [
+        "politics-selftest-p136"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p135-judgement-s01",
+          "number": 1,
+          "text": "新发展阶段是向第二个百年奋斗目标进军的新的历史阶段。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。新发展阶段明确了我国发展的历史方位、新发展阶段，是社会主义初级阶段历史进程中的一个重要阶段（社会主义初级阶段这个历史阶段没有变）。（P124）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s02",
+          "number": 2,
+          "text": "构建新发展格局是针对全国而言的自我小循环。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。新发展格局以国内大循环为主体、国内国际双循环相互促进，是开放的国内国际双循环。（P126）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s03",
+          "number": 3,
+          "text": "数字经济正以前所未有的速度重塑全球经济格局，成为推动全球经济增长的新引擎。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s04",
+          "number": 4,
+          "text": "发展实体经济是推动高质量发展的内在要求和重要着力点。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。新质生产力是推动高质量发展的内在要求和重要着力点。（P127）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s05",
+          "number": 5,
+          "text": "民营经济是中国特色社会主义的重要物质基础和政治基础，是我们党执政兴国的重要支柱和依靠力量。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。国有企业是中国特色社会主义的重要物质基础和政治基础，是我们党执政兴国的重要支柱和依靠力量。（P132）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s06",
+          "number": 6,
+          "text": "公有制和非公有制经济都是社会主义经济的重要组成部分。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。公有制和非公有制经济都是社会主义市场经济的重要组成部分。（P131）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s07",
+          "number": 7,
+          "text": "发展是民族复兴的根基，是解决我国一切问题的基础和关键。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：错误。国家安全是民族复兴的根基。发展解决的是动力问题，是推动国家和民族赓续绵延的根本支撑。（P128）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p135-judgement-s08",
+          "number": 8,
+          "text": "民营经济是推进供给侧结构性改革、高质量发展、现代化经济体系的重要主体。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 10,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "习思想自测 · 专题七～专题十 · 原书第134页",
+        "page": 134,
+        "pageLabel": "原书第 134 页 · PDF 第 135 页",
+        "image": "book-complete-135"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p149-judgement",
+      "topic": "背诵自测 · 习思想",
+      "title": "专题十一～专题十五",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "习思想",
+      "sourceRange": "专题十一～专题十五",
+      "page": 148,
+      "pdfPage": 149,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 11,
+      "lectureIds": [
+        "politics-selftest-p150"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p149-judgement-s01",
+          "number": 1,
+          "text": "基础研究是科技创新的源头。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s02",
+          "number": 2,
+          "text": "实现高水平科技自立自强是国家强盛和民族复兴的战略基点。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s03",
+          "number": 3,
+          "text": "立德树人是教育的根本问题，也是建设教育强国的核心课题。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：错误。“培养什么人、怎样培养人、为谁培养人”是教育的根本问题，也是建设教育强国的核心课题。立德树人是教育的根本任务。（P137）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s04",
+          "number": 4,
+          "text": "基层群众可以在管理基层公共事务中广泛、直接、有效行使民主权利。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s05",
+          "number": 5,
+          "text": "人民代表大会制度可以让人民群众直接参与国家事务管理。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：错误。基层群众自治制度中，人民可以广泛、直接、有效行使民主权利；人民最直接的政治参与主要在基层，最直观的当家作主感受也主要在基层。（P138-P139）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s06",
+          "number": 6,
+          "text": "铸牢中华民族共同体意识是新时代党的民族工作主线、民族地区各项工作的主线。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s07",
+          "number": 7,
+          "text": "坚定中国特色社会主义文化自信是推动社会主义文化繁荣兴盛的关键。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s08",
+          "number": 8,
+          "text": "革命文化和社会主义先进文化是我们坚定文化自信的深厚基础，是我们区别于其他国家和民族的根本特征。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：错误。坚定文化自信的深厚基础是中华优秀传统文化，坚定文化自信的坚强基石是革命文化和社会主义先进文化。中华优秀传统文化是民族的根脉，是我们区别于其他国家和民族的根本特征。（P142）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s09",
+          "number": 9,
+          "text": "提升文化软实力是坚持立党为公、执政为民的本质要求。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：错误。增进民生福祉是坚持立党为公、执政为民的本质要求。（P145）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p149-judgement-s10",
+          "number": 10,
+          "text": "就业是必须抓紧抓好的第一民生工程。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 11,
+          "explanation": "原答案判定：错误。必须抓紧抓好的第一民生工程是打赢脱贫攻坚战、消除绝对贫困。就业是最大的民生工程、民心工程、根基工程。（P145-P146）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "习思想自测 · 专题十一～专题十五 · 原书第148页",
+        "page": 148,
+        "pageLabel": "原书第 148 页 · PDF 第 149 页",
+        "image": "book-complete-149"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p171-judgement",
+      "topic": "背诵自测 · 史纲",
+      "title": "专题一～专题四",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "史纲",
+      "sourceRange": "专题一～专题四",
+      "page": 172,
+      "pdfPage": 171,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 12,
+      "lectureIds": [
+        "politics-selftest-p172"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p171-judgement-s01",
+          "number": 1,
+          "text": "《辛丑条约》的签订标志着清政府已经彻底放弃了抵抗外国侵略者的念头，甘当“洋人的朝廷”。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s02",
+          "number": 2,
+          "text": "义和团运动扭转了中国在对抗帝国主义侵略中的被动局面。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。义和团运动在粉碎帝国主义列强瓜分中国的斗争中发挥了重大的历史作用。（P162）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s03",
+          "number": 3,
+          "text": "义和团运动是中国近代史上中国人民第一次大规模的反侵略武装斗争。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。近代史上中国人民第一次大规模的反侵略武装斗争是广州三元里人民的抗英斗争。（P162）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s04",
+          "number": 4,
+          "text": "郑观应等追求民主共和的进步思想者，主张实行共和制度。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。郑观应在《盛世危言》中提出大力发展民族工商业，同西方国家进行“商战”，设立议院，实行“君民共主”制度等主张。（P163）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s05",
+          "number": 5,
+          "text": "洋务运动阻止了中国的半殖民地化进程。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。在维持封建主义制度的前提下，将学习西方近代技术作为“求强”“求富”的手段，这条道路是行不通的。（P166）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s06",
+          "number": 6,
+          "text": "南昌起义掀起了辛亥革命的高潮，打开了清王朝统治的缺口。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。掀起了辛亥革命的高潮、打开了清王朝统治的缺口的是武昌首义。（P170）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s07",
+          "number": 7,
+          "text": "辛亥革命一定程度上改变了中国半殖民地半封建的社会性质和人民的悲惨境遇。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。辛亥革命没有改变旧中国半殖民地半封建的社会性质和中国人民的悲惨境遇。（P168）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s08",
+          "number": 8,
+          "text": "洋务运动拉开了近代以来中国发生的深刻社会变革的序幕。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：错误。辛亥革命推翻了清朝政府，结束了在中国延续几千年的君主专制制度，近代以来中国发生的深刻社会变革由此拉开了序幕。（P167）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s09",
+          "number": 9,
+          "text": "以维新运动为起点，资产阶级新文化开始打破封建文化独占文化阵地的局面。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p171-judgement-s10",
+          "number": 10,
+          "text": "辛亥革命的失败从根本上说，是因为在半殖民地半封建的中国，资本主义的建国方案是行不通的。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 12,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "史纲自测 · 专题一～专题四 · 原书第172页",
+        "page": 172,
+        "pageLabel": "原书第 172 页 · PDF 第 171 页",
+        "image": "book-complete-171"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p184-judgement",
+      "topic": "背诵自测 · 史纲",
+      "title": "专题五～专题八",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "史纲",
+      "sourceRange": "专题五～专题八",
+      "page": 185,
+      "pdfPage": 184,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 13,
+      "lectureIds": [
+        "politics-selftest-p185"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p184-judgement-s01",
+          "number": 1,
+          "text": "陈独秀提倡民主和科学，是为了否定中国的全部传统文化。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。提倡民主和科学，针对的是封建专制和蒙昧迷信，并非否定中国的全部传统文化。（下册P21-P22）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s02",
+          "number": 2,
+          "text": "新文化运动推动了马克思主义在中国的广泛传播。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。新文化运动为马克思主义在中国的广泛传播准备了条件。（下册P21）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s03",
+          "number": 3,
+          "text": "五四运动点亮了实现中华民族伟大复兴的灯塔。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。中国共产党应运而生，这是开天辟地的大事变，实现中华民族伟大复兴的灯塔由此点亮。（P168）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s04",
+          "number": 4,
+          "text": "五四运动是中国旧民主主义革命走向新民主主义革命的转折点。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s05",
+          "number": 5,
+          "text": "中国早期马克思主义思想运动一开始就坚持了马克思主义的革命原则和正确方向。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s06",
+          "number": 6,
+          "text": "党一开始就重视与其他党派力量合作。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。党的二大第一次明确提出了党的统一战线政策；党的三大决定共产党员以个人身份加入国民党，以实现国共合作。（P179）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s07",
+          "number": 7,
+          "text": "党的二大提出党在民主革命中的领导权问题。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。党的四大提出了无产阶级在民主革命中的领导权问题和工农联盟问题。（下册P2）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s08",
+          "number": 8,
+          "text": "对三民主义作出了新的解释，主要表现在把民生主义从“平均地权”发展为“耕者有其田”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。新三民主义的民生主义概括为“平均地权”和“节制资本”两大原则，后来又提出“耕者有其田”，并提出要改善工农的生活状况。（P170）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s09",
+          "number": 9,
+          "text": "中国共产党是国民革命军的领导者。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。中国共产党人帮助和推动了国民革命军的建立，在军队中进行了卓有成效的政治工作，在战斗中起着先锋作用和表率作用。（P180）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p184-judgement-s10",
+          "number": 10,
+          "text": "三湾改编是党独立领导革命战争、创建人民军队和武装夺取政权的开端。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 13,
+          "explanation": "原答案判定：错误。南昌起义是党独立领导革命战争、创建人民军队和武装夺取政权的开端。（P181）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "史纲自测 · 专题五～专题八 · 原书第185页",
+        "page": 185,
+        "pageLabel": "原书第 185 页 · PDF 第 184 页",
+        "image": "book-complete-184"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p198-judgement",
+      "topic": "背诵自测 · 史纲",
+      "title": "专题九～专题十一",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "史纲",
+      "sourceRange": "专题九～专题十一",
+      "page": 199,
+      "pdfPage": 198,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 14,
+      "lectureIds": [
+        "politics-selftest-p199"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p198-judgement-s01",
+          "number": 1,
+          "text": "一二•九运动是时局转换的枢纽，十年内战局面基本结束，国内和平初步实现。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。西安事变的和平解决成为时局转换的枢纽，十年内战局面基本结束，国内和平初步实现。（P189）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s02",
+          "number": 2,
+          "text": "游击战具有重要的战略地位，因为游击战是主要的抗日作战方式。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。在战略防御阶段，从全局看，国民党正面战场的正规战是主要的，敌后游击战是辅助的；在战略相持阶段，敌后游击战争成为主要的抗日作战方式。（P190）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s03",
+          "number": 3,
+          "text": "抗日战争的胜利是近代以来中国人民反抗外敌入侵第一次取得完全胜利的民族解放斗争。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s04",
+          "number": 4,
+          "text": "抗日战争的胜利，是中华民族从近代以来陷入深重危机走向伟大复兴的历史转折点。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s05",
+          "number": 5,
+          "text": "“三三制”是中国历史上第一个全国性的工农民主政权。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。中华苏维埃共和国是中国历史上第一个全国性的工农民主政权。“三三制”的民主政权是党领导的抗日民族统一战线性质的政权。（P182、P192）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s06",
+          "number": 6,
+          "text": "长征胜利开创了土地革命战争新局面。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。中华苏维埃共和国的建立开创了土地革命战争新局面。长征的胜利是中国革命转危为安的关键，实现了中国共产党和中国革命事业从挫折走向胜利的伟大转折。（P182、P184）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s07",
+          "number": 7,
+          "text": "日本投降后，明确将台湾及其附属岛屿归还中国的国际文件有：《波茨坦公告》《开罗宣言》《日本投降书》（后1972年的《中日联合声明》再次声明）。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s08",
+          "number": 8,
+          "text": "中国各民主党派都主张爱国、反对卖国，主张民主、反对独裁。在这些方面，同中国共产党的新民主主义革命政纲完全相同。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。在主张爱国、反对卖国，主张民主、反对独裁这些方面，民主党派同中国共产党的新民主主义革命政纲基本上一致。（P197）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s09",
+          "number": 9,
+          "text": "我们能够打败蒋介石，是因为各民主党派和无党派民主人士自愿接受中国共产党的领导，决心走人民革命的道路。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：错误。蒋介石军事力量的优势和美国的援助，只是临时起作用的因素；而蒋介石发动的战争的反人民性质、人心的向背，则是经常起作用的因素，在这方面，我们占着优势。（P195）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p198-judgement-s10",
+          "number": 10,
+          "text": "土地制度改革，是中国共产党领导广大农民从根本上摧毁封建制度根基的社会大变革。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 14,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "史纲自测 · 专题九～专题十一 · 原书第199页",
+        "page": 199,
+        "pageLabel": "原书第 199 页 · PDF 第 198 页",
+        "image": "book-complete-198"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p210-judgement",
+      "topic": "背诵自测 · 思法",
+      "title": "专题一～专题五",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "思法",
+      "sourceRange": "专题一～专题五",
+      "page": 212,
+      "pdfPage": 210,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 15,
+      "lectureIds": [
+        "politics-selftest-p211"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p210-judgement-s01",
+          "number": 1,
+          "text": "有什么样的价值观就有什么样的人生观，而人生观又决定世界观。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。世界观决定人生观，有什么样的世界观，就会有什么样的人生观。（P203）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s02",
+          "number": 2,
+          "text": "人生价值评价根本尺度是看是否既注重社会贡献，也要注重自身完善。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。评价人生价值的根本尺度是是否符合社会发展的客观规律、是否促进了历史的进步。（P203）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s03",
+          "number": 3,
+          "text": "平等是人类追求的“普世价值”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。平等是人类追求的美好状态。（P210）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s04",
+          "number": 4,
+          "text": "社会主义核心价值观具有普适性。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。社会主义核心价值观的显著特征是先进性、人民性和真实性。（P210-P211）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s05",
+          "number": 5,
+          "text": "中华优秀传统文化是全党全国各族人民团结奋斗的共同思想基础。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。社会主义核心价值体系是全党全国各族人民团结奋斗的共同思想基础。（补充在P209）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s06",
+          "number": 6,
+          "text": "社会主义核心价值观广泛吸收借鉴了包括资本主义文明成果在内的人类一切文明成果。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s07",
+          "number": 7,
+          "text": "爱国主义是调节个人与祖国之间关系的道德要求、政治原则和法律规范。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s08",
+          "number": 8,
+          "text": "新时代爱国主义教育的鲜明主题是培养学生的爱国情怀。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：错误。新时代爱国主义教育的鲜明主题是全面建成社会主义现代化强国、实现中华民族伟大复兴。（P208）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s09",
+          "number": 9,
+          "text": "创新创造是中华民族最深沉的民族禀赋。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p210-judgement-s10",
+          "number": 10,
+          "text": "代表了人类社会迄今最先进的人生追求：服务人民、奉献社会。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 15,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "思法自测 · 专题一～专题五 · 原书第212页",
+        "page": 212,
+        "pageLabel": "原书第 212 页 · PDF 第 210 页",
+        "image": "book-complete-210"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p223-judgement",
+      "topic": "背诵自测 · 思法",
+      "title": "专题六～专题十一",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "思法",
+      "sourceRange": "专题六～专题十一",
+      "page": 225,
+      "pdfPage": 223,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 16,
+      "lectureIds": [
+        "politics-selftest-p224"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p223-judgement-s01",
+          "number": 1,
+          "text": "中华民族崇尚精神的优秀传统首先表现为对法治精神的推崇。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：错误。中华民族崇尚精神的优秀传统，首先表现为对物质生活与精神生活相互关系的独到理解。（P214）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s02",
+          "number": 2,
+          "text": "道德规范是用善恶标准去评价，依靠国家强制力来维持的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：错误。道德依靠社会舆论、传统习俗、内心信念来维持，是一种非强制性的、柔性的规范。（P216）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s03",
+          "number": 3,
+          "text": "遵纪守法是全体公民都必须遵循的基本行为准则。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s04",
+          "number": 4,
+          "text": "选择职业要把职业作为谋生的手段，满足自己对职业的期望。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：错误。职业道德要求爱岗敬业、诚实守信、办事公道、热情服务、奉献社会；奉献社会是职业道德最高层次的要求，体现了最高目标指向。（P220）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s05",
+          "number": 5,
+          "text": "有序的公共生活是调整和规范人际关系的行为准则。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：错误。文明礼貌是调整和规范人际关系的行为准则。（P219）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s06",
+          "number": 6,
+          "text": "法律体现的是统治者个人意志的全部。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：错误。法律体现的是统治阶级的整体意志，是上升为国家意志的意志。（P222）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s07",
+          "number": 7,
+          "text": "宪法具有最高的法律地位、法律权威、法律效力，具有根本性、全局性、稳定性、长期性。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p223-judgement-s08",
+          "number": 8,
+          "text": "宪法是实现国家认同、凝聚社会共识、促进个人发展的基本准则，是维系一个国家、一个民族凝聚力的根本纽带。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 16,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "思法自测 · 专题六～专题十一 · 原书第225页",
+        "page": 225,
+        "pageLabel": "原书第 225 页 · PDF 第 223 页",
+        "image": "book-complete-223"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p233-judgement",
+      "topic": "背诵自测 · 思法",
+      "title": "专题十二～专题十五",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "思法",
+      "sourceRange": "专题十二～专题十五",
+      "page": 235,
+      "pdfPage": 233,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 17,
+      "lectureIds": [
+        "politics-selftest-p234"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p233-judgement-s01",
+          "number": 1,
+          "text": "公正是法治的龙头环节。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。立法是法治的龙头环节；公正是法治的生命线，是司法活动最高的价值追求。（P229）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s02",
+          "number": 2,
+          "text": "走中国特色社会主义法治道路是全面依法治国的根本遵循和行动指南。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。全面依法治国的根本遵循和行动指南是习近平法治思想。（P229）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s03",
+          "number": 3,
+          "text": "权利和义务关系是社会关系中最基本的关系。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。社会关系中最基本的关系是生产关系。法律权利与法律义务不可分割、相互依存，是辩证统一的。（P15、P233）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s04",
+          "number": 4,
+          "text": "生命权是公民赖以生存的基础，是行使其他权利的物质保障。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。劳动权是公民赖以生存的基础，是行使其他权利的物质保障。（P234）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s05",
+          "number": 5,
+          "text": "马克思主义权利观与其他权利观的根本区别在于强调社会的物质生活条件对权利的制约和决定作用。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s06",
+          "number": 6,
+          "text": "法治和德治对社会成员都具有约束作用，法律规范和道德规范也都具有必须遵守的性质。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：正确。原答案未另附订正。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s07",
+          "number": 7,
+          "text": "党的领导是社会主义法律的基本属性，是社会主义法治的基本要求。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。平等是社会主义法律的基本属性，是社会主义法治的基本要求。（P227）",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-selftest-complete-p233-judgement-s08",
+          "number": 8,
+          "text": "思想道德建设为法治建设提供制度支撑、法律保障和国家强制力保障。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 17,
+          "explanation": "原答案判定：错误。法治建设为思想道德建设提供制度支撑、法律保障和国家强制力保障；道德为法治建设提供价值基础。（P228）",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "思法自测 · 专题十二～专题十五 · 原书第235页",
+        "page": 235,
+        "pageLabel": "原书第 235 页 · PDF 第 233 页",
+        "image": "book-complete-233"
+      },
+      "judgement": true,
+      "studyNotice": "先判断原句，再订正错误关键词；提交后显示《自测答案》的判定和原文订正。"
+    },
+    {
+      "id": "politics-selftest-complete-p027-fill",
+      "topic": "背诵自测 · 马原",
+      "title": "专题六～专题十",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题六～专题十",
+      "page": 23,
+      "pdfPage": 27,
+      "sourceQuestion": 2,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-selftest-p026"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p027-fill-s01",
+          "number": 1,
+          "text": "____是发挥主观能动性的前提。",
+          "answer": [
+            "从实际出发"
+          ],
+          "acceptedAnswers": [
+            [
+              "尊重客观规律"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "从实际出发",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：从实际出发。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s02",
+          "number": 2,
+          "text": "区分量变和质变的根本标志是事物的变化____。",
+          "answer": [
+            "是否超出度的范围"
+          ],
+          "acceptedAnswers": [
+            [
+              "是否超出度"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "是否超出度的范围",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：是否超出度的范围。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s03",
+          "number": 3,
+          "text": "历史规律需要____起作用，自然规律是盲目的、无意识的，____。",
+          "answer": [
+            "人自觉参与",
+            "自发起作用的"
+          ],
+          "acceptedAnswers": [
+            [
+              "人的自觉参与",
+              "自发起作用的"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "人自觉参与；自发起作用的",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：人自觉参与；自发起作用的。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s04",
+          "number": 4,
+          "text": "____是最直接、最集中地反映经济基础的意识形态，在意识形态中居于____，发挥____。国家政权是政治上层建筑的____，____在整个上层建筑中居于主导地位。",
+          "answer": [
+            "政治法律思想",
+            "核心地位",
+            "主导作用",
+            "核心",
+            "政治上层建筑"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "政治法律思想；核心地位；主导作用；核心；政治上层建筑",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：政治法律思想；核心地位；主导作用；核心；政治上层建筑。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s05",
+          "number": 5,
+          "text": "实践主客体相互关系____。",
+          "answer": [
+            "必须通过中介起作用"
+          ],
+          "acceptedAnswers": [
+            [
+              "必须通过实践中介才能实现"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "必须通过中介起作用",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：必须通过中介起作用。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s06",
+          "number": 6,
+          "text": "任何成功的实践都是真理尺度和价值尺度的统一，是____。",
+          "answer": [
+            "合规律性与合目的性的统一"
+          ],
+          "acceptedAnswers": [
+            [
+              "合规律性和合目的性的统一"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "合规律性与合目的性的统一",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：合规律性与合目的性的统一。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s07",
+          "number": 7,
+          "text": "一切真知都是从____的，一个人的多数知识还是____。",
+          "answer": [
+            "直接经验发源",
+            "来自间接经验"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "直接经验发源；来自间接经验",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：直接经验发源；来自间接经验。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s08",
+          "number": 8,
+          "text": "社会基本矛盾是历史发展的____。",
+          "answer": [
+            "根本动力"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "根本动力",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：根本动力。"
+        },
+        {
+          "id": "politics-selftest-complete-p027-fill-s09",
+          "number": 9,
+          "text": "物质生产方式是社会存在和发展的____。",
+          "answer": [
+            "基础及决定力量"
+          ],
+          "acceptedAnswers": [
+            [
+              "基础和决定力量"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "基础及决定力量",
+          "answerPdfPage": 2,
+          "explanation": "原答案（依次）：基础及决定力量。"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题六～专题十 · 原书第23页",
+        "page": 23,
+        "pageLabel": "原书第 23 页 · PDF 第 27 页",
+        "image": "book-complete-027"
+      },
+      "studyNotice": "原书誊抄题保留全部空格；填写后核对《自测答案》，常见标点和空格不影响判分。"
+    },
+    {
+      "id": "politics-selftest-complete-p048-fill",
+      "topic": "背诵自测 · 马原",
+      "title": "专题十六～专题十八",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题十六～专题十八",
+      "page": 44,
+      "pdfPage": 48,
+      "sourceQuestion": 1,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 4,
+      "lectureIds": [
+        "politics-selftest-p049"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p048-fill-s01",
+          "number": 1,
+          "text": "使用价值是价值的____，使用价值构成社会财富的____。",
+          "answer": [
+            "物质承担者",
+            "物质内容"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "物质承担者；物质内容",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：物质承担者；物质内容。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s02",
+          "number": 2,
+          "text": "商品的价值量与生产商品所耗费的社会必要劳动时间____，与劳动生产率____。",
+          "answer": [
+            "成正比",
+            "成反比"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "成正比；成反比",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：成正比；成反比。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s03",
+          "number": 3,
+          "text": "____是解决私人劳动和社会劳动之间矛盾的____。",
+          "answer": [
+            "交换",
+            "唯一途径"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "交换；唯一途径",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：交换；唯一途径。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s04",
+          "number": 4,
+          "text": "劳动力商品在使用价值上的一个突出特点是，劳动力商品的使用价值是价值的____，在消费过程中能够____，而且这个新的价值比劳动力本身的价值____，也就是剩余价值。",
+          "answer": [
+            "源泉",
+            "创造新的价值",
+            "更大"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "源泉；创造新的价值；更大",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：源泉；创造新的价值；更大。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s05",
+          "number": 5,
+          "text": "绝对剩余价值和相对剩余价值的共同点：____。",
+          "answer": [
+            "都延长了雇佣工人的剩余劳动时间"
+          ],
+          "acceptedAnswers": [
+            [
+              "都延长了剩余劳动时间"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "都延长了雇佣工人的剩余劳动时间",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：都延长了雇佣工人的剩余劳动时间。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s06",
+          "number": 6,
+          "text": "整个资本家阶级普遍获得____，这是单个资本家追逐____的结果。",
+          "answer": [
+            "相对剩余价值",
+            "超额剩余价值"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "相对剩余价值；超额剩余价值",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：相对剩余价值；超额剩余价值。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s07",
+          "number": 7,
+          "text": "货币最基本的职能是____和____。",
+          "answer": [
+            "价值尺度",
+            "流通手段"
+          ],
+          "acceptedAnswers": [
+            [
+              "流通手段",
+              "价值尺度"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "价值尺度；流通手段",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：价值尺度；流通手段。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s08",
+          "number": 8,
+          "text": "价值规律贯穿于商品经济的全部过程，支配商品生产、流通，对经济活动和资源配置进行____的调节。",
+          "answer": [
+            "自发、盲目"
+          ],
+          "acceptedAnswers": [
+            [
+              "盲目、自发"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "自发、盲目",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：自发、盲目。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s09",
+          "number": 9,
+          "text": "垄断组织操纵价格带来的结果是抑制了市场上价格的自由波动，垄断价格____生产价格和价值。",
+          "answer": [
+            "在一定时期内背离"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "在一定时期内背离",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：在一定时期内背离。"
+        },
+        {
+          "id": "politics-selftest-complete-p048-fill-s10",
+          "number": 10,
+          "text": "垄断价格____整个社会所生产的价值总量。",
+          "answer": [
+            "既不能增加也不能减少"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按自测答案核对",
+          "answerDisplay": "既不能增加也不能减少",
+          "answerPdfPage": 4,
+          "explanation": "原答案（依次）：既不能增加也不能减少。"
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题十六～专题十八 · 原书第44页",
+        "page": 44,
+        "pageLabel": "原书第 44 页 · PDF 第 48 页",
+        "image": "book-complete-048"
+      },
+      "studyNotice": "原书誊抄题保留全部空格；填写后核对《自测答案》，常见标点和空格不影响判分。"
+    },
+    {
+      "id": "politics-selftest-complete-p049-drawing",
+      "topic": "背诵自测 · 马原",
+      "title": "专题十六～专题十八",
+      "kindLabel": "画图与简答",
+      "answerLayout": "rows",
+      "unit": "马原",
+      "sourceRange": "专题十六～专题十八",
+      "page": 45,
+      "pdfPage": 49,
+      "sourceQuestion": 3,
+      "sourceName": "27腿姐《冲刺背诵手册》完整版.pdf",
+      "answerSourceName": "《冲刺背诵手册（上册）》自测答案.pdf",
+      "answerSourceLabel": "自测答案",
+      "answerDocumentLabel": "自测答案",
+      "answerPdfPage": 4,
+      "lectureIds": [
+        "politics-selftest-p049"
+      ],
+      "hideSource": true,
+      "bookSelftest": true,
+      "originalMatching": true,
+      "pendingAnswers": false,
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-selftest-complete-p049-drawing-s01",
+          "number": 1,
+          "text": "请你画出必要劳动时间和剩余劳动时间的“四宫格”，并用文字表述剩余价值的唯一来源。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "原答案：必要劳动、剩余劳动“四宫格”（手册P38）；剩余价值的唯一来源：雇佣工人的剩余劳动（手册P40）。",
+          "explanationHeading": "原答案与核对依据",
+          "answerPdfPage": 4
+        }
+      ],
+      "lectureEvidence": {
+        "title": "马原自测 · 专题十六～专题十八 · 原书第45页",
+        "page": 45,
+        "pageLabel": "原书第 45 页 · PDF 第 49 页",
+        "image": "book-complete-049"
+      },
+      "selfReview": true,
+      "studyNotice": "可先在纸上画图，在此记下文字说明；保存后对照原答案与参考页自评。"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "politics-selftest-p026",
+      "title": "马原 · 专题六～专题十 · 原书第22页",
+      "topic": "背诵自测 · 马原",
+      "sourcePdfPage": 26
+    },
+    {
+      "id": "politics-selftest-p033",
+      "title": "马原 · 专题十一、专题十二 · 原书第29页",
+      "topic": "背诵自测 · 马原",
+      "sourcePdfPage": 33
+    }
+  ],
+  "pages": [],
+  "referenceImages": {
+    "book-complete-014": "/politics/reference-pages/82726e3f0a6b47507ed467ec.webp",
+    "book-complete-026": "/politics/reference-pages/2d8f4f26cb8913d6c1b83431.webp",
+    "book-complete-033": "/politics/reference-pages/274aef014b433dc0a3f5dceb.webp",
+    "book-complete-038": "/politics/reference-pages/80ddb6dc2ab27fa0c51be3b0.webp",
+    "book-complete-053": "/politics/reference-pages/9372fab5268cf9a183687d39.webp",
+    "book-complete-080": "/politics/reference-pages/645257a7c20784c2dcd1605d.webp",
+    "book-complete-092": "/politics/reference-pages/b8267b26203b72bba30e8906.webp",
+    "book-complete-111": "/politics/reference-pages/f56692a2fe14e20cc97a87c0.webp",
+    "book-complete-123": "/politics/reference-pages/08cabbfbd7c2b85f99ddb5bc.webp",
+    "book-complete-135": "/politics/reference-pages/84efa836566af81a276e9d47.webp",
+    "book-complete-149": "/politics/reference-pages/de23699785c22a33b7e8ac63.webp",
+    "book-complete-171": "/politics/reference-pages/ded8462b892c171c475a98ed.webp",
+    "book-complete-184": "/politics/reference-pages/06c86ea6b93d5438d7dcc104.webp",
+    "book-complete-198": "/politics/reference-pages/96a76a780c09dd05e78fed43.webp",
+    "book-complete-210": "/politics/reference-pages/17997ec0ea5d9070d3fd7f26.webp",
+    "book-complete-223": "/politics/reference-pages/78fb2b5d9418da7a27180f33.webp",
+    "book-complete-233": "/politics/reference-pages/faa52a69a91b110bd186ac4b.webp",
+    "book-complete-027": "/politics/reference-pages/4d92dfeb9bb21c2ed016b03c.webp",
+    "book-complete-048": "/politics/reference-pages/c4ba886d2bbe638495af29c8.webp",
+    "book-complete-049": "/politics/reference-pages/db8acfdff6fb992bbe9eedbd.webp"
+  }
+}

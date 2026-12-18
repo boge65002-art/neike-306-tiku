@@ -1,0 +1,5879 @@
+{
+  "meta": {
+    "title": "外科课后巩固",
+    "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+    "groupCount": 84,
+    "stemCount": 103,
+    "answerNote": "按文末参考答案录入，未冒称已按讲义逐项勘误",
+    "missingSourceQuestions": []
+  },
+  "pages": [],
+  "lectures": [
+    {
+      "id": "med-lecture-23",
+      "number": 23,
+      "title": "内科与外科 胰腺炎（共用第23讲）",
+      "pageCount": 10,
+      "file": "23 27考研：内科+外科 胰腺炎 核心-真题-串联-导图 天天师兄.pdf",
+      "sourceSubject": "med"
+    }
+  ],
+  "groups": [
+    {
+      "id": "surgery-teacher-01-01",
+      "page": 0,
+      "title": "男性，32岁。大量呕吐、腹泻、少尿1天。查体：T 36.5℃，P 110次/分，R…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "2100ml"
+        },
+        {
+          "key": "B",
+          "label": "2800ml"
+        },
+        {
+          "key": "C",
+          "label": "3500ml"
+        },
+        {
+          "key": "D",
+          "label": "4200ml"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "男性，32岁。大量呕吐、腹泻、少尿1天。查体：T 36.5℃，P 110次/分，R 24次/分，BP 85/55mmHg，体重70kg，脉搏细速，双肺呼吸音清，未闻及干湿啰音，心率110次/分，律齐，腹软，无压痛。估计液体丢失量至少为",
+          "sourceQuestion": 1,
+          "sourceParagraph": 5,
+          "lectureId": "lecture-31",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "大量吐泻后出现心动过速、少尿和低血压，符合至少中度等渗性缺水的循环表现。按体重丢失5%的下限估算，70×5%×1000＝3500ml，故选C；不能仅按每日尿量估算全部丢失。",
+          "knowledgeConnections": [
+            "等渗性缺水先减少细胞外液；低血容量进一步激活交感、RAAS及ADH，出现少尿和脉搏细速。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 1,
+      "sourceText": "男性，32岁。大量呕吐、腹泻、少尿1天。查体：T 36.5℃，P 110次/分，R 24次/分，BP 85/55mmHg，体重70kg，脉搏细速，双肺呼吸音清，未闻及干湿啰音，心率110次/分，律齐，腹软，无压痛。估计液体丢失量至少为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-02",
+      "page": 0,
+      "title": "低渗性缺水",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "丢钠程度小于丢水程度"
+        },
+        {
+          "key": "B",
+          "label": "尿量先增加后减少"
+        },
+        {
+          "key": "C",
+          "label": "尿比重下降"
+        },
+        {
+          "key": "D",
+          "label": "血钠＜125mmol/L为重度"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "低渗性缺水",
+          "sourceQuestion": 2,
+          "sourceParagraph": 11,
+          "lectureId": "lecture-31",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerRaw": "BC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "低渗性缺水为失钠多于失水，血浆渗透压下降，早期ADH受抑制，可尿量增多、尿比重降低；后期血容量不足又使尿量减少，故B、C符合。失水多于失钠属于高渗性缺水；血钠低于125mmol/L并非本讲义所用重度低渗性缺水的统一界限。",
+          "knowledgeConnections": [
+            "低渗→水进入细胞→细胞外容量减少；神经症状既与低钠有关，也与循环不足有关。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 2,
+      "sourceText": "低渗性缺水",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-03",
+      "page": 0,
+      "title": "男性，56岁。因饮水困难2周，现有乏力、尿少、口渴来诊。查体：血压正常，唇干，眼窝…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "中度等渗性缺水"
+        },
+        {
+          "key": "B",
+          "label": "重度等渗性缺水"
+        },
+        {
+          "key": "C",
+          "label": "中度高渗性缺水"
+        },
+        {
+          "key": "D",
+          "label": "重度高渗性缺水"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "男性，56岁。因饮水困难2周，现有乏力、尿少、口渴来诊。查体：血压正常，唇干，眼窝凹陷，烦躁不安，出现躁狂幻觉。该患者应考虑为",
+          "sourceQuestion": 3,
+          "sourceParagraph": 17,
+          "lectureId": "lecture-31",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "饮水不足而持续丢水，首先指向高渗性缺水。口渴、少尿之后出现躁狂、幻觉等明显中枢症状，按题库分度提示重度；正常血压不能排除严重细胞内脱水。",
+          "knowledgeConnections": [
+            "高渗→细胞内水移向细胞外，早期可部分维持血压；这与等渗性缺水更早出现循环不足不同。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 3,
+      "sourceText": "男性，56岁。因饮水困难2周，现有乏力、尿少、口渴来诊。查体：血压正常，唇干，眼窝凹陷，烦躁不安，出现躁狂幻觉。该患者应考虑为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-04",
+      "page": 0,
+      "title": "幽门梗阻的患者最易发生的酸碱平衡紊乱是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "代谢性酸中毒"
+        },
+        {
+          "key": "B",
+          "label": "代谢性碱中毒"
+        },
+        {
+          "key": "C",
+          "label": "呼吸性酸中毒"
+        },
+        {
+          "key": "D",
+          "label": "呼吸性碱中毒"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "幽门梗阻的患者最易发生的酸碱平衡紊乱是",
+          "sourceQuestion": 4,
+          "sourceParagraph": 23,
+          "lectureId": "lecture-31",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "幽门梗阻反复呕吐，丢失胃酸中的H⁺和Cl⁻，首先形成低氯性代谢性碱中毒。合并容量收缩和缺钾时，肾排H⁺增加，碱中毒更难自行纠正。",
+          "knowledgeConnections": [
+            "呕吐失酸→代碱；腹泻丢失肠液HCO₃⁻更易代酸，不能把所有胃肠液丢失归为同一酸碱紊乱。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 4,
+      "sourceText": "幽门梗阻的患者最易发生的酸碱平衡紊乱是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-05",
+      "page": 0,
+      "title": "瘢痕性幽门梗阻患者术前应选用",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "1.25%碳酸氢钠液+5%葡萄糖液"
+        },
+        {
+          "key": "B",
+          "label": "1.25%碳酸氢钠液+林格氏液"
+        },
+        {
+          "key": "C",
+          "label": "5%葡萄糖液+1/6mmol/L乳酸钠液"
+        },
+        {
+          "key": "D",
+          "label": "5%葡萄糖盐水+氯化钾液"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "瘢痕性幽门梗阻患者术前应选用",
+          "sourceQuestion": 5,
+          "sourceParagraph": 29,
+          "lectureId": "lecture-31",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "瘢痕性幽门梗阻常同时缺水、缺氯、缺钾并呈代谢性碱中毒，题给方案中葡萄糖盐水联合氯化钾最能针对这些缺失。碳酸氢钠、乳酸钠等碱性液可进一步加重碱中毒；补钾仍需确认尿量及肾功能。",
+          "knowledgeConnections": [
+            "低氯、低容量使肾排HCO₃⁻受限，补充氯化钠和氯化钾有助纠正氯反应性代碱。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 5,
+      "sourceText": "瘢痕性幽门梗阻患者术前应选用",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-06",
+      "page": 0,
+      "title": "以下属于择期手术的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-35"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "十二指肠溃疡穿孔修补术"
+        },
+        {
+          "key": "B",
+          "label": "嵌顿疝还纳修补术"
+        },
+        {
+          "key": "C",
+          "label": "甲状腺腺瘤切除术"
+        },
+        {
+          "key": "D",
+          "label": "脾破裂行脾切除术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "以下属于择期手术的是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 35,
+          "lectureId": "lecture-35",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "良性甲状腺腺瘤无急性危象时可充分准备后安排手术，属于择期。消化道穿孔、嵌顿疝及脾破裂存在腹膜炎、绞窄或出血风险，不能按普通择期处理。",
+          "knowledgeConnections": [
+            "择期看能否安全等待；限期手术常对应恶性肿瘤，急诊手术对应出血、穿孔、急性梗阻等威胁。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 6,
+      "sourceText": "以下属于择期手术的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-07",
+      "page": 0,
+      "title": "以下术后的处理方法中，错误的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-35"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "食管癌手术患者在全麻清醒后，采用高半坐位"
+        },
+        {
+          "key": "B",
+          "label": "尿潴留者导尿量超过500ml时，留置尿管3天"
+        },
+        {
+          "key": "C",
+          "label": "下腹部的减张缝合在术后1周左右拆线"
+        },
+        {
+          "key": "D",
+          "label": "置于胆道的T管引流在术后2周拔出"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "以下术后的处理方法中，错误的是",
+          "sourceQuestion": 7,
+          "sourceParagraph": 41,
+          "lectureId": "lecture-35",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerRaw": "BCD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "B、C、D的留置或拆除时限不符合讲义。导尿量超过500ml应留置尿管1—2天；骶前神经损伤或前列腺增生者留置4—5天。腹壁减张缝线术后14天拆除；T管术后2周造影，通畅后闭管，无残石者术后4周拔管。",
+          "knowledgeConnections": [
+            "胆道T管拔除要防胆漏和胆汁性腹膜炎；腹壁减张线过早拆除可导致切口裂开。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 7,
+      "sourceText": "以下术后的处理方法中，错误的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-08",
+      "page": 0,
+      "title": "男性，62岁。全麻下腹膜后肿瘤切除术后3天。晨起剧烈咳嗽后自觉腹部切口剧痛。查体：…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-35"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "立即还纳小肠"
+        },
+        {
+          "key": "B",
+          "label": "无菌盐水清洗后还纳小肠"
+        },
+        {
+          "key": "C",
+          "label": "无菌敷料覆盖小肠及切口"
+        },
+        {
+          "key": "D",
+          "label": "局麻下分层缝合伤口，不加用减张缝线"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "男性，62岁。全麻下腹膜后肿瘤切除术后3天。晨起剧烈咳嗽后自觉腹部切口剧痛。查体：切口敷料湿透，更换敷料发现小肠自伤口脱出。在病房中的紧急处理措施是",
+          "sourceQuestion": 8,
+          "sourceParagraph": 47,
+          "lectureId": "lecture-35",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "咳嗽后切口突然剧痛、敷料被渗液浸透且肠管脱出，提示全层切口裂开。病房内先以无菌湿敷料保护肠管和切口并准备急诊处理，不能在未探查、未清创条件下强行还纳或局麻简单缝合。",
+          "knowledgeConnections": [
+            "腹压骤升是诱因，感染、营养不良、缝合及局部张力是基础风险；湿性覆盖可减少肠管干燥及污染。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 8,
+      "sourceText": "男性，62岁。全麻下腹膜后肿瘤切除术后3天。晨起剧烈咳嗽后自觉腹部切口剧痛。查体：切口敷料湿透，更换敷料发现小肠自伤口脱出。在病房中的紧急处理措施是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-09",
+      "page": 0,
+      "title": "临床工作中评价外科病人营养状况的指标有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "外科总论",
+      "lectureIds": [
+        "lecture-32"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "测量三头肌皮褶厚度"
+        },
+        {
+          "key": "B",
+          "label": "总血小板计数"
+        },
+        {
+          "key": "C",
+          "label": "氮平衡试验"
+        },
+        {
+          "key": "D",
+          "label": "检测血浆转铁蛋白"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "临床工作中评价外科病人营养状况的指标有",
+          "sourceQuestion": 9,
+          "sourceParagraph": 53,
+          "lectureId": "lecture-32",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "皮褶厚度反映脂肪储备，氮平衡反映蛋白质摄入与分解的净结果，转铁蛋白可辅助评价蛋白营养，故选A、C、D。血小板计数受造血、消耗等影响，不是本题所列营养评价指标；蛋白指标也需考虑炎症等干扰。",
+          "knowledgeConnections": [
+            "负氮平衡见于严重创伤、感染、烧伤等高分解状态；白蛋白、转铁蛋白不能脱离炎症与肝功能单独解释。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 9,
+      "sourceText": "临床工作中评价外科病人营养状况的指标有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-10",
+      "page": 0,
+      "title": "女性，30岁。发现颈部包块2年，包块逐渐增大，无甲亢表现，目前有憋闷感。查体：右侧…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "颈部疾病",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "易发生继发感染"
+        },
+        {
+          "key": "B",
+          "label": "包块可能发生破裂"
+        },
+        {
+          "key": "C",
+          "label": "可能继发甲亢"
+        },
+        {
+          "key": "D",
+          "label": "有压迫症状"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "女性，30岁。发现颈部包块2年，包块逐渐增大，无甲亢表现，目前有憋闷感。查体：右侧甲状腺可触及4cm×3cm包块，光滑，质韧，随吞咽上下移动，无压痛，未触及肿大淋巴结。核素扫描：甲状腺右叶温结节。建议该患者手术治疗最主要的依据是",
+          "sourceQuestion": 10,
+          "sourceParagraph": 59,
+          "lectureId": "lecture-01",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "温结节提示摄碘功能并不能单独证明必须手术。本例肿物持续增大并出现憋闷感，最直接的手术依据是压迫症状；题干没有感染、破裂或继发甲亢的证据。",
+          "knowledgeConnections": [
+            "甲状腺压迫气管可呼吸不适；侵犯喉返神经可声音嘶哑，需区分机械压迫与功能亢进。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 10,
+      "sourceText": "女性，30岁。发现颈部包块2年，包块逐渐增大，无甲亢表现，目前有憋闷感。查体：右侧甲状腺可触及4cm×3cm包块，光滑，质韧，随吞咽上下移动，无压痛，未触及肿大淋巴结。核素扫描：甲状腺右叶温结节。建议该患者手术治疗最主要的依据是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-11",
+      "page": 0,
+      "title": "女性，45岁。因甲状腺瘤行左叶甲状腺全切术，术后出现饮水时呛咳，发音无改变。为避免…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "颈部疾病",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "术前需要使用碘剂，并行颈部摄片"
+        },
+        {
+          "key": "B",
+          "label": "术中结扎甲状腺上动脉要紧贴上极"
+        },
+        {
+          "key": "C",
+          "label": "术中结扎甲状腺下动脉要远离下极"
+        },
+        {
+          "key": "D",
+          "label": "要注意保护甲状腺腺体的背面"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "女性，45岁。因甲状腺瘤行左叶甲状腺全切术，术后出现饮水时呛咳，发音无改变。为避免再次出现此手术并发症，应注意",
+          "sourceQuestion": 11,
+          "sourceParagraph": 65,
+          "lectureId": "lecture-01",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "饮水呛咳而发音不变提示喉上神经内支感觉受损，吞咽时喉入口保护下降。上极血管应贴近腺体结扎以减少喉上神经损伤；喉返神经损伤主要表现为声音嘶哑。",
+          "knowledgeConnections": [
+            "喉上神经内支主喉黏膜感觉，外支支配环甲肌、影响音调；喉返神经支配多数喉内肌。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 11,
+      "sourceText": "女性，45岁。因甲状腺瘤行左叶甲状腺全切术，术后出现饮水时呛咳，发音无改变。为避免再次出现此手术并发症，应注意",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-12",
+      "page": 0,
+      "title": "能分泌5-HT致面部潮红、腹泻、多汗的甲状腺癌类型是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "颈部疾病",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "乳头状癌"
+        },
+        {
+          "key": "B",
+          "label": "滤泡癌"
+        },
+        {
+          "key": "C",
+          "label": "髓样癌"
+        },
+        {
+          "key": "D",
+          "label": "未分化癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "text": "能分泌5-HT致面部潮红、腹泻、多汗的甲状腺癌类型是",
+          "sourceQuestion": 12,
+          "sourceParagraph": 71,
+          "lectureId": "lecture-01",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "髓样癌源于甲状腺滤泡旁C细胞，可分泌降钙素及多种活性物质，出现腹泻、潮红等表现。乳头状癌、滤泡癌源于滤泡上皮，未分化癌的关键是高度恶性和局部侵袭，并非该分泌综合征。",
+          "knowledgeConnections": [
+            "髓样癌可与RET及MEN2相关；肿瘤间质淀粉样物质与其分泌产物有关。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 12,
+      "sourceText": "能分泌5-HT致面部潮红、腹泻、多汗的甲状腺癌类型是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-13-14",
+      "page": 0,
+      "title": "第 13—14 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "乳房疾病",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "options": [
+        {
+          "key": "q13-A",
+          "label": "胸骨旁淋巴结",
+          "displayKey": "A",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-B",
+          "label": "胸骨后淋巴结",
+          "displayKey": "B",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-C",
+          "label": "胸肌淋巴结",
+          "displayKey": "C",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-D",
+          "label": "锁骨上淋巴结",
+          "displayKey": "D",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q14-A",
+          "label": "T2N1M0",
+          "displayKey": "A",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-B",
+          "label": "T3N1M0",
+          "displayKey": "B",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-C",
+          "label": "T3N2M0",
+          "displayKey": "C",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-D",
+          "label": "T4N2M0",
+          "displayKey": "D",
+          "category": "第 14 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "text": "在淋巴转移中通常最早累及的是",
+          "sourceQuestion": 13,
+          "sourceParagraph": 77,
+          "lectureId": "lecture-03",
+          "answer": [
+            "q13-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 13 题选项",
+          "explanation": "乳腺淋巴常先引流至腋窝前群即胸肌淋巴结，再至中央群、尖群等。题问通常最早累及，故选胸肌淋巴结；胸骨旁和锁骨上并非多数乳腺区域的首站。",
+          "knowledgeConnections": [
+            "乳腺外侧病灶多向腋窝引流，内侧亦可到胸骨旁链；解剖引流影响区域淋巴结分期。"
+          ]
+        },
+        {
+          "number": 14,
+          "text": "该患者的TNM分期是",
+          "sourceQuestion": 14,
+          "sourceParagraph": 83,
+          "lectureId": "lecture-03",
+          "answer": [
+            "q14-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 14 题选项",
+          "explanation": "卫星皮肤结节、橘皮样改变提示皮肤受累，T分期按T4而非单按5.5cm判T3。腋窝淋巴结质硬且融合提示N2；题中未见远处转移证据，按给定选项对应T4N2M0。",
+          "knowledgeConnections": [
+            "乳腺T4看胸壁／皮肤受累；N1与N2的区别需看结节是否固定或融合，不能只数个数。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": "13—14",
+      "sourceText": "女性，46岁。发现乳房无痛性肿块2天。查体：右乳外上象限4.0cm×5.5cm肿物，质硬，边界不清，腋窝扪及肿大、质硬、融合的淋巴结，皮肤呈橘皮样改变，可见卫星状结节。在淋巴转移中通常最早累及的是 （接上题）该患者的TNM分期是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "女性，46岁。发现乳房无痛性肿块2天。查体：右乳外上象限4.0cm×5.5cm肿物，质硬，边界不清，腋窝扪及肿大、质硬、融合的淋巴结，皮肤呈橘皮样改变，可见卫星状结节。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-01-15",
+      "page": 0,
+      "title": "下列哪些皮肤改变是乳腺癌经淋巴道转移的表现",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "乳房疾病",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "酒窝征"
+        },
+        {
+          "key": "B",
+          "label": "橘皮样变"
+        },
+        {
+          "key": "C",
+          "label": "卫星结节"
+        },
+        {
+          "key": "D",
+          "label": "湿疹样改变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "下列哪些皮肤改变是乳腺癌经淋巴道转移的表现",
+          "sourceQuestion": 15,
+          "sourceParagraph": 89,
+          "lectureId": "lecture-03",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerRaw": "BC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "橘皮样变来自皮肤淋巴回流受阻，卫星结节可由皮肤淋巴播散形成，故选B、C。酒窝征是Cooper韧带受牵拉；湿疹样乳头改变需想到Paget病，机制不同。",
+          "knowledgeConnections": [
+            "同为乳腺癌皮肤改变，韧带牵拉→酒窝，淋巴阻塞→橘皮，表皮内肿瘤细胞→Paget病。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 15,
+      "sourceText": "下列哪些皮肤改变是乳腺癌经淋巴道转移的表现",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-16",
+      "page": 0,
+      "title": "下列关于乳腺癌保乳手术的描述，正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "乳房疾病",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "适合Ⅱ期或部分Ⅲ期患者"
+        },
+        {
+          "key": "B",
+          "label": "禁用于病灶呈多中心者"
+        },
+        {
+          "key": "C",
+          "label": "需切除肿块周围1-2cm组织"
+        },
+        {
+          "key": "D",
+          "label": "术后必须接受放疗"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "text": "下列关于乳腺癌保乳手术的描述，正确的有",
+          "sourceQuestion": 16,
+          "sourceParagraph": 95,
+          "lectureId": "lecture-03",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerRaw": "BCD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "保乳手术适用于Ⅰ、Ⅱ期且乳房有适当体积者，因此A所述Ⅱ期及部分Ⅲ期不符合讲义适应证。多中心病灶为禁忌；切除肿块及周围1—2cm组织，并配合术后放疗，故B、C、D正确。",
+          "knowledgeConnections": [
+            "保乳是局部切除与放疗的综合治疗；肿瘤大小、相对乳房体积、病灶分布和切缘均影响选择。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 16,
+      "sourceText": "下列关于乳腺癌保乳手术的描述，正确的有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-01-17",
+      "page": 0,
+      "title": "女性，25岁。左乳外上象限触及2cm×2.5cm肿块，质硬如橡皮球，无压痛，光滑活…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "乳房疾病",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "随访观察"
+        },
+        {
+          "key": "B",
+          "label": "手术切除肿块"
+        },
+        {
+          "key": "C",
+          "label": "左乳乳房切除术"
+        },
+        {
+          "key": "D",
+          "label": "化疗+内分泌治疗"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "text": "女性，25岁。左乳外上象限触及2cm×2.5cm肿块，质硬如橡皮球，无压痛，光滑活动。左侧腋窝未触及肿大淋巴结。该患者首选的治疗是",
+          "sourceQuestion": 17,
+          "sourceParagraph": 101,
+          "lectureId": "lecture-03",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "年轻女性，孤立、光滑、活动、橡皮样无痛肿块，典型考虑乳腺纤维腺瘤。题库治疗选择为局部切除肿块，既明确病理又去除病灶；缺乏行全乳切除或化疗的依据。",
+          "knowledgeConnections": [
+            "纤维腺瘤常质韧、活动好；乳腺癌多质硬、边界不清、活动差，不能只凭无痛鉴别。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第1组",
+      "sourceQuestion": 17,
+      "sourceText": "女性，25岁。左乳外上象限触及2cm×2.5cm肿块，质硬如橡皮球，无压痛，光滑活动。左侧腋窝未触及肿大淋巴结。该患者首选的治疗是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-01",
+      "page": 0,
+      "title": "男性，20岁。闭合性胸部外伤5小时。查体：口唇发绀，端坐呼吸，左侧胸壁隆起及皮下气…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "急诊开胸探查"
+        },
+        {
+          "key": "B",
+          "label": "左胸腔穿刺排气"
+        },
+        {
+          "key": "C",
+          "label": "吸氧"
+        },
+        {
+          "key": "D",
+          "label": "气管插管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "男性，20岁。闭合性胸部外伤5小时。查体：口唇发绀，端坐呼吸，左侧胸壁隆起及皮下气肿，气管右偏，左侧呼吸音消失。正确的急救措施是",
+          "sourceQuestion": 1,
+          "sourceParagraph": 108,
+          "lectureId": "lecture-04",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "伤后患侧胸廓隆起、皮下气肿、呼吸音消失且气管推向健侧，提示张力性气胸。先迅速减压以解除胸腔高压，再建立可靠引流；单纯吸氧或插管不能解除单向活瓣所致压力。",
+          "knowledgeConnections": [
+            "张力性气胸→静脉回流受阻→阻塞性休克；先减压是处理病理生理原因，而非等待影像确诊。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 1,
+      "sourceText": "男性，20岁。闭合性胸部外伤5小时。查体：口唇发绀，端坐呼吸，左侧胸壁隆起及皮下气肿，气管右偏，左侧呼吸音消失。正确的急救措施是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-02-03",
+      "page": 0,
+      "title": "第 2—3 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "options": [
+        {
+          "key": "q2-A",
+          "label": "在患者吸气末封盖伤口，并加压包扎",
+          "displayKey": "A",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-B",
+          "label": "若患者呼吸困难加重可开放密闭敷料",
+          "displayKey": "B",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-C",
+          "label": "立即行胸腔闭式引流，必要时可开胸探查",
+          "displayKey": "C",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-D",
+          "label": "立即穿刺胸膜腔减压，外接单向活瓣装置",
+          "displayKey": "D",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q3-A",
+          "label": "膈肌破裂",
+          "displayKey": "A",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-B",
+          "label": "肺裂伤",
+          "displayKey": "B",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-C",
+          "label": "气管、支气管破裂伤",
+          "displayKey": "C",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-D",
+          "label": "食管裂伤",
+          "displayKey": "D",
+          "category": "第 3 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "该患者的急救措施中正确的是",
+          "sourceQuestion": 2,
+          "sourceParagraph": 114,
+          "lectureId": "lecture-04",
+          "answer": [
+            "q2-B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 2 题选项",
+          "explanation": "胸壁创口有气体进出声提示开放性气胸。封闭后若呼吸困难加重，应警惕形成张力状态，及时松开或开放敷料减压，B表达这一急救原则。A将封闭时相写成吸气末；胸腔引流是后续重要处理，但单选题强调现场封闭后恶化的应对。",
+          "knowledgeConnections": [
+            "开放伤口会造成纵隔摆动；封闭敷料与胸腔引流需配合，防止开放性气胸转为张力性。"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "入院后患者行胸腔闭式引流，术后6天仍有气体溢出，患侧肺复张不全，最可能的诊断是",
+          "sourceQuestion": 3,
+          "sourceParagraph": 120,
+          "lectureId": "lecture-04",
+          "answer": [
+            "q3-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 3 题选项",
+          "explanation": "闭式引流后持续明显漏气且患肺长时间不能复张，应想到气管或大支气管破裂。普通肺裂伤漏气可随修复减轻；食管损伤更常伴纵隔污染，不能解释持续大量气体进入胸腔的典型组合。",
+          "knowledgeConnections": [
+            "支气管断裂可出现患肺复张失败；支气管镜用于定位，需与单纯气胸、肺实质漏气鉴别。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": "2—3",
+      "sourceText": "女性，32岁。车祸后1小时感呼吸困难。查体：口唇发绀，颈静脉怒张，右胸第4肋间处见约4cm不规则创口，并可闻及气体进出声。该患者的急救措施中正确的是 （接上题）入院后患者行胸腔闭式引流，术后6天仍有气体溢出，患侧肺复张不全，最可能的诊断是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "女性，32岁。车祸后1小时感呼吸困难。查体：口唇发绀，颈静脉怒张，右胸第4肋间处见约4cm不规则创口，并可闻及气体进出声。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-02-04",
+      "page": 0,
+      "title": "血胸活动性出血的征象包括",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "胸部X线显示阴影逐渐增大"
+        },
+        {
+          "key": "B",
+          "label": "穿刺液涂片红细胞与白细胞计数之比为100∶1"
+        },
+        {
+          "key": "C",
+          "label": "引流积血的血红蛋白浓度与周围血相近，迅速凝固"
+        },
+        {
+          "key": "D",
+          "label": "闭式引流量连续3小时，每小时超过200ml"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "血胸活动性出血的征象包括",
+          "sourceQuestion": 4,
+          "sourceParagraph": 126,
+          "lectureId": "lecture-04",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "胸腔阴影持续增大、引流血与外周血相近且迅速凝固、连续3小时每小时超过200ml，都提示持续活动出血。穿刺液红白细胞比值更用于判断积血是否合并感染，不能单凭100∶1认定活动出血。",
+          "knowledgeConnections": [
+            "陈旧胸腔积血可因脱纤维蛋白作用不凝；新鲜持续出血较易凝，结合引流趋势和循环状态判断。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 4,
+      "sourceText": "血胸活动性出血的征象包括",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-05-07",
+      "page": 0,
+      "title": "第 5—7 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "options": [
+        {
+          "key": "q5-A",
+          "label": "加压包扎固定胸壁",
+          "displayKey": "A",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-B",
+          "label": "胸腔闭式引流",
+          "displayKey": "B",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-C",
+          "label": "穿刺排气减压",
+          "displayKey": "C",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-D",
+          "label": "静脉输血",
+          "displayKey": "D",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q6-A",
+          "label": "连枷胸",
+          "displayKey": "A",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-B",
+          "label": "张力性气胸",
+          "displayKey": "B",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-C",
+          "label": "创伤性窒息",
+          "displayKey": "C",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-D",
+          "label": "血胸",
+          "displayKey": "D",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q7-A",
+          "label": "气管左偏",
+          "displayKey": "A",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-B",
+          "label": "吸气时纵隔移向患侧",
+          "displayKey": "B",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-C",
+          "label": "左胸叩诊鼓音",
+          "displayKey": "C",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-D",
+          "label": "反常呼吸运动",
+          "displayKey": "D",
+          "category": "第 7 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "需要立即给予的处理是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 132,
+          "lectureId": "lecture-04",
+          "answer": [
+            "q5-B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 5 题选项",
+          "explanation": "已有中等量积血并气胸、肺压缩约70%，胸腔闭式引流可同时引流血和气、促进复张。单纯包扎只处理胸壁，输血不能替代清除胸腔积聚；本例也没有必须先针刺抢救的典型张力表现。",
+          "knowledgeConnections": [
+            "创伤性血气胸的治疗兼顾呼吸与循环；引流还能用于监测继续出血。"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "该患者最可能存在的情况是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 138,
+          "lectureId": "lecture-04",
+          "answer": [
+            "q6-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 6 题选项",
+          "explanation": "影像见胸腔积液，结合外伤、血红蛋白下降和心动过速，首先考虑血胸。题干不支持多根多处骨折造成的游离胸壁，也未给出张力性气胸的高压气体依据。",
+          "knowledgeConnections": [
+            "肋骨骨折可损伤肋间血管或肺组织，导致血胸、气胸，二者可以共存。"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "该患者最可能出现的其他体征是",
+          "sourceQuestion": 7,
+          "sourceParagraph": 144,
+          "lectureId": "lecture-04",
+          "answer": [
+            "q7-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 7 题选项",
+          "explanation": "该患者已证实较大气胸，胸腔含气区域叩诊可呈鼓音，故选C；积血区域则可能浊音。张力时气管多移向健侧，连枷胸的反常运动需要多根多处肋骨折这一基础。",
+          "knowledgeConnections": [
+            "气与液对叩诊的影响相反；混合血气胸可随体位及积聚位置出现不同体征。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": "5—7",
+      "sourceText": "男性，28岁。车祸后胸痛、呼吸困难半小时。曾咳出少量血痰。查体：P 118次/分，R 22次/分，BP 90/60mmHg，左侧胸壁皮肤淤青，无皮下气肿，左侧4、5、7肋骨触痛明显，可触及骨擦感，呼吸音减弱，心律齐，未闻及心脏杂音，肝脾肋下未触及，四肢活动尚可，病理反射未引出。辅助检查：Hb 100g/L，RBC 3.2×10^12/L，胸部X线示左侧4、5、7肋骨折，左侧气胸，左侧胸腔中等量积液，肺组织压缩约70%。需要立即给予的处理是 （接上题）该患者最可能存在的情况是 （接上题）该患者最可能出现的其他体征是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，28岁。车祸后胸痛、呼吸困难半小时。曾咳出少量血痰。查体：P 118次/分，R 22次/分，BP 90/60mmHg，左侧胸壁皮肤淤青，无皮下气肿，左侧4、5、7肋骨触痛明显，可触及骨擦感，呼吸音减弱，心律齐，未闻及心脏杂音，肝脾肋下未触及，四肢活动尚可，病理反射未引出。辅助检查：Hb 100g/L，RBC 3.2×10^12/L，胸部X线示左侧4、5、7肋骨折，左侧气胸，左侧胸腔中等量积液，肺组织压缩约70%。",
+      "sharedQuestionCount": 3
+    },
+    {
+      "id": "surgery-teacher-02-08",
+      "page": 0,
+      "title": "下列疾病中可引起纵隔扑动的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "闭合性气胸"
+        },
+        {
+          "key": "B",
+          "label": "开放性气胸"
+        },
+        {
+          "key": "C",
+          "label": "张力性气胸"
+        },
+        {
+          "key": "D",
+          "label": "进行性血气胸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "下列疾病中可引起纵隔扑动的是",
+          "sourceQuestion": 8,
+          "sourceParagraph": 150,
+          "lectureId": "lecture-04",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "开放性气胸的胸腔与外界相通，两侧胸腔压力在呼吸时不对称，可造成纵隔随呼吸往返摆动。闭合性或张力性气胸可使纵隔偏移，但不是该题所指的纵隔扑动。",
+          "knowledgeConnections": [
+            "纵隔扑动可加重呼吸循环障碍；固定向健侧移位与呼吸性往返摆动要分清。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 8,
+      "sourceText": "下列疾病中可引起纵隔扑动的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-09",
+      "page": 0,
+      "title": "食管癌手术治疗中，最常用的消化道重建方法是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胸部疾病",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "食管-食管端端吻合术"
+        },
+        {
+          "key": "B",
+          "label": "胃-食管重建术"
+        },
+        {
+          "key": "C",
+          "label": "空肠-食管重建术"
+        },
+        {
+          "key": "D",
+          "label": "结肠-食管重建术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "食管癌手术治疗中，最常用的消化道重建方法是",
+          "sourceQuestion": 9,
+          "sourceParagraph": 156,
+          "lectureId": "lecture-02",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "食管切除后通常优先用胃重建消化通道，血供可靠、长度合适且吻合相对少。结肠、空肠可用于胃不能使用等情况；广泛切除后通常不能将食管残端直接端端吻合。",
+          "knowledgeConnections": [
+            "食管替代器官需兼顾长度、血供和功能；术后要识别吻合口漏与狭窄。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 9,
+      "sourceText": "食管癌手术治疗中，最常用的消化道重建方法是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-10",
+      "page": 0,
+      "title": "急性化脓性腹膜炎的腹痛特点有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "多剧烈、持续性"
+        },
+        {
+          "key": "B",
+          "label": "多阵发性全腹痛"
+        },
+        {
+          "key": "C",
+          "label": "改变体位时疼痛加剧"
+        },
+        {
+          "key": "D",
+          "label": "以原发病变部位显著"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "急性化脓性腹膜炎的腹痛特点有",
+          "sourceQuestion": 10,
+          "sourceParagraph": 162,
+          "lectureId": "lecture-06",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "化脓性腹膜炎刺激壁层腹膜，常持续剧痛，咳嗽、体位变化等牵动腹膜时加重，原发病灶处往往最显著。阵发性全腹绞痛更应考虑机械性肠梗阻，故不选B。",
+          "knowledgeConnections": [
+            "壁层腹膜躯体感觉定位较清楚；早期内脏痛可模糊，累及壁层后出现压痛、反跳痛和肌紧张。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 10,
+      "sourceText": "急性化脓性腹膜炎的腹痛特点有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-11",
+      "page": 0,
+      "title": "男性，36岁。反复上腹部饥饿痛、夜间痛10年，近2周症状加重，今日午餐后出现中上腹…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "Murphy征"
+        },
+        {
+          "key": "B",
+          "label": "Cullen征"
+        },
+        {
+          "key": "C",
+          "label": "Courvoisier征"
+        },
+        {
+          "key": "D",
+          "label": "Peritoneal irritation征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "男性，36岁。反复上腹部饥饿痛、夜间痛10年，近2周症状加重，今日午餐后出现中上腹部剧烈疼痛1小时，伴呕吐3次，腹部检查见腹式呼吸消失。该患者最可能出现的体征是",
+          "sourceQuestion": 11,
+          "sourceParagraph": 168,
+          "lectureId": "lecture-06",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "多年饥饿痛、夜间痛提示十二指肠溃疡，突发剧痛、腹式呼吸消失提示穿孔后腹膜刺激征。Murphy征偏向胆囊炎，Cullen征为脐周瘀斑，Courvoisier征为黄疸伴无痛性胆囊肿大。",
+          "knowledgeConnections": [
+            "溃疡穿孔→胃肠内容物刺激腹膜；肝浊音界缩小／消失还提示腹腔游离气体。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 11,
+      "sourceText": "男性，36岁。反复上腹部饥饿痛、夜间痛10年，近2周症状加重，今日午餐后出现中上腹部剧烈疼痛1小时，伴呕吐3次，腹部检查见腹式呼吸消失。该患者最可能出现的体征是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-12",
+      "page": 0,
+      "title": "女性，27岁。因上腹部突发刀割样剧痛1小时急诊入院。查体：强迫体位，板状腹，全腹压…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "血性、淀粉酶含量高"
+        },
+        {
+          "key": "B",
+          "label": "血性恶臭"
+        },
+        {
+          "key": "C",
+          "label": "稀脓性略带臭气"
+        },
+        {
+          "key": "D",
+          "label": "黄色、浑浊、含胆汁或食物残渣"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "text": "女性，27岁。因上腹部突发刀割样剧痛1小时急诊入院。查体：强迫体位，板状腹，全腹压痛、反跳痛、肌紧张，右上腹为著，肝浊音界缩小，肠鸣音减弱。若行诊断性腹腔穿刺，穿刺液性质最可能是",
+          "sourceQuestion": 12,
+          "sourceParagraph": 174,
+          "lectureId": "lecture-06",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "突发刀割样腹痛、板状腹、肝浊音界缩小，符合胃十二指肠穿孔。穿刺液可黄色浑浊并含胆汁或食物残渣；血性且淀粉酶高更提示重症胰腺炎，恶臭脓液多提示远端肠道污染。",
+          "knowledgeConnections": [
+            "穿刺液性质与漏出器官内容物有关，需同时结合气腹、腹膜刺激征及病史。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 12,
+      "sourceText": "女性，27岁。因上腹部突发刀割样剧痛1小时急诊入院。查体：强迫体位，板状腹，全腹压痛、反跳痛、肌紧张，右上腹为著，肝浊音界缩小，肠鸣音减弱。若行诊断性腹腔穿刺，穿刺液性质最可能是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-13",
+      "page": 0,
+      "title": "男性，36岁。上腹剧痛半小时，疼痛蔓延至右下腹及全腹。查体：P 110次/分，BP…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "胃十二指肠疾病",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "禁食，胃肠减压"
+        },
+        {
+          "key": "B",
+          "label": "镇静镇痛，抗生素"
+        },
+        {
+          "key": "C",
+          "label": "阑尾切除手术"
+        },
+        {
+          "key": "D",
+          "label": "修补缝合手术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "text": "男性，36岁。上腹剧痛半小时，疼痛蔓延至右下腹及全腹。查体：P 110次/分，BP 130/80mmHg，全腹压痛、反跳痛、肌紧张，上腹部为著，板状腹，肠鸣音减弱。化验Hb 120g/L，WBC 11.5×10^9/L。该患者最佳的治疗措施是",
+          "sourceQuestion": 13,
+          "sourceParagraph": 180,
+          "lectureId": "lecture-05",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "疼痛起于上腹后蔓延右下腹和全腹、板状腹，符合消化性溃疡穿孔，胃内容物可沿右结肠旁沟下流。已有弥漫腹膜炎表现，需及时控制穿孔，不能误作原发阑尾炎或仅保守观察。",
+          "knowledgeConnections": [
+            "穿孔的右下腹痛是继发污染；与阑尾炎由脐周转向右下腹的典型转移痛路径不同。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 13,
+      "sourceText": "男性，36岁。上腹剧痛半小时，疼痛蔓延至右下腹及全腹。查体：P 110次/分，BP 130/80mmHg，全腹压痛、反跳痛、肌紧张，上腹部为著，板状腹，肠鸣音减弱。化验Hb 120g/L，WBC 11.5×10^9/L。该患者最佳的治疗措施是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-14",
+      "page": 0,
+      "title": "女性，72岁。胃癌根治术后第6天，突发上腹剧烈疼痛，逐渐加重，伴高热、恶心、呕吐、…",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "胃肠减压，立即手术"
+        },
+        {
+          "key": "B",
+          "label": "给予吗啡止痛"
+        },
+        {
+          "key": "C",
+          "label": "肠外营养，联合生长抑素"
+        },
+        {
+          "key": "D",
+          "label": "全身应用广谱抗生素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "text": "女性，72岁。胃癌根治术后第6天，突发上腹剧烈疼痛，逐渐加重，伴高热、恶心、呕吐、腹胀，全腹腹膜刺激征（+）。腹腔引流管引出咖啡色混浊液体，含肠内容物，腹部B超提示腹腔积液。该患者应采取的治疗措施有",
+          "sourceQuestion": 14,
+          "sourceParagraph": 186,
+          "lectureId": "lecture-06",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "胃切除术后发热、弥漫腹膜炎和引流出现肠内容物，提示吻合口等消化道瘘。治疗需减压、感染源控制及抗感染，并根据瘘和营养状态提供肠外营养等支持；单靠吗啡掩盖症状不能解决病因。",
+          "knowledgeConnections": [
+            "术后腹膜炎要找吻合口漏、残端漏；全身抗感染与局部充分引流缺一不可。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 14,
+      "sourceText": "女性，72岁。胃癌根治术后第6天，突发上腹剧烈疼痛，逐渐加重，伴高热、恶心、呕吐、腹胀，全腹腹膜刺激征（+）。腹腔引流管引出咖啡色混浊液体，含肠内容物，腹部B超提示腹腔积液。该患者应采取的治疗措施有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-02-15",
+      "page": 0,
+      "title": "“早期胃癌”这一概念所包含的内容有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "胃十二指肠疾病",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "病变局限于胃黏膜层内或黏膜下层，有淋巴结转移"
+        },
+        {
+          "key": "B",
+          "label": "病变局限于胃黏膜层内或黏膜下层，无淋巴结转移"
+        },
+        {
+          "key": "C",
+          "label": "病变浸润达浆膜层，无淋巴结转移"
+        },
+        {
+          "key": "D",
+          "label": "一点癌是早期胃癌的特殊类型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "“早期胃癌”这一概念所包含的内容有",
+          "sourceQuestion": 15,
+          "sourceParagraph": 192,
+          "lectureId": "lecture-05",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerRaw": "ABD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "早期胃癌以浸润深度不超过黏膜下层定义，不以有无淋巴结转移为界，因此A、B都属于。浸润达浆膜已非早期；一点癌属特殊微小早期病变，D可选。",
+          "knowledgeConnections": [
+            "胃癌早期／进展期与TNM不是同一分类轴；T1可再分黏膜内T1a、黏膜下T1b。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第2组",
+      "sourceQuestion": 15,
+      "sourceText": "“早期胃癌”这一概念所包含的内容有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-01",
+      "page": 0,
+      "title": "腹部损伤时腹膜炎症状出现最晚的器官是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "空肠"
+        },
+        {
+          "key": "B",
+          "label": "结肠"
+        },
+        {
+          "key": "C",
+          "label": "肝脏"
+        },
+        {
+          "key": "D",
+          "label": "脾脏"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "腹部损伤时腹膜炎症状出现最晚的器官是",
+          "sourceQuestion": 1,
+          "sourceParagraph": 199,
+          "lectureId": "lecture-07",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "结肠内容物含水少、较干，进入腹腔后扩散较慢，腹膜炎出现较迟；但细菌多，之后感染可很重，故选结肠破裂。讲义中脾破裂腹膜炎早而轻，肝破裂因血液含胆汁可早而重。",
+          "knowledgeConnections": [
+            "胃酸、胆汁、胰液刺激强；结肠破裂虽症状可能较迟，却可因细菌多而迅速形成严重感染。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 1,
+      "sourceText": "腹部损伤时腹膜炎症状出现最晚的器官是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-02-03",
+      "page": 0,
+      "title": "第 2—3 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "options": [
+        {
+          "key": "q2-A",
+          "label": "X线",
+          "displayKey": "A",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-B",
+          "label": "CT",
+          "displayKey": "B",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-C",
+          "label": "MRI",
+          "displayKey": "C",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q2-D",
+          "label": "B超",
+          "displayKey": "D",
+          "category": "第 2 题选项"
+        },
+        {
+          "key": "q3-A",
+          "label": "先探查胰腺，后探查肝脾",
+          "displayKey": "A",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-B",
+          "label": "先探查肝脾，后探查胃肠道",
+          "displayKey": "B",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-C",
+          "label": "先探查盆腔器官，后探查肝脾",
+          "displayKey": "C",
+          "category": "第 3 题选项"
+        },
+        {
+          "key": "q3-D",
+          "label": "最先探查肠系膜根部大血管",
+          "displayKey": "D",
+          "category": "第 3 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "为进一步明确诊断，急诊首选的检查是",
+          "sourceQuestion": 2,
+          "sourceParagraph": 205,
+          "lectureId": "lecture-07",
+          "answer": [
+            "q2-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 2 题选项",
+          "explanation": "既往左下胸外伤后有相对平静期，现突然休克和腹腔积液，应想到延迟性脾破裂。急诊床旁超声可迅速寻找腹腔游离液体；不稳定患者不应为CT、MRI延误复苏和止血。",
+          "knowledgeConnections": [
+            "脾被膜下血肿可延迟破裂；CT更适合循环相对稳定时评估脏器损伤。"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "该患者手术探查的顺序是",
+          "sourceQuestion": 3,
+          "sourceParagraph": 211,
+          "lectureId": "lecture-07",
+          "answer": [
+            "q3-B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 3 题选项",
+          "explanation": "本例最紧迫威胁为腹腔出血，探查时先找肝脾等实质器官及出血来源，再查胃肠等空腔脏器。并非所有腹部外伤均固定先查某一条大血管，应结合伤情优先控制危及生命的出血。",
+          "knowledgeConnections": [
+            "手术探查先止血后查漏，与实质器官出血、空腔脏器腹膜炎的不同主导风险相对应。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": "2—3",
+      "sourceText": "男性，24岁。背重物时突然晕倒2小时入院。查体：P 120次/分，R 30次/分，BP 80/60mmHg，面色苍白，腹胀，全腹轻度压痛及反跳痛，移动性浊音阳性，肠鸣音消失，左下胸有皮肤瘀斑痕迹。1周前因车祸撞击左下胸部，曾卧床休息2天。为进一步明确诊断，急诊首选的检查是 （接上题）该患者手术探查的顺序是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，24岁。背重物时突然晕倒2小时入院。查体：P 120次/分，R 30次/分，BP 80/60mmHg，面色苍白，腹胀，全腹轻度压痛及反跳痛，移动性浊音阳性，肠鸣音消失，左下胸有皮肤瘀斑痕迹。1周前因车祸撞击左下胸部，曾卧床休息2天。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-03-04",
+      "page": 0,
+      "title": "男，54岁，胃溃疡穿孔行修补缝合术后10天，体温39.1℃，黏液便4-6次/天，伴…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "直肠癌"
+        },
+        {
+          "key": "B",
+          "label": "盆腔脓肿"
+        },
+        {
+          "key": "C",
+          "label": "急性膀胱炎"
+        },
+        {
+          "key": "D",
+          "label": "细菌性痢疾"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "男，54岁，胃溃疡穿孔行修补缝合术后10天，体温39.1℃，黏液便4-6次/天，伴里急后重，肛门下坠感，尿频、尿痛、排尿困难。该患者最可能的诊断是",
+          "sourceQuestion": 4,
+          "sourceParagraph": 217,
+          "lectureId": "lecture-06",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "腹膜炎术后出现发热，同时有直肠刺激（里急后重、黏液便）和膀胱刺激（尿频、尿痛），定位于盆腔积脓。单纯膀胱炎难同时解释直肠刺激与腹部手术后的持续高热。",
+          "knowledgeConnections": [
+            "盆腔脓肿刺激直肠和膀胱；膈下脓肿则常有上腹、下胸及膈肌刺激表现。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 4,
+      "sourceText": "男，54岁，胃溃疡穿孔行修补缝合术后10天，体温39.1℃，黏液便4-6次/天，伴里急后重，肛门下坠感，尿频、尿痛、排尿困难。该患者最可能的诊断是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-05",
+      "page": 0,
+      "title": "男性，33岁。因急性穿孔性阑尾炎伴腹膜炎，行阑尾切除术后5天，患者自觉腹痛、腹胀，…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹部损伤与感染",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "直肠指诊"
+        },
+        {
+          "key": "B",
+          "label": "腹部B超"
+        },
+        {
+          "key": "C",
+          "label": "腹腔穿刺"
+        },
+        {
+          "key": "D",
+          "label": "腹部X线"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "男性，33岁。因急性穿孔性阑尾炎伴腹膜炎，行阑尾切除术后5天，患者自觉腹痛、腹胀，黏液便4-6次/天，伴下坠感、里急后重、尿频、排尿困难。查体：T 38.5℃，P 90次/分，R 15次/分，BP 120/90mmHg。化验血WBC 18×10^9/L。该患者首选的检查是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 223,
+          "lectureId": "lecture-06",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "阑尾穿孔术后发热合并明显直肠、膀胱刺激，怀疑盆腔脓肿。直肠指诊可在前壁触及压痛或波动，是简便的首选检查；超声、CT可进一步定位，不能以普通腹平片替代。",
+          "knowledgeConnections": [
+            "盆腔脓液受重力汇聚于低位，解释术后下坠感、里急后重及直肠前壁异常。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 5,
+      "sourceText": "男性，33岁。因急性穿孔性阑尾炎伴腹膜炎，行阑尾切除术后5天，患者自觉腹痛、腹胀，黏液便4-6次/天，伴下坠感、里急后重、尿频、排尿困难。查体：T 38.5℃，P 90次/分，R 15次/分，BP 120/90mmHg。化验血WBC 18×10^9/L。该患者首选的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-06",
+      "page": 0,
+      "title": "在阑尾切除时，下列常需要放置腹腔引流的情况是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "小肠与阑尾疾病",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "阑尾周围脓肿切开引流术"
+        },
+        {
+          "key": "B",
+          "label": "阑尾坏疽、穿孔，腹腔脓液较多"
+        },
+        {
+          "key": "C",
+          "label": "儿童急性化脓性阑尾炎手术"
+        },
+        {
+          "key": "D",
+          "label": "妊娠期急性化脓性阑尾炎手术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "在阑尾切除时，下列常需要放置腹腔引流的情况是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 229,
+          "lectureId": "lecture-09",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "AB",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "脓肿切开引流或坏疽穿孔伴较多脓液时，存在残余感染风险，可放置引流。单纯因为是儿童或妊娠患者，并不自动构成常规腹腔引流指征。",
+          "knowledgeConnections": [
+            "引流针对感染与漏的风险；不能以特殊人群身份代替局部污染程度判断。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 6,
+      "sourceText": "在阑尾切除时，下列常需要放置腹腔引流的情况是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-07",
+      "page": 0,
+      "title": "以下属于引起机械性肠梗阻的病因有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "小肠与阑尾疾病",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "肿瘤"
+        },
+        {
+          "key": "B",
+          "label": "小肠扭转"
+        },
+        {
+          "key": "C",
+          "label": "铅中毒"
+        },
+        {
+          "key": "D",
+          "label": "嵌顿疝"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "以下属于引起机械性肠梗阻的病因有",
+          "sourceQuestion": 7,
+          "sourceParagraph": 235,
+          "lectureId": "lecture-08",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerRaw": "ABD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "肿瘤堵塞、肠扭转、嵌顿疝均存在物理性通道障碍，属机械性梗阻。铅中毒可引起肠动力紊乱、肠绞痛等，不按本题归为机械性阻塞。",
+          "knowledgeConnections": [
+            "机械性梗阻早期可肠鸣音亢进、阵发绞痛；麻痹性梗阻多肠鸣音减弱或消失。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 7,
+      "sourceText": "以下属于引起机械性肠梗阻的病因有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-08",
+      "page": 0,
+      "title": "腹外疝的疝囊是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹外疝",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "壁层腹膜"
+        },
+        {
+          "key": "B",
+          "label": "脏层腹膜"
+        },
+        {
+          "key": "C",
+          "label": "腹横筋膜"
+        },
+        {
+          "key": "D",
+          "label": "腹内斜肌筋膜"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "腹外疝的疝囊是",
+          "sourceQuestion": 8,
+          "sourceParagraph": 241,
+          "lectureId": "lecture-12",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "疝囊由腹腔壁层腹膜向外突出形成。腹横筋膜、肌腱膜等构成疝被盖或薄弱区，脏层腹膜覆盖脏器表面，都不是疝囊本体。",
+          "knowledgeConnections": [
+            "疝环是缺损口，疝囊是腹膜，疝内容物可为肠管或大网膜，三者需逐层区分。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 8,
+      "sourceText": "腹外疝的疝囊是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-09",
+      "page": 0,
+      "title": "构成腹股沟管后壁的组织结构是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹外疝",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "腹股沟镰"
+        },
+        {
+          "key": "B",
+          "label": "腹内斜肌"
+        },
+        {
+          "key": "C",
+          "label": "腹外斜肌"
+        },
+        {
+          "key": "D",
+          "label": "腔隙韧带"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "构成腹股沟管后壁的组织结构是",
+          "sourceQuestion": 9,
+          "sourceParagraph": 247,
+          "lectureId": "lecture-12",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "腹股沟管后壁主要为腹横筋膜，内侧有腹股沟镰加强；题给选项中A符合这一加强结构。腹外斜肌腱膜主要构成前壁，腔隙韧带与股环内侧边界有关。",
+          "knowledgeConnections": [
+            "疝修补常加强后壁；直疝由腹股沟三角突出，斜疝经腹股沟深环进入。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 9,
+      "sourceText": "构成腹股沟管后壁的组织结构是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-10",
+      "page": 0,
+      "title": "男性，65岁。15小时前因咳嗽而突发右下腹剧烈疼痛，右侧阴囊亦肿胀疼痛。右侧腹股沟…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "腹外疝",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "无张力疝修补术"
+        },
+        {
+          "key": "B",
+          "label": "疝囊高位结扎术"
+        },
+        {
+          "key": "C",
+          "label": "Bassini法修补术"
+        },
+        {
+          "key": "D",
+          "label": "McVay法修补术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "男性，65岁。15小时前因咳嗽而突发右下腹剧烈疼痛，右侧阴囊亦肿胀疼痛。右侧腹股沟区呈梨形隆起，不能回纳。行急诊手术治疗，术中发现嵌顿的肠管已坏死，应采取的措施是",
+          "sourceQuestion": 10,
+          "sourceParagraph": 253,
+          "lectureId": "lecture-12",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "嵌顿肠管坏死提示绞窄且手术区域有污染，必须先处理坏死肠段，再行疝囊高位结扎等，通常避免同期污染条件下补片修补。B不是说只结扎而不处理坏死肠管，而是题给疝处理方式中最合适。",
+          "knowledgeConnections": [
+            "污染手术与补片感染风险相关；肠活力评估看颜色、蠕动、系膜动脉搏动及切缘出血。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 10,
+      "sourceText": "男性，65岁。15小时前因咳嗽而突发右下腹剧烈疼痛，右侧阴囊亦肿胀疼痛。右侧腹股沟区呈梨形隆起，不能回纳。行急诊手术治疗，术中发现嵌顿的肠管已坏死，应采取的措施是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-11",
+      "page": 0,
+      "title": "女性，30岁。内痔于大便用力时脱出于肛门外，不能自行缩回肛门内，用手难以回纳，则分…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "结直肠与肛管疾病",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "Ⅰ度"
+        },
+        {
+          "key": "B",
+          "label": "Ⅱ度"
+        },
+        {
+          "key": "C",
+          "label": "Ⅲ度"
+        },
+        {
+          "key": "D",
+          "label": "Ⅳ度"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "女性，30岁。内痔于大便用力时脱出于肛门外，不能自行缩回肛门内，用手难以回纳，则分度为",
+          "sourceQuestion": 11,
+          "sourceParagraph": 259,
+          "lectureId": "lecture-11",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Ⅰ度不脱出，Ⅱ度脱出可自行回纳，Ⅲ度需手助回纳，Ⅳ度不能回纳或回纳后立即脱出。本例用手难以还纳，按题意属于Ⅳ度，不是一般可手助回纳的Ⅲ度。",
+          "knowledgeConnections": [
+            "内痔位于齿状线上方，分度依据脱垂与回纳；疼痛明显时需考虑嵌顿、血栓或合并肛裂。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 11,
+      "sourceText": "女性，30岁。内痔于大便用力时脱出于肛门外，不能自行缩回肛门内，用手难以回纳，则分度为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-12",
+      "page": 0,
+      "title": "Glisson纤维鞘内包裹的管道有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "门静脉"
+        },
+        {
+          "key": "B",
+          "label": "肝静脉"
+        },
+        {
+          "key": "C",
+          "label": "肝动脉"
+        },
+        {
+          "key": "D",
+          "label": "肝外胆管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "text": "Glisson纤维鞘内包裹的管道有",
+          "sourceQuestion": 12,
+          "sourceParagraph": 265,
+          "lectureId": "lecture-13",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerRaw": "AC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "Glisson鞘包裹肝内门静脉、肝动脉及胆管分支。A、C符合，肝静脉走行于肝段间，不在该三联结构；D特意写肝外胆管，不能等同肝内门管区胆管。",
+          "knowledgeConnections": [
+            "门管区三联与肝静脉分布不同，正是肝段解剖和肝切除的重要基础。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 12,
+      "sourceText": "Glisson纤维鞘内包裹的管道有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-13",
+      "page": 0,
+      "title": "肝脏Couinaud分段法的主要依据是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "肝静脉和门静脉的分布"
+        },
+        {
+          "key": "B",
+          "label": "肝动脉和门静脉的分布"
+        },
+        {
+          "key": "C",
+          "label": "肝静脉和肝动脉的分布"
+        },
+        {
+          "key": "D",
+          "label": "肝内胆管的分布"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "text": "肝脏Couinaud分段法的主要依据是",
+          "sourceQuestion": 13,
+          "sourceParagraph": 271,
+          "lectureId": "lecture-13",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Couinaud功能分段综合肝内门静脉分支和肝静脉界面：门静脉系统供给各段，肝静脉常行于段间。只看肝动脉或胆管单一分布不足以表达其主要分段原则。",
+          "knowledgeConnections": [
+            "Glisson系统在肝段内分布，主要肝静脉标示段间平面；尾状叶血流及静脉引流有相对独立性。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 13,
+      "sourceText": "肝脏Couinaud分段法的主要依据是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-14",
+      "page": 0,
+      "title": "以下关于细菌性肝脓肿的描述错误的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "脓液多为棕褐色"
+        },
+        {
+          "key": "B",
+          "label": "大部分经胆管感染"
+        },
+        {
+          "key": "C",
+          "label": "右叶多见，常为单发"
+        },
+        {
+          "key": "D",
+          "label": "首选脓肿切开引流术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "text": "以下关于细菌性肝脓肿的描述错误的是",
+          "sourceQuestion": 14,
+          "sourceParagraph": 277,
+          "lectureId": "lecture-13",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "棕褐色“巧克力样”脓液、右叶单发更典型于阿米巴肝脓肿，故A、C不能当作细菌性肝脓肿的一般特点。细菌性者可胆源、多发，治疗通常抗菌药结合必要的经皮引流，并非一律首选切开。",
+          "knowledgeConnections": [
+            "阿米巴肝脓肿联系肠阿米巴感染；胆源性细菌感染可沿肝内胆管进入肝实质。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 14,
+      "sourceText": "以下关于细菌性肝脓肿的描述错误的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-15",
+      "page": 0,
+      "title": "女性，66岁。右上腹痛伴发热、寒战、恶心、乏力5天。糖尿病20年，胆石症胆囊切除术…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "静脉应用大剂量广谱抗生素"
+        },
+        {
+          "key": "B",
+          "label": "经皮穿刺或置管引流术"
+        },
+        {
+          "key": "C",
+          "label": "肝段或肝叶切除术"
+        },
+        {
+          "key": "D",
+          "label": "应用保肝药物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "女性，66岁。右上腹痛伴发热、寒战、恶心、乏力5天。糖尿病20年，胆石症胆囊切除术后2年。查体：巩膜黄染，心肺未见异常，肝肋下2cm，压痛。血常规：WBC 16×10^9/L，N 0.85。B超见肝内多发液性暗区，最大者直径1.3cm。该患者目前最重要的治疗是",
+          "sourceQuestion": 15,
+          "sourceParagraph": 283,
+          "lectureId": "lecture-13",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "糖尿病、胆道手术史、寒战高热和肝内多发小液性病灶提示细菌性肝脓肿。病灶最大仅1.3cm，初始最重要是足量静脉抗感染；是否引流取决于大小、液化、反应等，不能直接按大脓肿处理。",
+          "knowledgeConnections": [
+            "多发小肝脓肿常先药物治疗；较大、液化充分、药物控制差时才突出经皮引流价值。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 15,
+      "sourceText": "女性，66岁。右上腹痛伴发热、寒战、恶心、乏力5天。糖尿病20年，胆石症胆囊切除术后2年。查体：巩膜黄染，心肺未见异常，肝肋下2cm，压痛。血常规：WBC 16×10^9/L，N 0.85。B超见肝内多发液性暗区，最大者直径1.3cm。该患者目前最重要的治疗是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-16",
+      "page": 0,
+      "title": "肝功能Child-Pugh分级的依据有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "血清胆红素值"
+        },
+        {
+          "key": "B",
+          "label": "凝血酶原延长时间"
+        },
+        {
+          "key": "C",
+          "label": "是否存在腹水及其程度"
+        },
+        {
+          "key": "D",
+          "label": "是否存在食管静脉曲张及其程度"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "text": "肝功能Child-Pugh分级的依据有",
+          "sourceQuestion": 16,
+          "sourceParagraph": 289,
+          "lectureId": "lecture-14",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerRaw": "ABC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "Child-Pugh按胆红素、白蛋白、凝血功能、腹水和肝性脑病评分。选项中A、B、C属于该五项；食管静脉曲张反映门静脉高压，不是此分级的独立评分项。",
+          "knowledgeConnections": [
+            "肝功能分级评估储备能力与手术风险，门静脉压力相关并发症则需另作判断。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 16,
+      "sourceText": "肝功能Child-Pugh分级的依据有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-03-17",
+      "page": 0,
+      "title": "关于门静脉高压症的治疗，下列说法正确的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "肝功能Child C级也可以采取手术治疗"
+        },
+        {
+          "key": "B",
+          "label": "肝功能Child C级也可以采取经颈静脉肝内门体分流术"
+        },
+        {
+          "key": "C",
+          "label": "无出血史的患者多倾向于内科保守治疗"
+        },
+        {
+          "key": "D",
+          "label": "发生出血时采用内镜下食管静脉曲张套扎术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "text": "关于门静脉高压症的治疗，下列说法正确的是",
+          "sourceQuestion": 17,
+          "sourceParagraph": 295,
+          "lectureId": "lecture-14",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerRaw": "BCD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "未出血者通常先内科预防，活动出血可用内镜套扎等止血；Child C级一般不适宜常规门脉高压择期外科手术。TIPS可用于部分经筛选的重症患者，但并非所有Child C都适用，需考虑肝衰、脑病等风险，B为“可以”而非无条件推荐。",
+          "knowledgeConnections": [
+            "TIPS降低门静脉压力却使部分血流绕过肝脏，故止血获益与肝性脑病风险需同时掌握。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第3组",
+      "sourceQuestion": 17,
+      "sourceText": "关于门静脉高压症的治疗，下列说法正确的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-01",
+      "page": 0,
+      "title": "先天性胆道闭锁的手术治疗时机宜选择在出生后",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "2个月内"
+        },
+        {
+          "key": "B",
+          "label": "4个月内"
+        },
+        {
+          "key": "C",
+          "label": "6个月内"
+        },
+        {
+          "key": "D",
+          "label": "8个月内"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "先天性胆道闭锁的手术治疗时机宜选择在出生后",
+          "sourceQuestion": 1,
+          "sourceParagraph": 302,
+          "lectureId": "lecture-16",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "先天性胆道闭锁会使肝脏持续胆汁淤积并逐渐纤维化，Kasai手术强调尽早进行，传统题目以出生后2个月内为优选窗口。不能因为仍可能手术而把4—8个月当作理想时机。",
+          "knowledgeConnections": [
+            "婴儿持续黄疸、灰白便提示胆汁排出障碍；手术时机影响保留自体肝脏的机会。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 1,
+      "sourceText": "先天性胆道闭锁的手术治疗时机宜选择在出生后",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-02",
+      "page": 0,
+      "title": "行腹腔镜胆囊切除术时需关注Calot三角，其内经过的重要结构不包括",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "胆囊动脉"
+        },
+        {
+          "key": "B",
+          "label": "肝右动脉"
+        },
+        {
+          "key": "C",
+          "label": "肝门静脉"
+        },
+        {
+          "key": "D",
+          "label": "副右肝管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "行腹腔镜胆囊切除术时需关注Calot三角，其内经过的重要结构不包括",
+          "sourceQuestion": 2,
+          "sourceParagraph": 308,
+          "lectureId": "lecture-16",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Calot／胆囊三角解剖需警惕胆囊动脉、变异肝右动脉和异常胆管。门静脉不作为该三角内常见需要辨认的游离结构，故选C；不能据此认为肝门部操作无门静脉风险。",
+          "knowledgeConnections": [
+            "胆囊切除的安全关键是辨清胆囊管、胆囊动脉及胆总管，解剖变异可造成误夹或胆管损伤。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 2,
+      "sourceText": "行腹腔镜胆囊切除术时需关注Calot三角，其内经过的重要结构不包括",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-03",
+      "page": 0,
+      "title": "下列疾病中一般无转氨酶升高的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "急性胆囊炎"
+        },
+        {
+          "key": "B",
+          "label": "胆囊癌"
+        },
+        {
+          "key": "C",
+          "label": "肝内胆管结石"
+        },
+        {
+          "key": "D",
+          "label": "肝脓肿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "下列疾病中一般无转氨酶升高的是",
+          "sourceQuestion": 3,
+          "sourceParagraph": 314,
+          "lectureId": "lecture-16",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "胆囊癌局限于胆囊而尚无肝侵犯、胆道梗阻时，转氨酶常无明显升高；其他选项更易因炎症或肝实质受累升高。B是一般趋势，晚期胆囊癌并非永远肝酶正常。",
+          "knowledgeConnections": [
+            "ALT／AST偏重肝细胞损伤，ALP／GGT及结合胆红素偏重胆汁淤积；不能只靠正常肝酶排除肿瘤。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 3,
+      "sourceText": "下列疾病中一般无转氨酶升高的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-04",
+      "page": 0,
+      "title": "女性，58岁。因胆石症合并左肝外叶萎缩，行左肝外叶及胆囊切除、胆总管切开取石、T管…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "腹部B超"
+        },
+        {
+          "key": "B",
+          "label": "MRCP"
+        },
+        {
+          "key": "C",
+          "label": "PTC"
+        },
+        {
+          "key": "D",
+          "label": "经T管胆道造影"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "女性，58岁。因胆石症合并左肝外叶萎缩，行左肝外叶及胆囊切除、胆总管切开取石、T管引流。术后2周来院复查，为明确胆总管是否残留结石，最重要的检查是",
+          "sourceQuestion": 4,
+          "sourceParagraph": 320,
+          "lectureId": "lecture-16",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "已有T管通道时，经T管胆道造影可直接观察残余结石、胆道通畅及引流情况，是本题最直接的方法。它常用于拔管前评估；普通超声可能漏掉胆总管小结石。",
+          "knowledgeConnections": [
+            "T管造影既查充盈缺损，也看远端排流；拔管需结合瘘道形成和夹管试验。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 4,
+      "sourceText": "女性，58岁。因胆石症合并左肝外叶萎缩，行左肝外叶及胆囊切除、胆总管切开取石、T管引流。术后2周来院复查，为明确胆总管是否残留结石，最重要的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-05-06",
+      "page": 0,
+      "title": "第 5—6 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "med-lecture-23"
+      ],
+      "options": [
+        {
+          "key": "q5-A",
+          "label": "消化性溃疡急性穿孔",
+          "displayKey": "A",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-B",
+          "label": "急性胆囊炎",
+          "displayKey": "B",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-C",
+          "label": "急性胰腺炎",
+          "displayKey": "C",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-D",
+          "label": "急性梗阻性化脓性胆管炎",
+          "displayKey": "D",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q6-A",
+          "label": "禁食补液、胃肠减压",
+          "displayKey": "A",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-B",
+          "label": "使用吗啡镇痛",
+          "displayKey": "B",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-C",
+          "label": "使用生长抑素",
+          "displayKey": "C",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-D",
+          "label": "使用奥美拉唑",
+          "displayKey": "D",
+          "category": "第 6 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "根据上述资料，可初步排除的诊断是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 326,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "q5-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 5 题选项",
+          "explanation": "饱餐后持续上腹痛放射腰背、显著淀粉酶升高最支持急性胰腺炎。无寒战高热和明显黄疸，使急性梗阻性化脓性胆管炎相对最不支持，故D为本题相对排除项；单凭没有典型三联征不能临床绝对排除胆管炎。",
+          "knowledgeConnections": [
+            "胆管炎重视腹痛、寒战高热、黄疸；胰腺炎重视持续上腹痛及消化酶／影像证据，胆源性时可相互关联。"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "该患者确立诊断后，不适合的治疗措施是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 332,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "q6-B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 6 题选项",
+          "explanation": "吗啡可加重Oddi括约肌痉挛，故讲义不选择常用吗啡止痛。急性胰腺炎的基础处理包括禁食、补液、必要时胃肠减压及抑制胰液分泌；镇痛可按讲义选择哌替啶。",
+          "knowledgeConnections": [
+            "胰腺炎处理以复苏、镇痛、病因和器官功能支持为核心，胆源性者还要评估胆道梗阻。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": "5—6",
+      "sourceText": "男性，51岁。上腹部持续性疼痛3天，加重1天就诊。3天前饱餐后出现上腹疼痛，为持续性绞痛，向腰背部放射，伴频繁恶心、呕吐，呕吐物为胃内容物。在社区经输液、抗炎、抑酸等治疗后，症状稍缓解。1天前上腹疼痛加剧，并向全腹蔓延，恶心、呕吐、腹胀明显。无畏寒、高热、黄疸及腹泻。肛门无排气、排便，小便量少。查体：T 38.7℃，P 108次/分，R 20次/分，BP 100/70mmHg。急性病容，皮肤巩膜无黄染。全腹饱满、压痛，轻度反跳痛及肌紧张，肝脾肋下未及，移动性浊音阳性，肠鸣音弱。血常规：Hb 125g/L，WBC 12.6×10^9/L；血淀粉酶1500U/L。肝功能：ALB 35.5g/L，ALT 64U/L，TBil 20.1μmol/L。根据上述资料，可初步排除的诊断是 （接上题）该患者确立诊断后，不适合的治疗措施是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，51岁。上腹部持续性疼痛3天，加重1天就诊。3天前饱餐后出现上腹疼痛，为持续性绞痛，向腰背部放射，伴频繁恶心、呕吐，呕吐物为胃内容物。在社区经输液、抗炎、抑酸等治疗后，症状稍缓解。1天前上腹疼痛加剧，并向全腹蔓延，恶心、呕吐、腹胀明显。无畏寒、高热、黄疸及腹泻。肛门无排气、排便，小便量少。查体：T 38.7℃，P 108次/分，R 20次/分，BP 100/70mmHg。急性病容，皮肤巩膜无黄染。全腹饱满、压痛，轻度反跳痛及肌紧张，肝脾肋下未及，移动性浊音阳性，肠鸣音弱。血常规：Hb 125g/L，WBC 12.6×10^9/L；血淀粉酶1500U/L。肝功能：ALB 35.5g/L，ALT 64U/L，TBil 20.1μmol/L。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-04-07-09",
+      "page": 0,
+      "title": "第 7—9 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "q7-A",
+          "label": "抗休克同时紧急手术",
+          "displayKey": "A",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-B",
+          "label": "先抗休克，待好转后及时手术",
+          "displayKey": "B",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-C",
+          "label": "先使用抗生素，疗效不佳时及时手术",
+          "displayKey": "C",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q7-D",
+          "label": "先使用糖皮质激素，病情稳定后及时手术",
+          "displayKey": "D",
+          "category": "第 7 题选项"
+        },
+        {
+          "key": "q8-A",
+          "label": "十二指肠上段",
+          "displayKey": "A",
+          "category": "第 8 题选项"
+        },
+        {
+          "key": "q8-B",
+          "label": "十二指肠后段",
+          "displayKey": "B",
+          "category": "第 8 题选项"
+        },
+        {
+          "key": "q8-C",
+          "label": "十二指肠胰腺段",
+          "displayKey": "C",
+          "category": "第 8 题选项"
+        },
+        {
+          "key": "q8-D",
+          "label": "十二指肠壁内段",
+          "displayKey": "D",
+          "category": "第 8 题选项"
+        },
+        {
+          "key": "q9-A",
+          "label": "正常现象",
+          "displayKey": "A",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-B",
+          "label": "合并肝内胆管结石",
+          "displayKey": "B",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-C",
+          "label": "胆总管远端不通畅",
+          "displayKey": "C",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-D",
+          "label": "肝脏功能障碍",
+          "displayKey": "D",
+          "category": "第 9 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "该患者明确诊断后的治疗原则是",
+          "sourceQuestion": 7,
+          "sourceParagraph": 338,
+          "lectureId": "lecture-16",
+          "answer": [
+            "q7-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 7 题选项",
+          "explanation": "腹痛、寒战高热、黄疸加休克和精神异常，符合重症急性胆管炎的Reynolds五联征。抗休克与抗感染需立即进行，同时尽快解除胆道梗阻，不能等待药物治疗“无效”或循环完全恢复再引流。",
+          "knowledgeConnections": [
+            "胆道高压使感染胆汁入血，单用抗菌药不能消除持续梗阻；现代减压方式可为内镜、经皮或手术，取决于病情与条件。"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "施行胆总管减压、引流术多在胆总管的",
+          "sourceQuestion": 8,
+          "sourceParagraph": 344,
+          "lectureId": "lecture-16",
+          "answer": [
+            "q8-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 8 题选项",
+          "explanation": "胆总管十二指肠上段较表浅、便于显露，是传统胆总管切开减压及T管引流的常用部位；后段、胰腺段及壁内段位置更深，邻近结构复杂。",
+          "knowledgeConnections": [
+            "胆总管由肝十二指肠韧带向胰头及十二指肠壁内走行，解剖层次决定操作风险。"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "术后1周，T管每天引流约400-600ml，最可能的原因是",
+          "sourceQuestion": 9,
+          "sourceParagraph": 350,
+          "lectureId": "lecture-16",
+          "answer": [
+            "q9-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 9 题选项",
+          "explanation": "讲义所列T管正常引流量约200—300ml／日，持续400—600ml／日属于引流偏多，提示胆汁难以向十二指肠排出，应考虑T管远端胆管不畅，故选C。需结合引流趋势及胆道造影判断梗阻。",
+          "knowledgeConnections": [
+            "外引流量受到肝胆汁分泌量、胆道水肿、T管位置及十二指肠通畅影响，量大不等于某一唯一病因。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": "7—9",
+      "sourceText": "女性，48岁。1天前饮酒后突发右上腹绞痛，呈阵发性，伴恶心呕吐、浓茶尿。查体：嗜睡，神志不清，T 39.2℃，P 130次/分，R 18次/分，BP 90/60mmHg，皮肤巩膜黄染，剑突下压痛，腹肌紧张。该患者明确诊断后的治疗原则是 （接上题）施行胆总管减压、引流术多在胆总管的 （接上题）术后1周，T管每天引流约400-600ml，最可能的原因是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "女性，48岁。1天前饮酒后突发右上腹绞痛，呈阵发性，伴恶心呕吐、浓茶尿。查体：嗜睡，神志不清，T 39.2℃，P 130次/分，R 18次/分，BP 90/60mmHg，皮肤巩膜黄染，剑突下压痛，腹肌紧张。",
+      "sharedQuestionCount": 3
+    },
+    {
+      "id": "surgery-teacher-04-10",
+      "page": 0,
+      "title": "肝门部胆管癌患者的肿瘤侵犯右肝管，Bismuth-Corlett分型是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "Ⅰ型"
+        },
+        {
+          "key": "B",
+          "label": "Ⅱ型"
+        },
+        {
+          "key": "C",
+          "label": "Ⅲ型"
+        },
+        {
+          "key": "D",
+          "label": "Ⅳ型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "肝门部胆管癌患者的肿瘤侵犯右肝管，Bismuth-Corlett分型是",
+          "sourceQuestion": 10,
+          "sourceParagraph": 356,
+          "lectureId": "lecture-16",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Bismuth-CorletteⅠ型未达左右肝管汇合部，Ⅱ型达汇合部，Ⅲ型进一步累及一侧肝管，Ⅳ型累及两侧；右侧为Ⅲa型，左侧为Ⅲb型。选项只列大类，故选Ⅲ型。",
+          "knowledgeConnections": [
+            "该分型描述胆管纵向受累范围，不等同肿瘤全部TNM分期；左右受累影响切除方案。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 10,
+      "sourceText": "肝门部胆管癌患者的肿瘤侵犯右肝管，Bismuth-Corlett分型是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-11-12",
+      "page": 0,
+      "title": "第 11—12 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "options": [
+        {
+          "key": "q11-A",
+          "label": "选择性肝动脉造影",
+          "displayKey": "A",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-B",
+          "label": "腹部CT",
+          "displayKey": "B",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-C",
+          "label": "MRCP",
+          "displayKey": "C",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-D",
+          "label": "放射性核素肝胆显像",
+          "displayKey": "D",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q12-A",
+          "label": "胰、十二指肠",
+          "displayKey": "A",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-B",
+          "label": "肝外胆管",
+          "displayKey": "B",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-C",
+          "label": "胆囊、尾叶肝管",
+          "displayKey": "C",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-D",
+          "label": "门静脉、肝动脉周围脂肪、淋巴组织",
+          "displayKey": "D",
+          "category": "第 12 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "为进一步明确诊断，选择的检查是",
+          "sourceQuestion": 11,
+          "sourceParagraph": 362,
+          "lectureId": "lecture-16",
+          "answer": [
+            "q11-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 11 题选项",
+          "explanation": "进行性无痛性黄疸、肝内胆管扩张而胆总管不扩张，且胆囊萎缩，提示梗阻位于肝门部高位。MRCP可无创显示胆管树和阻塞范围，对明确定位最合适。",
+          "knowledgeConnections": [
+            "低位胆管或胰头梗阻可使胆囊增大；高于胆囊管汇入口的梗阻常无胆囊肿大。"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "诊断明确后，该患者手术治疗时切除的范围不包括",
+          "sourceQuestion": 12,
+          "sourceParagraph": 368,
+          "lectureId": "lecture-16",
+          "answer": [
+            "q12-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 12 题选项",
+          "explanation": "本例定位为肝门部胆管癌，切除重点是受累肝外胆管、胆囊及相关肝组织、周围淋巴等结构。胰十二指肠切除主要用于远端胆管、壶腹或胰头病变，故A不属于该病例常规切除范围。",
+          "knowledgeConnections": [
+            "同样是梗阻性黄疸，手术方式随高位／低位定位而变，不能所有胆管癌都套用Whipple术。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": "11—12",
+      "sourceText": "女性，57岁。皮肤、巩膜逐渐发黄1个月，加重1周。无腹痛、寒战、发热。既往无乙肝病史。查体：皮肤巩膜黄染。全腹软，无压痛，未扪及包块，肝脾肋缘下未及。B超：胆囊萎缩，肝内胆管扩张，胆总管直径0.4cm。为进一步明确诊断，选择的检查是 （接上题）诊断明确后，该患者手术治疗时切除的范围不包括",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "女性，57岁。皮肤、巩膜逐渐发黄1个月，加重1周。无腹痛、寒战、发热。既往无乙肝病史。查体：皮肤巩膜黄染。全腹软，无压痛，未扪及包块，肝脾肋缘下未及。B超：胆囊萎缩，肝内胆管扩张，胆总管直径0.4cm。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-04-13",
+      "page": 0,
+      "title": "男性，40岁。晚餐后5小时开始上腹疼痛，向左肩、腰背部放射，恶心、呕吐、腹胀。既往…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "med-lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "测定血、尿淀粉酶"
+        },
+        {
+          "key": "B",
+          "label": "腹腔穿刺液测定淀粉酶"
+        },
+        {
+          "key": "C",
+          "label": "腹部B超"
+        },
+        {
+          "key": "D",
+          "label": "MRCP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "text": "男性，40岁。晚餐后5小时开始上腹疼痛，向左肩、腰背部放射，恶心、呕吐、腹胀。既往胆石症病史。查体：R 24次/分，T 38.9℃，BP 90/75mmHg，巩膜可疑黄染，全腹压痛，以上腹部显著，伴肌紧张和反跳痛，移动性浊音阳性，血WBC 16×10^9/L，中性粒细胞89%。为明确诊断，最有价值的检查是",
+          "sourceQuestion": 13,
+          "sourceParagraph": 374,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "饱餐后上腹痛向背部放射、腹水和腹膜刺激提示重症胰腺炎。已有腹腔渗出液时，穿刺液淀粉酶显著升高可提供直接依据；题目因此选择B，而非仅问无创首选筛查。",
+          "knowledgeConnections": [
+            "胰酶漏入腹腔可形成高淀粉酶渗出液；血淀粉酶的高低并不与坏死范围成正比。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 13,
+      "sourceText": "男性，40岁。晚餐后5小时开始上腹疼痛，向左肩、腰背部放射，恶心、呕吐、腹胀。既往胆石症病史。查体：R 24次/分，T 38.9℃，BP 90/75mmHg，巩膜可疑黄染，全腹压痛，以上腹部显著，伴肌紧张和反跳痛，移动性浊音阳性，血WBC 16×10^9/L，中性粒细胞89%。为明确诊断，最有价值的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-14",
+      "page": 0,
+      "title": "男性，39岁。腹胀1周。2个月前曾患急性胰腺炎，经治疗后病情好转。查体：T 36.…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "med-lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "胰腺脓肿"
+        },
+        {
+          "key": "B",
+          "label": "门静脉血栓"
+        },
+        {
+          "key": "C",
+          "label": "慢性胰腺炎"
+        },
+        {
+          "key": "D",
+          "label": "胰腺假性囊肿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "text": "男性，39岁。腹胀1周。2个月前曾患急性胰腺炎，经治疗后病情好转。查体：T 36.8℃，腹部平软，上腹部可触及一包块，肝脾肋下未触及，移动性浊音阴性。最可能的诊断是",
+          "sourceQuestion": 14,
+          "sourceParagraph": 380,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "急性胰腺炎后约2个月出现上腹包块、无明显发热及全身感染表现，首先考虑胰腺假性囊肿。假性囊肿有纤维性／肉芽组织壁而无真正上皮衬里；感染坏死积聚需结合影像区分。",
+          "knowledgeConnections": [
+            "时间和感染征象有助区别早期液体积聚、假性囊肿及包裹性坏死，不能把所有胰腺炎后包块都叫脓肿。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 14,
+      "sourceText": "男性，39岁。腹胀1周。2个月前曾患急性胰腺炎，经治疗后病情好转。查体：T 36.8℃，腹部平软，上腹部可触及一包块，肝脾肋下未触及，移动性浊音阴性。最可能的诊断是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-15",
+      "page": 0,
+      "title": "能反映急性胰腺炎疾病严重程度的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "med-lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "休克"
+        },
+        {
+          "key": "B",
+          "label": "尿糖增高"
+        },
+        {
+          "key": "C",
+          "label": "血钙降低"
+        },
+        {
+          "key": "D",
+          "label": "血淀粉酶明显升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "能反映急性胰腺炎疾病严重程度的是",
+          "sourceQuestion": 15,
+          "sourceParagraph": 386,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerRaw": "AC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "休克提示严重循环受损，低钙可与脂肪坏死、皂化及全身炎症相关，故A、C提示重症。尿糖并非特异严重度指标，淀粉酶很高也不等于坏死广泛；现行重症判断更重视持续器官衰竭。",
+          "knowledgeConnections": [
+            "脂肪坏死与钙皂形成联系病理；血淀粉酶用于诊断线索，与器官功能严重度分开理解。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 15,
+      "sourceText": "能反映急性胰腺炎疾病严重程度的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-04-16",
+      "page": 0,
+      "title": "男性，45岁。急性胰腺炎患者，静脉应用广谱抗生素等非手术治疗1周后，腹痛、腹胀加重…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "肝胆胰疾病",
+      "lectureIds": [
+        "med-lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "检查血脂肪酶了解病情变化"
+        },
+        {
+          "key": "B",
+          "label": "腹腔穿刺检测渗出液淀粉酶含量"
+        },
+        {
+          "key": "C",
+          "label": "腹部平片了解有无肠麻痹"
+        },
+        {
+          "key": "D",
+          "label": "CT检查注意是否发生胰腺坏死"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "text": "男性，45岁。急性胰腺炎患者，静脉应用广谱抗生素等非手术治疗1周后，腹痛、腹胀加重，体温再度升高。此时应选择最有诊断意义的检查是",
+          "sourceQuestion": 16,
+          "sourceParagraph": 392,
+          "lectureId": "med-lecture-23",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "保守治疗后病情反而加重且再次发热，需要寻找坏死、积液及感染等局部并发症，CT可直接评价胰腺和周围组织。单次复查消化酶或腹平片不能可靠判断有无胰腺坏死。",
+          "knowledgeConnections": [
+            "增强CT用于评价坏死及并发症；是否感染仍需综合气体征、培养和临床，不以发热单独断定。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第4组",
+      "sourceQuestion": 16,
+      "sourceText": "男性，45岁。急性胰腺炎患者，静脉应用广谱抗生素等非手术治疗1周后，腹痛、腹胀加重，体温再度升高。此时应选择最有诊断意义的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-01",
+      "page": 0,
+      "title": "周围血管疾病用测定双侧肢体皮肤温差的方法判断动脉血流减少情况，温度相差至少应大于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "周围血管疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "1.0℃"
+        },
+        {
+          "key": "B",
+          "label": "1.5℃"
+        },
+        {
+          "key": "C",
+          "label": "2.0℃"
+        },
+        {
+          "key": "D",
+          "label": "2.5℃"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "周围血管疾病用测定双侧肢体皮肤温差的方法判断动脉血流减少情况，温度相差至少应大于",
+          "sourceQuestion": 1,
+          "sourceParagraph": 399,
+          "lectureId": "lecture-17",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "按讲义周围动脉病检查口径，两侧肢体皮温差超过2℃提示一侧动脉供血减少。该比较须在相同环境和对应部位进行，不能将一次皮温读数代替血流动力学检查。",
+          "knowledgeConnections": [
+            "动脉缺血可伴皮温低、颜色苍白及脉搏弱；踝肱指数、超声等能进一步定位和评估程度。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 1,
+      "sourceText": "周围血管疾病用测定双侧肢体皮肤温差的方法判断动脉血流减少情况，温度相差至少应大于",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-02",
+      "page": 0,
+      "title": "以下关于雷诺综合征的描述，正确的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "周围血管疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "多见于青壮年男性"
+        },
+        {
+          "key": "B",
+          "label": "病变多累及双侧手指"
+        },
+        {
+          "key": "C",
+          "label": "动脉搏动减弱或消失，伴血管杂音"
+        },
+        {
+          "key": "D",
+          "label": "常用的治疗药物有胍乙啶和普萘洛尔"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "以下关于雷诺综合征的描述，正确的是",
+          "sourceQuestion": 2,
+          "sourceParagraph": 405,
+          "lectureId": "lecture-17",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "雷诺现象是寒冷或情绪刺激下末梢小动脉痉挛，常累及双侧手指。青年女性较常见；大动脉搏动一般仍可触及，不能套用闭塞性动脉病的脉搏消失和杂音；普萘洛尔还可能加重末梢血管痉挛。",
+          "knowledgeConnections": [
+            "手指白→紫→红与缺血、缺氧及再灌注有关；伴溃疡或系统性表现时需考虑继发性结缔组织病。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 2,
+      "sourceText": "以下关于雷诺综合征的描述，正确的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-03",
+      "page": 0,
+      "title": "闭塞性脉管炎患者在初诊时最重要的医嘱是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "周围血管疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "卧床休息"
+        },
+        {
+          "key": "B",
+          "label": "使用止痛药"
+        },
+        {
+          "key": "C",
+          "label": "注意保暖"
+        },
+        {
+          "key": "D",
+          "label": "立即戒烟"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "闭塞性脉管炎患者在初诊时最重要的医嘱是",
+          "sourceQuestion": 3,
+          "sourceParagraph": 411,
+          "lectureId": "lecture-17",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "吸烟与血栓闭塞性脉管炎的发生、进展密切相关，完全戒烟是最重要的基础措施。止痛和保暖只能改善症状，不能代替切断促发因素；保暖还应避免烫伤缺血皮肤。",
+          "knowledgeConnections": [
+            "血栓闭塞性脉管炎常见青壮年吸烟者，可合并游走性浅静脉炎；与动脉粥样硬化危险因素组合不同。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 3,
+      "sourceText": "闭塞性脉管炎患者在初诊时最重要的医嘱是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-04",
+      "page": 0,
+      "title": "男性，12岁。反复左腰部胀痛2年。查体：左腰部包块，质软，呈囊性感。B超提示左肾积…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "泌尿外科",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "血BUN、Cr"
+        },
+        {
+          "key": "B",
+          "label": "KUB"
+        },
+        {
+          "key": "C",
+          "label": "放射性核素肾显像"
+        },
+        {
+          "key": "D",
+          "label": "逆行尿路造影"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "男性，12岁。反复左腰部胀痛2年。查体：左腰部包块，质软，呈囊性感。B超提示左肾积水，肾皮质变薄。为了解左肾实质损害程度及分析肾功能，首选的检查是",
+          "sourceQuestion": 4,
+          "sourceParagraph": 417,
+          "lectureId": "lecture-19",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "需要评价的是左肾单侧功能和引流，而非仅看两肾总功能，放射性核素肾显像可给出分肾功能信息。BUN、肌酐可被健侧代偿掩盖，KUB主要观察结石／形态，不能替代分肾功能评价。",
+          "knowledgeConnections": [
+            "梗阻性肾积水的治疗要综合皮质厚度、分肾功能及解除梗阻后的恢复潜力。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 4,
+      "sourceText": "男性，12岁。反复左腰部胀痛2年。查体：左腰部包块，质软，呈囊性感。B超提示左肾积水，肾皮质变薄。为了解左肾实质损害程度及分析肾功能，首选的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-05",
+      "page": 0,
+      "title": "肾结核的血尿特点是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "泌尿外科",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "先有全程血尿，后有膀胱刺激征"
+        },
+        {
+          "key": "B",
+          "label": "先有终末血尿，后有膀胱刺激征"
+        },
+        {
+          "key": "C",
+          "label": "先有膀胱刺激征，后有全程血尿"
+        },
+        {
+          "key": "D",
+          "label": "先有膀胱刺激征，后有终末血尿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "肾结核的血尿特点是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 423,
+          "lectureId": "lecture-18",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "肾结核常先有膀胱刺激症状，原因是结核病变经尿液播散累及膀胱；可出现终末血尿，故选D。无痛性全程血尿更应优先考虑泌尿系肿瘤等，而非机械套入结核典型过程。",
+          "knowledgeConnections": [
+            "肾是原发泌尿系统结核常见部位，症状却常来自继发膀胱病变，解释“病在肾、症在膀胱”。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 5,
+      "sourceText": "肾结核的血尿特点是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-06",
+      "page": 0,
+      "title": "男性，60岁。体检时B超发现左肾上极不均质的中等回声实性肿块，CT增强扫描高度提示…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "泌尿外科",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "放疗、化疗"
+        },
+        {
+          "key": "B",
+          "label": "左肾动脉栓塞术"
+        },
+        {
+          "key": "C",
+          "label": "左肾部分切除术"
+        },
+        {
+          "key": "D",
+          "label": "左肾根治性切除术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "男性，60岁。体检时B超发现左肾上极不均质的中等回声实性肿块，CT增强扫描高度提示左肾上极恶性肿瘤，直径3.5cm；右肾萎缩。该患者最适宜的治疗是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 429,
+          "lectureId": "lecture-18",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "肿瘤仅3.5cm且对侧肾萎缩，保留肾单位尤为重要。具备解剖和肿瘤学可行性时选择部分肾切除，避免根治性切除后严重肾功能不足；栓塞或放化疗不是该局限肿瘤的优先根治方案。",
+          "knowledgeConnections": [
+            "小肾癌的保肾治疗需结合位置、大小、分肾功能及手术安全；孤立功能肾更强调保留肾单位。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 6,
+      "sourceText": "男性，60岁。体检时B超发现左肾上极不均质的中等回声实性肿块，CT增强扫描高度提示左肾上极恶性肿瘤，直径3.5cm；右肾萎缩。该患者最适宜的治疗是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-07",
+      "page": 0,
+      "title": "3岁发育性髋关节脱位者宜进行",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "Barlow试验"
+        },
+        {
+          "key": "B",
+          "label": "Galeazzi征"
+        },
+        {
+          "key": "C",
+          "label": "Trendelenburg征"
+        },
+        {
+          "key": "D",
+          "label": "打气筒征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "3岁发育性髋关节脱位者宜进行",
+          "sourceQuestion": 7,
+          "sourceParagraph": 435,
+          "lectureId": "lecture-20",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerRaw": "BCD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "3岁患儿已超过新生儿筛查期，Barlow试验主要用于小婴儿髋不稳定筛查，不宜作为此年龄主要检查。Galeazzi征反映下肢长度不等，Trendelenburg征反映髋外展肌功能，打气筒征反映髋脱位的异常活动。",
+          "knowledgeConnections": [
+            "发育性髋脱位的体征随年龄变化：婴儿看稳定性与外展受限，会走路后还要看步态和单足站立。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 7,
+      "sourceText": "3岁发育性髋关节脱位者宜进行",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-08",
+      "page": 0,
+      "title": "下列最不稳定的骨折是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "颅骨裂缝骨折"
+        },
+        {
+          "key": "B",
+          "label": "L2椎体压缩性骨折"
+        },
+        {
+          "key": "C",
+          "label": "股骨干螺旋形骨折"
+        },
+        {
+          "key": "D",
+          "label": "胫骨上端横形骨折"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "下列最不稳定的骨折是",
+          "sourceQuestion": 8,
+          "sourceParagraph": 441,
+          "lectureId": "lecture-29",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "螺旋形股骨干骨折在肌肉牵拉和旋转载荷下易再移位，属不稳定骨折。裂缝骨折和部分无明显移位的横形骨折相对稳定；不能只凭骨折位置判断稳定性。",
+          "knowledgeConnections": [
+            "斜形、螺旋形、粉碎性骨折多不稳定；嵌插、裂缝等相对稳定，影响外固定与复位后维持。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 8,
+      "sourceText": "下列最不稳定的骨折是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-09",
+      "page": 0,
+      "title": "男性，60岁。左上肢摔伤，急诊来院。X线片显示肱骨干横形骨折，有移位，经手法复位不…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "桡神经损伤"
+        },
+        {
+          "key": "B",
+          "label": "肩关节强直"
+        },
+        {
+          "key": "C",
+          "label": "损伤性骨化"
+        },
+        {
+          "key": "D",
+          "label": "骨折不愈合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "男性，60岁。左上肢摔伤，急诊来院。X线片显示肱骨干横形骨折，有移位，经手法复位不理想，后改为牵引治疗。复查X线片显示骨折端有分离。其最可能的后果是",
+          "sourceQuestion": 9,
+          "sourceParagraph": 447,
+          "lectureId": "lecture-29",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "牵引过度使骨折端持续分离，断端接触和骨痂桥接受阻，可形成延迟愈合或不愈合。桡神经损伤是肱骨干骨折的重要伴随损伤，但题目新增线索“断端分离”直接指向愈合障碍。",
+          "knowledgeConnections": [
+            "骨愈合既需血供，也需合适稳定性和断端接触；牵引并非力量越大越好。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 9,
+      "sourceText": "男性，60岁。左上肢摔伤，急诊来院。X线片显示肱骨干横形骨折，有移位，经手法复位不理想，后改为牵引治疗。复查X线片显示骨折端有分离。其最可能的后果是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-10",
+      "page": 0,
+      "title": "股骨颈骨折，Pauwels角＞50°，可有",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "患肢缩短，髋屈曲、内收、内旋畸形"
+        },
+        {
+          "key": "B",
+          "label": "患肢缩短，髋屈曲、内收、外旋畸形"
+        },
+        {
+          "key": "C",
+          "label": "患肢缩短，髋屈曲、外展、内旋畸形"
+        },
+        {
+          "key": "D",
+          "label": "患肢缩短，髋屈曲、外展、外旋畸形"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "股骨颈骨折，Pauwels角＞50°，可有",
+          "sourceQuestion": 10,
+          "sourceParagraph": 453,
+          "lectureId": "lecture-28",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Pauwels角大于50°表示骨折线较陡、剪切力大，属内收型不稳定股骨颈骨折。典型肢体可短缩、屈曲、内收、外旋；髋后脱位则更典型屈曲、内收、内旋。",
+          "knowledgeConnections": [
+            "Pauwels描述骨折线角度与力学稳定性，Garden描述移位程度，两种分型不能互相替代。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 10,
+      "sourceText": "股骨颈骨折，Pauwels角＞50°，可有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-11-13",
+      "page": 0,
+      "title": "第 11—13 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "options": [
+        {
+          "key": "q11-A",
+          "label": "头下型骨折",
+          "displayKey": "A",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-B",
+          "label": "基底型骨折",
+          "displayKey": "B",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-C",
+          "label": "内收型骨折",
+          "displayKey": "C",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-D",
+          "label": "外展型骨折",
+          "displayKey": "D",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q12-A",
+          "label": "股骨头增生性改变",
+          "displayKey": "A",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-B",
+          "label": "创伤性关节炎",
+          "displayKey": "B",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-C",
+          "label": "股骨头缺血坏死",
+          "displayKey": "C",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-D",
+          "label": "老年性股骨头退行性变",
+          "displayKey": "D",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q13-A",
+          "label": "10-15度",
+          "displayKey": "A",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-B",
+          "label": "40-60度",
+          "displayKey": "B",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-C",
+          "label": "＜110度",
+          "displayKey": "C",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-D",
+          "label": "＞140度",
+          "displayKey": "D",
+          "category": "第 13 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "text": "稳定型股骨颈骨折是指",
+          "sourceQuestion": 11,
+          "sourceParagraph": 459,
+          "lectureId": "lecture-28",
+          "answer": [
+            "q11-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 11 题选项",
+          "explanation": "外展嵌插型骨折两断端嵌合、剪切力较小，相对稳定。内收型剪切大，不稳定；头下型和基底型是解剖分型，仅凭此名称不能等同于力学稳定分型。",
+          "knowledgeConnections": [
+            "外展嵌插可对应较低Pauwels角；GardenⅡ是完全骨折但无移位，并非所有“无移位”都等同未骨折。"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "2年后患者感右髋部活动疼痛，X线示右股骨头密度增高，纹理不清。最可能的诊断是",
+          "sourceQuestion": 12,
+          "sourceParagraph": 465,
+          "lectureId": "lecture-28",
+          "answer": [
+            "q12-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 12 题选项",
+          "explanation": "股骨颈骨折可损伤支持带血管，远期出现髋痛、股骨头密度增高及骨小梁不清，应考虑股骨头缺血坏死。普通退变多表现关节间隙和边缘骨赘改变，不能解释该损伤后演变。",
+          "knowledgeConnections": [
+            "头下型／移位骨折更易影响股骨头血供；坏死、骨折不愈合是股骨颈骨折的重要晚期并发症。"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "在施行人工髋关节置换术时，髋臼前倾角应为",
+          "sourceQuestion": 13,
+          "sourceParagraph": 471,
+          "lectureId": "lecture-28",
+          "answer": [
+            "q13-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 13 题选项",
+          "explanation": "题目问髋臼前倾角，按该讲义参考范围为10—15°。40—60°更接近常讨论的髋臼外展／倾斜角范围，而颈干角以大于或小于某度描述，三种角度不可混用。",
+          "knowledgeConnections": [
+            "人工髋臼方向影响稳定性和脱位风险；前倾角与外展角是不同平面的定位参数。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": "11—13",
+      "sourceText": "男性，60岁。不慎摔倒，右髋部着地。查体：右下肢短缩，外旋50度畸形，右髋肿胀不明显，有叩击痛。X线诊断为右侧股骨颈骨折，GardenⅡ型。稳定型股骨颈骨折是指 （接上题）2年后患者感右髋部活动疼痛，X线示右股骨头密度增高，纹理不清。最可能的诊断是 （接上题）在施行人工髋关节置换术时，髋臼前倾角应为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，60岁。不慎摔倒，右髋部着地。查体：右下肢短缩，外旋50度畸形，右髋肿胀不明显，有叩击痛。X线诊断为右侧股骨颈骨折，GardenⅡ型。",
+      "sharedQuestionCount": 3
+    },
+    {
+      "id": "surgery-teacher-05-14",
+      "page": 0,
+      "title": "下列关于3岁以下儿童股骨干骨折的治疗，错误的描述有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "可以接受轻度的旋转移位"
+        },
+        {
+          "key": "B",
+          "label": "可以接受骨折断端有2cm以内的缩短"
+        },
+        {
+          "key": "C",
+          "label": "常采用骨牵引治疗"
+        },
+        {
+          "key": "D",
+          "label": "常采用切开复位、内固定治疗"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "text": "下列关于3岁以下儿童股骨干骨折的治疗，错误的描述有",
+          "sourceQuestion": 14,
+          "sourceParagraph": 477,
+          "lectureId": "lecture-28",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "幼儿骨愈合及塑形能力强，可接受一定短缩以由后续生长补偿，常用皮牵引等保守方式；旋转畸形一般不能期待可靠自行纠正。骨牵引或切开内固定不是该题3岁以下儿童的常规首选。",
+          "knowledgeConnections": [
+            "儿童可塑形主要改善靠近关节、与关节运动平面一致的成角；旋转误差的矫正能力差。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 14,
+      "sourceText": "下列关于3岁以下儿童股骨干骨折的治疗，错误的描述有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-05-15",
+      "page": 0,
+      "title": "以下关于开放性胫腓骨骨干双骨折的治疗的叙述，错误的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "可不矫正成角和旋转畸形"
+        },
+        {
+          "key": "B",
+          "label": "时间短、污染轻者，在清创后用外固定架固定"
+        },
+        {
+          "key": "C",
+          "label": "时间长、污染重者，在清创后用髓内针固定"
+        },
+        {
+          "key": "D",
+          "label": "作皮瓣或肌皮瓣转移，覆盖创面，使骨质不外露"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "以下关于开放性胫腓骨骨干双骨折的治疗的叙述，错误的有",
+          "sourceQuestion": 15,
+          "sourceParagraph": 483,
+          "lectureId": "lecture-28",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerRaw": "ABC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "成角和旋转畸形需矫正，A错误。讲义按污染与受伤时间选择固定：时间短、污染轻者清创后内固定；时间长、污染重者清创后外固定架固定，B、C将对应关系颠倒。D用皮瓣或肌皮瓣覆盖外露骨面正确。",
+          "knowledgeConnections": [
+            "开放骨折处理要同时考虑清创、稳定固定及软组织覆盖；内外固定选择由污染、稳定性和全身状态决定。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第5组",
+      "sourceQuestion": 15,
+      "sourceText": "以下关于开放性胫腓骨骨干双骨折的治疗的叙述，错误的有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-01",
+      "page": 0,
+      "title": "尺神经腕部损伤的主要表现有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "五个手指爪形手畸形"
+        },
+        {
+          "key": "B",
+          "label": "手指内收和外展障碍"
+        },
+        {
+          "key": "C",
+          "label": "小指末节屈曲无力"
+        },
+        {
+          "key": "D",
+          "label": "Froment征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "尺神经腕部损伤的主要表现有",
+          "sourceQuestion": 1,
+          "sourceParagraph": 490,
+          "lectureId": "lecture-22",
+          "answer": [
+            "B",
+            "D"
+          ],
+          "answerRaw": "BD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "腕部尺神经损伤累及骨间肌和拇收肌，可手指内收外展障碍、Froment征阳性。指深屈肌尺侧部分的运动支在前臂已发出，单纯腕部损伤不应以小指末节屈曲无力为主要表现；典型尺爪偏环、小指而非五指。",
+          "knowledgeConnections": [
+            "Froment征为拇收肌无力后拇长屈肌代偿，表现捏纸时拇指指间关节屈曲。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 1,
+      "sourceText": "尺神经腕部损伤的主要表现有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-02",
+      "page": 0,
+      "title": "桡骨头脱位伤及桡神经深支，常表现为",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "虎口区感觉异常"
+        },
+        {
+          "key": "B",
+          "label": "不能背伸腕关节"
+        },
+        {
+          "key": "C",
+          "label": "拇指不能背伸"
+        },
+        {
+          "key": "D",
+          "label": "2-5指不能背伸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "桡骨头脱位伤及桡神经深支，常表现为",
+          "sourceQuestion": 2,
+          "sourceParagraph": 496,
+          "lectureId": "lecture-22",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerRaw": "CD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "桡神经深支／骨间后神经主要支配伸指、伸拇肌，损伤可拇指和2—5指不能背伸；浅支负责的虎口区感觉通常保留，腕伸也可因近端已分支支配的肌肉而部分保留。",
+          "knowledgeConnections": [
+            "桡神经高位损伤可垂腕并感觉异常，深支损伤突出伸指障碍，浅支损伤则主要感觉障碍。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 2,
+      "sourceText": "桡骨头脱位伤及桡神经深支，常表现为",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-03",
+      "page": 0,
+      "title": "男性，20岁。夜间骑自行车时头朝下跌于深沟，X线示枢椎齿状突骨折，Ⅱ型。该患者首选…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "颅骨牵引4周"
+        },
+        {
+          "key": "B",
+          "label": "Halo架固定6-8周"
+        },
+        {
+          "key": "C",
+          "label": "Halo架固定12周"
+        },
+        {
+          "key": "D",
+          "label": "手术内固定"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "男性，20岁。夜间骑自行车时头朝下跌于深沟，X线示枢椎齿状突骨折，Ⅱ型。该患者首选的治疗是",
+          "sourceQuestion": 3,
+          "sourceParagraph": 502,
+          "lectureId": "lecture-26",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "Ⅱ型齿状突骨折位于基底部。按讲义，无移位Ⅱ型可用Halo架固定6—8周，故本题未描述移位时选B；有移位者需手术。12周为Ⅲ型骨折的固定时限，不能直接套用于Ⅱ型。",
+          "knowledgeConnections": [
+            "齿状突Ⅰ型为尖部、Ⅱ型为基底部、Ⅲ型进入椎体；Ⅱ型的不愈合风险较高。"
+          ],
+          "sourceAnswerRaw": "C"
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 3,
+      "sourceText": "男性，20岁。夜间骑自行车时头朝下跌于深沟，X线示枢椎齿状突骨折，Ⅱ型。该患者首选的治疗是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "answerRevision": "lecture-analysis-20261017-v1"
+    },
+    {
+      "id": "surgery-teacher-06-04",
+      "page": 0,
+      "title": "在下列描述中，符合粘连性肩关节囊炎特点的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "本病与颈椎病、胆囊结石有关，慢性损伤常是本病的激发因素"
+        },
+        {
+          "key": "B",
+          "label": "肩关节外展外旋和后伸内旋明显受限，疼痛范围不超过肘关节"
+        },
+        {
+          "key": "C",
+          "label": "本病的男性多于女性，左侧多于右侧，临床应使用MRI诊断"
+        },
+        {
+          "key": "D",
+          "label": "本病具有自限性，应固定肩关节制动，注意休息，必要时手术"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "在下列描述中，符合粘连性肩关节囊炎特点的有",
+          "sourceQuestion": 4,
+          "sourceParagraph": 508,
+          "lectureId": "lecture-21",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "AB",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "粘连性肩关节囊炎常为中年后慢性过程，主动与被动活动均受限，尤其外展、外旋，疼痛可与颈椎或其他邻近疾病鉴别。女性较多，常依病史及查体诊断；虽可自限，但长期固定会加重僵硬，D错误。",
+          "knowledgeConnections": [
+            "肩周炎的被动活动也受限；单纯肩袖损伤常主动活动障碍较突出，影像用于排除其他病变。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 4,
+      "sourceText": "在下列描述中，符合粘连性肩关节囊炎特点的有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-05-06",
+      "page": 0,
+      "title": "第 5—6 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "options": [
+        {
+          "key": "q5-A",
+          "label": "化脓性关节炎",
+          "displayKey": "A",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-B",
+          "label": "骨软骨瘤",
+          "displayKey": "B",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-C",
+          "label": "撕脱骨折",
+          "displayKey": "C",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q5-D",
+          "label": "胫骨结节骨软骨病",
+          "displayKey": "D",
+          "category": "第 5 题选项"
+        },
+        {
+          "key": "q6-A",
+          "label": "膝关节短期制动",
+          "displayKey": "A",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-B",
+          "label": "局部封闭",
+          "displayKey": "B",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-C",
+          "label": "钻孔植骨",
+          "displayKey": "C",
+          "category": "第 6 题选项"
+        },
+        {
+          "key": "q6-D",
+          "label": "手法复位",
+          "displayKey": "D",
+          "category": "第 6 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "该患者最可能的诊断是",
+          "sourceQuestion": 5,
+          "sourceParagraph": 514,
+          "lectureId": "lecture-21",
+          "answer": [
+            "q5-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 5 题选项",
+          "explanation": "青春期运动后胫骨结节局限疼痛、隆起，X线骨骺碎裂，符合胫骨结节骨软骨病。缺乏急性高热、全关节受累或骨性肿块，不能优先诊断感染、骨软骨瘤。",
+          "knowledgeConnections": [
+            "髌腱牵拉未闭合的胫骨结节骨骺，解释伸膝和运动时疼痛加重。"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "目前最合适的处理方法是",
+          "sourceQuestion": 6,
+          "sourceParagraph": 520,
+          "lectureId": "lecture-21",
+          "answer": [
+            "q6-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 6 题选项",
+          "explanation": "该病多为生长发育期牵拉性骨骺病，先限制剧烈活动并短期制动、对症处理。通常不需钻孔植骨、手法复位；局部激素注射也非该骨骺病的常规适宜治疗。",
+          "knowledgeConnections": [
+            "过度运动与骨骺未成熟共同致病，减轻牵拉负荷比单纯消炎封闭更针对病因。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": "5—6",
+      "sourceText": "男性，13岁。参加剧烈活动后右小腿上端疼痛。查体：右小腿上端前侧隆起、压痛，伸膝时疼痛加重，皮肤无静脉怒张。X线显示右胫骨结节骨骺增大、碎裂。该患者最可能的诊断是 （接上题）目前最合适的处理方法是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，13岁。参加剧烈活动后右小腿上端疼痛。查体：右小腿上端前侧隆起、压痛，伸膝时疼痛加重，皮肤无静脉怒张。X线显示右胫骨结节骨骺增大、碎裂。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-06-07",
+      "page": 0,
+      "title": "下列慢性损伤通常可局部注射糖皮质激素进行治疗的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "粘连性肩关节囊炎"
+        },
+        {
+          "key": "B",
+          "label": "狭窄性腱鞘炎"
+        },
+        {
+          "key": "C",
+          "label": "肱骨外上髁炎"
+        },
+        {
+          "key": "D",
+          "label": "胫骨结节骨软骨病"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "下列慢性损伤通常可局部注射糖皮质激素进行治疗的有",
+          "sourceQuestion": 7,
+          "sourceParagraph": 526,
+          "lectureId": "lecture-21",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerRaw": "ABC",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "肩关节囊炎、狭窄性腱鞘炎及肱骨外上髁炎可在适当指征下使用局部糖皮质激素。胫骨结节骨软骨病涉及青少年骨骺和髌腱附着，主要限制活动，不应将所有慢性疼痛都作局部激素封闭。",
+          "knowledgeConnections": [
+            "腱鞘、附着点无菌性炎症与生长板牵拉病不同；注射部位、次数及肌腱损伤风险都需考虑。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 7,
+      "sourceText": "下列慢性损伤通常可局部注射糖皮质激素进行治疗的有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-08",
+      "page": 0,
+      "title": "腰4-5椎间盘突出的主要临床表现有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-27"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "脊髓受压"
+        },
+        {
+          "key": "B",
+          "label": "膝反射障碍"
+        },
+        {
+          "key": "C",
+          "label": "伸拇肌力减弱"
+        },
+        {
+          "key": "D",
+          "label": "足背内侧感觉消失"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "腰4-5椎间盘突出的主要临床表现有",
+          "sourceQuestion": 8,
+          "sourceParagraph": 532,
+          "lectureId": "lecture-27",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerRaw": "CD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "L4—5椎间盘突出通常压迫行经其后的L5神经根，可伸拇无力、足背内侧感觉异常。膝反射主要联系L4，踝反射主要联系S1；腰段椎间盘通常压迫神经根或马尾，不按脊髓本体受压描述。",
+          "knowledgeConnections": [
+            "椎间盘节段与受累神经根通常相差一级：L4—5→L5，L5—S1→S1。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 8,
+      "sourceText": "腰4-5椎间盘突出的主要临床表现有",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-09-11",
+      "page": 0,
+      "title": "第 9—11 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-27"
+      ],
+      "options": [
+        {
+          "key": "q9-A",
+          "label": "L2-3",
+          "displayKey": "A",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-B",
+          "label": "L3-4",
+          "displayKey": "B",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-C",
+          "label": "L4-5",
+          "displayKey": "C",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q9-D",
+          "label": "L5-S1",
+          "displayKey": "D",
+          "category": "第 9 题选项"
+        },
+        {
+          "key": "q10-A",
+          "label": "腰椎前凸消失",
+          "displayKey": "A",
+          "category": "第 10 题选项"
+        },
+        {
+          "key": "q10-B",
+          "label": "椎间盘突出间隙左右不等宽",
+          "displayKey": "B",
+          "category": "第 10 题选项"
+        },
+        {
+          "key": "q10-C",
+          "label": "椎间盘突出间隙前窄后宽",
+          "displayKey": "C",
+          "category": "第 10 题选项"
+        },
+        {
+          "key": "q10-D",
+          "label": "椎间盘影向后突出",
+          "displayKey": "D",
+          "category": "第 10 题选项"
+        },
+        {
+          "key": "q11-A",
+          "label": "核素",
+          "displayKey": "A",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-B",
+          "label": "CT",
+          "displayKey": "B",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-C",
+          "label": "MRI",
+          "displayKey": "C",
+          "category": "第 11 题选项"
+        },
+        {
+          "key": "q11-D",
+          "label": "肌电图",
+          "displayKey": "D",
+          "category": "第 11 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "该患者最可能受累的节段是",
+          "sourceQuestion": 9,
+          "sourceParagraph": 538,
+          "lectureId": "lecture-27",
+          "answer": [
+            "q9-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 9 题选项",
+          "explanation": "外踝及足背外侧感觉减退偏S1分布，结合直腿抬高试验阳性，提示L5—S1突出压迫S1神经根。L5受累更突出足背内侧／拇趾和背伸肌力改变。",
+          "knowledgeConnections": [
+            "L4看膝反射，L5看伸拇，S1看踝反射与足外侧感觉，定位需多体征相互印证。"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "该患者不具有的典型X线表现是",
+          "sourceQuestion": 10,
+          "sourceParagraph": 544,
+          "lectureId": "lecture-27",
+          "answer": [
+            "q10-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 10 题选项",
+          "explanation": "普通X线可显示腰椎曲度、椎间隙狭窄和倾斜等间接征象，但通常不能直接显示软组织椎间盘向后突出。因此D不是普通平片典型可见表现。",
+          "knowledgeConnections": [
+            "平片看骨与间隙，MRI看椎间盘、神经根、椎管及软组织，检查能力边界不同。"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "为进一步明确诊断，最有价值的检查是",
+          "sourceQuestion": 11,
+          "sourceParagraph": 550,
+          "lectureId": "lecture-27",
+          "answer": [
+            "q11-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 11 题选项",
+          "explanation": "MRI可直接显示椎间盘突出方向、范围和神经根受压，适合进一步确认定位。CT对骨性结构和部分突出也有价值，肌电图偏功能辅助，核素不是该题首选。",
+          "knowledgeConnections": [
+            "影像需与临床节段对应，无症状突出不能自动解释全部腰腿痛。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": "9—11",
+      "sourceText": "男性，50岁。弯腰活动后出现腰、臀部疼痛，腰部活动受限，左小腿麻木。经卧床休息半个月，症状稍缓解。查体：腰部压痛，左外踝及足背外侧痛觉减退，左下肢直腿抬高试验阳性（50°），加强试验阳性。该患者最可能受累的节段是 （接上题）该患者不具有的典型X线表现是 （接上题）为进一步明确诊断，最有价值的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，50岁。弯腰活动后出现腰、臀部疼痛，腰部活动受限，左小腿麻木。经卧床休息半个月，症状稍缓解。查体：腰部压痛，左外踝及足背外侧痛觉减退，左下肢直腿抬高试验阳性（50°），加强试验阳性。",
+      "sharedQuestionCount": 3
+    },
+    {
+      "id": "surgery-teacher-06-12-14",
+      "page": 0,
+      "title": "第 12—14 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "options": [
+        {
+          "key": "q12-A",
+          "label": "血常规",
+          "displayKey": "A",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-B",
+          "label": "MRI",
+          "displayKey": "B",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-C",
+          "label": "核素显像",
+          "displayKey": "C",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q12-D",
+          "label": "关节穿刺",
+          "displayKey": "D",
+          "category": "第 12 题选项"
+        },
+        {
+          "key": "q13-A",
+          "label": "关节液外观呈混浊黄白色",
+          "displayKey": "A",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-B",
+          "label": "关节液培养最常见白色葡萄球菌",
+          "displayKey": "B",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-C",
+          "label": "关节液镜检见多量革兰阴性杆菌",
+          "displayKey": "C",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q13-D",
+          "label": "关节液镜检见多量单个核细胞",
+          "displayKey": "D",
+          "category": "第 13 题选项"
+        },
+        {
+          "key": "q14-A",
+          "label": "暂时局部固定",
+          "displayKey": "A",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-B",
+          "label": "大剂量静脉注射抗生素",
+          "displayKey": "B",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-C",
+          "label": "关节腔内注射抗生素",
+          "displayKey": "C",
+          "category": "第 14 题选项"
+        },
+        {
+          "key": "q14-D",
+          "label": "立即切开引流",
+          "displayKey": "D",
+          "category": "第 14 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "text": "该患者早期诊断最有价值的检查是",
+          "sourceQuestion": 12,
+          "sourceParagraph": 556,
+          "lectureId": "lecture-23",
+          "answer": [
+            "q12-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 12 题选项",
+          "explanation": "急性高热、单关节红肿、活动剧痛和积液，疑化脓性关节炎，关节穿刺可直接观察关节液并作细胞、培养检查。血常规只能提示炎症，不能单独明确关节感染。",
+          "knowledgeConnections": [
+            "关节感染需尽早获得病原学证据和引流，防止软骨快速破坏。"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "关于该疾病的关节液检查，以下正确的是",
+          "sourceQuestion": 13,
+          "sourceParagraph": 562,
+          "lectureId": "lecture-23",
+          "answer": [
+            "q13-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 13 题选项",
+          "explanation": "化脓性关节炎关节液常混浊、黄白、以中性粒细胞增多为主。常见病原为金黄色葡萄球菌，不是白色葡萄球菌；单核细胞为主更需考虑其他慢性或非化脓性过程。",
+          "knowledgeConnections": [
+            "外观、白细胞分类、革兰染色和培养需联合；培养阴性也不能在已用抗菌药者中绝对排除感染。"
+          ]
+        },
+        {
+          "number": 14,
+          "text": "以下处理不妥当的是",
+          "sourceQuestion": 14,
+          "sourceParagraph": 568,
+          "lectureId": "lecture-23",
+          "answer": [
+            "q14-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 14 题选项",
+          "explanation": "化脓性关节炎早期采用有效抗菌药、关节穿刺抽液及局部处理，配合短期固定，并非一开始就常规切开，故D错误。脓液多、穿刺效果差或病情进展时需切开引流；感染控制后逐步恢复活动，减少关节僵硬。",
+          "knowledgeConnections": [
+            "感染治疗既要有效抗菌药，也要充分感染源控制；短期保护后恢复活动以减少僵硬。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": "12—14",
+      "sourceText": "男性，5岁。左膝外伤后当晚出现高热、畏寒，伴左膝关节肿痛就诊。查体：T 39.6℃，P 110次/分，左侧膝关节红肿、压痛，活动时疼痛剧烈，浮髌试验（+），周围软组织肿胀。该患者早期诊断最有价值的检查是 （接上题）关于该疾病的关节液检查，以下正确的是 （接上题）以下处理不妥当的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，5岁。左膝外伤后当晚出现高热、畏寒，伴左膝关节肿痛就诊。查体：T 39.6℃，P 110次/分，左侧膝关节红肿、压痛，活动时疼痛剧烈，浮髌试验（+），周围软组织肿胀。",
+      "sharedQuestionCount": 3
+    },
+    {
+      "id": "surgery-teacher-06-15",
+      "page": 0,
+      "title": "儿童和青少年的关节结核最好发于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "腕关节"
+        },
+        {
+          "key": "B",
+          "label": "肘关节"
+        },
+        {
+          "key": "C",
+          "label": "髋关节"
+        },
+        {
+          "key": "D",
+          "label": "膝关节"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "text": "儿童和青少年的关节结核最好发于",
+          "sourceQuestion": 15,
+          "sourceParagraph": 574,
+          "lectureId": "lecture-23",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "按合集讲义复核",
+          "explanation": "按本题配套外科合集，骨与关节结核的发病率顺序为脊柱结核＞膝关节结核＞髋关节结核。本题选项仅列关节，因此选D（膝关节）。髋关节结核“多见于儿童和青少年”是其好发年龄，不能据此推断髋关节是本题最好发的关节。",
+          "knowledgeConnections": [
+            "外科修改合集PDF第134页：骨与关节结核发病率排序；与第135页髋关节结核的好发年龄区分。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 15,
+      "sourceText": "儿童和青少年的关节结核最好发于",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "答案已按配套合集讲义复核",
+      "answerSourceLabel": "合集讲义复核",
+      "answerSourceName": "27 外科跟课合集改.pdf"
+    },
+    {
+      "id": "surgery-teacher-06-16",
+      "page": 0,
+      "title": "下列关于髋关节结核的叙述，正确的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "儿童多见，可主诉膝关节疼痛"
+        },
+        {
+          "key": "B",
+          "label": "早期病变以单纯性骨结核多见"
+        },
+        {
+          "key": "C",
+          "label": "4字试验阳性"
+        },
+        {
+          "key": "D",
+          "label": "X线可见进行性关节间隙变窄"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "text": "下列关于髋关节结核的叙述，正确的是",
+          "sourceQuestion": 16,
+          "sourceParagraph": 580,
+          "lectureId": "lecture-23",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerRaw": "ACD",
+          "answerMode": "多选",
+          "answerState": "文末参考答案",
+          "explanation": "髋结核多儿童青少年，可因闭孔神经等牵涉痛表现为膝痛；4字试验可阳性，进展可关节间隙变窄。早期常由滑膜病变开始，不能概括为单纯骨结核最常见。",
+          "knowledgeConnections": [
+            "结核慢性滑膜炎→软骨及骨端破坏→关节间隙改变，早期症状常比明显X线破坏更早。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 16,
+      "sourceText": "下列关于髋关节结核的叙述，正确的是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-17-18",
+      "page": 0,
+      "title": "第 17—18 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "options": [
+        {
+          "key": "q17-A",
+          "label": "强直性脊柱炎",
+          "displayKey": "A",
+          "category": "第 17 题选项"
+        },
+        {
+          "key": "q17-B",
+          "label": "骨关节炎",
+          "displayKey": "B",
+          "category": "第 17 题选项"
+        },
+        {
+          "key": "q17-C",
+          "label": "类风湿关节炎",
+          "displayKey": "C",
+          "category": "第 17 题选项"
+        },
+        {
+          "key": "q17-D",
+          "label": "化脓性关节炎",
+          "displayKey": "D",
+          "category": "第 17 题选项"
+        },
+        {
+          "key": "q18-A",
+          "label": "HLA-B27",
+          "displayKey": "A",
+          "category": "第 18 题选项"
+        },
+        {
+          "key": "q18-B",
+          "label": "HLA-DR4",
+          "displayKey": "B",
+          "category": "第 18 题选项"
+        },
+        {
+          "key": "q18-C",
+          "label": "骶髂关节MRI",
+          "displayKey": "C",
+          "category": "第 18 题选项"
+        },
+        {
+          "key": "q18-D",
+          "label": "膝关节MRI",
+          "displayKey": "D",
+          "category": "第 18 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "text": "该患者最可能的诊断是",
+          "sourceQuestion": 17,
+          "sourceParagraph": 586,
+          "lectureId": "lecture-24",
+          "answer": [
+            "q17-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 17 题选项",
+          "explanation": "多年炎性腰痛、晨僵、活动改善，伴骶髂区相关体征、下肢大关节炎及RF阴性，整体支持强直性脊柱炎。单纯膝关节积液和炎症指标升高不能直接认定化脓性关节炎。",
+          "knowledgeConnections": [
+            "轴性脊柱关节炎可合并外周关节炎及附着点炎；与类风湿的对称小关节滑膜炎分布不同。"
+          ]
+        },
+        {
+          "number": 18,
+          "text": "对该病诊断最有价值的检查是",
+          "sourceQuestion": 18,
+          "sourceParagraph": 592,
+          "lectureId": "lecture-24",
+          "answer": [
+            "q18-C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 18 题选项",
+          "explanation": "骶髂关节MRI可发现早期活动性炎症，较单一HLA-B27阳性更直接反映病变。HLA-B27是相关遗传标志，不是仅凭阳性即可确诊的特异检查；膝MRI不足以解释长期轴性症状。",
+          "knowledgeConnections": [
+            "影像性骶髂关节炎与炎性背痛相互支持，HLA-DR4则更常联系类风湿易感性。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": "17—18",
+      "sourceText": "男性，36岁。右膝关节持续性肿痛2个月。既往腰痛14年，伴晨僵，活动后改善。查体：右膝关节肿胀，有压痛，右膝关节积液，双侧4字试验（+）。实验室检查：WBC 13.2×10^9/L，Plt 383×10^9/L，ESR 78mm/h，RF（-）。该患者最可能的诊断是 （接上题）对该病诊断最有价值的检查是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "男性，36岁。右膝关节持续性肿痛2个月。既往腰痛14年，伴晨僵，活动后改善。查体：右膝关节肿胀，有压痛，右膝关节积液，双侧4字试验（+）。实验室检查：WBC 13.2×10^9/L，Plt 383×10^9/L，ESR 78mm/h，RF（-）。",
+      "sharedQuestionCount": 2
+    },
+    {
+      "id": "surgery-teacher-06-19",
+      "page": 0,
+      "title": "男，22岁。右膝内侧肿块8年，无明显疼痛，X线示股骨下端内侧干骺端骨性外突，与骨皮…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "骨巨细胞瘤"
+        },
+        {
+          "key": "B",
+          "label": "骨软骨瘤"
+        },
+        {
+          "key": "C",
+          "label": "骨肉瘤"
+        },
+        {
+          "key": "D",
+          "label": "骨囊肿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "text": "男，22岁。右膝内侧肿块8年，无明显疼痛，X线示股骨下端内侧干骺端骨性外突，与骨皮质连续。该患者最可能的诊断是",
+          "sourceQuestion": 19,
+          "sourceParagraph": 598,
+          "lectureId": "lecture-25",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "多年无痛、长骨干骺端骨性外突且与母骨皮质连续，典型为骨软骨瘤。骨肉瘤多进展较快、疼痛及破坏明显，骨囊肿为骨内透亮病灶而非向外生长的骨性突起。",
+          "knowledgeConnections": [
+            "骨软骨瘤具有软骨帽，骨皮质及髓腔与母骨相连；成年后突然增长或疼痛要警惕异常变化。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 19,
+      "sourceText": "男，22岁。右膝内侧肿块8年，无明显疼痛，X线示股骨下端内侧干骺端骨性外突，与骨皮质连续。该患者最可能的诊断是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-20",
+      "page": 0,
+      "title": "男性，17岁。右大腿下端肿痛1月余。查体：静脉怒张，局部软组织肿胀，有压痛。X线示…",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "label": "骨髓炎"
+        },
+        {
+          "key": "B",
+          "label": "转移性骨肿瘤"
+        },
+        {
+          "key": "C",
+          "label": "骨肉瘤"
+        },
+        {
+          "key": "D",
+          "label": "骨巨细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "text": "男性，17岁。右大腿下端肿痛1月余。查体：静脉怒张，局部软组织肿胀，有压痛。X线示右股骨下段溶骨性损害，伴骨膜反应，血碱性磷酸酶明显增高。该患者最可能的诊断是",
+          "sourceQuestion": 20,
+          "sourceParagraph": 604,
+          "lectureId": "lecture-25",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "explanation": "青少年、膝周长骨干骺端快速肿痛、静脉怒张、溶骨性破坏和骨膜反应，支持骨肉瘤；ALP升高也提示成骨活动。骨巨细胞瘤多见骨骺闭合后的骨端，转移瘤多见年龄较大者。",
+          "knowledgeConnections": [
+            "骨肉瘤联系恶性肿瘤细胞直接形成骨样组织，治疗多需化疗与手术联合。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": 20,
+      "sourceText": "男性，17岁。右大腿下端肿痛1月余。查体：静脉怒张，局部软组织肿胀，有压痛。X线示右股骨下段溶骨性损害，伴骨膜反应，血碱性磷酸酶明显增高。该患者最可能的诊断是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx"
+    },
+    {
+      "id": "surgery-teacher-06-21-23",
+      "page": 0,
+      "title": "第 21—23 题共用病例",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "topic": "骨科",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "options": [
+        {
+          "key": "q21-A",
+          "label": "骨肉瘤",
+          "displayKey": "A",
+          "category": "第 21 题选项"
+        },
+        {
+          "key": "q21-B",
+          "label": "骨软骨瘤",
+          "displayKey": "B",
+          "category": "第 21 题选项"
+        },
+        {
+          "key": "q21-C",
+          "label": "骨巨细胞瘤",
+          "displayKey": "C",
+          "category": "第 21 题选项"
+        },
+        {
+          "key": "q21-D",
+          "label": "骨囊肿",
+          "displayKey": "D",
+          "category": "第 21 题选项"
+        },
+        {
+          "key": "q22-A",
+          "label": "长骨干骺端",
+          "displayKey": "A",
+          "category": "第 22 题选项"
+        },
+        {
+          "key": "q22-B",
+          "label": "长骨骨端",
+          "displayKey": "B",
+          "category": "第 22 题选项"
+        },
+        {
+          "key": "q22-C",
+          "label": "长骨骨干",
+          "displayKey": "C",
+          "category": "第 22 题选项"
+        },
+        {
+          "key": "q22-D",
+          "label": "骨盆、椎体",
+          "displayKey": "D",
+          "category": "第 22 题选项"
+        },
+        {
+          "key": "q23-A",
+          "label": "甲泼尼龙注入囊腔",
+          "displayKey": "A",
+          "category": "第 23 题选项"
+        },
+        {
+          "key": "q23-B",
+          "label": "手术、化疗",
+          "displayKey": "B",
+          "category": "第 23 题选项"
+        },
+        {
+          "key": "q23-C",
+          "label": "切除、灭活",
+          "displayKey": "C",
+          "category": "第 23 题选项"
+        },
+        {
+          "key": "q23-D",
+          "label": "局部刮除",
+          "displayKey": "D",
+          "category": "第 23 题选项"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "text": "首先考虑的诊断是",
+          "sourceQuestion": 21,
+          "sourceParagraph": 610,
+          "lectureId": "lecture-25",
+          "answer": [
+            "q21-D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 21 题选项",
+          "explanation": "儿童肱骨局限、边界清晰、骨皮质膨胀变薄的骨内溶骨病变，首先考虑单纯性骨囊肿。年龄和部位不符合典型骨巨细胞瘤；也没有骨肉瘤侵袭性骨膜反应等证据。",
+          "knowledgeConnections": [
+            "良性骨囊肿可因病理骨折就诊；跌落碎片征是典型影像线索之一。"
+          ]
+        },
+        {
+          "number": 22,
+          "text": "该疾病的好发部位在",
+          "sourceQuestion": 22,
+          "sourceParagraph": 616,
+          "lectureId": "lecture-25",
+          "answer": [
+            "q22-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 22 题选项",
+          "explanation": "单纯性骨囊肿多见儿童长骨干骺端，常为肱骨近端、股骨近端。骨端更典型见骨巨细胞瘤，骨干病变需另考虑尤因肉瘤等。",
+          "knowledgeConnections": [
+            "骨肿瘤定位要同时记年龄与骨内区域：干骺端、骨骺／骨端、骨干意义不同。"
+          ]
+        },
+        {
+          "number": 23,
+          "text": "诊断明确后，首选的治疗是",
+          "sourceQuestion": 23,
+          "sourceParagraph": 622,
+          "lectureId": "lecture-25",
+          "answer": [
+            "q23-A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选",
+          "answerState": "文末参考答案",
+          "optionCategory": "第 23 题选项",
+          "explanation": "本例诊断为单纯性骨囊肿，按题库可先用囊内糖皮质激素注射等微创治疗。化疗加手术适用于相应恶性骨肿瘤；局部刮除等亦有特定指征，但不是本题所选首要措施。",
+          "knowledgeConnections": [
+            "骨囊肿处理需评估大小、部位和病理骨折风险；不能把所有溶骨性病变都按恶性肿瘤化疗。"
+          ]
+        }
+      ],
+      "sourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sourceKey": "surgery-homework-2026-09",
+      "sourceSection": "外科课后巩固·第6组",
+      "sourceQuestion": "21—23",
+      "sourceText": "女性，10岁。右上臂隐痛1个月。查体：右上臂局部轻度压痛，无红肿。X线检查示右肱骨椭圆形、边界清楚的溶骨性破坏，骨皮质膨胀变薄，无硬化性边缘。首先考虑的诊断是 （接上题）该疾病的好发部位在 （接上题）诊断明确后，首选的治疗是",
+      "supplement": true,
+      "hideSource": true,
+      "supplementNotice": "已录入文末参考答案",
+      "answerSourceLabel": "课后题答案",
+      "answerSourceName": "外科课后巩固_文字大留白笔记版.docx",
+      "sharedStem": "女性，10岁。右上臂隐痛1个月。查体：右上臂局部轻度压痛，无红肿。X线检查示右肱骨椭圆形、边界清楚的溶骨性破坏，骨皮质膨胀变薄，无硬化性边缘。",
+      "sharedQuestionCount": 3
+    }
+  ]
+}

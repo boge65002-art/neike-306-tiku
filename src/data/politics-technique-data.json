@@ -1,0 +1,3751 @@
+{
+  "meta": {
+    "sourceLabel": "2027腿姐技巧班课后作业",
+    "sourcePages": 72,
+    "groupCount": 21,
+    "stemCount": 167,
+    "matchingCount": 75,
+    "judgementCount": 78,
+    "fillCount": 14,
+    "lectureCount": 8,
+    "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+    "omitted": "原理库梳理、分析题思路训练、自由错题复盘不作为客观题；四宫格画图原答案为“略”，未自动判分。"
+  },
+  "topics": [
+    "技巧班作业 · 马原",
+    "技巧班作业 · 毛中特",
+    "技巧班作业 · 习思想",
+    "技巧班作业 · 史纲",
+    "技巧班作业 · 思法"
+  ],
+  "groups": [
+    {
+      "id": "politics-technique-p049-matching",
+      "topic": "技巧班作业 · 马原",
+      "title": "唯物论与辩证法 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "马原作业（一）",
+      "sourceRange": "唯物论与辩证法",
+      "page": 42,
+      "pdfPage": 49,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p049-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 1,
+      "lectureIds": [
+        "politics-technique-unit-048"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（一） · 讲义第42页",
+        "page": 42,
+        "pageLabel": "讲义第 42 页 · PDF 第 49 页",
+        "image": "technique-049"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "客观实在性",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "目的、计划、创造",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "延伸、拓展、模仿",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "实践",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "客观世界的主观映像",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "度",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "运动",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "唯物史观与剩余价值学说",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "时间和空间",
+          "sourceNumber": 9
+        },
+        {
+          "key": "J",
+          "label": "矛盾普遍性与特殊性的辩证关系",
+          "sourceNumber": 10
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p049-matching-s01",
+          "number": 1,
+          "text": "人工智能",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 1,
+          "answerDisplay": "C · 延伸、拓展、模仿",
+          "explanation": "作业答案：原（1）对应原第3项：延伸、拓展、模仿。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s02",
+          "number": 2,
+          "text": "科学社会主义的两大理论基石（两大发现）",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 1,
+          "answerDisplay": "H · 唯物史观与剩余价值学说",
+          "explanation": "作业答案：原（2）对应原第8项：唯物史观与剩余价值学说。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s03",
+          "number": 3,
+          "text": "物质的唯一特性",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 1,
+          "answerDisplay": "A · 客观实在性",
+          "explanation": "作业答案：原（3）对应原第1项：客观实在性。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s04",
+          "number": 4,
+          "text": "物质的根本属性和存在方式",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 1,
+          "answerDisplay": "G · 运动",
+          "explanation": "作业答案：原（4）对应原第7项：运动。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s05",
+          "number": 5,
+          "text": "物质运动的存在形式",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 1,
+          "answerDisplay": "I · 时间和空间",
+          "explanation": "作业答案：原（5）对应原第9项：时间和空间。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s06",
+          "number": 6,
+          "text": "矛盾问题的精髓",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 10,
+          "answerPdfPage": 1,
+          "answerDisplay": "J · 矛盾普遍性与特殊性的辩证关系",
+          "explanation": "作业答案：原（6）对应原第10项：矛盾普遍性与特殊性的辩证关系。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s07",
+          "number": 7,
+          "text": "发挥主观能动性的根本途径",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 1,
+          "answerDisplay": "D · 实践",
+          "explanation": "作业答案：原（7）对应原第4项：实践。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s08",
+          "number": 8,
+          "text": "意识的能动作用",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 1,
+          "answerDisplay": "B · 目的、计划、创造",
+          "explanation": "作业答案：原（8）对应原第2项：目的、计划、创造。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s09",
+          "number": 9,
+          "text": "意识的本质",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 1,
+          "answerDisplay": "E · 客观世界的主观映像",
+          "explanation": "作业答案：原（9）对应原第5项：客观世界的主观映像。"
+        },
+        {
+          "id": "politics-technique-p049-matching-s10",
+          "number": 10,
+          "text": "保持事物质的稳定性的量的界限",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 1,
+          "answerDisplay": "F · 度",
+          "explanation": "作业答案：原（10）对应原第6项：度。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p048-judgement",
+      "topic": "技巧班作业 · 马原",
+      "title": "唯物论与辩证法 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原作业（一）",
+      "sourceRange": "唯物论与辩证法",
+      "page": 41,
+      "pdfPage": 48,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p048-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 1,
+      "lectureIds": [
+        "politics-technique-unit-048"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（一） · 讲义第41页",
+        "page": 41,
+        "pageLabel": "讲义第 41 页 · PDF 第 48 页",
+        "image": "technique-048"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p048-judgement-s01",
+          "number": 1,
+          "text": "唯物史观是马克思、恩格斯创立新世界观之前就有的理论发现。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。唯物史观是马哲创立后才有的“新发现”（与剩余价值学说并称两大发现/基石）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s02",
+          "number": 2,
+          "text": "古代朴素唯物主义把世界的本原归结为某种具体的物质形态，带有直观、猜测的性质。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。古代朴素唯物主义把本原归结为具体物质形态（如金木水火土），具直观猜测性。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s03",
+          "number": 3,
+          "text": "时间和空间是客观的，其客观实在性是绝对的，具体特性也是不变的、绝对的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。时空的客观实在性是绝对的，但具体特性是可变的、相对的。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s04",
+          "number": 4,
+          "text": "人们可以改造、创造规律作用的方式、条件。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。人们可以改变规律作用的方式和条件，但不能改变规律本身。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s05",
+          "number": 5,
+          "text": "社会形态的更替受客观历史规律制约，历史发展表现为线性的向前推进、倒退或反复。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。社会形态更替是波浪式前进、螺旋式上升，包含跨越、停滞、倒退与反复。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s06",
+          "number": 6,
+          "text": "矛盾的斗争性是绝对的、无条件的，同一性是相对的、有条件的，同一性是以差别和对立为前提的。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。斗争性绝对无条件，同一性相对有条件，同一性以差别和对立为前提。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s07",
+          "number": 7,
+          "text": "解决矛盾的方法是多样的，调和矛盾是辩证解决矛盾的重要方式。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。解决矛盾形式多样，但“调和矛盾”是形而上学错误表述，同一是包含差别的统一。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s08",
+          "number": 8,
+          "text": "两点论和重点论是统一的，矛盾的主要方面决定着事物的性质，在评价事物、看主流和大势时要抓矛盾的主要方面。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：正确。矛盾主要方面决定事物的性质，看主流、大势，评价抓主要方面。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s09",
+          "number": 9,
+          "text": "辩证否定的实质是“扬弃”，辩证否定是否定一切、外力强加的否定。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。辩证否定的实质是“扬弃”，是包含肯定的否定、自我否定，非全盘否定。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p048-judgement-s10",
+          "number": 10,
+          "text": "事物的质与事物的存在是直接同一的，区分量变和质变的根本标志是量变是否持续进行。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 1,
+          "explanation": "原答案判定：错误。区分量变与质变的根本标志是事物的变化是否超出度。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "1"
+    },
+    {
+      "id": "politics-technique-p049-fill",
+      "topic": "技巧班作业 · 马原",
+      "title": "唯物论与辩证法 · 概念填空",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "马原作业（一）",
+      "sourceRange": "唯物论与辩证法",
+      "page": 42,
+      "pdfPage": 49,
+      "sourceQuestion": 3,
+      "sourceKey": "politics-technique-p049-fill",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 1,
+      "lectureIds": [
+        "politics-technique-unit-048"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（一） · 讲义第42页",
+        "page": 42,
+        "pageLabel": "讲义第 42 页 · PDF 第 49 页",
+        "image": "technique-049"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-p049-fill-s01",
+          "number": 1,
+          "text": "发挥人的主观能动性的前提是____，根本途径是____。",
+          "answer": [
+            "从实际出发",
+            "实践"
+          ],
+          "acceptedAnswers": [
+            [
+              "尊重客观规律",
+              "实践"
+            ],
+            [
+              "从实际出发、尊重客观规律",
+              "实践"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 1,
+          "answerDisplay": "从实际出发；实践",
+          "explanation": "参考答案（依次）：从实际出发；实践。",
+          "sourceQuestion": "3（1）"
+        },
+        {
+          "id": "politics-technique-p049-fill-s02",
+          "number": 2,
+          "text": "自然规律是____起作用的，历史规律是通过____起作用的。",
+          "answer": [
+            "盲目自发的",
+            "人的自觉参与"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 1,
+          "answerDisplay": "盲目自发的；人的自觉参与",
+          "explanation": "参考答案（依次）：盲目自发的；人的自觉参与。",
+          "sourceQuestion": "3（2）"
+        },
+        {
+          "id": "politics-technique-p049-fill-s03",
+          "number": 3,
+          "text": "在主要矛盾和矛盾主要方面辨析中，“重点、中心、关键、首要”对应____；“主流、方向、性质、评价”对应____。",
+          "answer": [
+            "主要矛盾",
+            "矛盾主要方面"
+          ],
+          "acceptedAnswers": [
+            [
+              "主要矛盾",
+              "矛盾的主要方面"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 1,
+          "answerDisplay": "主要矛盾；矛盾主要方面",
+          "explanation": "参考答案（依次）：主要矛盾；矛盾主要方面。",
+          "sourceQuestion": "3（3）"
+        },
+        {
+          "id": "politics-technique-p049-fill-s04",
+          "number": 4,
+          "text": "马原选择题中三个第一梯队K是：____、____、____。",
+          "answer": [
+            "物质生产",
+            "实践",
+            "矛盾"
+          ],
+          "acceptedAnswers": [
+            [
+              "物质生产",
+              "矛盾",
+              "实践"
+            ],
+            [
+              "实践",
+              "物质生产",
+              "矛盾"
+            ],
+            [
+              "实践",
+              "矛盾",
+              "物质生产"
+            ],
+            [
+              "矛盾",
+              "物质生产",
+              "实践"
+            ],
+            [
+              "矛盾",
+              "实践",
+              "物质生产"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 1,
+          "answerDisplay": "物质生产；实践；矛盾",
+          "explanation": "参考答案（依次）：物质生产；实践；矛盾。",
+          "sourceQuestion": "3（4）"
+        }
+      ],
+      "studyNotice": "按空格顺序填写，提交后核对原答案；空格与常见标点不影响判分，主观同义表达可对照参考答案复核。"
+    },
+    {
+      "id": "politics-technique-p051-matching",
+      "topic": "技巧班作业 · 马原",
+      "title": "认识论与唯物史观 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "马原作业（二）",
+      "sourceRange": "认识论与唯物史观",
+      "page": 44,
+      "pdfPage": 51,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p051-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-technique-unit-050"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（二） · 讲义第44页",
+        "page": 44,
+        "pageLabel": "讲义第 44 页 · PDF 第 51 页",
+        "image": "technique-051"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "人民群众",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "国家政权",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "既是绝对的又是相对的",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "科学技术",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "物质资料生产方式",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "政治法律思想",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "历史分析法与阶级分析法",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "社会实践",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "实践具有客观实在性",
+          "sourceNumber": 9
+        },
+        {
+          "key": "J",
+          "label": "既有的理论结构和认知框架影响感觉经验",
+          "sourceNumber": 10
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p051-matching-s01",
+          "number": 1,
+          "text": "实践同认识的根本不同",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 2,
+          "answerDisplay": "I · 实践具有客观实在性",
+          "explanation": "作业答案：原（1）对应原第9项：实践具有客观实在性。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s02",
+          "number": 2,
+          "text": "认识发展的根本动力、目的、归宿",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 2,
+          "answerDisplay": "H · 社会实践",
+          "explanation": "作业答案：原（2）对应原第8项：社会实践。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s03",
+          "number": 3,
+          "text": "感性认识渗透着理性认识的生动表现",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 10,
+          "answerPdfPage": 2,
+          "answerDisplay": "J · 既有的理论结构和认知框架影响感觉经验",
+          "explanation": "作业答案：原（3）对应原第10项：既有的理论结构和认知框架影响感觉经验。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s04",
+          "number": 4,
+          "text": "观念上层建筑（意识形态）的核心",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 2,
+          "answerDisplay": "F · 政治法律思想",
+          "explanation": "作业答案：原（4）对应原第6项：政治法律思想。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s05",
+          "number": 5,
+          "text": "政治上层建筑的核心",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 2,
+          "answerDisplay": "B · 国家政权",
+          "explanation": "作业答案：原（5）对应原第2项：国家政权。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s06",
+          "number": 6,
+          "text": "生产发展的决定性因素（现代条件下）",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 2,
+          "answerDisplay": "D · 科学技术",
+          "explanation": "作业答案：原（6）对应原第4项：科学技术。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s07",
+          "number": 7,
+          "text": "历史的创造者和历史发展的主体",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 2,
+          "answerDisplay": "A · 人民群众",
+          "explanation": "作业答案：原（7）对应原第1项：人民群众。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s08",
+          "number": 8,
+          "text": "社会历史发展的客观现实基础",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 2,
+          "answerDisplay": "E · 物质资料生产方式",
+          "explanation": "作业答案：原（8）对应原第5项：物质资料生产方式。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s09",
+          "number": 9,
+          "text": "评价历史人物的科学方法",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 2,
+          "answerDisplay": "G · 历史分析法与阶级分析法",
+          "explanation": "作业答案：原（9）对应原第7项：历史分析法与阶级分析法。"
+        },
+        {
+          "id": "politics-technique-p051-matching-s10",
+          "number": 10,
+          "text": "实践是检验真理的唯一标准",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 2,
+          "answerDisplay": "C · 既是绝对的又是相对的",
+          "explanation": "作业答案：原（10）对应原第3项：既是绝对的又是相对的。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p050-judgement",
+      "topic": "技巧班作业 · 马原",
+      "title": "认识论与唯物史观 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原作业（二）",
+      "sourceRange": "认识论与唯物史观",
+      "page": 43,
+      "pdfPage": 50,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p050-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-technique-unit-050"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（二） · 讲义第43页",
+        "page": 43,
+        "pageLabel": "讲义第 43 页 · PDF 第 50 页",
+        "image": "technique-050"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p050-judgement-s01",
+          "number": 1,
+          "text": "一个人的知识多数来自直接经验。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。认识来源于实践/直接经验，但个人多数知识来自间接经验。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s02",
+          "number": 2,
+          "text": "实践主体与实践客体相互作用，必须通过实践中介才能实现。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。主客体相互作用必须通过中介实现（实践三结构缺一不可）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s03",
+          "number": 3,
+          "text": "错觉是客观世界的歪曲反映，假象不表现本质。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。错觉是主观的，假象是客观的；假象也表现本质（歪曲地表现）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s04",
+          "number": 4,
+          "text": "感性认识是有局限的，但它是可靠的；感性认识必须上升到理性认识。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。感性认识有局限但可靠，必须上升到理性认识。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s05",
+          "number": 5,
+          "text": "任何客观真理都不能被推翻，真理与谬误之间不存在转化的可能。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。真理具有相对性与绝对性，真理与谬误在一定条件下相互转化。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s06",
+          "number": 6,
+          "text": "在现代社会，科学技术已经成为社会历史发展的决定性力量。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。生产力/社会基本矛盾决定历史发展；科技是“生产发展的决定性因素”，不能直接决定历史。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s07",
+          "number": 7,
+          "text": "人的本质是单个人所固有的抽象物，每个人的本质都是不变的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。人的本质在其现实性上是一切社会关系的总和，是具体历史的，非抽象固有。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s08",
+          "number": 8,
+          "text": "人民群众是历史的创造者，人民群众能够随心所欲地选择自己创造历史的条件。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。人民群众不能随心所欲选择创造历史的条件，受客观既定条件制约。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s09",
+          "number": 9,
+          "text": "杰出历史人物顺应历史发展潮流，能够决定历史发展的总方向和根本趋势。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。历史人物影响历史走向，但不能决定历史发展的总方向和根本趋势。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p050-judgement-s10",
+          "number": 10,
+          "text": "社会意识都具有阶级性，属于观念上层建筑。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。自然科学、语言学等非意识形态不具有阶级性，不属于观念上层建筑。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "2"
+    },
+    {
+      "id": "politics-technique-p053-matching",
+      "topic": "技巧班作业 · 马原",
+      "title": "政治经济学 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "马原作业（三）",
+      "sourceRange": "政治经济学",
+      "page": 46,
+      "pdfPage": 53,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p053-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-technique-unit-052"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（三） · 讲义第46页",
+        "page": 46,
+        "pageLabel": "讲义第 46 页 · PDF 第 53 页",
+        "image": "technique-053"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "雇佣工人的剩余劳动",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "资本家普遍获得相对剩余价值",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "生产社会化与生产资料私人占有之间的矛盾",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "剩余价值",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "商品经济的基本矛盾",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "价值增殖过程",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "追逐超额剩余价值",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "使用价值",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "劳动力的价值或价格",
+          "sourceNumber": 9
+        },
+        {
+          "key": "J",
+          "label": "固定充当一般等价物的特殊商品",
+          "sourceNumber": 10
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p053-matching-s01",
+          "number": 1,
+          "text": "私人劳动与社会劳动的矛盾",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 3,
+          "answerDisplay": "E · 商品经济的基本矛盾",
+          "explanation": "作业答案：原（1）对应原第5项：商品经济的基本矛盾。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s02",
+          "number": 2,
+          "text": "商品价值的物质承担者",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 3,
+          "answerDisplay": "H · 使用价值",
+          "explanation": "作业答案：原（2）对应原第8项：使用价值。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s03",
+          "number": 3,
+          "text": "货币的本质",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 10,
+          "answerPdfPage": 3,
+          "answerDisplay": "J · 固定充当一般等价物的特殊商品",
+          "explanation": "作业答案：原（3）对应原第10项：固定充当一般等价物的特殊商品。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s04",
+          "number": 4,
+          "text": "资本主义生产过程的主要方面",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 3,
+          "answerDisplay": "F · 价值增殖过程",
+          "explanation": "作业答案：原（4）对应原第6项：价值增殖过程。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s05",
+          "number": 5,
+          "text": "剩余价值的唯一源泉",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 3,
+          "answerDisplay": "A · 雇佣工人的剩余劳动",
+          "explanation": "作业答案：原（5）对应原第1项：雇佣工人的剩余劳动。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s06",
+          "number": 6,
+          "text": "资本积累的唯一源泉",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 3,
+          "answerDisplay": "D · 剩余价值",
+          "explanation": "作业答案：原（6）对应原第4项：剩余价值。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s07",
+          "number": 7,
+          "text": "资本主义工资的本质",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 3,
+          "answerDisplay": "I · 劳动力的价值或价格",
+          "explanation": "作业答案：原（7）对应原第9项：劳动力的价值或价格。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s08",
+          "number": 8,
+          "text": "全社会劳动生产率提高的结果",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 3,
+          "answerDisplay": "B · 资本家普遍获得相对剩余价值",
+          "explanation": "作业答案：原（8）对应原第2项：资本家普遍获得相对剩余价值。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s09",
+          "number": 9,
+          "text": "个别资本家提高个别劳动生产率的动因",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 3,
+          "answerDisplay": "G · 追逐超额剩余价值",
+          "explanation": "作业答案：原（9）对应原第7项：追逐超额剩余价值。"
+        },
+        {
+          "id": "politics-technique-p053-matching-s10",
+          "number": 10,
+          "text": "经济危机爆发的根本原因",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 3,
+          "answerDisplay": "C · 生产社会化与生产资料私人占有之间的矛盾",
+          "explanation": "作业答案：原（10）对应原第3项：生产社会化与生产资料私人占有之间的矛盾。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p052-judgement",
+      "topic": "技巧班作业 · 马原",
+      "title": "政治经济学 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "马原作业（三）",
+      "sourceRange": "政治经济学",
+      "page": 45,
+      "pdfPage": 52,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p052-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-technique-unit-052"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（三） · 讲义第45页",
+        "page": 45,
+        "pageLabel": "讲义第 45 页 · PDF 第 52 页",
+        "image": "technique-052"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p052-judgement-s01",
+          "number": 1,
+          "text": "任何劳动产品都具有使用价值和价值两个基本属性。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。必须是劳动产品且用于交换的商品才同时具有使用价值和价值。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s02",
+          "number": 2,
+          "text": "商品生产者可以同时占有商品的使用价值和价值。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。商品的价值与使用价值对立，买卖双方不可同时占有二者。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s03",
+          "number": 3,
+          "text": "具体劳动创造商品的使用价值，抽象劳动创造商品的价值。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。具体劳动创造使用价值（自然属性），抽象劳动形成价值（社会属性）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s04",
+          "number": 4,
+          "text": "资本主义工资的本质是全部劳动的价值或价格，掩盖了剥削关系。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。资本主义工资的本质是劳动力的价值或价格，表现为劳动的价值。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s05",
+          "number": 5,
+          "text": "不变资本的价值通过工人的具体劳动转移到新产品中，不会发生物质形态的改变。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。不变资本（原材料、机器）在生产中会改变物质形态，只是价值量不发生增殖。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s06",
+          "number": 6,
+          "text": "可变资本在生产过程中不仅再生产出劳动力价值，还创造出剩余价值。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：正确。可变资本再生产劳动力价值并创造出剩余价值。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s07",
+          "number": 7,
+          "text": "绝对剩余价值生产是通过缩短必要劳动时间、相对延长剩余劳动时间来实现的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。延长工作日是绝对剩余价值生产；缩短必要劳动时间是相对剩余价值生产。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s08",
+          "number": 8,
+          "text": "全社会资本家追逐相对剩余价值是单个资本家追求超额剩余价值的前提。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。颠倒因果——相对剩余价值的形成是各个资本家追求超额剩余价值的结果。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s09",
+          "number": 9,
+          "text": "资本有机构成（C:V）不断提高，必然导致失业规模无限扩大。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 2,
+          "explanation": "原答案判定：错误。资本有机构成提高伴随失业，但失业规模会被周期调控，不会无限扩大。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p052-judgement-s10",
+          "number": 10,
+          "text": "资本主义经济危机的本质特征是生产绝对过剩。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 3,
+          "explanation": "原答案判定：错误。经济危机的本质特征是生产相对过剩，而非绝对过剩。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "2—3"
+    },
+    {
+      "id": "politics-technique-p054-fill",
+      "topic": "技巧班作业 · 马原",
+      "title": "政治经济学 · 概念填空",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "马原作业（三）",
+      "sourceRange": "政治经济学",
+      "page": 47,
+      "pdfPage": 54,
+      "sourceQuestion": 3,
+      "sourceKey": "politics-technique-p054-fill",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-technique-unit-052"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 马原作业（三） · 讲义第47页",
+        "page": 47,
+        "pageLabel": "讲义第 47 页 · PDF 第 54 页",
+        "image": "technique-054"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-p054-fill-s02",
+          "number": 2,
+          "text": "剩余价值率（m′）不仅反映剥削程度，还可以通过时间比率表示为：m′=____/____。",
+          "answer": [
+            "剩余劳动时间",
+            "必要劳动时间"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 3,
+          "answerDisplay": "剩余劳动时间；必要劳动时间",
+          "explanation": "参考答案（依次）：剩余劳动时间；必要劳动时间。",
+          "sourceQuestion": "3（2）"
+        },
+        {
+          "id": "politics-technique-p054-fill-s03",
+          "number": 3,
+          "text": "口诀默写：“物的价值要____，人的价值要____。____锁定物，____锁定人。”",
+          "answer": [
+            "转移",
+            "创造",
+            "具体劳动",
+            "抽象劳动"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 3,
+          "answerDisplay": "转移；创造；具体劳动；抽象劳动",
+          "explanation": "参考答案（依次）：转移；创造；具体劳动；抽象劳动。",
+          "sourceQuestion": "3（3）"
+        },
+        {
+          "id": "politics-technique-p054-fill-s04",
+          "number": 4,
+          "text": "利润率平均化是____资本家竞争的结果。",
+          "answer": [
+            "不同部门"
+          ],
+          "acceptedAnswers": [
+            [
+              "不同部门的"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 3,
+          "answerDisplay": "不同部门",
+          "explanation": "参考答案（依次）：不同部门。",
+          "sourceQuestion": "3（4）"
+        }
+      ],
+      "studyNotice": "按空格顺序填写，提交后核对原答案；空格与常见标点不影响判分，主观同义表达可对照参考答案复核。"
+    },
+    {
+      "id": "politics-technique-p068-matching",
+      "topic": "技巧班作业 · 毛中特",
+      "title": "毛中特选择题大综合 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（一）",
+      "sourceRange": "毛中特选择题大综合",
+      "page": 61,
+      "pdfPage": 68,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p068-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 8,
+      "lectureIds": [
+        "politics-technique-unit-067"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 毛中特新思想作业（一） · 讲义第61页",
+        "page": 61,
+        "pageLabel": "讲义第 61 页 · PDF 第 68 页",
+        "image": "technique-068"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "解放思想、实事求是",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "个体经济",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "党的十三大",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "实事求是",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "自愿互利、典型示范和国家帮助",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "群众路线",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "国营经济",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "没收封建地主阶级的土地归农民所有",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "近代中国政治经济发展极端不平衡",
+          "sourceNumber": 9
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p068-matching-s01",
+          "number": 1,
+          "text": "毛泽东思想的精髓与党的思想路线",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 8,
+          "answerDisplay": "D · 实事求是",
+          "explanation": "作业答案：原（1）对应原第4项：实事求是。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s02",
+          "number": 2,
+          "text": "党的生命线和根本工作路线",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 8,
+          "answerDisplay": "F · 群众路线",
+          "explanation": "作业答案：原（2）对应原第6项：群众路线。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s03",
+          "number": 3,
+          "text": "新民主主义革命的中心内容与最体现反封建属性的纲领",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 8,
+          "answerDisplay": "H · 没收封建地主阶级的土地归农民所有",
+          "explanation": "作业答案：原（3）对应原第8项：没收封建地主阶级的土地归农民所有。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s04",
+          "number": 4,
+          "text": "中国革命走农村包围城市道路的根本原因",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 8,
+          "answerDisplay": "I · 近代中国政治经济发展极端不平衡",
+          "explanation": "作业答案：原（4）对应原第9项：近代中国政治经济发展极端不平衡。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s05",
+          "number": 5,
+          "text": "新民主主义社会中处于领导地位的经济成分",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 8,
+          "answerDisplay": "G · 国营经济",
+          "explanation": "作业答案：原（5）对应原第7项：国营经济。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s06",
+          "number": 6,
+          "text": "新民主主义社会中处于十字路口、占绝对优势的经济成分",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 8,
+          "answerDisplay": "B · 个体经济",
+          "explanation": "作业答案：原（6）对应原第2项：个体经济。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s07",
+          "number": 7,
+          "text": "社会主义改造中农业合作化遵循的基本原则",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 8,
+          "answerDisplay": "E · 自愿互利、典型示范和国家帮助",
+          "explanation": "作业答案：原（7）对应原第5项：自愿互利、典型示范和国家帮助。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s08",
+          "number": 8,
+          "text": "第一次系统阐述社会主义初级阶段理论的会议",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 8,
+          "answerDisplay": "C · 党的十三大",
+          "explanation": "作业答案：原（8）对应原第3项：党的十三大。"
+        },
+        {
+          "id": "politics-technique-p068-matching-s09",
+          "number": 9,
+          "text": "邓小平理论的精髓",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 8,
+          "answerDisplay": "A · 解放思想、实事求是",
+          "explanation": "作业答案：原（9）对应原第1项：解放思想、实事求是。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p067-judgement",
+      "topic": "技巧班作业 · 毛中特",
+      "title": "毛中特选择题大综合 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（一）",
+      "sourceRange": "毛中特选择题大综合",
+      "page": 60,
+      "pdfPage": 67,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p067-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 8,
+      "lectureIds": [
+        "politics-technique-unit-067"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 毛中特新思想作业（一） · 讲义第60页",
+        "page": 60,
+        "pageLabel": "讲义第 60 页 · PDF 第 67 页",
+        "image": "technique-067"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p067-judgement-s01",
+          "number": 1,
+          "text": "毛泽东思想和中国特色社会主义理论体系是一脉相承的，中华优秀传统文化与马克思主义理论也是一脉相承的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。中特与毛泽东思想一脉相承；但传统文化与马克思主义是“相融契合”、“根脉与魂脉”，非一脉相承。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s02",
+          "number": 2,
+          "text": "毛泽东思想活的灵魂是党的七大首次写入党章并作出科学完整概括的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。七大写入党章；系统概括“活的灵魂”（实事求是、群众路线、独立自主）的是十一届六中全会《历史决议》。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s03",
+          "number": 3,
+          "text": "新民主主义革命的性质是无产阶级社会主义革命，实质是党领导下的农民革命。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。新民主主义革命性质是资产阶级民主主义革命（反帝反封），非社会主义革命。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s04",
+          "number": 4,
+          "text": "没收官僚资本归新民主主义国家所有，具有民主革命和社会主义革命的双重性质。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。没收官僚资本既反官资又带社会主义性质，具双重革命性质。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s05",
+          "number": 5,
+          "text": "新民主主义社会是一个独立的社会形态，实行五种经济成分并存的经济制度。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。新民主主义社会是一个过渡性质的社会，不是独立的社会形态。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s06",
+          "number": 6,
+          "text": "保护民族工商业是新民主主义革命极具特色的一项内容，体现了对所有资本主义经济的无条件保护。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。保护的是有利于国计民生的民族工商业，非“所有”资本主义经济（官僚资本必须没收）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s07",
+          "number": 7,
+          "text": "党在过渡时期的总路线体现了发展生产力与变革生产关系的有机统一。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。一化三改体现了发展生产力与变革生产关系的统一。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s08",
+          "number": 8,
+          "text": "中国特色社会主义理论体系的开篇之作是邓小平理论。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。邓小平理论是中国特色社会主义理论体系的开篇之作。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p067-judgement-s09",
+          "number": 9,
+          "text": "统一战线中基本的、主要的联盟是工人阶级同民族资产阶级及其他劳动人民的联盟。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。基本主要的联盟是工农联盟（工人与农民、知识分子及其他劳动者），同民族资产阶级的联盟是辅助联盟。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "8"
+    },
+    {
+      "id": "politics-technique-p070-matching",
+      "topic": "技巧班作业 · 习思想",
+      "title": "新思想选择题大综合 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（二）",
+      "sourceRange": "新思想选择题大综合",
+      "page": 63,
+      "pdfPage": 70,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p070-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 9,
+      "lectureIds": [
+        "politics-technique-unit-069"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 毛中特新思想作业（二） · 讲义第63页",
+        "page": 63,
+        "pageLabel": "讲义第 63 页 · PDF 第 70 页",
+        "image": "technique-070"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "铸牢中华民族共同体意识",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "构建新发展格局",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "科技创新",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "推动高质量发展、推进中国式现代化的生力军",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "发展不平衡不充分",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "新时代坚持和发展中国特色社会主义的根本动力与两个“关键一招”",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "坚持扩大内需",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "中国式现代化",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "中华文化和中国精神的时代精华，中华文化主体性最有力体现",
+          "sourceNumber": 9
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p070-matching-s01",
+          "number": 1,
+          "text": "习近平新时代中国特色社会主义思想的理论定位",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 9,
+          "answerDisplay": "I · 中华文化和中国精神的时代精华，中华文化主体性最有力体现",
+          "explanation": "作业答案：原（1）对应原第9项：中华文化和中国精神的时代精华，中华文化主体性最有力体现。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s02",
+          "number": 2,
+          "text": "强国建设、民族复兴的唯一正确道路",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 9,
+          "answerDisplay": "H · 中国式现代化",
+          "explanation": "作业答案：原（2）对应原第8项：中国式现代化。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s03",
+          "number": 3,
+          "text": "满足人民日益增长的美好生活需要的主要制约因素",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 9,
+          "answerDisplay": "E · 发展不平衡不充分",
+          "explanation": "作业答案：原（3）对应原第5项：发展不平衡不充分。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s04",
+          "number": 4,
+          "text": "全面深化改革开放的性质定位",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 9,
+          "answerDisplay": "F · 新时代坚持和发展中国特色社会主义的根本动力与两个“关键一招”",
+          "explanation": "作业答案：原（4）对应原第6项：新时代坚持和发展中国特色社会主义的根本动力与两个“关键一招”。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s05",
+          "number": 5,
+          "text": "构建新发展格局的战略基点",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 9,
+          "answerDisplay": "G · 坚持扩大内需",
+          "explanation": "作业答案：原（5）对应原第7项：坚持扩大内需。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s06",
+          "number": 6,
+          "text": "推动高质量发展的战略基点",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 9,
+          "answerDisplay": "B · 构建新发展格局",
+          "explanation": "作业答案：原（6）对应原第2项：构建新发展格局。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s07",
+          "number": 7,
+          "text": "发展新质生产力的核心要素",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 9,
+          "answerDisplay": "C · 科技创新",
+          "explanation": "作业答案：原（7）对应原第3项：科技创新。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s08",
+          "number": 8,
+          "text": "非公有制经济中的民营经济定位",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 9,
+          "answerDisplay": "D · 推动高质量发展、推进中国式现代化的生力军",
+          "explanation": "作业答案：原（8）对应原第4项：推动高质量发展、推进中国式现代化的生力军。"
+        },
+        {
+          "id": "politics-technique-p070-matching-s09",
+          "number": 9,
+          "text": "新时代党的民族工作和民族地区各项工作的主线",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 9,
+          "answerDisplay": "A · 铸牢中华民族共同体意识",
+          "explanation": "作业答案：原（9）对应原第1项：铸牢中华民族共同体意识。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p069-judgement",
+      "topic": "技巧班作业 · 习思想",
+      "title": "新思想选择题大综合 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（二）",
+      "sourceRange": "新思想选择题大综合",
+      "page": 62,
+      "pdfPage": 69,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p069-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 8,
+      "lectureIds": [
+        "politics-technique-unit-069"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 毛中特新思想作业（二） · 讲义第62页",
+        "page": 62,
+        "pageLabel": "讲义第 62 页 · PDF 第 69 页",
+        "image": "technique-069"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p069-judgement-s01",
+          "number": 1,
+          "text": "中华优秀传统文化是当代中国马克思主义的“魂脉”，马克思主义理论是中华优秀传统文化的“根脉”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。颠倒顺序——马克思主义是魂脉，中华优秀传统文化是根脉。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s02",
+          "number": 2,
+          "text": "我国社会主要矛盾的变化，改变了我们对我国社会主义所处历史阶段的判断，我国已经超越了社会主义初级阶段。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。主要矛盾变化没有改变我国所处历史阶段，初级阶段基本国情没有变（“三个没有变”）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s03",
+          "number": 3,
+          "text": "中国式现代化借鉴吸收一切人类优秀文明成果，打破了“现代化=西方化”的迷思，创造了人类文明新形态。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。吸收借鉴一切人类优秀文明成果，创造了人类文明新形态。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s04",
+          "number": 4,
+          "text": "高质量发展是全面建设社会主义现代化国家的首要任务，发展新质生产力是高质量发展的内在要求和重要着力点。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。高质量发展是首要任务，新质生产力是内在要求和重要着力点。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s05",
+          "number": 5,
+          "text": "构建新发展格局是针对全国而言的国内统一大循环，是一种封闭的国内自我小循环。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。新发展格局不是封闭的国内自我小循环，而是开放的国内国际双循环。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s06",
+          "number": 6,
+          "text": "必须毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济，不断强化非公有制经济在国民经济中的主导作用。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。在国民经济中起主导作用的是国有经济，非非公有制经济。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s07",
+          "number": 7,
+          "text": "民营经济是中国特色社会主义的重要物质基础和政治基础，是我们党执政兴国的重要支柱和依靠力量。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：错误。重要物质基础和政治基础是国有企业/国有经济，民营经济是生力军、重要主体。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s08",
+          "number": 8,
+          "text": "全过程人民民主是社会主义民主政治的本质属性，人民当家作主是社会主义民主政治的本质特征。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 8,
+          "explanation": "原答案判定：正确。本质属性是全过程人民民主，本质特征是人民当家作主。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s09",
+          "number": 9,
+          "text": "国家治理体系越完善、制度框架越齐全，国家治理能力就必然越强。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：错误。治理体系完备不等于治理能力强，制度框架不直接等同于治理能力。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p069-judgement-s10",
+          "number": 10,
+          "text": "进一步全面深化改革要以深化经济体制改革为牵引，以制度建设为主线。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 9,
+          "explanation": "原答案判定：正确。以经济体制改革为牵引，以制度建设为主线。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "8—9"
+    },
+    {
+      "id": "politics-technique-p071-fill",
+      "topic": "技巧班作业 · 习思想",
+      "title": "新思想选择题大综合 · 概念填空",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（二）",
+      "sourceRange": "新思想选择题大综合",
+      "page": 64,
+      "pdfPage": 71,
+      "sourceQuestion": 3,
+      "sourceKey": "politics-technique-p071-fill",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 9,
+      "lectureIds": [
+        "politics-technique-unit-069"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 毛中特新思想作业（二） · 讲义第64页",
+        "page": 64,
+        "pageLabel": "讲义第 64 页 · PDF 第 71 页",
+        "image": "technique-071"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-p071-fill-s01",
+          "number": 1,
+          "text": "“三新”战略逻辑：现实依据与历史坐标：____（迎来了从站起来、富起来到强起来的历史性跨越）；行动指南与治本之策：____（体现新时代发展思路与发展方向）；战略部署与战略谋划：____（以国内大循环为主体、国内国际双循环相互促进）。",
+          "answer": [
+            "新发展阶段",
+            "新发展理念",
+            "新发展格局"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 9,
+          "answerDisplay": "新发展阶段；新发展理念；新发展格局",
+          "explanation": "参考答案（依次）：新发展阶段；新发展理念；新发展格局。",
+          "sourceQuestion": "3（1）"
+        },
+        {
+          "id": "politics-technique-p071-fill-s02",
+          "number": 2,
+          "text": "所有制与市场主体地位：公有制在国民经济中占____；国有经济在国民经济中发挥____；国有企业是中特的重要____和____；民营经济是推动高质量发展的____。",
+          "answer": [
+            "主体地位",
+            "主导作用",
+            "物质基础",
+            "政治基础",
+            "生力军"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 9,
+          "answerDisplay": "主体地位；主导作用；物质基础；政治基础；生力军",
+          "explanation": "参考答案（依次）：主体地位；主导作用；物质基础；政治基础；生力军。",
+          "sourceQuestion": "3（2）"
+        }
+      ],
+      "studyNotice": "按空格顺序填写，提交后核对原答案；空格与常见标点不影响判分，主观同义表达可对照参考答案复核。"
+    },
+    {
+      "id": "politics-technique-p058-matching",
+      "topic": "技巧班作业 · 史纲",
+      "title": "近代国情与旧民主主义革命探索 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "史纲作业（一）",
+      "sourceRange": "近代国情与旧民主主义革命探索",
+      "page": 51,
+      "pdfPage": 58,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p058-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-technique-unit-057"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（一） · 讲义第51页",
+        "page": 51,
+        "pageLabel": "讲义第 51 页 · PDF 第 58 页",
+        "image": "technique-058"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "在半殖民地半封建中国，资本主义建国方案行不通",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "京师大学堂",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "维新变法（戊戌维新）",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "中国同盟会",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "林则徐",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "帝国主义与中华民族的矛盾/帝国主义",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "君主立宪、兴民权",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "甲午中日战争北洋水师全军覆没",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "魏源",
+          "sourceNumber": 9
+        },
+        {
+          "key": "J",
+          "label": "辛亥革命",
+          "sourceNumber": 10
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p058-matching-s01",
+          "number": 1,
+          "text": "近代中国睁眼看世界的第一人",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 5,
+          "answerDisplay": "E · 林则徐",
+          "explanation": "作业答案：原（1）对应原第5项：林则徐。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s02",
+          "number": 2,
+          "text": "开创向西方学习的新风、编撰《海国图志》",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 5,
+          "answerDisplay": "I · 魏源",
+          "explanation": "作业答案：原（2）对应原第9项：魏源。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s03",
+          "number": 3,
+          "text": "近代中国最主要矛盾/首要敌人",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 5,
+          "answerDisplay": "F · 帝国主义与中华民族的矛盾/帝国主义",
+          "explanation": "作业答案：原（3）对应原第6项：帝国主义与中华民族的矛盾/帝国主义。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s04",
+          "number": 4,
+          "text": "资产阶级维新派的核心政治主张",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 5,
+          "answerDisplay": "G · 君主立宪、兴民权",
+          "explanation": "作业答案：原（4）对应原第7项：君主立宪、兴民权。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s05",
+          "number": 5,
+          "text": "中国近代高等教育的开端",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 5,
+          "answerDisplay": "B · 京师大学堂",
+          "explanation": "作业答案：原（5）对应原第2项：京师大学堂。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s06",
+          "number": 6,
+          "text": "民族资产阶级第一次登上政治历史舞台",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 5,
+          "answerDisplay": "C · 维新变法（戊戌维新）",
+          "explanation": "作业答案：原（6）对应原第3项：维新变法（戊戌维新）。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s07",
+          "number": 7,
+          "text": "中国近代史上第一个资产阶级全国性革命政党",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 5,
+          "answerDisplay": "D · 中国同盟会",
+          "explanation": "作业答案：原（7）对应原第4项：中国同盟会。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s08",
+          "number": 8,
+          "text": "拉开了近代以来中国发生深刻社会变革的序幕",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 10,
+          "answerPdfPage": 5,
+          "answerDisplay": "J · 辛亥革命",
+          "explanation": "作业答案：原（8）对应原第10项：辛亥革命。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s09",
+          "number": 9,
+          "text": "辛亥革命失败的根本原因",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 5,
+          "answerDisplay": "A · 在半殖民地半封建中国，资本主义建国方案行不通",
+          "explanation": "作业答案：原（9）对应原第1项：在半殖民地半封建中国，资本主义建国方案行不通。"
+        },
+        {
+          "id": "politics-technique-p058-matching-s10",
+          "number": 10,
+          "text": "洋务运动破产的标志性事件",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 5,
+          "answerDisplay": "H · 甲午中日战争北洋水师全军覆没",
+          "explanation": "作业答案：原（10）对应原第8项：甲午中日战争北洋水师全军覆没。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p057-judgement",
+      "topic": "技巧班作业 · 史纲",
+      "title": "近代国情与旧民主主义革命探索 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "史纲作业（一）",
+      "sourceRange": "近代国情与旧民主主义革命探索",
+      "page": 50,
+      "pdfPage": 57,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p057-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-technique-unit-057"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（一） · 讲义第50页",
+        "page": 50,
+        "pageLabel": "讲义第 50 页 · PDF 第 57 页",
+        "image": "technique-057"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p057-judgement-s01",
+          "number": 1,
+          "text": "近代中国反侵略战争屡遭失败的最根本原因是武器装备落后、经济技术实力不足。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。屡遭失败的最根本原因是社会制度的腐败（武器经济落后是重要原因）。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s02",
+          "number": 2,
+          "text": "近代中国半殖民地半封建社会的最主要特征是帝国主义控制了中国的财政和经济命脉。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。最主要特征是近代中国政治、经济、文化发展极端不平衡。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s03",
+          "number": 3,
+          "text": "实现中华民族伟大复兴的两大历史任务是并列且同时展开的。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。两大历史任务是顺序关系——争取民族独立人民解放（救亡）是前提；实现国家富强人民富裕（发展）在后。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s04",
+          "number": 4,
+          "text": "封建社会的经济基础（“骨骼”）是封建地主土地所有制，因此不触及土地制度的改良都不可能彻底反封建。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。封建社会经济基础（骨骼）是封建地主土地所有制，反封建必须触碰土地制度。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s05",
+          "number": 5,
+          "text": "洋务运动引进了西方近代工业技术，阻止了中国滑向半殖民地化的深渊。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。洋务运动没改变封建制度，无法阻止中国滑向半殖民地化。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s06",
+          "number": 6,
+          "text": "维新变法主张兴民权、实行民主共和制度，迈出了推翻君主专制的第一步。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。维新派主张君主立宪（改良），惧怕并反对推翻帝制与民主共和。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s07",
+          "number": 7,
+          "text": "资产阶级新文化开始打破封建文化独占文化阵地局面的历史起点是新文化运动。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。起点是维新运动（资产阶级新文化首次正面交锋封建旧文化），非新文化运动。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s08",
+          "number": 8,
+          "text": "辛亥革命推翻了清王朝统治，彻底完成了近代反帝反封建的历史任务。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。辛亥革命没有改变半殖半封的社会性质，未完成反帝反封任务。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s09",
+          "number": 9,
+          "text": "甲午中日战争后，帝国主义掀起瓜分中国狂潮，中华民族的民族意识开始普遍觉醒。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。甲午战争后掀起瓜分狂潮，民族意识开始普遍觉醒。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p057-judgement-s10",
+          "number": 10,
+          "text": "中国工人阶级诞生于中国民族资产阶级之后，深受帝国主义、封建主义和资产阶级三重压迫。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。中国工人阶级早于中国资产阶级在通商口岸外资企业中诞生。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "5"
+    },
+    {
+      "id": "politics-technique-p059-fill",
+      "topic": "技巧班作业 · 史纲",
+      "title": "近代国情与旧民主主义革命探索 · 概念填空",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "史纲作业（一）",
+      "sourceRange": "近代国情与旧民主主义革命探索",
+      "page": 52,
+      "pdfPage": 59,
+      "sourceQuestion": 3,
+      "sourceKey": "politics-technique-p059-fill",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-technique-unit-057"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（一） · 讲义第52页",
+        "page": 52,
+        "pageLabel": "讲义第 52 页 · PDF 第 59 页",
+        "image": "technique-059"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-p059-fill-s01",
+          "number": 1,
+          "text": "“四个有没有”失败分析法：旧民主主义革命历次探索之所以失败，在于它们没有改变____，没有解决____，没有完成____，没有改变____。",
+          "answer": [
+            "近代中国半殖民地半封建的国情",
+            "两大主要矛盾",
+            "民族独立人民解放的历史任务",
+            "人民悲惨落后的生活境遇"
+          ],
+          "acceptedAnswers": [
+            [
+              "半殖民地半封建的社会性质",
+              "两大主要矛盾",
+              "民族独立、人民解放的历史任务",
+              "人民悲惨落后的生活境遇"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 5,
+          "answerDisplay": "近代中国半殖民地半封建的国情；两大主要矛盾；民族独立人民解放的历史任务；人民悲惨落后的生活境遇",
+          "explanation": "参考答案（依次）：近代中国半殖民地半封建的国情；两大主要矛盾；民族独立人民解放的历史任务；人民悲惨落后的生活境遇。",
+          "sourceQuestion": "3（1）"
+        },
+        {
+          "id": "politics-technique-p059-fill-s02",
+          "number": 2,
+          "text": "近代两大历史任务的关系：第一大任务是____，必须依靠革命来完成；第二大任务是____，前者是后者的前提和基础。",
+          "answer": [
+            "民族独立、人民解放",
+            "国家富强、人民富裕"
+          ],
+          "acceptedAnswers": [
+            [
+              "民族独立人民解放",
+              "国家富强人民富裕"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 5,
+          "answerDisplay": "民族独立、人民解放；国家富强、人民富裕",
+          "explanation": "参考答案（依次）：民族独立、人民解放；国家富强、人民富裕。",
+          "sourceQuestion": "3（2）"
+        },
+        {
+          "id": "politics-technique-p059-fill-s03",
+          "number": 3,
+          "text": "封建社会的“骨骼”与“血肉”辨析表：经济基础（骨骼）对应____（必须分土地给农民才能彻底打破）；上层建筑（血肉）对应____与封建礼教纲常（旧文化）。",
+          "answer": [
+            "封建地主土地所有制",
+            "封建君主专制制度"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 5,
+          "answerDisplay": "封建地主土地所有制；封建君主专制制度",
+          "explanation": "参考答案（依次）：封建地主土地所有制；封建君主专制制度。",
+          "sourceQuestion": "3（3）"
+        }
+      ],
+      "studyNotice": "按空格顺序填写，提交后核对原答案；空格与常见标点不影响判分，主观同义表达可对照参考答案复核。"
+    },
+    {
+      "id": "politics-technique-p061-matching",
+      "topic": "技巧班作业 · 史纲",
+      "title": "五大线索 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "史纲作业（二）",
+      "sourceRange": "五大线索",
+      "page": 54,
+      "pdfPage": 61,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p061-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 6,
+      "lectureIds": [
+        "politics-technique-unit-060"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（二） · 讲义第54页",
+        "page": 54,
+        "pageLabel": "讲义第 54 页 · PDF 第 61 页",
+        "image": "technique-061"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "《五四指示》",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "《中国的红色政权为什么能够存在？》《井冈山的斗争》",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "初级农业生产合作社",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "邓小平南方谈话与党的十四大",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "党的六届六中全会（《论新阶段》）",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "古田会议",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "八七会议",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "洛川会议",
+          "sourceNumber": 8
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p061-matching-s01",
+          "number": 1,
+          "text": "第一次正式提出“马克思主义中国化”命题",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 6,
+          "answerDisplay": "E · 党的六届六中全会（《论新阶段》）",
+          "explanation": "作业答案：原（1）对应原第5项：党的六届六中全会（《论新阶段》）。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s02",
+          "number": 2,
+          "text": "思想建党、政治建军原则确立",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 6,
+          "answerDisplay": "F · 古田会议",
+          "explanation": "作业答案：原（2）对应原第6项：古田会议。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s03",
+          "number": 3,
+          "text": "确定实行土地革命和武装反抗国民党反动派总方针",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 6,
+          "answerDisplay": "G · 八七会议",
+          "explanation": "作业答案：原（3）对应原第7项：八七会议。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s04",
+          "number": 4,
+          "text": "制定全面全民族抗战路线与抗日救国十大纲领",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 6,
+          "answerDisplay": "H · 洛川会议",
+          "explanation": "作业答案：原（4）对应原第8项：洛川会议。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s05",
+          "number": 5,
+          "text": "提出从“减租减息”向“耕者有其田”过渡的文件",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 6,
+          "answerDisplay": "A · 《五四指示》",
+          "explanation": "作业答案：原（5）对应原第1项：《五四指示》。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s06",
+          "number": 6,
+          "text": "提出工农武装割据思想",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 6,
+          "answerDisplay": "B · 《中国的红色政权为什么能够存在？》《井冈山的斗争》",
+          "explanation": "作业答案：原（6）对应原第2项：《中国的红色政权为什么能够存在？》《井冈山的斗争》。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s07",
+          "number": 7,
+          "text": "农业社会主义改造中具有“半社会主义性质”的",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 6,
+          "answerDisplay": "C · 初级农业生产合作社",
+          "explanation": "作业答案：原（7）对应原第3项：初级农业生产合作社。"
+        },
+        {
+          "id": "politics-technique-p061-matching-s08",
+          "number": 8,
+          "text": "改革开放从计划经济体制转向市场经济体制的“新阶段”",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 6,
+          "answerDisplay": "D · 邓小平南方谈话与党的十四大",
+          "explanation": "作业答案：原（8）对应原第4项：邓小平南方谈话与党的十四大。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p060-judgement",
+      "topic": "技巧班作业 · 史纲",
+      "title": "五大线索 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "史纲作业（二）",
+      "sourceRange": "五大线索",
+      "page": 53,
+      "pdfPage": 60,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p060-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-technique-unit-060"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（二） · 讲义第53页",
+        "page": 53,
+        "pageLabel": "讲义第 53 页 · PDF 第 60 页",
+        "image": "technique-060"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p060-judgement-s01",
+          "number": 1,
+          "text": "中国共产党一成立就明确提出了彻底的反帝反封建民主革命纲领。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：错误。党的二大首次提出彻底反帝反封建的民主革命纲领，党一成立（一大）尚未提出。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s02",
+          "number": 2,
+          "text": "五四运动是中国旧民主主义革命走向新民主主义革命的转折点，标志着中国工人阶级开始以独立的姿态登上政治舞台。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 5,
+          "explanation": "原答案判定：正确。五四运动是新民主主义革命开端，工人阶级以独立姿态登上政治舞台。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s03",
+          "number": 3,
+          "text": "第一次国共合作是党外合作，以国民党一大召开为标志，以新三民主义为政治基础。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。第一次国共合作是党内合作；第二次国共合作才是党外合作。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s04",
+          "number": 4,
+          "text": "遵义会议开启了党独立自主解决中国革命实际问题的新阶段。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。遵义会议开启了党独立自主解决中国革命实际问题的新阶段。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s05",
+          "number": 5,
+          "text": "抗日战争时期，党在根据地实行“耕者有其田”的没收地主土地分配给农民的政策。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。抗战时期实行地主减租减息、农民交租交息，不是耕者有其田。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s06",
+          "number": 6,
+          "text": "中国共产党在延安整风运动中从思想上根本清算了教条主义，确立了实事求是的思想路线。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。延安整风根本清算教条主义，确立实事求是思想路线。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s07",
+          "number": 7,
+          "text": "《中国土地法大纲》明确规定废除封建剥削土地制度，实行耕者有其田的土地制度。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。《中国土地法大纲》明确废除封建剥削土地制度，实行耕者有其田。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s08",
+          "number": 8,
+          "text": "新中国成立初期的土地改革完成后，国内的主要矛盾转变为工人阶级和资产阶级的矛盾。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：正确。新中国初期土改完成后，民族资产阶级与工人阶级的矛盾上升为主要矛盾。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p060-judgement-s09",
+          "number": 9,
+          "text": "毛泽东在《论十大关系》中系统总结了经验，成功完成了马克思主义同中国实际的“第二次结合”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 6,
+          "explanation": "原答案判定：错误。毛泽东提出了第二次结合的任务，但并未完成第二次结合。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "5—6"
+    },
+    {
+      "id": "politics-technique-p062-fill",
+      "topic": "技巧班作业 · 史纲",
+      "title": "五大线索 · 概念填空",
+      "kindLabel": "填空题",
+      "answerLayout": "rows",
+      "unit": "史纲作业（二）",
+      "sourceRange": "五大线索",
+      "page": 55,
+      "pdfPage": 62,
+      "sourceQuestion": 3,
+      "sourceKey": "politics-technique-p062-fill",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 6,
+      "lectureIds": [
+        "politics-technique-unit-060"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 史纲作业（二） · 讲义第55页",
+        "page": 55,
+        "pageLabel": "讲义第 55 页 · PDF 第 62 页",
+        "image": "technique-062"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-p062-fill-s01",
+          "number": 1,
+          "text": "土地政策（T线索）演变：土地革命时期阶级路线：消灭地主阶级，限制____，保护____，依靠贫农雇农，联合中农；抗战时期：实行____；解放战争时期标志性文件：《____》；新中国成立初期土改（1950年）：实行保存____经济的政策。",
+          "answer": [
+            "富农",
+            "中小工商业者",
+            "减租减息",
+            "中国土地法大纲",
+            "富农"
+          ],
+          "acceptedAnswers": [
+            [
+              "富农",
+              "中小工商业者",
+              "减租减息",
+              "《中国土地法大纲》",
+              "富农"
+            ]
+          ],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 6,
+          "answerDisplay": "富农；中小工商业者；减租减息；中国土地法大纲；富农",
+          "explanation": "参考答案（依次）：富农；中小工商业者；减租减息；中国土地法大纲；富农。",
+          "sourceQuestion": "3（1）"
+        },
+        {
+          "id": "politics-technique-p062-fill-s02",
+          "number": 2,
+          "text": "中国共产党重要会议（H线索）：党的二大：提出____纲领，提出群众路线与民主联合战线；瓦窑堡会议：确定了建立____的策略方针；十二大：提出走自己的道路，建设____；十三大：系统阐述了____理论和党在初级阶段的“一个中心、两个基本点”基本路线。",
+          "answer": [
+            "反帝反封建民主革命",
+            "抗日民族统一战线",
+            "中国特色社会主义",
+            "社会主义初级阶段"
+          ],
+          "acceptedAnswers": [],
+          "answerMode": "填空",
+          "ignorePunctuation": true,
+          "answerState": "已按作业答案核对",
+          "answerPdfPage": 6,
+          "answerDisplay": "反帝反封建民主革命；抗日民族统一战线；中国特色社会主义；社会主义初级阶段",
+          "explanation": "参考答案（依次）：反帝反封建民主革命；抗日民族统一战线；中国特色社会主义；社会主义初级阶段。",
+          "sourceQuestion": "3（2）"
+        }
+      ],
+      "studyNotice": "按空格顺序填写，提交后核对原答案；空格与常见标点不影响判分，主观同义表达可对照参考答案复核。"
+    },
+    {
+      "id": "politics-technique-p065-matching",
+      "topic": "技巧班作业 · 思法",
+      "title": "选择题大综合 · 连线匹配",
+      "kindLabel": "匹配 / 归类",
+      "answerLayout": "rows",
+      "unit": "思修作业（一）",
+      "sourceRange": "选择题大综合",
+      "page": 58,
+      "pdfPage": 65,
+      "sourceQuestion": 2,
+      "sourceKey": "politics-technique-p065-matching",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 7,
+      "lectureIds": [
+        "politics-technique-unit-064"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 思修作业（一） · 讲义第58页",
+        "page": 58,
+        "pageLabel": "讲义第 58 页 · PDF 第 65 页",
+        "image": "technique-065"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "集体主义",
+          "sourceNumber": 1
+        },
+        {
+          "key": "B",
+          "label": "坚持爱国和爱党、爱社会主义高度统一",
+          "sourceNumber": 2
+        },
+        {
+          "key": "C",
+          "label": "中华优秀传统文化",
+          "sourceNumber": 3
+        },
+        {
+          "key": "D",
+          "label": "人生第一所学校、道德养成的起点",
+          "sourceNumber": 4
+        },
+        {
+          "key": "E",
+          "label": "法律制定",
+          "sourceNumber": 5
+        },
+        {
+          "key": "F",
+          "label": "党的领导",
+          "sourceNumber": 6
+        },
+        {
+          "key": "G",
+          "label": "公义胜私欲",
+          "sourceNumber": 7
+        },
+        {
+          "key": "H",
+          "label": "全民守法",
+          "sourceNumber": 8
+        },
+        {
+          "key": "I",
+          "label": "为人民服务",
+          "sourceNumber": 9
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p065-matching-s01",
+          "number": 1,
+          "text": "中国特色社会主义法治之魂、与西方资本主义国家的法治的最大区别",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 6,
+          "answerPdfPage": 7,
+          "answerDisplay": "F · 党的领导",
+          "explanation": "作业答案：原（1）对应原第6项：党的领导。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s02",
+          "number": 2,
+          "text": "法律运行的起始性、决定性环节",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 5,
+          "answerPdfPage": 7,
+          "answerDisplay": "E · 法律制定",
+          "explanation": "作业答案：原（2）对应原第5项：法律制定。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s03",
+          "number": 3,
+          "text": "法治社会的基础工程",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 8,
+          "answerPdfPage": 7,
+          "answerDisplay": "H · 全民守法",
+          "explanation": "作业答案：原（3）对应原第8项：全民守法。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s04",
+          "number": 4,
+          "text": "当代中国爱国主义精神最重要的体现",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 2,
+          "answerPdfPage": 7,
+          "answerDisplay": "B · 坚持爱国和爱党、爱社会主义高度统一",
+          "explanation": "作业答案：原（4）对应原第2项：坚持爱国和爱党、爱社会主义高度统一。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s05",
+          "number": 5,
+          "text": "社会主义道德建设的原则",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 1,
+          "answerPdfPage": 7,
+          "answerDisplay": "A · 集体主义",
+          "explanation": "作业答案：原（5）对应原第1项：集体主义。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s06",
+          "number": 6,
+          "text": "社会主义道德建设的核心",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 9,
+          "answerPdfPage": 7,
+          "answerDisplay": "I · 为人民服务",
+          "explanation": "作业答案：原（6）对应原第9项：为人民服务。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s07",
+          "number": 7,
+          "text": "家庭美德在个人品德养成中的定位",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 4,
+          "answerPdfPage": 7,
+          "answerDisplay": "D · 人生第一所学校、道德养成的起点",
+          "explanation": "作业答案：原（7）对应原第4项：人生第一所学校、道德养成的起点。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s08",
+          "number": 8,
+          "text": "中华民族传统道德的根本要求",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 7,
+          "answerPdfPage": 7,
+          "answerDisplay": "G · 公义胜私欲",
+          "explanation": "作业答案：原（8）对应原第7项：公义胜私欲。"
+        },
+        {
+          "id": "politics-technique-p065-matching-s09",
+          "number": 9,
+          "text": "社会主义核心价值观的历史底蕴与文化根基",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "已按作业答案核对",
+          "answerOriginalNumber": 3,
+          "answerPdfPage": 7,
+          "answerDisplay": "C · 中华优秀传统文化",
+          "explanation": "作业答案：原（9）对应原第3项：中华优秀传统文化。"
+        }
+      ],
+      "studyNotice": "按原连线题进行选择匹配；A、B…对应原①、②…，每个题干独立作答，提交后核对答案。"
+    },
+    {
+      "id": "politics-technique-p064-judgement",
+      "topic": "技巧班作业 · 思法",
+      "title": "选择题大综合 · 判断订正",
+      "kindLabel": "判断订正",
+      "answerLayout": "rows",
+      "unit": "思修作业（一）",
+      "sourceRange": "选择题大综合",
+      "page": 57,
+      "pdfPage": 64,
+      "sourceQuestion": 1,
+      "sourceKey": "politics-technique-p064-judgement",
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerPdfPage": 7,
+      "lectureIds": [
+        "politics-technique-unit-064"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "pendingAnswers": false,
+      "lectureEvidence": {
+        "title": "技巧班作业 · 思修作业（一） · 讲义第57页",
+        "page": 57,
+        "pageLabel": "讲义第 57 页 · PDF 第 64 页",
+        "image": "technique-064"
+      },
+      "options": [
+        {
+          "key": "A",
+          "label": "正确"
+        },
+        {
+          "key": "B",
+          "label": "错误"
+        }
+      ],
+      "stems": [
+        {
+          "id": "politics-technique-p064-judgement-s01",
+          "number": 1,
+          "text": "法律是永恒存在的社会现象，不随阶级和国家的消亡而消亡。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。法律是阶级社会的产物，随私有制、阶级和国家产生而产生，随其消亡而消亡。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s02",
+          "number": 2,
+          "text": "道德依靠内心信念、传统习俗和社会舆论发挥作用，不具有国家强制力。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。道德依靠内心信念、传统习俗和社会舆论发挥调节作用，非国家强制力。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s03",
+          "number": 3,
+          "text": "法律为思想道德建设提供制度支撑和保障，思想道德为法律提供价值指引和价值支撑。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。法律提供制度支撑和保障，道德提供价值指引和价值支撑。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s04",
+          "number": 4,
+          "text": "司法保障是公民权利保障的前提和基础，宪法保障是最后防线。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。颠倒顺序——宪法保障是前提和基础；司法保障是最后防线。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s05",
+          "number": 5,
+          "text": "社会主义法律的基本属性和社会主义法治的基本要求是党的领导。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。基本属性与基本要求是平等；党的领导是中国特色社会主义法治之魂。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s06",
+          "number": 6,
+          "text": "人生目的决定着人生道路的方向、人生态度以及人生价值选择，是人生观的核心。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。人生目的决定人生道路、态度和价值选择，是人生观的核心。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s07",
+          "number": 7,
+          "text": "个人主观努力直接决定着人生价值的实现与否。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。个人主观努力在很大程度上决定人生价值实现的程度，非直接决定实现与否。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s08",
+          "number": 8,
+          "text": "理想信念是人类精神世界的核心，其中社会理想是最根本、最重要的理想。",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "正确",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：正确。理想信念是精神世界核心，社会理想是最根本、最重要的理想。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s09",
+          "number": 9,
+          "text": "爱国主义是抽象的、固有的，是调节个人与祖国之间关系的道德要求、政治原则和法律规范。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。爱国主义是具体的、历史的、现实的，不是抽象固有的。",
+          "explanationHeading": "判定与订正"
+        },
+        {
+          "id": "politics-technique-p064-judgement-s10",
+          "number": 10,
+          "text": "社会主义核心价值观具有普适性，是人类追求的“普世价值”。",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "判断",
+          "answerState": "已按作业答案核对",
+          "answerDisplay": "错误",
+          "answerPdfPage": 7,
+          "explanation": "原答案判定：错误。社会主义核心价值观具阶级性、先进性、真实性，绝非西方所谓“普适性/普世价值”。",
+          "explanationHeading": "判定与订正"
+        }
+      ],
+      "judgement": true,
+      "studyNotice": "先判断整句话是否正确；选择“错误”时先在心里订正关键词。提交后显示原答案的判断与订正理由。",
+      "answerPageRange": "7"
+    }
+  ],
+  "pages": [],
+  "lectures": [
+    {
+      "id": "politics-technique-unit-048",
+      "title": "马原作业（一） · 唯物论与辩证法",
+      "topic": "技巧班作业 · 马原"
+    },
+    {
+      "id": "politics-technique-unit-050",
+      "title": "马原作业（二） · 认识论与唯物史观",
+      "topic": "技巧班作业 · 马原"
+    },
+    {
+      "id": "politics-technique-unit-052",
+      "title": "马原作业（三） · 政治经济学",
+      "topic": "技巧班作业 · 马原"
+    },
+    {
+      "id": "politics-technique-unit-057",
+      "title": "史纲作业（一） · 近代国情与旧民主主义革命探索",
+      "topic": "技巧班作业 · 史纲"
+    },
+    {
+      "id": "politics-technique-unit-060",
+      "title": "史纲作业（二） · 五大线索",
+      "topic": "技巧班作业 · 史纲"
+    },
+    {
+      "id": "politics-technique-unit-064",
+      "title": "思修作业（一） · 选择题大综合",
+      "topic": "技巧班作业 · 思法"
+    },
+    {
+      "id": "politics-technique-unit-067",
+      "title": "毛中特新思想作业（一） · 毛中特选择题大综合",
+      "topic": "技巧班作业 · 毛中特"
+    },
+    {
+      "id": "politics-technique-unit-069",
+      "title": "毛中特新思想作业（二） · 新思想选择题大综合",
+      "topic": "技巧班作业 · 习思想"
+    }
+  ],
+  "referenceImages": {
+    "technique-049": "/politics/reference-pages/3fc66f4821b29bb8c83f22ec.webp",
+    "technique-048": "/politics/reference-pages/f262e9def2e05d1ca022571a.webp",
+    "technique-051": "/politics/reference-pages/503cd20587991540690dc473.webp",
+    "technique-050": "/politics/reference-pages/e0c9a2779870143b99241d73.webp",
+    "technique-053": "/politics/reference-pages/e7110c1e25cf1ac26dcad4dd.webp",
+    "technique-052": "/politics/reference-pages/d32e81c464e25e84148fb8e0.webp",
+    "technique-054": "/politics/reference-pages/8cd013fef9b37b32b0f43fdc.webp",
+    "technique-058": "/politics/reference-pages/a6f6ec8ce71a127995c20658.webp",
+    "technique-057": "/politics/reference-pages/57268f686616524b4ddda3b6.webp",
+    "technique-059": "/politics/reference-pages/0ebf5295ab2c2e789536d81c.webp",
+    "technique-061": "/politics/reference-pages/db628a0bb68ffb2e749ba059.webp",
+    "technique-060": "/politics/reference-pages/2cb97e7d63517cc3857c12f8.webp",
+    "technique-062": "/politics/reference-pages/a00c6aa8bce8a681aa1cb137.webp",
+    "technique-065": "/politics/reference-pages/1521501e551736437c0c91b6.webp",
+    "technique-064": "/politics/reference-pages/3bd1606040df8b9e2a8cf17f.webp",
+    "technique-068": "/politics/reference-pages/01efc6b27d070db995f80049.webp",
+    "technique-067": "/politics/reference-pages/48d861aeb116db2b50664386.webp",
+    "technique-070": "/politics/reference-pages/18353d912bae53e71fac7dbd.webp",
+    "technique-069": "/politics/reference-pages/c7fc7934e04d9f665f0894b9.webp",
+    "technique-071": "/politics/reference-pages/6f09af6117de6eb4594b9674.webp"
+  }
+}

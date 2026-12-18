@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "groupCount": 12,
+    "stemCount": 17,
+    "sourcePages": 0
+  },
+  "topics": [],
+  "groups": [
+    {
+      "id": "politics-technique-complete-p055-1",
+      "topic": "技巧班作业 · 马原",
+      "title": "分析题原理库梳理",
+      "kindLabel": "思路训练",
+      "answerLayout": "rows",
+      "unit": "马原作业（四）",
+      "sourceRange": "分析题原理库梳理",
+      "page": 48,
+      "pdfPage": 55,
+      "sourceQuestion": 1,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-technique-unit-055"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "马原作业（四） · 讲义第48页",
+        "page": 48,
+        "pageLabel": "讲义第 48 页 · PDF 第 55 页",
+        "image": "technique-complete-055"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p055-1-s01",
+          "number": 1,
+          "text": "看到“辩证思维方式”“辩证法”，请梳理可用原理。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "原答案将“辩证法”“辩证思维方式”合并梳理：①辩证法的特征：联系、发展；②矛盾分析法：矛盾同一性斗争性、矛盾普遍性特殊性；③人与自然：尊客主能、实践是处理人与自然关系的基础；④辩证法的基本范畴：现象本质、原因结果、必然偶然。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        },
+        {
+          "id": "politics-technique-complete-p055-1-s02",
+          "number": 2,
+          "text": "看到“矛盾”“矛盾分析法”，请梳理可用原理。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "原答案在“辩证法”范围列出的矛盾分析法：矛盾同一性斗争性、矛盾普遍性特殊性。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        },
+        {
+          "id": "politics-technique-complete-p055-1-s03",
+          "number": 3,
+          "text": "看到“认识的本质”“认识的规律”，请梳理可用原理。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "原答案将“认识论”“真理”合并梳理，其中认识论包括：①实践与认识的辩证关系；②认识的本质与运动规律；③感性认识理性认识、非理性因素。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        },
+        {
+          "id": "politics-technique-complete-p055-1-s04",
+          "number": 4,
+          "text": "看到“真理”，请梳理可用原理。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "原答案真理观：真理的一元性客观性；绝对真理与相对真理的辩证关系；实践检验真理标准的确定性与不确定性；真理与谬误；真理与价值。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        },
+        {
+          "id": "politics-technique-complete-p055-1-s05",
+          "number": 5,
+          "text": "第二问的启示、怎么做、如何看待对待，请梳理答题思路。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "题干关键词定位：34题第2问、如何对待、处理、启示意义。原答案：我们应该坚持辩证思维，运用辩证唯物主义的基本观点、方法、规律和范畴，来发现矛盾、分析矛盾、解决矛盾，把握事物的本质。我们要用联系的、发展的、全面的观点看待问题，学习和运用矛盾分析法，坚持两点论和重点论的统一，透过现象看本质，在把握事物规律性的基础上充分发挥人的主观能动性，坚持守正创新，把握机遇，从偶然中发现必然。同时还要注重实践，坚持一切从实际出发，实事求是，在实践中坚持和发展真理。不断推动认识的深化发展，将改造主观世界与改造客观世界相结合，推动认识与实践实现具体的历史的统一。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 4
+        }
+      ],
+      "answerPageRange": "3—4"
+    },
+    {
+      "id": "politics-technique-complete-p056-1",
+      "topic": "技巧班作业 · 马原",
+      "title": "真题演练与点默析",
+      "kindLabel": "思路训练",
+      "answerLayout": "rows",
+      "unit": "马原作业（五）",
+      "sourceRange": "真题演练与点默析",
+      "page": 49,
+      "pdfPage": 56,
+      "sourceQuestion": 1,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 4,
+      "lectureIds": [
+        "politics-technique-unit-056"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "保留讲义原训练要求；讲义未附完整真题材料，请结合对应年份真题练习。写下思路后保存，再对照原评分要点自评。",
+      "lectureEvidence": {
+        "title": "马原作业（五） · 讲义第49页",
+        "page": 49,
+        "pageLabel": "讲义第 49 页 · PDF 第 56 页",
+        "image": "technique-complete-056"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p056-1-s01",
+          "number": 1,
+          "text": "请练习2024年34题的答题思路（按点、默、析）。点：定位原理；默：挑出原理词；析：三行以内。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "2024年34题评分参考：\n第一问：①区分调查与研究，界定什么是调查、什么是研究以及二者关系（2分）；②运用感性认识与理性认识的关系原理，结合材料说明调查与研究（3分）。\n第二问：①问题就是矛盾，提出问题就是发现矛盾（2分）；②从矛盾普遍性与特殊性关系原理，结合材料解释“解决一个问题，就能解决一类问题”（3分）。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 4
+        },
+        {
+          "id": "politics-technique-complete-p056-1-s02",
+          "number": 2,
+          "text": "请练习2025年34题的答题思路（按点、默、析）。点：定位原理；默：挑出原理词；析：三行以内。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "2025年34题评分参考：\n第一问：①认识（真理）具有绝对性与相对性，有限性与无限性（1分）；②认识的本质是主体在实践基础上对客体的能动反映（2分）；③讨论认识（真理）的绝对性与相对性之间的关系（2分）。\n第二问：①解释“顶层设计”与“摸着石头过河”的内涵（1分）；②实践与认识（知与行）的辩证关系（2分）；③结合“进一步全面深化改革”深化理解实践与认识（知行）的关系（2分）。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 4
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p063-1",
+      "topic": "技巧班作业 · 史纲",
+      "title": "分析题思路训练",
+      "kindLabel": "思路训练",
+      "answerLayout": "rows",
+      "unit": "史纲作业（三）",
+      "sourceRange": "分析题思路训练",
+      "page": 56,
+      "pdfPage": 63,
+      "sourceQuestion": 1,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 6,
+      "lectureIds": [
+        "politics-technique-unit-063"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "保留讲义原训练要求；讲义未附完整真题材料，请结合对应年份真题练习。写下思路后保存，再对照原评分要点自评。",
+      "lectureEvidence": {
+        "title": "史纲作业（三） · 讲义第56页",
+        "page": 56,
+        "pageLabel": "讲义第 56 页 · PDF 第 63 页",
+        "image": "technique-complete-063"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p063-1-s01",
+          "number": 1,
+          "text": "请练习2025年36题的答题思路（按点、默、析）。点＋析：三行以内；默：挑出原理词。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "2025年36题评分参考：\n第一问：①日本侵华目的是把中国变成他的殖民地（1分）；②当时双方国力对比日本强于中国，为打败日本侵略者需要建立抗日民族统一战线（2分）；③只有全国人民总动员，进行人民战争，才能取得胜利（2分）。\n第二问：①抗战捍卫国家主权和领土完整，重新确立大国地位，是中华民族近代走向伟大复兴的转折点（2分）；②壮大中国共产党的革命力量，为民族独立和人民解放奠定基础（2分）；③促进民族觉醒，形成伟大的抗战精神，激励中国人民不断奋斗（1分）。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 6
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p066-1",
+      "topic": "技巧班作业 · 思法",
+      "title": "分析题思路训练",
+      "kindLabel": "思路训练",
+      "answerLayout": "rows",
+      "unit": "思修作业（二）",
+      "sourceRange": "分析题思路训练",
+      "page": 59,
+      "pdfPage": 66,
+      "sourceQuestion": 1,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 7,
+      "lectureIds": [
+        "politics-technique-unit-066"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "保留讲义原训练要求；讲义未附完整真题材料，请结合对应年份真题练习。写下思路后保存，再对照原评分要点自评。",
+      "lectureEvidence": {
+        "title": "思修作业（二） · 讲义第59页",
+        "page": 59,
+        "pageLabel": "讲义第 59 页 · PDF 第 66 页",
+        "image": "technique-complete-066"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p066-1-s01",
+          "number": 1,
+          "text": "请练习2024年37题的答题思路（按点、默、析）。点：定位原理；默：挑出原理词；析：三行以内。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "2024年37题评分参考：\n第一问：①理想在现实中产生，但又超越现实，是人们对未来美好生活的憧憬和期待（2分）；②艰苦奋斗是实现理想的重要条件（2分）；③理想的实现是长期、复杂的过程（2分）。\n第二问：①人生会面临各种问题和矛盾，有意义的人生要靠艰苦奋斗才能实现（2分）；②新时代青年要将个人奋斗与实现社会价值统一起来（2分）。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 7
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p072-1",
+      "topic": "技巧班作业 · 习思想",
+      "title": "分析题思路训练（原作业三）",
+      "kindLabel": "思路训练",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（三）",
+      "sourceRange": "分析题思路训练（原作业三）",
+      "page": 65,
+      "pdfPage": 72,
+      "sourceQuestion": 1,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 9,
+      "lectureIds": [
+        "politics-technique-unit-072"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "保留讲义原训练要求；讲义未附完整真题材料，请结合对应年份真题练习。写下思路后保存，再对照原评分要点自评。",
+      "lectureEvidence": {
+        "title": "毛中特新思想作业（三） · 讲义第65页",
+        "page": 65,
+        "pageLabel": "讲义第 65 页 · PDF 第 72 页",
+        "image": "technique-complete-072"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p072-1-s01",
+          "number": 1,
+          "text": "请练习2026年35题的答题思路（按点、默、析）。点析：三行以内；默：挑出原理词。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "2026年35题评分参考：\n第一问：①“十五五”时期我国发展面临的战略机遇与风险挑战并存（或关于国内外形势的具体表述，如新一轮科技革命和产业革命加速突破、发展不平衡不充分等）（2分）；②有利于掌握发展主动权，国内循环稳定性对冲国际循环的不确定性（1分）；③有利于发展新优势，培育发展新动能，推动高质量发展（1分）；④有利于推动中国式现代化全局的战略任务取得突破，或确保基本实现社会主义现代化取得进展（1分）。\n第二问：①共同富裕是中国特色社会主义的本质要求（1分）；②共同富裕是中国式现代化的重要特征（1分）；③共同富裕以人民为中心（或以人为本等类似表述）是贯穿党治国理政全部活动的一条红线（1分）；④共同富裕为基本实现社会主义现代化目标构筑基础（2分）。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 9
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p053-3",
+      "topic": "技巧班作业 · 马原",
+      "title": "必要劳动与剩余劳动四宫格",
+      "kindLabel": "画图与简答",
+      "answerLayout": "rows",
+      "unit": "马原作业（三）",
+      "sourceRange": "必要劳动与剩余劳动四宫格",
+      "page": 46,
+      "pdfPage": 53,
+      "sourceQuestion": 3,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-technique-unit-052"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "马原作业（三） · 讲义第46页",
+        "page": 46,
+        "pageLabel": "讲义第 46 页 · PDF 第 53 页",
+        "image": "technique-complete-053"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p053-3-s01",
+          "number": 1,
+          "text": "请画出资本主义生产过程中必要劳动时间与剩余劳动时间的“四宫格”对应关系，并标注其分别对应的价值形态（劳动力价值与剩余价值）。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "所提供答案第3页将“四宫格关系”标为“略”，未附具体图示。请结合讲义第12页或自己的课堂笔记核对；此题保存草稿，不自动判分。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p049-4",
+      "topic": "技巧班作业 · 马原",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "马原作业（一）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 42,
+      "pdfPage": 49,
+      "sourceQuestion": 4,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 1,
+      "lectureIds": [
+        "politics-technique-unit-048"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "马原作业（一） · 讲义第42页",
+        "page": 42,
+        "pageLabel": "讲义第 42 页 · PDF 第 49 页",
+        "image": "technique-complete-049"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p049-4-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 1
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p051-3",
+      "topic": "技巧班作业 · 马原",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "马原作业（二）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 44,
+      "pdfPage": 51,
+      "sourceQuestion": 3,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 2,
+      "lectureIds": [
+        "politics-technique-unit-050"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "马原作业（二） · 讲义第44页",
+        "page": 44,
+        "pageLabel": "讲义第 44 页 · PDF 第 51 页",
+        "image": "technique-complete-051"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p051-3-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 2
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p054-4",
+      "topic": "技巧班作业 · 马原",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "马原作业（三）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 47,
+      "pdfPage": 54,
+      "sourceQuestion": 4,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 3,
+      "lectureIds": [
+        "politics-technique-unit-052"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "马原作业（三） · 讲义第47页",
+        "page": 47,
+        "pageLabel": "讲义第 47 页 · PDF 第 54 页",
+        "image": "technique-complete-054"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p054-4-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 3
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p059-4",
+      "topic": "技巧班作业 · 史纲",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "史纲作业（一）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 52,
+      "pdfPage": 59,
+      "sourceQuestion": 4,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 5,
+      "lectureIds": [
+        "politics-technique-unit-057"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "史纲作业（一） · 讲义第52页",
+        "page": 52,
+        "pageLabel": "讲义第 52 页 · PDF 第 59 页",
+        "image": "technique-complete-059"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p059-4-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 5
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p062-4",
+      "topic": "技巧班作业 · 史纲",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "史纲作业（二）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 55,
+      "pdfPage": 62,
+      "sourceQuestion": 4,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 6,
+      "lectureIds": [
+        "politics-technique-unit-060"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "史纲作业（二） · 讲义第55页",
+        "page": 55,
+        "pageLabel": "讲义第 55 页 · PDF 第 62 页",
+        "image": "technique-complete-062"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p062-4-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 6
+        }
+      ]
+    },
+    {
+      "id": "politics-technique-complete-p071-4",
+      "topic": "技巧班作业 · 习思想",
+      "title": "技巧班错题复盘",
+      "kindLabel": "复盘笔记",
+      "answerLayout": "rows",
+      "unit": "毛中特新思想作业（二）",
+      "sourceRange": "技巧班错题复盘",
+      "page": 64,
+      "pdfPage": 71,
+      "sourceQuestion": 4,
+      "sourceName": "91.2027腿姐技巧班讲义笔记（含作业）.pdf",
+      "sourceLabel": "技巧班课后作业",
+      "answerSourceName": "93.2027技巧班课后作业答案.pdf",
+      "answerSourceLabel": "作业答案",
+      "answerDocumentLabel": "技巧班课后作业答案",
+      "answerPdfPage": 9,
+      "lectureIds": [
+        "politics-technique-unit-069"
+      ],
+      "hideSource": true,
+      "originalMatching": true,
+      "techniqueHomework": true,
+      "selfReview": true,
+      "pendingAnswers": false,
+      "studyNotice": "先写下自己的思路，保存后展开原答案参考要点自评；草稿自动保存，可继续修改。",
+      "lectureEvidence": {
+        "title": "毛中特新思想作业（二） · 讲义第64页",
+        "page": 64,
+        "pageLabel": "讲义第 64 页 · PDF 第 71 页",
+        "image": "technique-complete-071"
+      },
+      "options": [],
+      "stems": [
+        {
+          "id": "politics-technique-complete-p071-4-s01",
+          "number": 1,
+          "text": "按第2题“连线对应”的方式整理自己不熟悉的对应关系，或者思考自己没能正确处理的选项—材料之间对应关系，再思考一遍“做题四部曲”。",
+          "answer": [],
+          "answerMode": "自评",
+          "explanation": "本题为原讲义的开放式错题复盘，未提供唯一标准答案。可记录：不熟悉的对应关系、题干与材料的关键词、错选原因，以及下一次如何定位并对应。",
+          "explanationHeading": "原答案参考要点",
+          "answerPdfPage": 9
+        }
+      ]
+    }
+  ],
+  "lectures": [
+    {
+      "id": "politics-technique-unit-055",
+      "title": "马原作业（四） · 分析题原理库梳理",
+      "topic": "技巧班作业 · 马原",
+      "sourcePdfPage": 55
+    },
+    {
+      "id": "politics-technique-unit-056",
+      "title": "马原作业（五） · 真题演练与点默析",
+      "topic": "技巧班作业 · 马原",
+      "sourcePdfPage": 56
+    },
+    {
+      "id": "politics-technique-unit-063",
+      "title": "史纲作业（三） · 分析题思路训练",
+      "topic": "技巧班作业 · 史纲",
+      "sourcePdfPage": 63
+    },
+    {
+      "id": "politics-technique-unit-066",
+      "title": "思修作业（二） · 分析题思路训练",
+      "topic": "技巧班作业 · 思法",
+      "sourcePdfPage": 66
+    },
+    {
+      "id": "politics-technique-unit-072",
+      "title": "毛中特新思想作业（三） · 分析题思路训练（原作业三）",
+      "topic": "技巧班作业 · 习思想",
+      "sourcePdfPage": 72
+    }
+  ],
+  "pages": [],
+  "referenceImages": {
+    "technique-complete-055": "/politics/reference-pages/605d37e43d71a34df83e5880.webp",
+    "technique-complete-056": "/politics/reference-pages/1c182da18451a714eb3ac472.webp",
+    "technique-complete-063": "/politics/reference-pages/8c55fb70dee4f7d5dab5d43b.webp",
+    "technique-complete-066": "/politics/reference-pages/955e070005b7504296c8fd94.webp",
+    "technique-complete-072": "/politics/reference-pages/b8bf31ab39e0f7b7a6021ec9.webp",
+    "technique-complete-053": "/politics/reference-pages/e7110c1e25cf1ac26dcad4dd.webp",
+    "technique-complete-049": "/politics/reference-pages/3fc66f4821b29bb8c83f22ec.webp",
+    "technique-complete-051": "/politics/reference-pages/503cd20587991540690dc473.webp",
+    "technique-complete-054": "/politics/reference-pages/8cd013fef9b37b32b0f43fdc.webp",
+    "technique-complete-059": "/politics/reference-pages/0ebf5295ab2c2e789536d81c.webp",
+    "technique-complete-062": "/politics/reference-pages/a00c6aa8bce8a681aa1cb137.webp",
+    "technique-complete-071": "/politics/reference-pages/6f09af6117de6eb4594b9674.webp"
+  }
+}

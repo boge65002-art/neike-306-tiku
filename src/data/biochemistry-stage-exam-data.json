@@ -1,0 +1,1886 @@
+{
+  "meta": {
+    "title": "生物化学·阶段考试",
+    "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+    "sourcePages": 5,
+    "sourceSha256": "0a7694d979d3710b16cd409abcfa4e1e371322876117fcc15acafb85ea4fb802",
+    "groupCount": 25,
+    "stemCount": 25,
+    "multipleChoiceCount": 9,
+    "missingAnswerQuestions": [],
+    "hasOfficialAnswerKey": false,
+    "missingOfficialAnswerQuestions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "draftAnswerQuestions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "reviewQuestionNumbers": [
+      4,
+      10,
+      11,
+      18,
+      24
+    ],
+    "answerNote": "原卷无官方答案；经用户授权按讲义与补充资料逐题拟答并启用判分。第4、11题暂兼容两种有依据的口径，第10题保留原卷X型但拟答仅A；均可后续校正。"
+  },
+  "groups": [
+    {
+      "id": "biochemistry-stage-exam-2026-10-q001",
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "1",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第1题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "B、C、A、D"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "B、A、D、C"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "C、D、B、A"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "C、D、A、B"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "sourceQuestion": 1,
+          "sourcePage": 1,
+          "text": "现有 A、B、C、D 四种蛋白质混合物，其 pI 分别为 6.01、2.77、9.64、7.80，在接近生理 pH 条件的电场中进行电泳分离，自正极开始电泳区带的顺序为",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "接近生理pH时，pI低于环境pH的蛋白质带负电、向正极迁移。按本题以pI比较的条件，自正极侧依次为B（2.77）、A（6.01）、D（7.80）、C（9.64）。",
+          "lectureId": "lecture-08",
+          "knowledgeConnections": [
+            "环境pH＞pI→蛋白带负电向正极；pH＜pI→带正电向负极，pH＝pI时净电荷约为零。",
+            "非变性电泳还受分子大小及形状影响；SDS-PAGE则主要按分子量分离。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q002",
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "2",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第2题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "糖代谢",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "磷酸化酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "葡糖-6-磷酸脱氢酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脱支酶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "葡糖-6-磷酸酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "sourceQuestion": 2,
+          "sourcePage": 1,
+          "text": "肌糖原不能直接补充血糖的原因是缺乏",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "肌肉缺乏葡糖-6-磷酸酶，不能将葡糖-6-磷酸水解为可释放入血的游离葡萄糖；不要与磷酸戊糖途径中的葡糖-6-磷酸脱氢酶混淆。",
+          "lectureId": "lecture-03",
+          "knowledgeConnections": [
+            "肝可用葡糖-6-磷酸酶将糖原生成的G6P转成游离葡萄糖；骨骼肌G6P主要供自身代谢。",
+            "葡糖-6-磷酸脱氢酶属于磷酸戊糖途径，生成NADPH以维持抗氧化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q003",
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "3",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第3题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "糖代谢",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "糖异生增强时"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "核酸合成增强时"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脂肪合成增强时"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "尿素合成增强时"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "sourceQuestion": 3,
+          "sourcePage": 1,
+          "text": "磷酸戊糖途径增强可见于",
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "磷酸戊糖途径提供5-磷酸核糖和NADPH，分别满足核酸合成和脂肪酸等还原性合成的需要。糖异生或尿素合成增强本身并不必然要求该途径增强。",
+          "lectureId": "lecture-03",
+          "knowledgeConnections": [
+            "NADPH联系脂肪酸、胆固醇合成及谷胱甘肽还原；5-磷酸核糖联系核苷酸合成。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q004",
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "4",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第4题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "糖代谢",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "糖异生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肌糖原酵解"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肝糖原合成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "磷酸戊糖途径"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "sourceQuestion": 4,
+          "sourcePage": 1,
+          "text": "乳酸循环可经过的代谢途径有",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "肌糖原经糖酵解形成乳酸，乳酸到肝经糖异生形成葡萄糖；按题目“可经过”的宽口径，也包括乳酸经三碳途径形成肝糖原。若只考经典乳酸—葡萄糖闭合循环，AB同样有依据，肝糖原合成是可能去路，不是每轮必经步骤。D不是乳酸循环的必要途径。",
+          "acceptedAnswers": [
+            [
+              "A",
+              "B"
+            ]
+          ],
+          "answerReviewNote": "原题表述/题型口径需复核，详见答后解析",
+          "answerReferences": [
+            "https://pubmed.ncbi.nlm.nih.gov/1747116/"
+          ],
+          "lectureId": "lecture-03",
+          "knowledgeConnections": [
+            "肌肉糖酵解利用局部糖原供能，肝糖异生回收乳酸却要消耗ATP，乳酸循环并非全身净产能。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q005",
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "5",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1,
+        2
+      ],
+      "title": "阶段考试 · 第5题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "生物素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "辅酶 A"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "TPP"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "ACP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "sourceQuestion": 5,
+          "sourcePage": 1,
+          "text": "合成软脂酸时脂酰基的载体是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "胞质脂肪酸合成中，延长中的酰基由ACP（酰基载体蛋白）的磷酸泛酰巯基乙胺臂携带。生物素主要参与羧化反应，不能据此选作延长酰基的载体。",
+          "lectureId": "lecture-06",
+          "knowledgeConnections": [
+            "脂肪酸合成的ACP与β氧化的CoA载体不同；ACP和CoA都含与泛酸有关的巯基携带结构。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q006",
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "6",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第6题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户按讲义校正（2026-11-12）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肝"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "心"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脑"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肾"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "sourceQuestion": 6,
+          "sourcePage": 2,
+          "text": "成人主要消耗脂肪酸、而不是葡萄糖的器官组织有",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "用户校正",
+          "answerProvenance": "user-correction",
+          "explanation": "讲义第45页写明，正常进食时肝主要通过氧化脂肪酸获得能量，成人心肌也主要消耗脂肪酸。本题选A、B。",
+          "lectureId": "lecture-06",
+          "knowledgeConnections": [
+            "讲义第45页列明，脑不能进行脂肪酸β氧化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q007",
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "7",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第7题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生物氧化",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "NAD+"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "FMN"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "CoQ"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Cytc"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "sourceQuestion": 7,
+          "sourcePage": 2,
+          "text": "在离体线粒体中加入底物、ADP、Pi，测得 P/O 比值为 1.4，推测该底物脱下的还原当量进入呼吸链最可能的部位在",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "P/O约1.4接近通常所用的1.5，提示绕过复合体Ⅰ、在辅酶Q水平进入呼吸链；NADH经复合体Ⅰ进入时常按约2.5计算。",
+          "lectureId": "lecture-02",
+          "knowledgeConnections": [
+            "复合体Ⅰ、Ⅲ、Ⅳ泵质子，复合体Ⅱ不泵质子；绕过Ⅰ进入辅酶Q时ATP产量较低。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q008",
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "8",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第8题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "鸟氨酸脱氨酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "鸟氨酸脱羧酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "精氨酸脱氨酶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "精氨酸脱羧酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "sourceQuestion": 8,
+          "sourcePage": 2,
+          "text": "多胺合成的关键酶是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "鸟氨酸脱羧酶催化鸟氨酸生成腐胺，是多胺合成的关键调节酶；注意是脱羧，不是脱氨。",
+          "lectureId": "lecture-07",
+          "knowledgeConnections": [
+            "鸟氨酸经脱羧生成腐胺，后续可形成亚精胺、精胺，多胺合成常联系细胞增殖。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q009",
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "9",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第9题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "蛋氨酸"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "赖氨酸"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "苏氨酸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "苯丙氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "sourceQuestion": 9,
+          "sourcePage": 2,
+          "text": "下列氨基酸的缺乏与脂肪肝发生最密切的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "蛋氨酸经SAM提供甲基，参与磷脂酰胆碱等代谢；缺乏可影响肝内脂质输出，促进脂肪肝形成。",
+          "lectureId": "lecture-07",
+          "knowledgeConnections": [
+            "蛋氨酸—SAM提供活性甲基；磷脂酰胆碱参与脂蛋白组装和肝脂质输出。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q010",
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "10",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第10题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户校正（2026-10-17）",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "催化的底物有细胞质中的谷氨酰胺"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "是细菌中嘧啶核苷酸合成的关键酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "主要受到 UMP 负反馈机制的调节"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "临床常用其反映细胞的分化程度"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "sourceQuestion": 10,
+          "sourcePage": 2,
+          "text": "以下关于氨基甲酰磷酸合成酶Ⅱ的叙述，正确的有",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "用户校正",
+          "answerProvenance": "user-correction",
+          "explanation": "本卷沿用已确认答案，选A、C，C项保留原卷UMP。需区分通行机制：哺乳动物CPSⅡ通常受UTP负反馈调节；特定实验中UMP也可产生抑制，但不能据此概括为普遍的主要反馈物。CPSⅡ位于胞质，氮源为谷氨酰胺；细菌嘧啶合成经典调节酶为天冬氨酸氨基甲酰转移酶。CPSⅡ与细胞增殖程度有关，肝细胞分化程度常联系CPSⅠ，故D不选。",
+          "answerReferences": [
+            "https://pubmed.ncbi.nlm.nih.gov/14651476/"
+          ],
+          "lectureId": "lecture-09",
+          "knowledgeConnections": [
+            "CPSⅠ：线粒体、氨为氮源、尿素合成；CPSⅡ：胞质、谷氨酰胺为氮源、嘧啶合成。"
+          ]
+        }
+      ],
+      "reviewedAt": "2026-10-29",
+      "reviewNotes": [
+        "保留用户校正AC及原卷UMP，说明常规哺乳动物CPSⅡ反馈机制与该题约定的差异。"
+      ],
+      "contentReviewReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/1499569/",
+        "https://pubmed.ncbi.nlm.nih.gov/3966920/"
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q011",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "11",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第11题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "磺胺"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "水杨酸"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脂肪酸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胆汁酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "sourceQuestion": 11,
+          "sourcePage": 3,
+          "text": "以下可与胆红素竞争白蛋白，从而加重其毒性的有",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "本题按讲义考查影响胆红素与白蛋白结合的因素，选磺胺、水杨酸、游离脂肪酸及胆汁酸。药物竞争结合位点或结合环境改变可增加游离胆红素；具体影响与浓度、分子种类和结合条件有关，不能泛化为所有胆汁酸均在所有条件下竞争置换。",
+          "acceptedAnswers": [
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ],
+          "answerReviewNote": "原题表述/题型口径需复核，详见答后解析",
+          "answerReferences": [
+            "https://www.jci.org/articles/view/107882",
+            "https://pubmed.ncbi.nlm.nih.gov/2444264/"
+          ],
+          "lectureId": "lecture-10",
+          "knowledgeConnections": [
+            "游离非结合胆红素可通过血脑屏障，白蛋白结合减少或被置换可增加胆红素脑病风险。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q012",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "12",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第12题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "胆色素代谢与生物转化",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "基本原料是甘氨酸、琥珀酰 CoA 和 Fe²⁺"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "合成的起始和终末阶段均在线粒体进行"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "维生素 B₆ 的缺乏将影响血红素的合成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "睾酮诱导血红素合成酶从而促进其生成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "sourceQuestion": 12,
+          "sourcePage": 3,
+          "text": "以下关于血红素合成的叙述，错误的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "题目问错误项。讲义列出的睾酮诱导对象是ALA合酶，而非终末步骤的血红素合成酶（亚铁螯合酶）。甘氨酸、琥珀酰CoA和Fe²⁺为原料，起始与终末阶段在线粒体，ALA合酶需要磷酸吡哆醛。",
+          "lectureId": "lecture-10",
+          "knowledgeConnections": [
+            "血红素合成始末在线粒体，中间在胞质；ALA合酶需VitB₆，铅主要影响ALA脱水酶和亚铁螯合酶等环节。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q013",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "13",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第13题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "结构基因在基因组中所占比例较小"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "存在多基因家族和假基因"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "结构基因的转录不连续"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "产物为单顺反子 mRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "sourceQuestion": 13,
+          "sourcePage": 3,
+          "text": "下列关于真核生物基因组的描述，正确的有",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "真核基因组中编码序列占比较小，存在多基因家族及假基因，典型蛋白质编码mRNA为单顺反子。“断裂基因”指外显子被内含子隔开，不是说转录本身跳过内含子、断续进行。",
+          "lectureId": "lecture-20",
+          "knowledgeConnections": [
+            "内含子、外显子与转录后剪接相联系；外显子中也可有非翻译区，不等同全部为编码区。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q014",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "14",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第14题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "SOS 修复系统"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "重组修复系统"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "错配修复系统"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "核苷酸切除修复系统"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "sourceQuestion": 14,
+          "sourcePage": 3,
+          "text": "下列修复系统缺陷主要与遗传性乳腺癌有关的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "遗传性乳腺癌的重要易感基因BRCA1/BRCA2参与同源重组修复；错配修复缺陷典型关联Lynch综合征，核苷酸切除修复缺陷典型关联着色性干皮病。",
+          "lectureId": "lecture-20",
+          "knowledgeConnections": [
+            "BRCA与同源重组，MMR与Lynch，NER与着色性干皮病，可按损伤修复路径串联。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q015",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "15",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第15题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "3＇末端加入 polyA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "TG 短序列的延长"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "DNA 甲基化修饰"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "重组修复"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "sourceQuestion": 15,
+          "sourcePage": 3,
+          "text": "能减少染色体 DNA 末端缩短的方式是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "端粒酶延长染色体末端富G/T的端粒重复序列，从而补偿复制导致的末端缩短；polyA尾是典型真核mRNA加工特征。",
+          "lectureId": "lecture-16",
+          "knowledgeConnections": [
+            "端粒酶含RNA模板并有逆转录酶活性；mRNA的polyA尾不用于补偿DNA末端复制。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q016",
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "16",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3,
+        4
+      ],
+      "title": "阶段考试 · 第16题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "其 RNA 组分是合成 DNA 片段的模板"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "向 DNA 链的 5-端添加端粒"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "辨认及结合单链 DNA 中（TnGn）"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "协助线性染色体的合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "sourceQuestion": 16,
+          "sourcePage": 3,
+          "text": "下列关于端粒酶的描述，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "题目问错误项。端粒酶以自身RNA为模板延长DNA的3′端，而不是向5′端添加端粒；其余项描述RNA模板、富G/T单链末端识别及线性染色体复制相关作用。",
+          "lectureId": "lecture-16",
+          "knowledgeConnections": [
+            "DNA新链均按5′→3′合成；端粒酶先延长模板链3′端，另一条链再由复制系统补合。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q017",
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "17",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第17题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "DNA 合成的起始阶段"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "RNA 合成的起始阶段"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "蛋白质合成的起始阶段"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "cDNA 合成的起始阶段"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "sourceQuestion": 17,
+          "sourcePage": 4,
+          "text": "“流产性起始现象”主要发生在",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "流产性起始指转录起始时RNA聚合酶反复合成并释放短RNA，未能进入稳定延长阶段，属于RNA合成的起始过程。",
+          "lectureId": "lecture-17",
+          "knowledgeConnections": [
+            "转录起始要从启动子结合进入启动子逃逸和稳定延长；释放短RNA不等于翻译提前终止。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q018",
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "18",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第18题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "由一条 mRNA 与多个核糖体构成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "在同一时刻合成相同长度的多肽链"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "合成的多肽链结构完全相同"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "缩短了合成每一条肽链所用的时间"
+        }
+      ],
+      "stems": [
+        {
+          "number": 18,
+          "sourceQuestion": 18,
+          "sourcePage": 4,
+          "text": "以下关于多聚核糖体的叙述，正确的有",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "一个mRNA可同时结合多个核糖体，形成多聚核糖体；C按各核糖体完成同一开放阅读框后所得最终多肽解释。瞬时新生肽链长度不同，合成单条完整肽链所需时间并未因此缩短，提高的是并行产量。",
+          "answerReviewNote": "原题表述/题型口径需复核，详见答后解析",
+          "lectureId": "lecture-18",
+          "knowledgeConnections": [
+            "多聚核糖体提高单位时间总产量，单个核糖体仍按mRNA的5′→3′读取、肽链N端→C端延长。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q019",
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "19",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第19题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "在转录后水平调节基因表达"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "双链结构，由 Dicer 切割产生"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "参与形成 RNA 诱导的沉默复合体"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "多数 miRNA 与靶 mRNA 碱基不完全互补"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "sourceQuestion": 19,
+          "sourcePage": 4,
+          "text": "与 siRNA 相比，miRNA 的显著特点是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "典型动物miRNA与靶mRNA多不完全互补。转录后调控、Dicer加工和RISC参与并不是miRNA相对于siRNA独有的特点。",
+          "lectureId": "lecture-19",
+          "knowledgeConnections": [
+            "miRNA及siRNA均可进入RISC；互补程度及生物体背景影响靶RNA切割、降解与翻译抑制。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q020",
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "20",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第20题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "反义 RNA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "microRNA"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "调节蛋白结合 mRNA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "稀有密码子所占比例"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "sourceQuestion": 20,
+          "sourcePage": 4,
+          "text": "对原核生物表达调控没有影响的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "按本讲义的经典原核/真核比较，miRNA调控属于真核机制；原核可通过反义RNA、调节蛋白结合mRNA及稀有密码子比例影响表达。本题不讨论非典型或工程化RNA系统。",
+          "lectureId": "lecture-19",
+          "knowledgeConnections": [
+            "原核表达可由操纵子、RNA稳定性和翻译效率调控；典型miRNA机制主要用于真核比较。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q021",
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "21",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第21题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户按书校正（2026-11-02）",
+      "answerRevision": "bio-stage-p53-20261102-v2",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "p21"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "BAX"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "PTEN"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "GADD45"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "sourceQuestion": 21,
+          "sourcePage": 4,
+          "text": "野生型 p53 蛋白有着“基因组卫士”之称，p53 的靶基因主要有",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "用户校正",
+          "answerProvenance": "user-correction",
+          "explanation": "本题按书上列举范围选A、B、D：p21介导细胞周期阻滞，BAX参与细胞凋亡，GADD45参与DNA损伤应答。",
+          "lectureId": "lecture-14",
+          "knowledgeConnections": [
+            "p21—细胞周期阻滞；BAX—细胞凋亡；GADD45—DNA损伤应答。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q022",
+      "page": 5,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "22",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第22题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "化学合成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "基因芯片"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "cDNA 文库"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "PCR"
+        }
+      ],
+      "stems": [
+        {
+          "number": 22,
+          "sourceQuestion": 22,
+          "sourcePage": 5,
+          "text": "以下属于获取目的基因的方法有",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "sourceAnswerMode": "多选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "化学合成、cDNA文库和PCR均可用于获得目的基因。基因芯片主要用于检测、分析序列或表达信息，不是本题所考的目的基因制备方法。",
+          "lectureId": "lecture-14",
+          "knowledgeConnections": [
+            "获取目的基因、载体连接、导入宿主、筛选鉴定属于不同步骤；cDNA通常不含基因组内含子。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q023",
+      "page": 5,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "23",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第23题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "ATAATA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "CCCTGG"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "GATATC"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "GAGTCT"
+        }
+      ],
+      "stems": [
+        {
+          "number": 23,
+          "sourceQuestion": 23,
+          "sourcePage": 5,
+          "text": "下列序列中可能被 Ⅱ类限制酶识别的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "GATATC的反向互补序列仍为GATATC，符合本题所考常见Ⅱ类限制酶识别的回文结构；EcoRV即识别这一序列。并非所有Ⅱ类限制酶都只识别这种回文序列。",
+          "lectureId": "lecture-14",
+          "knowledgeConnections": [
+            "回文序列需比较双链各自5′→3′读序；限制酶切割可形成黏性或平末端。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q024",
+      "page": 5,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "24",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第24题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "6 个连续排列组氨酸（6× His-Tag）"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "谷胱甘肽 S-转移酶（GST-Tag）"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "转录终止/抗终止蛋白（NusA-Tag）"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "泛素样小分子修饰因子（SUMO-Tag）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 24,
+          "sourceQuestion": 24,
+          "sourcePage": 5,
+          "text": "标签蛋白沉淀是研究蛋白质相互作用的技术，目前最常用的标签是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "本题考查讲义中的GST pull-down技术，选择GST标签。GST与固定化谷胱甘肽特异结合，捕获带标签的诱饵蛋白及其相互作用蛋白；His标签对应金属离子亲和体系，应按标签与配体的对应关系区分。",
+          "answerReviewNote": "原题表述/题型口径需复核，详见答后解析",
+          "answerReferences": [
+            "https://www.thermofisher.com/order/catalog/product/21516"
+          ],
+          "lectureId": "lecture-14",
+          "knowledgeConnections": [
+            "GST配体为谷胱甘肽，His标签联系金属离子亲和；蛋白纯化与验证直接相互作用需分开设计。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-stage-exam-2026-10-q025",
+      "page": 5,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "sourceName": "【生化】阶段考试 天天师兄27考研 再相逢！.pdf",
+      "sourceSection": "生物化学",
+      "sourceQuestion": "25",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第25题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "小基因",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "",
+      "studyNotice": "生物化学",
+      "answerSourceLabel": "答案",
+      "answerSourceName": "用户授权拟答：讲义与补充资料核对（2026-10-17）",
+      "answerRevision": "bio-stage-draft-20261017-v1",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "dNTP 底物促进 DNA 合成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "dNTP 底物终止 DNA 合成"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "ddNTP 底物促进 DNA 合成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "ddNTP 底物终止 DNA 合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 25,
+          "sourceQuestion": 25,
+          "sourcePage": 5,
+          "text": "桑格-库森 DNA 测序技术的基本原理是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "sourceAnswerMode": "单选",
+          "answerState": "讲义核对拟答（非官方）",
+          "answerProvenance": "assistant-draft",
+          "explanation": "ddNTP缺少继续延长所需的3′-OH，掺入后终止DNA链合成；Sanger链终止测序据终止片段确定序列。",
+          "lectureId": "lecture-14",
+          "knowledgeConnections": [
+            "ddNTP缺少3′-OH使下一次磷酸二酯键不能形成；普通dNTP仍可用于链延伸。"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-01.webp"
+    },
+    {
+      "page": 2,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-02.webp"
+    },
+    {
+      "page": 3,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-03.webp"
+    },
+    {
+      "page": 4,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-04.webp"
+    },
+    {
+      "page": 5,
+      "sourceKey": "biochemistry-stage-exam-2026-10",
+      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-05.webp"
+    }
+  ]
+}

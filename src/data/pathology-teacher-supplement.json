@@ -1,0 +1,4970 @@
+{
+  "meta": {
+    "title": "教师课后巩固·病理补充",
+    "sourcePageRange": [
+      35,
+      54
+    ],
+    "groupCount": 90,
+    "stemCount": 90,
+    "answerNote": "答案按原PDF录入，未按讲义逐项复核"
+  },
+  "pages": [],
+  "groups": [
+    {
+      "id": "path-teacher-01-01",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 1,
+      "title": "B 型胃炎的特点有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "胃小凹变浅、囊性扩张"
+        },
+        {
+          "key": "B",
+          "label": "病程长者可见淋巴滤泡"
+        },
+        {
+          "key": "C",
+          "label": "胃酸分泌和血清胃泌素水平可正常"
+        },
+        {
+          "key": "D",
+          "label": "与肠型胃癌关系最密切的化生是完全型肠上皮化生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "B 型胃炎的特点有(多选)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "胃小凹变浅、囊性扩张及慢性炎细胞浸润符合萎缩性胃炎，病程长可形成淋巴滤泡，故选AB。B型主要累及胃窦，胃酸正常或降低、血胃泌素降低，C的组合不符；与肠型胃癌最密切的是不完全型结肠型化生，不是D的完全型。",
+          "knowledgeConnections": [
+            "Hp相关胃窦炎→腺体萎缩、肠化生→异型增生→肠型胃癌。",
+            "A型胃炎累及胃体胃底，壁细胞减少→胃酸低、胃泌素高、内因子低。"
+          ]
+        }
+      ],
+      "sourceText": "B 型胃炎的特点有(多选) 胃小凹变浅、囊性扩张 病程长者可见淋巴滤泡 胃酸分泌和血清胃泌素水平可正常 与肠型胃癌关系最密切的化生是完全型肠上皮化生",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-02",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 2,
+      "title": "胃溃疡的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "溃疡边缘如刀切,常深达肌层"
+        },
+        {
+          "key": "B",
+          "label": "溃疡呈阶梯状,幽门侧多较深"
+        },
+        {
+          "key": "C",
+          "label": "周围黏膜皱襞呈放射状向溃疡集中"
+        },
+        {
+          "key": "D",
+          "label": "溃疡底部的动脉内膜炎对其有害无利"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "胃溃疡的病理变化有(多选)",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "良性胃溃疡边缘整齐如刀切、可深达肌层，瘢痕收缩使周围黏膜皱襞向溃疡集中，选AC。阶梯状底部通常贲门侧深、幽门侧浅，B倒置；闭塞性动脉内膜炎虽妨碍愈合，也可减少大出血，D的“有害无利”不成立。",
+          "knowledgeConnections": [
+            "溃疡底部由浅至深：炎性渗出、坏死、肉芽、瘢痕四层。",
+            "癌性溃疡边缘隆起不整、皱襞中断，区别于良性溃疡的放射状皱襞。"
+          ]
+        }
+      ],
+      "sourceText": "胃溃疡的病理变化有(多选) 溃疡边缘如刀切,常深达肌层 溃疡呈阶梯状,幽门侧多较深 周围黏膜皱襞呈放射状向溃疡集中 溃疡底部的动脉内膜炎对其有害无利",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-03",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 3,
+      "title": "慢性普通型病毒性肝炎的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "病毒性肝炎的病程持续3个月以上"
+        },
+        {
+          "key": "B",
+          "label": "该病的演变主要取决于病毒的类型"
+        },
+        {
+          "key": "C",
+          "label": "重者门管区见碎片状坏死和桥接坏死"
+        },
+        {
+          "key": "D",
+          "label": "慢性乙型肝炎者常见毛玻璃样肝细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "慢性普通型病毒性肝炎的病理变化有(多选)",
+          "answerRaw": "BCD",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "慢性肝炎指病程持续6个月以上，A的3个月错误。甲、戊肝通常不慢性化，乙、丙、丁肝可慢性化，病毒类型影响演变；重者可有碎片状坏死和桥接坏死，慢性乙肝可见毛玻璃样肝细胞，故选BCD。",
+          "knowledgeConnections": [
+            "甲、戊肝通常不慢性化；乙、丙、丁肝可慢性化。",
+            "HBsAg在内质网蓄积→毛玻璃样肝细胞；桥接坏死反复修复→纤维化。"
+          ]
+        }
+      ],
+      "sourceText": "慢性普通型病毒性肝炎的病理变化有(多选) 病毒性肝炎的病程持续3个月以上 该病的演变主要取决于病毒的类型 重者门管区见碎片状坏死和桥接坏死 慢性乙型肝炎者常见毛玻璃样肝细胞",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-04",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 4,
+      "title": "假小叶周围结缔组织的分割包绕通常不完全,该型肝硬化的主要病因为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "病毒性肝炎"
+        },
+        {
+          "key": "B",
+          "label": "胆汁淤积"
+        },
+        {
+          "key": "C",
+          "label": "慢性酒精中毒"
+        },
+        {
+          "key": "D",
+          "label": "非酒精性脂肪肝"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "假小叶周围结缔组织的分割包绕通常不完全,该型肝硬化的主要病因为(单选)",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "胆汁性肝硬化的纤维组织沿门管区增生，假小叶分割常不完全，选B。病毒性肝炎、酒精及脂肪性肝病可形成其他类型肝硬化，不能仅据不完全分隔优先选择。",
+          "knowledgeConnections": [
+            "胆汁淤积→胆管损伤、门管区纤维化→不完全分隔。",
+            "肝细胞羽毛状变性、胆栓提示胆汁淤积，区别于肝淤血的槟榔肝。"
+          ]
+        }
+      ],
+      "sourceText": "假小叶周围结缔组织的分割包绕通常不完全,该型肝硬化的主要病因为(单选) 病毒性肝炎 胆汁淤积 慢性酒精中毒 非酒精性脂肪肝",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-09",
+      "page": 36,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 9,
+      "title": "以下关于肝内胆管癌的描述,正确的是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "属于原发性肝癌,发生于肝内胆管上皮"
+        },
+        {
+          "key": "B",
+          "label": "与肝硬化和HBV或HCV感染密切相关"
+        },
+        {
+          "key": "C",
+          "label": "大体分为单结节型、多结节型、弥漫型"
+        },
+        {
+          "key": "D",
+          "label": "以腺癌最常见,可分泌黏液,间质较少"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "以下关于肝内胆管癌的描述,正确的是(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "肝内胆管癌来自肝内胆管上皮，属于原发性肝癌，选A。与肝硬化和肝炎病毒的密切联系是肝细胞癌的经典线索；C列的是肝细胞癌常用大体分型；胆管癌虽多为分泌黏液的腺癌，但间质通常丰富，D错在“较少”。",
+          "knowledgeConnections": [
+            "肝细胞癌常AFP升高、可产胆汁；胆管癌呈腺管样结构、常有黏液及纤维间质。",
+            "肝内胆管癌与肝外胆管癌按解剖位置区分，不能混用全部分期标准。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于肝内胆管癌的描述,正确的是(单选) 属于原发性肝癌,发生于肝内胆管上皮 与肝硬化和HBV或HCV感染密切相关 大体分为单结节型、多结节型、弥漫型 以腺癌最常见,可分泌黏液,间质较少",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-10",
+      "page": 36,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 10,
+      "title": "以下符合小肝癌的米兰标准的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "单发肿瘤直径≤3cm"
+        },
+        {
+          "key": "B",
+          "label": "单发肿瘤直径≤5cm"
+        },
+        {
+          "key": "C",
+          "label": "多发病灶数量≤3个且其中最大径≤3cm"
+        },
+        {
+          "key": "D",
+          "label": "多发病灶数量≤3个且其中最大径≤5cm"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "以下符合小肝癌的米兰标准的有(多选)",
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "米兰标准的直径界限为单发≤5cm，或病灶≤3个且每个≤3cm，选BC。A把单发直径阈值缩成3cm，没有准确列出单发标准上限；D把多发病灶的直径放宽至5cm。还应排除大血管侵犯和肝外转移。",
+          "knowledgeConnections": [
+            "肿瘤数目、最大直径和血管侵犯共同影响肝移植筛选。",
+            "米兰标准不是“小肝癌”所有定义的同义词，也不能据直径单独完成TNM分期。"
+          ]
+        }
+      ],
+      "sourceText": "以下符合小肝癌的米兰标准的有(多选) 单发肿瘤直径≤3cm 单发肿瘤直径≤5cm 多发病灶数量≤3个且其中最大径≤3cm 多发病灶数量≤3个且其中最大径≤5cm",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-05",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 5,
+      "title": "以下关于食管癌的描述中,错误的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "好发部位在食管上段"
+        },
+        {
+          "key": "B",
+          "label": "早期癌可有淋巴结转移"
+        },
+        {
+          "key": "C",
+          "label": "中晚期癌以溃疡型最多见"
+        },
+        {
+          "key": "D",
+          "label": "Barrett 食管恶变为食管腺癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "以下关于食管癌的描述中,错误的有(多选)",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "食管癌好发于中段，不是上段；中晚期常用分型中髓质型最多见，故错误项AC。早期癌虽限于黏膜或黏膜下层，仍可淋巴结转移；Barrett食管的肠化生与腺癌相关，BD正确。",
+          "knowledgeConnections": [
+            "早期食管癌、早期胃癌按浸润深度定义，不能用“无淋巴结转移”替代。",
+            "反流→Barrett食管→腺癌；吸烟饮酒等更多联系食管鳞癌。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于食管癌的描述中,错误的有(多选) 好发部位在食管上段 早期癌可有淋巴结转移 中晚期癌以溃疡型最多见 Barrett 食管恶变为食管腺癌",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-06",
+      "page": 35,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 6,
+      "title": "早期胃癌的大体类型有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "隆起型"
+        },
+        {
+          "key": "B",
+          "label": "表浅型"
+        },
+        {
+          "key": "C",
+          "label": "凹陷型"
+        },
+        {
+          "key": "D",
+          "label": "浸润型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "早期胃癌的大体类型有(多选)",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "早期胃癌局限于黏膜或黏膜下层，其大体类型包括隆起型、表浅型、凹陷型，选ABC。浸润型属于进展期胃癌的常用大体类型；有无淋巴转移不改变早期胃癌的深度定义。",
+          "knowledgeConnections": [
+            "胃癌浸润至固有肌层即超出早期范围。",
+            "弥漫浸润、间质纤维增生可形成革囊胃，区别于早期表浅病变。"
+          ]
+        }
+      ],
+      "sourceText": "早期胃癌的大体类型有(多选) 隆起型 表浅型 凹陷型 浸润型",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-07",
+      "page": 36,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 7,
+      "title": "与结直肠癌发生关系较密切的分子机制通路有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "染色体不稳定性通路"
+        },
+        {
+          "key": "B",
+          "label": "微卫星不稳定性通路"
+        },
+        {
+          "key": "C",
+          "label": "VHL肿瘤抑制通路"
+        },
+        {
+          "key": "D",
+          "label": "CpG岛甲基化表型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "与结直肠癌发生关系较密切的分子机制通路有(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "结直肠癌常见发生途径包括染色体不稳定、微卫星不稳定及CpG岛甲基化表型，选ABD。VHL通路经典联系透明细胞肾细胞癌，不是本题所列结直肠癌主要通路。",
+          "knowledgeConnections": [
+            "APC失活→β-catenin积聚→腺瘤形成；后续KRAS、TP53等异常促进进展。",
+            "错配修复缺陷→微卫星不稳定，联系Lynch综合征；MLH1启动子甲基化可见散发病例。"
+          ]
+        }
+      ],
+      "sourceText": "与结直肠癌发生关系较密切的分子机制通路有(多选) 染色体不稳定性通路 微卫星不稳定性通路 VHL肿瘤抑制通路 CpG岛甲基化表型",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-01-08",
+      "page": 36,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "消化系统疾病",
+      "sourceQuestion": 8,
+      "title": "WHO对结直肠癌的定义标准为肿瘤组织只有侵入哪层结构才称为癌",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "基底膜层"
+        },
+        {
+          "key": "B",
+          "label": "黏膜肌层"
+        },
+        {
+          "key": "C",
+          "label": "黏膜下层"
+        },
+        {
+          "key": "D",
+          "label": "固有肌层"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "WHO对结直肠癌的定义标准为肿瘤组织只有侵入哪层结构才称为癌(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "结直肠浸润癌以癌组织进入黏膜下层为判定界限，选C。突破上皮基底膜或进入黏膜肌层仍未达到此界限；侵入固有肌层则已是更深浸润，D过晚。",
+          "knowledgeConnections": [
+            "结直肠黏膜内癌的淋巴结转移风险极低；进入黏膜下层后需评估淋巴转移风险。",
+            "结直肠T1累及黏膜下层、T2累及固有肌层，深度与治疗选择相连。"
+          ]
+        }
+      ],
+      "sourceText": "WHO对结直肠癌的定义标准为肿瘤组织只有侵入哪层结构才称为癌(单选) 基底膜层 黏膜肌层 黏膜下层 固有肌层",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-09",
+      "page": 38,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 9,
+      "title": "亚急性感染性心内膜炎的表现有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "贫血"
+        },
+        {
+          "key": "B",
+          "label": "脾大"
+        },
+        {
+          "key": "C",
+          "label": "败血性梗死"
+        },
+        {
+          "key": "D",
+          "label": "Aschoff 小体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "亚急性感染性心内膜炎的表现有(多选)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "亚急性感染性心内膜炎病程迁延，可有贫血、脾大，选AB。急性心内膜炎的含菌赘生物易致败血性梗死和脓肿，亚急性更常见栓塞性梗死及免疫性损伤；Aschoff小体属于风湿病。",
+          "knowledgeConnections": [
+            "急性感染性心内膜炎常由金葡菌引起；亚急性经典病原为草绿色链球菌。",
+            "免疫复合物可致肾小球肾炎、Osler小结，与直接栓塞的机制不同。"
+          ]
+        }
+      ],
+      "sourceText": "亚急性感染性心内膜炎的表现有(多选) 贫血 脾大 败血性梗死 Aschoff 小体",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-10",
+      "page": 38,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 10,
+      "title": "亚急性感染性心内膜炎的赘生物脱落最易栓塞",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脑"
+        },
+        {
+          "key": "B",
+          "label": "肾"
+        },
+        {
+          "key": "C",
+          "label": "肺"
+        },
+        {
+          "key": "D",
+          "label": "下肢"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "亚急性感染性心内膜炎的赘生物脱落最易栓塞(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "左心瓣膜感染的赘生物脱落进入体循环，以脑栓塞最常见，选A。肾、脾、下肢也可受累；肺栓塞主要对应右心瓣膜感染，须先判断赘生物所在侧。",
+          "knowledgeConnections": [
+            "左心赘生物→体循环栓塞；三尖瓣赘生物→肺循环栓塞。",
+            "心内膜炎的神经系统并发症可表现为缺血性卒中、脑出血或感染性动脉瘤。"
+          ]
+        }
+      ],
+      "sourceText": "亚急性感染性心内膜炎的赘生物脱落最易栓塞(单选) 脑 肾 肺 下肢",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-05",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 5,
+      "title": "风湿病的基本病变有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "黏液样变性"
+        },
+        {
+          "key": "B",
+          "label": "纤维素样坏死"
+        },
+        {
+          "key": "C",
+          "label": "炎细胞浸润"
+        },
+        {
+          "key": "D",
+          "label": "脓肿形成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "风湿病的基本病变有(多选)",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "风湿病可依次见结缔组织黏液样变性、纤维素样坏死及炎细胞浸润，选ABC。它是链球菌感染后的免疫性疾病，不是局部化脓菌感染，脓肿形成不是基本病变。",
+          "knowledgeConnections": [
+            "链球菌M蛋白与宿主抗原交叉反应→心脏等组织受损。",
+            "风湿小体由纤维素样坏死及风湿细胞等构成，区别于以中性粒细胞为主的脓肿。"
+          ]
+        }
+      ],
+      "sourceText": "风湿病的基本病变有(多选) 黏液样变性 纤维素样坏死 炎细胞浸润 脓肿形成",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-06",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 6,
+      "title": "风湿病的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "McCallum 斑"
+        },
+        {
+          "key": "B",
+          "label": "环形红斑"
+        },
+        {
+          "key": "C",
+          "label": "绒毛心"
+        },
+        {
+          "key": "D",
+          "label": "Osler 小结"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "风湿病的病理变化有(多选)",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "McCallum斑为风湿性心内膜受累的局部增厚，环形红斑为皮肤表现，绒毛心为纤维素性心包炎，选ABC。Osler小结主要联系感染性心内膜炎的免疫性表现。",
+          "knowledgeConnections": [
+            "风湿病可累及心内膜、心肌及心包，形成全心炎。",
+            "风湿性疣状赘生物小而牢固；感染性赘生物大而松脆、易脱落。"
+          ]
+        }
+      ],
+      "sourceText": "风湿病的病理变化有(多选) McCallum 斑 环形红斑 绒毛心 Osler 小结",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-04",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 4,
+      "title": "缓进型高血压患者发生脑出血时,常破裂的血管是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "大脑中动脉"
+        },
+        {
+          "key": "B",
+          "label": "基底动脉"
+        },
+        {
+          "key": "C",
+          "label": "豆纹动脉"
+        },
+        {
+          "key": "D",
+          "label": "小脑前下动脉"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "缓进型高血压患者发生脑出血时,常破裂的血管是(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "缓进型高血压可使脑深部穿支小动脉硬化、形成微动脉瘤，豆纹动脉破裂是基底节区出血的经典原因，选C。A为其起源的大动脉，题目问常破裂的具体血管，不应混淆。",
+          "knowledgeConnections": [
+            "高血压→细小动脉玻璃样变→血管壁脆弱→基底节、丘脑等部位出血。",
+            "蛛网膜下腔出血常联系Willis环囊状动脉瘤，和高血压脑实质出血区别。"
+          ]
+        }
+      ],
+      "sourceText": "缓进型高血压患者发生脑出血时,常破裂的血管是(单选) 大脑中动脉 基底动脉 豆纹动脉 小脑前下动脉",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-01",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 1,
+      "title": "在动脉粥样硬化的早期病变中,最早进入动脉内膜的细胞是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "单核细胞"
+        },
+        {
+          "key": "B",
+          "label": "成纤维细胞"
+        },
+        {
+          "key": "C",
+          "label": "平滑肌细胞"
+        },
+        {
+          "key": "D",
+          "label": "内皮细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "在动脉粥样硬化的早期病变中,最早进入动脉内膜的细胞是(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "内皮功能异常后，单核细胞黏附并迁入内膜，转为巨噬细胞并摄取脂质，故选A。平滑肌细胞迁移增殖和胶原合成参与后续斑块；内皮细胞原已覆盖血管腔，不能称其最早“进入”内膜。",
+          "knowledgeConnections": [
+            "单核-巨噬细胞摄取氧化LDL→泡沫细胞→脂纹。",
+            "平滑肌细胞形成纤维帽；帽薄、脂质核大、炎症活跃提示斑块易损。"
+          ]
+        }
+      ],
+      "sourceText": "在动脉粥样硬化的早期病变中,最早进入动脉内膜的细胞是(单选) 单核细胞 成纤维细胞 平滑肌细胞 内皮细胞",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-02",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 2,
+      "title": "动脉粥样硬化累及主动脉时,病变程度最严重的部位在",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "升主动脉"
+        },
+        {
+          "key": "B",
+          "label": "主动脉弓"
+        },
+        {
+          "key": "C",
+          "label": "胸主动脉"
+        },
+        {
+          "key": "D",
+          "label": "腹主动脉"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "动脉粥样硬化累及主动脉时,病变程度最严重的部位在(单选)",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "主动脉粥样硬化以腹主动脉最严重，尤其分支开口附近，选D。升主动脉、弓部和胸主动脉均可受累，但不如腹主动脉典型。",
+          "knowledgeConnections": [
+            "分支口血流紊乱、内皮功能异常→脂质进入内膜。",
+            "腹主动脉粥样硬化破坏中膜弹力结构，可促腹主动脉瘤形成。"
+          ]
+        }
+      ],
+      "sourceText": "动脉粥样硬化累及主动脉时,病变程度最严重的部位在(单选) 升主动脉 主动脉弓 胸主动脉 腹主动脉",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-03",
+      "page": 37,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 3,
+      "title": "心肌梗死的室壁瘤最多见的部位在",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "左心室前壁"
+        },
+        {
+          "key": "B",
+          "label": "左心室侧壁"
+        },
+        {
+          "key": "C",
+          "label": "左心室后壁"
+        },
+        {
+          "key": "D",
+          "label": "右心室"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "心肌梗死的室壁瘤最多见的部位在(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "梗死后瘢痕薄弱的左心室前壁最易形成室壁瘤，选A，常联系左前降支供血区大范围梗死。右心室压力较低，非典型好发部位。",
+          "knowledgeConnections": [
+            "心肌坏死→纤维瘢痕替代→室壁变薄膨出→收缩失协调。",
+            "室壁瘤可伴心衰、室性心律失常及附壁血栓；真性室壁瘤不同于破裂后包裹形成的假性室壁瘤。"
+          ]
+        }
+      ],
+      "sourceText": "心肌梗死的室壁瘤最多见的部位在(单选) 左心室前壁 左心室侧壁 左心室后壁 右心室",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-07",
+      "page": 38,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 7,
+      "title": "在心肌间质中有大量淋巴细胞、单核细胞浸润,首先考虑的诊断是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "病毒性心肌炎"
+        },
+        {
+          "key": "B",
+          "label": "细菌性心肌炎"
+        },
+        {
+          "key": "C",
+          "label": "风湿性心肌炎"
+        },
+        {
+          "key": "D",
+          "label": "孤立性心肌炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "在心肌间质中有大量淋巴细胞、单核细胞浸润,首先考虑的诊断是(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "病毒性心肌炎以心肌间质淋巴细胞、单核细胞浸润并伴心肌损伤为典型，选A。细菌性常为中性粒细胞及化脓病变；风湿性需寻找Aschoff小体；孤立性巨细胞性心肌炎应有多核巨细胞等特征。",
+          "knowledgeConnections": [
+            "病毒及其诱发的免疫反应共同造成心肌细胞损伤。",
+            "炎细胞浸润须结合邻近心肌变性坏死，不能仅凭少量淋巴细胞判断活动性心肌炎。"
+          ]
+        }
+      ],
+      "sourceText": "在心肌间质中有大量淋巴细胞、单核细胞浸润,首先考虑的诊断是(单选) 病毒性心肌炎 细菌性心肌炎 风湿性心肌炎 孤立性心肌炎",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-02-08",
+      "page": 38,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "循环系统疾病",
+      "sourceQuestion": 8,
+      "title": "肥厚型心肌病的病变特点是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "心肌细胞弥漫性肥大、走行紊乱"
+        },
+        {
+          "key": "B",
+          "label": "心肌细胞不均匀肥大,心肌间质纤维化"
+        },
+        {
+          "key": "C",
+          "label": "心肌细胞严重变性、坏死"
+        },
+        {
+          "key": "D",
+          "label": "心内膜纤维化、钙化,附壁血栓形成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "肥厚型心肌病的病变特点是(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "肥厚型心肌病的关键是心肌细胞肥大及纤维排列紊乱，选A。B更偏扩张型心肌病非特异改变；C突出坏死而非肥厚型的结构异常；D的心内膜纤维化更联系限制型病变。",
+          "knowledgeConnections": [
+            "肌小节蛋白异常→心肌肥厚、排列紊乱→舒张障碍及室性心律失常。",
+            "不对称室间隔增厚可导致左室流出道梗阻，青少年运动中猝死需警惕。"
+          ]
+        }
+      ],
+      "sourceText": "肥厚型心肌病的病变特点是(单选) 心肌细胞弥漫性肥大、走行紊乱 心肌细胞不均匀肥大,心肌间质纤维化 心肌细胞严重变性、坏死 心内膜纤维化、钙化,附壁血栓形成",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-02",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 2,
+      "title": "瘢痕旁肺气肿属于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺泡性肺气肿"
+        },
+        {
+          "key": "B",
+          "label": "间质性肺气肿"
+        },
+        {
+          "key": "C",
+          "label": "局限性肺气肿"
+        },
+        {
+          "key": "D",
+          "label": "代偿性肺气肿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "瘢痕旁肺气肿属于(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "瘢痕旁肺气肿发生在局部瘢痕周围，按题中分类属于局限性肺气肿，选C。间质性指空气进入肺间质；代偿性为其他区域容量减少后残余肺扩张，机制不同。",
+          "knowledgeConnections": [
+            "瘢痕收缩牵拉邻近肺泡→局部含气腔不规则扩大。",
+            "真正肺气肿强调终末细支气管以远气腔永久扩大、肺泡壁破坏，区别于单纯代偿性过度充气。"
+          ]
+        }
+      ],
+      "sourceText": "瘢痕旁肺气肿属于(单选) 肺泡性肺气肿 间质性肺气肿 局限性肺气肿 代偿性肺气肿",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-04",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 4,
+      "title": "慢性肺源性心脏病的肺部病变有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "无肌型细动脉肌化"
+        },
+        {
+          "key": "B",
+          "label": "肌型小动脉中膜增生肥厚"
+        },
+        {
+          "key": "C",
+          "label": "肺小动脉纤维素样坏死"
+        },
+        {
+          "key": "D",
+          "label": "肺泡间隔毛细血管减少"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "慢性肺源性心脏病的肺部病变有(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "慢性缺氧使无肌细动脉肌化、肌型小动脉中膜肥厚，同时肺泡壁破坏使毛细血管床减少，选ABD。纤维素样坏死不是慢性肺心病肺小动脉的典型改变，C错误。",
+          "knowledgeConnections": [
+            "缺氧性肺血管收缩＋血管壁重塑＋毛细血管减少→肺动脉高压。",
+            "肺动脉压力长期升高→右心室肥厚、扩张→右心衰竭。"
+          ]
+        }
+      ],
+      "sourceText": "慢性肺源性心脏病的肺部病变有(多选) 无肌型细动脉肌化 肌型小动脉中膜增生肥厚 肺小动脉纤维素样坏死 肺泡间隔毛细血管减少",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-01",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 1,
+      "title": "支气管扩张症的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "支气管管壁明显增厚"
+        },
+        {
+          "key": "B",
+          "label": "支气管黏膜上皮增生伴鳞化"
+        },
+        {
+          "key": "C",
+          "label": "扩张的支气管管腔内见血性渗出物"
+        },
+        {
+          "key": "D",
+          "label": "支气管管壁结构被不同程度破坏"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "支气管扩张症的病理变化有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "支气管扩张是管壁炎症及破坏引起的永久扩张；慢性纤维增生可使管壁增厚，黏膜可增生、鳞化，破损血管可致血性腔内容，四项均可见。管壁既可局部变薄破坏，也可因纤维化而增厚，不能只记一种外观。",
+          "knowledgeConnections": [
+            "感染与引流不畅互相促进→软骨、弹力纤维及平滑肌破坏。",
+            "支气管动脉扩张及吻合增多→反复咯血，重时可发生大咯血。"
+          ]
+        }
+      ],
+      "sourceText": "支气管扩张症的病理变化有(多选) 支气管管壁明显增厚 支气管黏膜上皮增生伴鳞化 扩张的支气管管腔内见血性渗出物 支气管管壁结构被不同程度破坏",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-03",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 3,
+      "title": "III期硅肺(重症硅肺)的特点有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺门淋巴结肿大,蛋壳样钙化"
+        },
+        {
+          "key": "B",
+          "label": "病灶周围的肺组织常有肺气肿"
+        },
+        {
+          "key": "C",
+          "label": "新鲜肺标本可竖立,入水可下沉"
+        },
+        {
+          "key": "D",
+          "label": "硅肺空洞形成,胸膜弥漫纤维化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "III期硅肺(重症硅肺)的特点有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "重症硅肺可见硅结节融合、广泛纤维化、肺门淋巴结蛋壳样钙化和病灶周围肺气肿，肺组织硬重，可出现缺血坏死性空洞，四项均可见。蛋壳钙化并非仅在Ⅲ期才出现。",
+          "knowledgeConnections": [
+            "二氧化硅损伤巨噬细胞→促纤维化介质释放→胶原同心圆排列的硅结节。",
+            "硅肺增加结核易感性；遇空洞仍需鉴别合并肺结核与单纯硅结节缺血坏死。"
+          ]
+        }
+      ],
+      "sourceText": "III期硅肺(重症硅肺)的特点有(多选) 肺门淋巴结肿大,蛋壳样钙化 病灶周围的肺组织常有肺气肿 新鲜肺标本可竖立,入水可下沉 硅肺空洞形成,胸膜弥漫纤维化",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-10",
+      "page": 40,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 10,
+      "title": "常引起肺门淋巴结肿大的疾病有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺结核"
+        },
+        {
+          "key": "B",
+          "label": "肺癌"
+        },
+        {
+          "key": "C",
+          "label": "肺结节病"
+        },
+        {
+          "key": "D",
+          "label": "硅肺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "常引起肺门淋巴结肿大的疾病有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "结核、肺癌、结节病及硅肺均可累及肺门淋巴结，选ABCD。共有影像表现不能直接确定病因，应结合结节分布、钙化、病理及临床背景。",
+          "knowledgeConnections": [
+            "结节病常双侧对称肺门淋巴结肿大、非干酪性肉芽肿。",
+            "结核可见干酪坏死；硅肺可蛋壳样钙化；肺癌可经淋巴道转移。"
+          ]
+        }
+      ],
+      "sourceText": "常引起肺门淋巴结肿大的疾病有(多选) 肺结核 肺癌 肺结节病 硅肺",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-05",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 5,
+      "title": "在大叶性肺炎的灰色肝样变期,肺泡腔内主要为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "浆液和中性粒细胞"
+        },
+        {
+          "key": "B",
+          "label": "浆液和红细胞"
+        },
+        {
+          "key": "C",
+          "label": "纤维素和中性粒细胞"
+        },
+        {
+          "key": "D",
+          "label": "纤维素和红细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "在大叶性肺炎的灰色肝样变期,肺泡腔内主要为(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "灰色肝样变期红细胞减少、崩解，肺泡内仍充满纤维素和中性粒细胞，选C。充血水肿期以浆液为主，红色肝样变期纤维素与红细胞较多。",
+          "knowledgeConnections": [
+            "红细胞少使肺由暗红转灰白；肺泡渗出物使肺含气减少、呈实变。",
+            "进入溶解消散期后中性粒细胞及其酶降解渗出物；清除不全可发生肺肉质变。"
+          ]
+        }
+      ],
+      "sourceText": "在大叶性肺炎的灰色肝样变期,肺泡腔内主要为(单选) 浆液和中性粒细胞 浆液和红细胞 纤维素和中性粒细胞 纤维素和红细胞",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-06",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 6,
+      "title": "以下关于小叶性肺炎的描述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "病变仅局限于一个肺小叶"
+        },
+        {
+          "key": "B",
+          "label": "病变常累及胸膜"
+        },
+        {
+          "key": "C",
+          "label": "肺实变体征不明显"
+        },
+        {
+          "key": "D",
+          "label": "肺泡内可有中性粒细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "以下关于小叶性肺炎的描述,正确的有(多选)",
+          "answerRaw": "CD",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "小叶性肺炎为以细支气管为中心的化脓性炎，肺泡可见中性粒细胞，病灶散在故实变体征常不明显，选CD。可同时累及多个小叶并融合，不限一个；通常不易累及胸膜，故AB不当。",
+          "knowledgeConnections": [
+            "支气管炎症向周围肺泡扩散→散在化脓性实变。",
+            "大叶性肺炎主要为肺泡纤维素性炎、常整叶实变，和小叶性中心化脓病变对照。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于小叶性肺炎的描述,正确的有(多选) 病变仅局限于一个肺小叶 病变常累及胸膜 肺实变体征不明显 肺泡内可有中性粒细胞",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-07",
+      "page": 39,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 7,
+      "title": "以下关于肺腺癌的叙述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "多为女性非吸烟者"
+        },
+        {
+          "key": "B",
+          "label": "多发生于较小支气管上皮"
+        },
+        {
+          "key": "C",
+          "label": "免疫组化显示 NSE 阳性"
+        },
+        {
+          "key": "D",
+          "label": "高分化者癌巢中常可见角化珠"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "以下关于肺腺癌的叙述,正确的有(多选)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "肺腺癌较常见于女性及非吸烟者，多发生于较小支气管或肺泡上皮相关区域，选AB。NSE提示神经内分泌分化；角化珠提示鳞癌，均非肺腺癌的典型特点。",
+          "knowledgeConnections": [
+            "腺管、乳头、黏液产生提示腺分化，常结合TTF-1、Napsin A。",
+            "小细胞癌常神经内分泌标记阳性，鳞癌常见角化和细胞间桥。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于肺腺癌的叙述,正确的有(多选) 多为女性非吸烟者 多发生于较小支气管上皮 免疫组化显示 NSE 阳性 高分化者癌巢中常可见角化珠",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-08",
+      "page": 40,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 8,
+      "title": "NSCLC常见的基因改变有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "EGFR"
+        },
+        {
+          "key": "B",
+          "label": "KRAS"
+        },
+        {
+          "key": "C",
+          "label": "ROS1"
+        },
+        {
+          "key": "D",
+          "label": "ALK"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "NSCLC常见的基因改变有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "EGFR、KRAS以及ALK、ROS1融合等均为非小细胞肺癌的重要分子改变，选ABCD，尤其用于腺癌分子分型。不同驱动异常有相应检测及治疗意义，并非同一肿瘤必须同时出现四种改变。",
+          "knowledgeConnections": [
+            "驱动基因改变使生长信号持续激活，联系靶向治疗。",
+            "分子检测应与组织学分型结合；“非小细胞”并不等于所有病例具有同一种突变。"
+          ]
+        }
+      ],
+      "sourceText": "NSCLC常见的基因改变有(多选) EGFR KRAS ROS1 ALK",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-03-09",
+      "page": 40,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "呼吸系统疾病",
+      "sourceQuestion": 9,
+      "title": "鼻咽癌最常发生于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "顶部"
+        },
+        {
+          "key": "B",
+          "label": "外侧壁"
+        },
+        {
+          "key": "C",
+          "label": "前壁"
+        },
+        {
+          "key": "D",
+          "label": "咽隐窝"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "鼻咽癌最常发生于(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "鼻咽癌顶部最多见，选A。其与EBV密切相关，大体以结节型多见，较早可经淋巴道转移至颈部淋巴结；好发部位与转移部位不可混淆。",
+          "knowledgeConnections": [
+            "鼻咽癌与EBV关系密切，可早期出现颈部淋巴结转移。",
+            "鼻塞、回吸性血涕、耳闷或分泌性中耳炎可提示鼻咽原发灶。"
+          ]
+        }
+      ],
+      "sourceText": "鼻咽癌最常发生于(单选) 顶部 外侧壁 前壁 咽隐窝",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-01",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 1,
+      "title": "可引起严重腹泻的甲状腺癌是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "乳头状癌"
+        },
+        {
+          "key": "B",
+          "label": "滤泡癌"
+        },
+        {
+          "key": "C",
+          "label": "髓样癌"
+        },
+        {
+          "key": "D",
+          "label": "未分化癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "可引起严重腹泻的甲状腺癌是(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "髓样癌来自甲状腺滤泡旁C细胞，可分泌降钙素及多种活性物质，引起明显腹泻，选C。乳头状癌、滤泡癌来自滤泡上皮，未分化癌主要表现为高度侵袭，不具有这一典型分泌线索。",
+          "knowledgeConnections": [
+            "C细胞肿瘤→降钙素升高；间质淀粉样物来自相关分泌产物。",
+            "RET异常可联系MEN2，遇家族性髓样癌应想到嗜铬细胞瘤等伴发病。"
+          ]
+        }
+      ],
+      "sourceText": "可引起严重腹泻的甲状腺癌是(单选) 乳头状癌 滤泡癌 髓样癌 未分化癌",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-02",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 2,
+      "title": "甲状腺乳头状癌的特点有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "青少年女性较多见"
+        },
+        {
+          "key": "B",
+          "label": "肿瘤生长缓慢,局部淋巴结转移较早"
+        },
+        {
+          "key": "C",
+          "label": "癌细胞核染色质少,无核仁,核相互重叠"
+        },
+        {
+          "key": "D",
+          "label": "检测BRAF基因变异有助于风险分层、评估预后"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "甲状腺乳头状癌的特点有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "甲状腺乳头状癌常见于较年轻女性，生长较慢但可较早发生局部淋巴转移；典型核染色质稀疏、核仁不明显、核相互重叠。BRAF变异可辅助风险分层，选ABCD。",
+          "knowledgeConnections": [
+            "核沟、核内包涵体及毛玻璃样核比是否形成乳头更有诊断价值。",
+            "乳头状癌偏淋巴转移；滤泡癌主要靠包膜或血管侵犯诊断、偏血行转移。"
+          ]
+        }
+      ],
+      "sourceText": "甲状腺乳头状癌的特点有(多选) 青少年女性较多见 肿瘤生长缓慢,局部淋巴结转移较早 癌细胞核染色质少,无核仁,核相互重叠 检测BRAF基因变异有助于风险分层、评估预后",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-03",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 3,
+      "title": "甲状腺髓样癌免疫组织化学染色常为阳性的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "TTF-1"
+        },
+        {
+          "key": "B",
+          "label": "CT"
+        },
+        {
+          "key": "C",
+          "label": "Syn"
+        },
+        {
+          "key": "D",
+          "label": "TG"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "甲状腺髓样癌免疫组织化学染色常为阳性的有(多选)",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "髓样癌具有甲状腺及神经内分泌分化，常表达TTF-1、降钙素CT及突触素Syn，选ABC。TG主要反映滤泡上皮分化，髓样癌通常不表达。",
+          "knowledgeConnections": [
+            "CT对应C细胞来源；TG对应甲状腺滤泡来源，两者有助分型。",
+            "髓样癌的淀粉样间质刚果红染色可阳性，区别于乳头状癌的砂粒体。"
+          ]
+        }
+      ],
+      "sourceText": "甲状腺髓样癌免疫组织化学染色常为阳性的有(多选) TTF-1 CT Syn TG",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-04",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 4,
+      "title": "弥漫性非毒性甲状腺肿胶质贮积期的主要病理变化为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "滤泡上皮立方状增生"
+        },
+        {
+          "key": "B",
+          "label": "滤泡上皮低柱状增生"
+        },
+        {
+          "key": "C",
+          "label": "滤泡上皮高柱状增生"
+        },
+        {
+          "key": "D",
+          "label": "滤泡腔高度扩大"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "弥漫性非毒性甲状腺肿胶质贮积期的主要病理变化为(单选)",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "胶质贮积期滤泡腔显著扩大、充满胶质，滤泡上皮变扁或低平，选D。高柱状或明显立方状增生更提示增生、功能活跃阶段，而非胶质大量贮存的复旧状态。",
+          "knowledgeConnections": [
+            "缺碘→甲状腺激素合成不足→TSH刺激→先增生、后胶质贮积。",
+            "结节性甲状腺肿由增生与复旧不一致形成，区别于有完整包膜的腺瘤。"
+          ]
+        }
+      ],
+      "sourceText": "弥漫性非毒性甲状腺肿胶质贮积期的主要病理变化为(单选) 滤泡上皮立方状增生 滤泡上皮低柱状增生 滤泡上皮高柱状增生 滤泡腔高度扩大",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-05",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 5,
+      "title": "确诊狼疮性肾炎的特征性依据有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "抗核抗体阳性"
+        },
+        {
+          "key": "B",
+          "label": "苏木素小体"
+        },
+        {
+          "key": "C",
+          "label": "弥漫增生性肾炎中免疫复合物沉积"
+        },
+        {
+          "key": "D",
+          "label": "系膜增生性肾炎中免疫复合物沉积"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "确诊狼疮性肾炎的特征性依据有(多选)",
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "苏木素小体是狼疮性肾炎最具诊断特征的病理依据；弥漫增生型可见内皮下大量免疫复合物沉积，形成白金耳，选BC。抗核抗体不是肾脏病理特征；单纯系膜免疫复合物沉积还可见于其他肾炎。",
+          "knowledgeConnections": [
+            "抗核抗体与核抗原形成免疫复合物→肾小球沉积、补体激活。",
+            "狼疮肾炎常“满堂亮”；白金耳为大量内皮下沉积，不是所有免疫复合物肾炎的同义词。"
+          ]
+        }
+      ],
+      "sourceText": "确诊狼疮性肾炎的特征性依据有(多选) 抗核抗体阳性 苏木素小体 弥漫增生性肾炎中免疫复合物沉积 系膜增生性肾炎中免疫复合物沉积",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-06",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 6,
+      "title": "可携带HIV病毒通过血脑屏障,引起中枢神经系统感染的细胞是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "CD4T细胞"
+        },
+        {
+          "key": "B",
+          "label": "CD8T细胞"
+        },
+        {
+          "key": "C",
+          "label": "单核巨噬细胞"
+        },
+        {
+          "key": "D",
+          "label": "滤泡树突状细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "可携带HIV病毒通过血脑屏障,引起中枢神经系统感染的细胞是(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "单核-巨噬细胞可携带HIV迁入中枢神经系统，构成“特洛伊木马”式传播，选C。CD4 T细胞虽是主要靶细胞，但题目特指携病毒跨血脑屏障的经典细胞。",
+          "knowledgeConnections": [
+            "单核细胞进入脑后可与小胶质细胞等共同维持病毒和炎症。",
+            "AIDS中枢病变需区分HIV直接相关脑病与隐球菌、弓形虫、JC病毒等机会性感染。"
+          ]
+        }
+      ],
+      "sourceText": "可携带HIV病毒通过血脑屏障,引起中枢神经系统感染的细胞是(单选) CD4T细胞 CD8T细胞 单核巨噬细胞 滤泡树突状细胞",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-07",
+      "page": 41,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 7,
+      "title": "HIV直接引起的脑部疾病有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脑膜炎"
+        },
+        {
+          "key": "B",
+          "label": "痴呆"
+        },
+        {
+          "key": "C",
+          "label": "进行性多灶性白质脑病"
+        },
+        {
+          "key": "D",
+          "label": "亚急性脑病"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "HIV直接引起的脑部疾病有(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "HIV可直接引起无菌性脑膜炎、HIV相关痴呆及亚急性脑病，选ABD。进行性多灶性白质脑病由JC病毒感染少突胶质细胞引起，属于免疫缺陷后的机会性感染，不是HIV直接损伤。",
+          "knowledgeConnections": [
+            "少突胶质细胞受损→中枢脱髓鞘→进行性多灶性白质脑病。",
+            "“发生在AIDS患者”不等于“HIV直接致病”，病原体和受累细胞要分开判断。"
+          ]
+        }
+      ],
+      "sourceText": "HIV直接引起的脑部疾病有(多选) 脑膜炎 痴呆 进行性多灶性白质脑病 亚急性脑病",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-08",
+      "page": 42,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 8,
+      "title": "以下疾病的发病机制涉及 III 型超敏反应的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "系统性红斑狼疮"
+        },
+        {
+          "key": "B",
+          "label": "血吸虫病肾小球肾炎"
+        },
+        {
+          "key": "C",
+          "label": "慢性排斥反应"
+        },
+        {
+          "key": "D",
+          "label": "类风湿关节炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "以下疾病的发病机制涉及 III 型超敏反应的有(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "SLE、血吸虫相关肾炎及类风湿关节炎均可有免疫复合物参与，选ABD。慢性移植物排斥以慢性血管损伤、纤维化等为主，不能简单归为经典Ⅲ型超敏反应。类风湿机制也包括T细胞、细胞因子等，并非只有Ⅲ型。",
+          "knowledgeConnections": [
+            "抗原-抗体复合物沉积→补体激活、炎细胞募集→血管或肾小球损伤。",
+            "超急性排斥多为预存抗体介导；急性细胞型排斥主要由T细胞介导。"
+          ]
+        }
+      ],
+      "sourceText": "以下疾病的发病机制涉及 III 型超敏反应的有(多选) 系统性红斑狼疮 血吸虫病肾小球肾炎 慢性排斥反应 类风湿关节炎",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-09",
+      "page": 42,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 9,
+      "title": "在自身免疫病的发病机制中,自身抗原的改变形式主要有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "隐蔽抗原暴露"
+        },
+        {
+          "key": "B",
+          "label": "分子模拟"
+        },
+        {
+          "key": "C",
+          "label": "表位扩展"
+        },
+        {
+          "key": "D",
+          "label": "Tr细胞与Th细胞功能失衡"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "在自身免疫病的发病机制中,自身抗原的改变形式主要有(多选)",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "隐蔽抗原暴露、病原抗原与自身抗原的分子模拟、免疫反应中的表位扩展均可促自身免疫，选ABC。Tr与Th失衡属于免疫调节异常，不是题干所限的抗原相关改变。",
+          "knowledgeConnections": [
+            "眼、睾丸等部位隔离抗原暴露可打破免疫耐受。",
+            "链球菌与心脏抗原交叉反应是分子模拟例子；调节性T细胞缺陷属于耐受失调。"
+          ]
+        }
+      ],
+      "sourceText": "在自身免疫病的发病机制中,自身抗原的改变形式主要有(多选) 隐蔽抗原暴露 分子模拟 表位扩展 Tr细胞与Th细胞功能失衡",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-04-10",
+      "page": 42,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "内分泌系统疾病、免疫性疾病",
+      "sourceQuestion": 10,
+      "title": "以下属于原发性细胞免疫缺陷疾病的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "DiGeorge综合征"
+        },
+        {
+          "key": "B",
+          "label": "黏膜皮肤念珠菌病"
+        },
+        {
+          "key": "C",
+          "label": "原发性丙种球蛋白缺乏症"
+        },
+        {
+          "key": "D",
+          "label": "共济失调毛细血管扩张症 ⸻⸻⸻⸻"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "以下属于原发性细胞免疫缺陷疾病的有(多选)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "DiGeorge综合征因胸腺发育不全导致T细胞缺陷；慢性黏膜皮肤念珠菌病经典联系细胞免疫异常，选AB。原发性丙种球蛋白缺乏偏B细胞体液免疫缺陷；共济失调毛细血管扩张症属于联合免疫缺陷，不能作为单纯细胞免疫缺陷选入。",
+          "knowledgeConnections": [
+            "T细胞缺陷→病毒、真菌及细胞内病原体感染易感。",
+            "DiGeorge还可伴甲状旁腺发育不全、低钙及心脏畸形，联系胚胎咽囊发育。"
+          ]
+        }
+      ],
+      "sourceText": "以下属于原发性细胞免疫缺陷疾病的有(多选) DiGeorge综合征 黏膜皮肤念珠菌病 原发性丙种球蛋白缺乏症 共济失调毛细血管扩张症 ⸻⸻⸻⸻",
+      "topic": "免疫性疾病",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-01",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 1,
+      "title": "子宫颈浸润癌的大体类型有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "糜烂型"
+        },
+        {
+          "key": "B",
+          "label": "外生菜花型"
+        },
+        {
+          "key": "C",
+          "label": "内生浸润型"
+        },
+        {
+          "key": "D",
+          "label": "溃疡型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "子宫颈浸润癌的大体类型有(多选题)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "宫颈浸润癌可呈糜烂型、外生菜花型、内生浸润型和溃疡型，四项均正确。大体外观不能取代浸润深度判断，也不能仅凭糜烂外观认定为良性。",
+          "knowledgeConnections": [
+            "高危HPV持续感染→宫颈上皮内病变→突破基底膜形成浸润癌。",
+            "外生型向表面生长、内生型向宫颈壁深部浸润，均可发生出血及局部扩展。"
+          ]
+        }
+      ],
+      "sourceText": "子宫颈浸润癌的大体类型有(多选题) 糜烂型 外生菜花型 内生浸润型 溃疡型",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-02",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 2,
+      "title": "临床上主要表现为功能性子宫出血的疾病为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "子宫颈癌"
+        },
+        {
+          "key": "B",
+          "label": "子宫内膜腺癌"
+        },
+        {
+          "key": "C",
+          "label": "子宫内膜增生症"
+        },
+        {
+          "key": "D",
+          "label": "子宫内膜异位症"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "临床上主要表现为功能性子宫出血的疾病为(单选题)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "子宫内膜增生症与雌激素长期刺激、缺乏孕激素拮抗有关，可主要表现为异常子宫出血，选C。内膜异位症更典型为周期性疼痛、不孕；宫颈癌与内膜癌虽可出血，但不是题干所指功能性出血的经典病变。",
+          "knowledgeConnections": [
+            "无排卵→持续雌激素作用→内膜增生、脱落失序。",
+            "有异型增生的内膜病变具有癌前意义，需区别单纯非典型性以外的增生。"
+          ]
+        }
+      ],
+      "sourceText": "临床上主要表现为功能性子宫出血的疾病为(单选题) 子宫颈癌 子宫内膜腺癌 子宫内膜增生症 子宫内膜异位症",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-03",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 3,
+      "title": "子宫内膜癌累及子宫体和子宫颈属于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "I期"
+        },
+        {
+          "key": "B",
+          "label": "II期"
+        },
+        {
+          "key": "C",
+          "label": "III期"
+        },
+        {
+          "key": "D",
+          "label": "IV期"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "子宫内膜癌累及子宫体和子宫颈属于(单选题)",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "子宫内膜癌局限宫体为Ⅰ期，累及宫体和宫颈为Ⅱ期，选B。超出子宫但未超出真骨盆为Ⅲ期，侵犯膀胱、肠黏膜或有远处转移为Ⅳ期。",
+          "knowledgeConnections": [
+            "子宫内膜癌由宫体向宫颈、盆腔及远处扩展，分期随扩展范围升高。",
+            "浸润深度、淋巴血管侵犯及组织学类型共同影响复发风险。"
+          ]
+        }
+      ],
+      "sourceText": "子宫内膜癌累及子宫体和子宫颈属于(单选题) I期 II期 III期 IV期",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-04",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 4,
+      "title": "以下关于子宫平滑肌瘤的描述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "是女性生殖系统最常见的肿瘤"
+        },
+        {
+          "key": "B",
+          "label": "肿瘤表面光滑,界清,有包膜"
+        },
+        {
+          "key": "C",
+          "label": "旋涡状排列,核分裂象少见"
+        },
+        {
+          "key": "D",
+          "label": "可伴红色变性,极少恶变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "以下关于子宫平滑肌瘤的描述,正确的有(多选题)",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "平滑肌瘤是女性生殖系统最常见的肿瘤，镜下平滑肌束旋涡状排列、核分裂少，可有红色变性，极少恶变，选ACD。肿块虽边界清楚，但周围受压组织形成的是假包膜，并非真正包膜，B错误。",
+          "knowledgeConnections": [
+            "良性平滑肌瘤与平滑肌肉瘤的鉴别看细胞异型、核分裂及肿瘤性坏死。",
+            "红色变性为出血性梗死样改变，妊娠期较典型。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于子宫平滑肌瘤的描述,正确的有(多选题) 是女性生殖系统最常见的肿瘤 肿瘤表面光滑,界清,有包膜 旋涡状排列,核分裂象少见 可伴红色变性,极少恶变",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-05",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 5,
+      "title": "胎盘部位滋养细胞肿瘤的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "源于中间型滋养细胞的恶性肿瘤"
+        },
+        {
+          "key": "B",
+          "label": "常侵入子宫肌层,伴坏死、出血"
+        },
+        {
+          "key": "C",
+          "label": "Ki-67 增殖指数通常 > 90%"
+        },
+        {
+          "key": "D",
+          "label": "肿瘤细胞常弥漫性表达 hCG"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "胎盘部位滋养细胞肿瘤的病理变化有(多选题)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "胎盘部位滋养细胞肿瘤由中间型滋养细胞构成，可侵犯肌层并出现坏死出血，选AB，但通常不如绒癌显著。其Ki-67一般远低于绒癌，主要表达hPL，hCG常局灶、弱阳性，故CD不成立。",
+          "knowledgeConnections": [
+            "胎盘部位肿瘤：单一中间型细胞、hPL较突出；绒癌：双相滋养细胞、hCG显著升高。",
+            "两者均无绒毛，区别于葡萄胎及侵袭性葡萄胎。"
+          ]
+        }
+      ],
+      "sourceText": "胎盘部位滋养细胞肿瘤的病理变化有(多选题) 源于中间型滋养细胞的恶性肿瘤 常侵入子宫肌层,伴坏死、出血 Ki-67 增殖指数通常 > 90% 肿瘤细胞常弥漫性表达 hCG",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-06",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 6,
+      "title": "可产生雌激素的肿瘤有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "子宫平滑肌瘤"
+        },
+        {
+          "key": "B",
+          "label": "卵泡膜细胞瘤"
+        },
+        {
+          "key": "C",
+          "label": "畸胎瘤"
+        },
+        {
+          "key": "D",
+          "label": "粒层细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "可产生雌激素的肿瘤有(多选题)",
+          "answerRaw": "BD",
+          "answer": [
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "卵泡膜细胞瘤与粒层细胞瘤均为卵巢性索-间质肿瘤，可分泌雌激素，选BD。子宫平滑肌瘤多受激素影响而生长，并不等于其分泌雌激素；畸胎瘤也不是本题典型激素分泌瘤。",
+          "knowledgeConnections": [
+            "雌激素过多→性早熟、绝经后出血或子宫内膜增生。",
+            "支持-间质细胞瘤可分泌雄激素；粒层细胞瘤可见Call-Exner小体。"
+          ]
+        }
+      ],
+      "sourceText": "可产生雌激素的肿瘤有(多选题) 子宫平滑肌瘤 卵泡膜细胞瘤 畸胎瘤 粒层细胞瘤",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-07",
+      "page": 43,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 7,
+      "title": "卵巢上皮性交界性肿瘤的特征为",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肿瘤细胞呈轻至中度异型性"
+        },
+        {
+          "key": "B",
+          "label": "明显的破坏性间质浸润"
+        },
+        {
+          "key": "C",
+          "label": "不典型增生的范围≥10%"
+        },
+        {
+          "key": "D",
+          "label": "常可见S-D小体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "卵巢上皮性交界性肿瘤的特征为(多选题)",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "交界性卵巢上皮肿瘤有上皮增生和轻中度异型，但缺乏破坏性间质浸润，选AC；题中≥10%指符合交界性改变的增生范围。B提示浸润癌，S-D小体属于卵黄囊瘤。",
+          "knowledgeConnections": [
+            "交界性与癌的核心区别是破坏性间质浸润，而非仅凭乳头多或异型性判断。",
+            "卵黄囊瘤来源于生殖细胞，常AFP阳性，与上皮交界性肿瘤来源不同。"
+          ]
+        }
+      ],
+      "sourceText": "卵巢上皮性交界性肿瘤的特征为(多选题) 肿瘤细胞呈轻至中度异型性 明显的破坏性间质浸润 不典型增生的范围≥10% 常可见S-D小体",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-08",
+      "page": 44,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 8,
+      "title": "前列腺增生症和前列腺癌的共同点有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "发生均与雄激素有关"
+        },
+        {
+          "key": "B",
+          "label": "病灶和周围组织的界限可不清"
+        },
+        {
+          "key": "C",
+          "label": "常含有淀粉小体"
+        },
+        {
+          "key": "D",
+          "label": "临床上可引起尿道梗阻"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "前列腺增生症和前列腺癌的共同点有(多选题)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "前列腺增生和前列腺癌都与雄激素作用有关，病灶与周围组织界限可不清，均可引起尿道梗阻，选ABD。腺腔内淀粉小体更典型见于前列腺增生，不是两者共同的病理特征。",
+          "knowledgeConnections": [
+            "良性增生多在移行区、尿道周围；癌多在外周区，早期可无梗阻。",
+            "PSA不是癌特异指标；病理看腺体结构、基底细胞及细胞学改变。"
+          ]
+        }
+      ],
+      "sourceText": "前列腺增生症和前列腺癌的共同点有(多选题) 发生均与雄激素有关 病灶和周围组织的界限可不清 常含有淀粉小体 临床上可引起尿道梗阻",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-09",
+      "page": 44,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 9,
+      "title": "常转移至脑脊液的乳腺癌为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "分泌性癌"
+        },
+        {
+          "key": "B",
+          "label": "浸润性小叶癌"
+        },
+        {
+          "key": "C",
+          "label": "黏液癌"
+        },
+        {
+          "key": "D",
+          "label": "炎性乳癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "常转移至脑脊液的乳腺癌为(单选题)",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "浸润性小叶癌较易出现浆膜、脑膜等特殊转移，可进入脑脊液，选B。其他类型也可能转移，但题目考小叶癌的相对特征；分泌性癌、黏液癌往往分化较好，不能以名称判断脑膜倾向。",
+          "knowledgeConnections": [
+            "小叶癌常E-cadherin缺失→细胞黏附弱、单列或靶环样浸润。",
+            "其转移可累及腹膜、卵巢、胃肠及软脑膜，和常见肺肝骨转移一起理解。"
+          ]
+        }
+      ],
+      "sourceText": "常转移至脑脊液的乳腺癌为(单选题) 分泌性癌 浸润性小叶癌 黏液癌 炎性乳癌",
+      "topic": "乳腺疾病",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-05-10",
+      "page": 44,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "生殖系统疾病、乳腺疾病",
+      "sourceQuestion": 10,
+      "title": "常致橘皮样外观的乳腺癌为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "浸润性导管癌"
+        },
+        {
+          "key": "B",
+          "label": "浸润性小叶癌"
+        },
+        {
+          "key": "C",
+          "label": "髓样癌"
+        },
+        {
+          "key": "D",
+          "label": "Paget病"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "常致橘皮样外观的乳腺癌为(单选题)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "乳腺癌侵犯皮肤淋巴管使淋巴回流受阻、皮肤水肿，毛囊及韧带附着处相对下陷，形成橘皮样外观；题中选常见的浸润性导管癌A。Paget病主要表现为乳头湿疹样改变，髓样癌并非本题特征。",
+          "knowledgeConnections": [
+            "橘皮样外观＝皮肤淋巴阻塞；酒窝征＝Cooper韧带受牵拉。",
+            "炎性乳癌也常有广泛皮肤淋巴管癌栓及橘皮样改变，但不在本题选项中。"
+          ]
+        }
+      ],
+      "sourceText": "常致橘皮样外观的乳腺癌为(单选题) 浸润性导管癌 浸润性小叶癌 髓样癌 Paget病",
+      "topic": "乳腺疾病",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-01",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 1,
+      "title": "在结核病的免疫反应中,起主要作用的细胞是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "CD8 T细胞"
+        },
+        {
+          "key": "B",
+          "label": "CD4 T细胞"
+        },
+        {
+          "key": "C",
+          "label": "B淋巴细胞"
+        },
+        {
+          "key": "D",
+          "label": "巨噬细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "在结核病的免疫反应中,起主要作用的细胞是(单选)",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "结核保护性免疫与迟发型超敏反应主要由CD4 T细胞中的Th1反应驱动，选B。巨噬细胞是重要效应细胞，但其有效激活依赖T细胞产生的细胞因子，不是本题所问主导免疫细胞。",
+          "knowledgeConnections": [
+            "IL-12促进Th1，Th1分泌IFN-γ激活巨噬细胞。",
+            "细胞免疫既限制结核菌，也造成肉芽肿、干酪样坏死等组织损伤。"
+          ]
+        }
+      ],
+      "sourceText": "在结核病的免疫反应中,起主要作用的细胞是(单选) CD8 T细胞 CD4 T细胞 B淋巴细胞 巨噬细胞",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-02",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 2,
+      "title": "淋巴结结核病最常见于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "支气管淋巴结"
+        },
+        {
+          "key": "B",
+          "label": "肠系膜淋巴结"
+        },
+        {
+          "key": "C",
+          "label": "颈部淋巴结"
+        },
+        {
+          "key": "D",
+          "label": "锁骨上淋巴结"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "淋巴结结核病最常见于(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "淋巴结结核以颈部最常见，选C。支气管淋巴结可参与原发肺结核复合体，肠系膜可随肠结核受累，但不是全身淋巴结结核最常见部位。",
+          "knowledgeConnections": [
+            "颈淋巴结结核可融合、干酪坏死、形成冷脓肿及窦道。",
+            "“原发肺结核的区域淋巴结”与“淋巴结结核总体好发部位”是两个问法。"
+          ]
+        }
+      ],
+      "sourceText": "淋巴结结核病最常见于(单选) 支气管淋巴结 肠系膜淋巴结 颈部淋巴结 锁骨上淋巴结",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-03",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 3,
+      "title": "伤寒沙门菌入肠致其发生强烈的过敏反应而导致溃疡形成,此伤寒沙门菌的最主要来源是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "回肠"
+        },
+        {
+          "key": "B",
+          "label": "脾"
+        },
+        {
+          "key": "C",
+          "label": "胃"
+        },
+        {
+          "key": "D",
+          "label": "胆囊"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "伤寒沙门菌入肠致其发生强烈的过敏反应而导致溃疡形成,此伤寒沙门菌的最主要来源是(单选)",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "伤寒菌经胆囊及胆汁再次进入肠道，使已致敏的回肠集合淋巴组织发生强烈反应、坏死脱落形成溃疡，选D。脾等可有菌血症播散，但题目问再入肠道的主要来源。",
+          "knowledgeConnections": [
+            "伤寒溃疡沿回肠长轴排列，区别于肠结核环形溃疡及菌痢浅表不规则溃疡。",
+            "胆囊持续带菌与慢性带菌状态有关；肠出血、穿孔多发生在坏死脱落阶段。"
+          ]
+        }
+      ],
+      "sourceText": "伤寒沙门菌入肠致其发生强烈的过敏反应而导致溃疡形成,此伤寒沙门菌的最主要来源是(单选) 回肠 脾 胃 胆囊",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-04",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 4,
+      "title": "一期梅毒的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "小动脉内皮细胞和纤维细胞增生"
+        },
+        {
+          "key": "B",
+          "label": "围管性淋巴细胞浸润,恒定出现"
+        },
+        {
+          "key": "C",
+          "label": "树胶样肿"
+        },
+        {
+          "key": "D",
+          "label": "硬性下疳"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "一期梅毒的病理变化有(多选)",
+          "answerRaw": "AD",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "一期梅毒表现为硬性下疳及局部血管内膜增生、炎性改变，选AD。树胶样肿为三期病变；B的“恒定”表述不当，梅毒浸润常突出浆细胞，不能把围管淋巴细胞恒定出现作为一期必要标准。",
+          "knowledgeConnections": [
+            "一期硬下疳、二期梅毒疹、三期树胶肿及心血管或神经损害需分期区分。",
+            "梅毒性血管炎可导致组织缺血，树胶肿坏死常保留部分血管轮廓。"
+          ]
+        }
+      ],
+      "sourceText": "一期梅毒的病理变化有(多选) 小动脉内皮细胞和纤维细胞增生 围管性淋巴细胞浸润,恒定出现 树胶样肿 硬性下疳",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-05",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 5,
+      "title": "以下关于中毒性细菌性痢疾的说法,错误的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "严重的全身和肠道症状"
+        },
+        {
+          "key": "B",
+          "label": "肠道病变为卡他性炎"
+        },
+        {
+          "key": "C",
+          "label": "肠道病变为滤泡性炎"
+        },
+        {
+          "key": "D",
+          "label": "2~7 岁多见,病原菌毒力较强"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "以下关于中毒性细菌性痢疾的说法,错误的有(多选)",
+          "answerRaw": "AD",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "中毒性菌痢以严重全身中毒、休克及脑病为突出表现，而肠道局部症状和病变可轻，A错误。多见于儿童，但不等于病原菌毒力必强，D错误；肠道可为卡他性或滤泡性炎，BC可见。",
+          "knowledgeConnections": [
+            "内毒素及宿主强烈反应→微循环障碍、DIC、休克。",
+            "普通急性菌痢以纤维素性炎和浅表溃疡为主，中毒型“全身重、局部轻”。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于中毒性细菌性痢疾的说法,错误的有(多选) 严重的全身和肠道症状 肠道病变为卡他性炎 肠道病变为滤泡性炎 2~7 岁多见,病原菌毒力较强",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-06",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 6,
+      "title": "有助于尖锐湿疣诊断的挖空细胞主要出现在",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "表皮浅层"
+        },
+        {
+          "key": "B",
+          "label": "表皮深层"
+        },
+        {
+          "key": "C",
+          "label": "真皮浅层"
+        },
+        {
+          "key": "D",
+          "label": "真皮深层"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "有助于尖锐湿疣诊断的挖空细胞主要出现在(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "HPV感染形成的挖空细胞主要位于鳞状上皮浅层，表现为核周空晕、核增大深染，选A。病变属于表皮或黏膜上皮，不以真皮细胞挖空改变诊断。",
+          "knowledgeConnections": [
+            "低危HPV6、11常联系尖锐湿疣，高危型持续感染联系上皮内病变和癌。",
+            "核周空晕需结合核异型，不能把任何细胞空泡都称挖空细胞。"
+          ]
+        }
+      ],
+      "sourceText": "有助于尖锐湿疣诊断的挖空细胞主要出现在(单选) 表皮浅层 表皮深层 真皮浅层 真皮深层",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-07",
+      "page": 45,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 7,
+      "title": "以下关于血吸虫病的描述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "急性虫卵结节是由成熟虫卵引起的坏死、渗出性病灶"
+        },
+        {
+          "key": "B",
+          "label": "晚期患者的粪便当中相较早期更易查见虫卵"
+        },
+        {
+          "key": "C",
+          "label": "虫卵到达肝脏后主要累及肝左叶的门管区"
+        },
+        {
+          "key": "D",
+          "label": "肺内急性虫卵结节的X线类似肺粟粒性结核"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "以下关于血吸虫病的描述,正确的有(多选)",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "成熟虫卵释放抗原诱发急性虫卵结节，肝门管区尤其左叶可受累，肺内广泛结节可似粟粒结核，选ACD。晚期纤维化、血流改变及虫卵钙化后，粪便检出虫卵未必更易，B错误。",
+          "knowledgeConnections": [
+            "虫卵抗原→嗜酸性粒细胞反应、肉芽肿→纤维化。",
+            "肝门管区纤维化可致窦前性门静脉高压，肝细胞受损相对较轻。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于血吸虫病的描述,正确的有(多选) 急性虫卵结节是由成熟虫卵引起的坏死、渗出性病灶 晚期患者的粪便当中相较早期更易查见虫卵 虫卵到达肝脏后主要累及肝左叶的门管区 肺内急性虫卵结节的X线类似肺粟粒性结核",
+      "topic": "传染病",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-08",
+      "page": 46,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 8,
+      "title": "脑内的神经干细胞不能分化为",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "星形胶质细胞"
+        },
+        {
+          "key": "B",
+          "label": "少突胶质细胞"
+        },
+        {
+          "key": "C",
+          "label": "小胶质细胞"
+        },
+        {
+          "key": "D",
+          "label": "神经细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "脑内的神经干细胞不能分化为(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "神经干细胞可向神经元、星形胶质及少突胶质细胞分化；小胶质细胞属于单核-吞噬系统谱系，不来自这一神经干细胞分化路径，选C。",
+          "knowledgeConnections": [
+            "神经外胚层形成神经元及大多数胶质细胞；小胶质细胞是中枢驻留免疫细胞。",
+            "中枢坏死后小胶质细胞吞噬碎屑，星形胶质细胞增生形成胶质瘢痕。"
+          ]
+        }
+      ],
+      "sourceText": "脑内的神经干细胞不能分化为(单选) 星形胶质细胞 少突胶质细胞 小胶质细胞 神经细胞",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-09",
+      "page": 46,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 9,
+      "title": "在组织修复过程中,间充质干细胞的分化方向包括",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "骨"
+        },
+        {
+          "key": "B",
+          "label": "软骨"
+        },
+        {
+          "key": "C",
+          "label": "造血细胞"
+        },
+        {
+          "key": "D",
+          "label": "脂肪组织"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "在组织修复过程中,间充质干细胞的分化方向包括(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "间充质干细胞可向骨、软骨、脂肪等间叶组织方向分化，选ABD。造血细胞来源于造血干细胞，不应把位于同一骨髓微环境的不同干细胞谱系混在一起。",
+          "knowledgeConnections": [
+            "间充质干细胞参与基质修复；造血干细胞重建红、白细胞及血小板。",
+            "骨折修复可经软骨痂到骨痂，联系间叶细胞的成骨与成软骨分化。"
+          ]
+        }
+      ],
+      "sourceText": "在组织修复过程中,间充质干细胞的分化方向包括(多选) 骨 软骨 造血细胞 脂肪组织",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-06-10",
+      "page": 46,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "传染病、损伤的修复",
+      "sourceQuestion": 10,
+      "title": "一般手术切口在第 7 天左右拆线的原因主要是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肉芽组织已形成"
+        },
+        {
+          "key": "B",
+          "label": "胶原纤维已产生"
+        },
+        {
+          "key": "C",
+          "label": "表皮已再生"
+        },
+        {
+          "key": "D",
+          "label": "伤口已愈合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "一般手术切口在第 7 天左右拆线的原因主要是(单选)",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "切口约第7天已有较明显胶原沉积，抗张力增加，可作为一般切口拆线的病理基础，选B。表皮再生更早，肉芽组织形成不代表足够强度，伤口也并未在第7天完全成熟；临床拆线时间仍依部位及愈合情况调整。",
+          "knowledgeConnections": [
+            "肉芽组织中的成纤维细胞→胶原合成→瘢痕抗张力逐步增加。",
+            "维生素C不足、感染、营养差及糖皮质激素可影响胶原形成和伤口强度。"
+          ]
+        }
+      ],
+      "sourceText": "一般手术切口在第 7 天左右拆线的原因主要是(单选) 肉芽组织已形成 胶原纤维已产生 表皮已再生 伤口已愈合",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-01",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 1,
+      "title": "慢性胃炎时胃黏膜的萎缩属于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "营养不良性萎缩"
+        },
+        {
+          "key": "B",
+          "label": "失用性萎缩"
+        },
+        {
+          "key": "C",
+          "label": "损伤性萎缩"
+        },
+        {
+          "key": "D",
+          "label": "压迫性萎缩"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "慢性胃炎时胃黏膜的萎缩属于(单选)",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "慢性胃炎反复损伤使胃固有腺体减少，属于损伤性萎缩，选C。营养不良性为供血或营养不足，失用性见长期不活动，压迫性见长期受压，均非本题主因。",
+          "knowledgeConnections": [
+            "慢性炎细胞浸润→腺体破坏、纤维化→黏膜变薄。",
+            "萎缩性胃炎可伴肠化生与异型增生，需区别单纯非萎缩性胃炎。"
+          ]
+        }
+      ],
+      "sourceText": "慢性胃炎时胃黏膜的萎缩属于(单选) 营养不良性萎缩 失用性萎缩 损伤性萎缩 压迫性萎缩",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-02",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 2,
+      "title": "细胞损伤最常见和最重要的中心环节是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "缺血缺氧"
+        },
+        {
+          "key": "B",
+          "label": "化学性损伤"
+        },
+        {
+          "key": "C",
+          "label": "线粒体损伤"
+        },
+        {
+          "key": "D",
+          "label": "细胞膜损伤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "细胞损伤最常见和最重要的中心环节是(单选)",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "缺血缺氧是细胞损伤最常见、最重要的中心环节，选A。细胞膜损伤是不可逆损伤的关键环节；线粒体损伤影响ATP并参与不可逆损伤；化学性损伤属于损伤原因，四者问法不同。",
+          "knowledgeConnections": [
+            "缺氧→氧化磷酸化下降→ATP减少→Na⁺/K⁺泵障碍→细胞水肿。",
+            "严重膜损伤、溶酶体酶外泄及钙超载促损伤转为不可逆。"
+          ]
+        }
+      ],
+      "sourceText": "细胞损伤最常见和最重要的中心环节是(单选) 缺血缺氧 化学性损伤 线粒体损伤 细胞膜损伤",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-03",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 3,
+      "title": "容易发生液化性坏死的病变有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "脂肪坏死"
+        },
+        {
+          "key": "B",
+          "label": "脑软化"
+        },
+        {
+          "key": "C",
+          "label": "冷脓肿"
+        },
+        {
+          "key": "D",
+          "label": "病毒性肝炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "容易发生液化性坏死的病变有(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "脑软化是典型液化性坏死；脂肪坏死属于特殊液化性坏死，病毒性肝炎可有肝细胞溶解性坏死，选ABD。冷脓肿的基本病变为结核性干酪样坏死，不能仅据坏死物液化就改判其基本坏死类型。",
+          "knowledgeConnections": [
+            "富水、富脂质的脑组织及水解酶活跃组织易液化。",
+            "肝既可凝固性坏死也可溶解性坏死，不能仅按器官名称固定一种坏死。"
+          ]
+        }
+      ],
+      "sourceText": "容易发生液化性坏死的病变有(多选) 脂肪坏死 脑软化 冷脓肿 病毒性肝炎",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-04",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 4,
+      "title": "与肝细胞脂肪变性有关的因素有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "缺氧"
+        },
+        {
+          "key": "B",
+          "label": "酗酒"
+        },
+        {
+          "key": "C",
+          "label": "营养不良"
+        },
+        {
+          "key": "D",
+          "label": "高脂饮食"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "与肝细胞脂肪变性有关的因素有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "缺氧影响脂肪氧化和脂蛋白合成，酒精增加脂肪合成并抑制氧化，营养不良影响载脂蛋白生成，高脂饮食增加脂质输入，四者均可致肝细胞脂肪变性。",
+          "knowledgeConnections": [
+            "肝甘油三酯蓄积取决于脂肪酸输入、氧化、合成及VLDL输出的平衡。",
+            "脂肪变性是细胞内脂滴增多；脂肪坏死是细胞死亡，两者不能混用。"
+          ]
+        }
+      ],
+      "sourceText": "与肝细胞脂肪变性有关的因素有(多选) 缺氧 酗酒 营养不良 高脂饮食",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-05",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 5,
+      "title": "缺碘引起的甲状腺肿大属于",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "代偿性肥大"
+        },
+        {
+          "key": "B",
+          "label": "代偿性增生"
+        },
+        {
+          "key": "C",
+          "label": "内分泌性肥大"
+        },
+        {
+          "key": "D",
+          "label": "病理性增生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "缺碘引起的甲状腺肿大属于(单选)",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "缺碘使激素合成下降、TSH刺激持续，导致滤泡上皮数量增加，是病理性增生，选D。不是单纯细胞体积增大的肥大；B虽有代偿含义，但本题按病理性刺激分类选择D，不能把增生写成肥大。",
+          "knowledgeConnections": [
+            "甲状腺功能降低的反馈→垂体TSH升高→滤泡上皮增生。",
+            "反复增生与复旧不一致可形成结节性甲状腺肿。"
+          ]
+        }
+      ],
+      "sourceText": "缺碘引起的甲状腺肿大属于(单选) 代偿性肥大 代偿性增生 内分泌性肥大 病理性增生",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-06",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 6,
+      "title": "玻璃样变性常发生在",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "硅结节"
+        },
+        {
+          "key": "B",
+          "label": "浆细胞胞质"
+        },
+        {
+          "key": "C",
+          "label": "结核结节"
+        },
+        {
+          "key": "D",
+          "label": "纤维结缔组织"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "玻璃样变性常发生在(多选)",
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "硅结节胶原、纤维结缔组织可发生玻璃样变，浆细胞免疫球蛋白蓄积形成Russell小体，选ABD。结核结节的典型中心病变为干酪样坏死，不是玻璃样变；其晚期纤维包裹区可另有瘢痕改变，不应混成结节本身特征。",
+          "knowledgeConnections": [
+            "玻璃样变可在细胞内、血管壁或间质发生，所蓄积蛋白来源各异。",
+            "Russell小体在浆细胞粗面内质网；Mallory小体在肝细胞，二者不要互换。"
+          ]
+        }
+      ],
+      "sourceText": "玻璃样变性常发生在(多选) 硅结节 浆细胞胞质 结核结节 纤维结缔组织",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-07",
+      "page": 47,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 7,
+      "title": "以下关于纤维素样坏死的描述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "是结缔组织常见的坏死形式"
+        },
+        {
+          "key": "B",
+          "label": "以大量纤维素渗出为基础"
+        },
+        {
+          "key": "C",
+          "label": "常见于变态反应性疾病"
+        },
+        {
+          "key": "D",
+          "label": "形成颗粒状无结构物质"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "以下关于纤维素样坏死的描述,正确的有(多选)",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "纤维素样坏死见于结缔组织及血管壁，常与免疫损伤有关，镜下呈强嗜酸性颗粒或无结构物，选ACD。它不是单纯“大量纤维素渗出”的同义词，B混淆纤维素性炎与组织坏死。",
+          "knowledgeConnections": [
+            "风湿病、类风湿及免疫性血管炎可发生纤维素样坏死。",
+            "大叶性肺炎、绒毛心为纤维素性渗出；坏死发生于组织本身，需看部位和背景。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于纤维素样坏死的描述,正确的有(多选) 是结缔组织常见的坏死形式 以大量纤维素渗出为基础 常见于变态反应性疾病 形成颗粒状无结构物质",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-08",
+      "page": 48,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 8,
+      "title": "以下易发生凝固性坏死的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾"
+        },
+        {
+          "key": "B",
+          "label": "肝"
+        },
+        {
+          "key": "C",
+          "label": "肠"
+        },
+        {
+          "key": "D",
+          "label": "子宫"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "以下易发生凝固性坏死的是(多选)",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "肾及肝为结构致密、蛋白丰富的实质器官，缺血时易出现凝固性坏死，选AB。肠和子宫发生缺血坏死后易合并腐败菌感染形成湿性坏疽，不是本题“易发生凝固性坏死”的典型对照。",
+          "knowledgeConnections": [
+            "凝固性坏死早期保留原组织轮廓，心、肾、脾为经典例。",
+            "坏疽是在坏死基础上合并腐败菌等改变的临床病理类型，并非完全独立于凝固或液化的细胞过程。"
+          ]
+        }
+      ],
+      "sourceText": "以下易发生凝固性坏死的是(多选) 肾 肝 肠 子宫",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-09",
+      "page": 48,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 9,
+      "title": "显示含铁血黄素的特异染色方法是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "HE染色"
+        },
+        {
+          "key": "B",
+          "label": "苏丹III染色"
+        },
+        {
+          "key": "C",
+          "label": "刚果红染色"
+        },
+        {
+          "key": "D",
+          "label": "普鲁士蓝染色"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "显示含铁血黄素的特异染色方法是(单选)",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "含铁血黄素含三价铁，普鲁士蓝染色可显示蓝色颗粒，选D。苏丹Ⅲ显示脂肪，刚果红显示淀粉样物，HE为常规染色但不具铁特异性。",
+          "knowledgeConnections": [
+            "红细胞破坏→血红蛋白分解→巨噬细胞内含铁血黄素。",
+            "慢性肺淤血的心衰细胞、陈旧出血灶及含铁血黄素尿均可利用铁染色理解。"
+          ]
+        }
+      ],
+      "sourceText": "显示含铁血黄素的特异染色方法是(单选) HE染色 苏丹III染色 刚果红染色 普鲁士蓝染色",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-07-10",
+      "page": 48,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "适应和损伤",
+      "sourceQuestion": 10,
+      "title": "以下关于凋亡的叙述,正确的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "与焦亡、自噬均属于调节性死亡"
+        },
+        {
+          "key": "B",
+          "label": "凋亡细胞固缩,核染色质边集"
+        },
+        {
+          "key": "C",
+          "label": "凋亡细胞周围可有巨噬细胞存在"
+        },
+        {
+          "key": "D",
+          "label": "是耗能的主动过程,有新蛋白合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "以下关于凋亡的叙述,正确的有(多选)",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "凋亡是受调控、耗能的主动死亡过程，可有新蛋白合成；细胞固缩、核染色质边集，碎片可被巨噬细胞清除，四项均符合。凋亡、焦亡及自噬性细胞死亡均联系受调控的细胞死亡机制。",
+          "knowledgeConnections": [
+            "凋亡以膜完整的碎片被吞噬、炎症反应少为特点，区别于膜破裂性坏死。",
+            "焦亡常与炎性caspase、gasdermin成孔及炎症介质释放相关。"
+          ]
+        }
+      ],
+      "sourceText": "以下关于凋亡的叙述,正确的有(多选) 与焦亡、自噬均属于调节性死亡 凋亡细胞固缩,核染色质边集 凋亡细胞周围可有巨噬细胞存在 是耗能的主动过程,有新蛋白合成",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-01",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 1,
+      "title": "【多选题】慢性肝淤血的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "槟榔肝"
+        },
+        {
+          "key": "B",
+          "label": "小叶中央见明显脂肪变性的肝细胞"
+        },
+        {
+          "key": "C",
+          "label": "严重时网状纤维可塌陷"
+        },
+        {
+          "key": "D",
+          "label": "Disse间隙的肝星状细胞增生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "【多选题】慢性肝淤血的病理变化有",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "慢性肝淤血的小叶中央区淤血、缺氧、肝细胞萎缩或坏死，周边肝细胞可脂肪变，形成槟榔肝，选ACD。B错在脂肪变通常较明显于小叶周边而非最缺氧坏死的中央区；长期可网状支架塌陷、星状细胞促纤维化。",
+          "knowledgeConnections": [
+            "右心衰→肝静脉回流受阻→中央静脉及肝窦淤血。",
+            "持续淤血坏死与纤维化可形成心源性肝硬化，区别于门管区起始的胆汁性纤维化。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】慢性肝淤血的病理变化有 槟榔肝 小叶中央见明显脂肪变性的肝细胞 严重时网状纤维可塌陷 Disse间隙的肝星状细胞增生",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-02",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 2,
+      "title": "【多选题】以下属于混合血栓的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "静脉延续性血栓的体部"
+        },
+        {
+          "key": "B",
+          "label": "冠状动脉粥样硬化溃疡处"
+        },
+        {
+          "key": "C",
+          "label": "二尖瓣狭窄的左心房内"
+        },
+        {
+          "key": "D",
+          "label": "弥散性血管内凝血的微循环"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "【多选题】以下属于混合血栓的有",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "静脉延续性血栓体部、粥样斑块溃疡处及二尖瓣狭窄左房附壁血栓可由血小板层与富红细胞纤维蛋白层交替组成，选ABC。DIC微血管内主要是纤维素性微血栓。",
+          "knowledgeConnections": [
+            "延续性血栓头部白色、体部混合、尾部红色。",
+            "二尖瓣狭窄→左房扩大、涡流及房颤→附壁血栓→体循环栓塞。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】以下属于混合血栓的有 静脉延续性血栓的体部 冠状动脉粥样硬化溃疡处 二尖瓣狭窄的左心房内 弥散性血管内凝血的微循环",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-03",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 3,
+      "title": "【多选题】脂肪栓塞的原因有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "长骨骨折"
+        },
+        {
+          "key": "B",
+          "label": "糖尿病"
+        },
+        {
+          "key": "C",
+          "label": "慢性胰腺炎"
+        },
+        {
+          "key": "D",
+          "label": "酗酒"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "【多选题】脂肪栓塞的原因有",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "长骨骨折可使骨髓脂肪入血；糖尿病、慢性胰腺炎及酗酒等脂质代谢或组织损伤背景亦可产生脂肪栓塞，选ABCD。长骨骨折为创伤性脂肪栓塞的经典原因，其他选项需联系代谢及组织内脂质释放。",
+          "knowledgeConnections": [
+            "脂滴进入静脉→肺微血管阻塞；较小脂滴或右向左分流时可达体循环。",
+            "创伤后短期呼吸困难、神经症状及瘀点需考虑脂肪栓塞综合征，区别于久卧后深静脉血栓脱落。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】脂肪栓塞的原因有 长骨骨折 糖尿病 慢性胰腺炎 酗酒",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-04",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 4,
+      "title": "【单选题】羊水栓塞引起猝死的主要机制不包括",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "过敏性休克"
+        },
+        {
+          "key": "B",
+          "label": "羊水栓子阻塞肺静脉"
+        },
+        {
+          "key": "C",
+          "label": "反射性血管痉挛"
+        },
+        {
+          "key": "D",
+          "label": "引起DIC"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "【单选题】羊水栓塞引起猝死的主要机制不包括",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "羊水成分由破裂子宫静脉窦进入右心及肺动脉，故B所写阻塞“肺静脉”错误。严重过敏样反应、肺血管痉挛及凝血系统激活导致DIC均可参与猝死。",
+          "knowledgeConnections": [
+            "羊水成分入母体循环→急性肺高压、右心衰、缺氧及循环崩溃。",
+            "羊水栓塞是复杂炎症-凝血反应，严重程度不能只用栓子机械堵塞解释。"
+          ]
+        }
+      ],
+      "sourceText": "【单选题】羊水栓塞引起猝死的主要机制不包括 过敏性休克 羊水栓子阻塞肺静脉 反射性血管痉挛 引起DIC",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-05",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 5,
+      "title": "【多选题】分娩时,由于子宫强烈收缩,可引起",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "血栓栓塞"
+        },
+        {
+          "key": "B",
+          "label": "细胞栓塞"
+        },
+        {
+          "key": "C",
+          "label": "羊水栓塞"
+        },
+        {
+          "key": "D",
+          "label": "空气栓塞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "【多选题】分娩时,由于子宫强烈收缩,可引起",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "分娩时强烈宫缩、血管开放和组织损伤可促血栓脱落、滋养细胞等细胞入血、羊水入血；开放静脉也可出现空气进入，四项均为可能。它们并非每次分娩必然发生，必须结合具体通道和证据。",
+          "knowledgeConnections": [
+            "羊水及细胞可经子宫静脉进入肺循环；静脉系统血栓亦多栓塞肺动脉。",
+            "栓塞命名按栓子性质而非单按发生场景，分娩不等于一律羊水栓塞。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】分娩时,由于子宫强烈收缩,可引起 血栓栓塞 细胞栓塞 羊水栓塞 空气栓塞",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-06",
+      "page": 49,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 6,
+      "title": "【多选题】肺出血性梗死的病理变化有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺下叶、肋膈缘多见"
+        },
+        {
+          "key": "B",
+          "label": "病灶呈楔形,尖端朝向肺门"
+        },
+        {
+          "key": "C",
+          "label": "梗死灶呈凝固性坏死,可见肺泡轮廓"
+        },
+        {
+          "key": "D",
+          "label": "梗死灶呈暗红色,之后变成灰白色"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "【多选题】肺出血性梗死的病理变化有",
+          "answerRaw": "ABCD",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "肺梗死多在下叶外周、肋膈缘，呈楔形、尖向肺门；坏死保留肺泡轮廓并伴大量出血，之后机化变灰白，四项均可见。肺发生的缺血性梗死通常为凝固性坏死，不能与脑软化混同。",
+          "knowledgeConnections": [
+            "肺双重血供、疏松结构及静脉淤血使肺梗死呈出血性。",
+            "心、肾、脾梗死多苍白；肠和肺更易出血性梗死，需结合血供及淤血背景。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】肺出血性梗死的病理变化有 肺下叶、肋膈缘多见 病灶呈楔形,尖端朝向肺门 梗死灶呈凝固性坏死,可见肺泡轮廓 梗死灶呈暗红色,之后变成灰白色",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-07",
+      "page": 50,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 7,
+      "title": "【单选题】炎症过程中介导白细胞滚动的主要是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "选择素"
+        },
+        {
+          "key": "B",
+          "label": "CD31"
+        },
+        {
+          "key": "C",
+          "label": "整合素"
+        },
+        {
+          "key": "D",
+          "label": "细菌产物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "【单选题】炎症过程中介导白细胞滚动的主要是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "选择素介导白细胞与内皮短暂结合和滚动，选A。整合素与ICAM等配对介导牢固黏附；CD31参与穿越内皮；细菌产物主要参与趋化，不是滚动黏附的主要分子。",
+          "knowledgeConnections": [
+            "滚动→整合素活化与牢固黏附→穿出→趋化，分清过程顺序。",
+            "炎症介质促进内皮黏附分子表达，使白细胞募集到损伤部位。"
+          ]
+        }
+      ],
+      "sourceText": "【单选题】炎症过程中介导白细胞滚动的主要是 选择素 CD31 整合素 细菌产物",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-08",
+      "page": 50,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 8,
+      "title": "【单选题】中性粒细胞最有效的杀菌系统是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "H2O2-MPO-卤素"
+        },
+        {
+          "key": "B",
+          "label": "超氧阴离子-H2O2-羟自由基"
+        },
+        {
+          "key": "C",
+          "label": "乳铁蛋白-溶菌酶-弹性蛋白酶"
+        },
+        {
+          "key": "D",
+          "label": "酸性环境-防御素-一氧化氮"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "【单选题】中性粒细胞最有效的杀菌系统是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "中性粒细胞最有效的经典氧依赖杀菌途径为H₂O₂-髓过氧化物酶MPO-卤素系统，生成强氧化性产物，选A。其他活性氧、溶菌酶等也参与，但不能替代本题“最有效”指向。",
+          "knowledgeConnections": [
+            "NADPH氧化酶产生超氧阴离子，继而形成H₂O₂，MPO利用其产生杀菌性次氯酸等。",
+            "NADPH氧化酶缺陷联系慢性肉芽肿病；与单纯吞噬障碍的病因不同。"
+          ]
+        }
+      ],
+      "sourceText": "【单选题】中性粒细胞最有效的杀菌系统是 H2O2-MPO-卤素 超氧阴离子-H2O2-羟自由基 乳铁蛋白-溶菌酶-弹性蛋白酶 酸性环境-防御素-一氧化氮",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-09",
+      "page": 50,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 9,
+      "title": "【多选题】由细胞释放,主要引起疼痛的炎症介质有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "前列腺素"
+        },
+        {
+          "key": "B",
+          "label": "缓激肽"
+        },
+        {
+          "key": "C",
+          "label": "P物质"
+        },
+        {
+          "key": "D",
+          "label": "组胺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "【多选题】由细胞释放,主要引起疼痛的炎症介质有",
+          "answerRaw": "AC",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "题干限定“由细胞释放”，前列腺素和P物质均符合，选AC。缓激肽也致痛，但来自血浆激肽系统，不符合来源限定；组胺主要促血管扩张、通透性增加，非主要致痛介质。",
+          "knowledgeConnections": [
+            "PGE₂使痛觉敏感化并参与发热；缓激肽可直接刺激痛觉末梢。",
+            "判断炎症介质题应同时核对来源与功能，不能看到“疼痛”就不顾限定全选。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】由细胞释放,主要引起疼痛的炎症介质有 前列腺素 缓激肽 P物质 组胺",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-08-10",
+      "page": 50,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "局部血液循环障碍、炎症",
+      "sourceQuestion": 10,
+      "title": "【多选题】巨噬细胞在炎症中的主要功能有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "有吞噬作用,参与微生物和坏死组织的清除"
+        },
+        {
+          "key": "B",
+          "label": "为B细胞提呈抗原,参与免疫反应"
+        },
+        {
+          "key": "C",
+          "label": "分泌细胞因子,参与炎症的蔓延和终止"
+        },
+        {
+          "key": "D",
+          "label": "启动组织修复,参与瘢痕形成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "【多选题】巨噬细胞在炎症中的主要功能有",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "巨噬细胞清除微生物及坏死物、分泌细胞因子并参与修复纤维化，选ACD。经典抗原提呈是向T细胞呈递肽-MHC复合物，而非B项直接“为B细胞提呈抗原”的表述。",
+          "knowledgeConnections": [
+            "巨噬细胞可促进炎症，也可通过抗炎及生长因子参与炎症消退。",
+            "持续活化可导致肉芽肿或纤维化，说明防御与组织损伤可能并存。"
+          ]
+        }
+      ],
+      "sourceText": "【多选题】巨噬细胞在炎症中的主要功能有 有吞噬作用,参与微生物和坏死组织的清除 为B细胞提呈抗原,参与免疫反应 分泌细胞因子,参与炎症的蔓延和终止 启动组织修复,参与瘢痕形成",
+      "topic": "炎症",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-01",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 1,
+      "title": "恶性肿瘤生长迅速的主要原因有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "倍增时间短"
+        },
+        {
+          "key": "B",
+          "label": "生长分数高"
+        },
+        {
+          "key": "C",
+          "label": "异型性显著"
+        },
+        {
+          "key": "D",
+          "label": "生成与死亡比例高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "(多选)恶性肿瘤生长迅速的主要原因有",
+          "answerRaw": "BD",
+          "answer": [
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "恶性肿瘤净增长较快主要取决于生长分数高、生成细胞与死亡丢失细胞的比例高，选BD。异型性描述形态差异，不能直接代表增长速度；倍增时间描述体积增长的结果，题目所问主要原因应落实到增殖群体和细胞丢失。",
+          "knowledgeConnections": [
+            "肿瘤净增长取决于细胞周期、进入增殖群体的比例和细胞丢失。",
+            "化疗多作用于增殖细胞，生长分数影响药物敏感性，但不能单凭生长快判断预后。"
+          ]
+        }
+      ],
+      "sourceText": "(多选)恶性肿瘤生长迅速的主要原因有 倍增时间短 生长分数高 异型性显著 生成与死亡比例高",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-02",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 2,
+      "title": "以下属于神经外胚叶恶性肿瘤的是",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "纤维肉瘤"
+        },
+        {
+          "key": "B",
+          "label": "黑色素瘤"
+        },
+        {
+          "key": "C",
+          "label": "视网膜母细胞瘤"
+        },
+        {
+          "key": "D",
+          "label": "胚胎性横纹肌肉瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "(多选)以下属于神经外胚叶恶性肿瘤的是",
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "explanation": "黑色素细胞来自神经嵴，视网膜属于神经外胚层，故黑色素瘤及视网膜母细胞瘤符合，选BC。纤维肉瘤和横纹肌肉瘤属于间叶组织来源，不能因名称有“胚胎性”就判为神经外胚叶。",
+          "knowledgeConnections": [
+            "视网膜母细胞瘤联系RB抑癌基因两次打击；家族性病例可双侧、多灶。",
+            "黑色素瘤可表达S100、SOX10及黑色素相关标记，区别于角蛋白阳性的上皮癌。"
+          ]
+        }
+      ],
+      "sourceText": "(多选)以下属于神经外胚叶恶性肿瘤的是 纤维肉瘤 黑色素瘤 视网膜母细胞瘤 胚胎性横纹肌肉瘤",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-03",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 3,
+      "title": "与原癌基因KIT相关的人类肿瘤有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "急性髓系白血病"
+        },
+        {
+          "key": "B",
+          "label": "精原细胞瘤"
+        },
+        {
+          "key": "C",
+          "label": "胃癌"
+        },
+        {
+          "key": "D",
+          "label": "霍奇金淋巴瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "text": "(多选)与原癌基因KIT相关的人类肿瘤有",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "KIT为受体酪氨酸激酶原癌基因，可见于部分急性髓系白血病及精原细胞瘤的分子异常，选AB。胃癌与霍奇金淋巴瘤不是本题经典对应；胃间质瘤虽也常与KIT相关，但不同于胃癌。",
+          "knowledgeConnections": [
+            "KIT/CD117常用于胃肠间质瘤，须与胃腺癌的上皮来源区分。",
+            "基因激活异常可推动肿瘤生长，但蛋白表达阳性不必然等于存在激活突变。"
+          ]
+        }
+      ],
+      "sourceText": "(多选)与原癌基因KIT相关的人类肿瘤有 急性髓系白血病 精原细胞瘤 胃癌 霍奇金淋巴瘤",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-04",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 4,
+      "title": "调节低氧诱导因子的肿瘤抑制基因是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "VHL"
+        },
+        {
+          "key": "B",
+          "label": "APC"
+        },
+        {
+          "key": "C",
+          "label": "BRCA1"
+        },
+        {
+          "key": "D",
+          "label": "MSH"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "text": "(单选)调节低氧诱导因子的肿瘤抑制基因是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "VHL蛋白参与低氧诱导因子HIF的降解调控，失活后HIF积聚，促血管生成与细胞生长，选A。APC调控Wnt/β-catenin，BRCA1参与同源重组修复，MSH参与错配修复，均非本题直接对应。",
+          "knowledgeConnections": [
+            "VHL异常→HIF持续稳定→VEGF等升高→透明细胞肾癌的富血管特征。",
+            "抑癌基因异常与原癌基因激活的作用方式不同，需分清修复、信号和缺氧通路。"
+          ]
+        }
+      ],
+      "sourceText": "(单选)调节低氧诱导因子的肿瘤抑制基因是 VHL APC BRCA1 MSH",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-05",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 5,
+      "title": "参与恶性肿瘤侵袭和转移的机制有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "癌细胞表面的黏附分子增多"
+        },
+        {
+          "key": "B",
+          "label": "癌细胞表达更多的层粘连蛋白受体"
+        },
+        {
+          "key": "C",
+          "label": "癌细胞诱导间质产生基质金属蛋白酶"
+        },
+        {
+          "key": "D",
+          "label": "癌细胞作阿米巴样运动穿过基底膜"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "text": "(多选)参与恶性肿瘤侵袭和转移的机制有",
+          "answerRaw": "BCD",
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "explanation": "癌细胞可增加对基底膜成分的受体、诱导基质金属蛋白酶降解基质，并主动迁移，选BCD。细胞间黏附减弱利于脱离原发灶，A笼统说黏附分子增多不符合此环节；不同黏附分子不能一概而论。",
+          "knowledgeConnections": [
+            "E-cadherin减少→细胞解离；蛋白酶降解基膜→穿越基质。",
+            "侵袭、入血、循环存活、外渗和转移灶生长是连续但不同的步骤。"
+          ]
+        }
+      ],
+      "sourceText": "(多选)参与恶性肿瘤侵袭和转移的机制有 癌细胞表面的黏附分子增多 癌细胞表达更多的层粘连蛋白受体 癌细胞诱导间质产生基质金属蛋白酶 癌细胞作阿米巴样运动穿过基底膜",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-06",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 6,
+      "title": "与肺癌相关的间接化学致癌物是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "芳香胺类"
+        },
+        {
+          "key": "B",
+          "label": "亚硝胺类"
+        },
+        {
+          "key": "C",
+          "label": "多环芳烃"
+        },
+        {
+          "key": "D",
+          "label": "黄曲霉素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "text": "(单选)与肺癌相关的间接化学致癌物是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "烟草烟雾等中的多环芳烃经代谢活化后可与DNA形成加合物，和肺癌相关，选C。芳香胺经典联系膀胱癌，亚硝胺联系消化道肿瘤，黄曲霉毒素联系肝细胞癌。",
+          "knowledgeConnections": [
+            "间接致癌物须经体内代谢转为活性产物，区别于直接作用致癌物。",
+            "吸烟同时增加多部位肿瘤风险，经典对应关系不代表致癌物只作用一个器官。"
+          ]
+        }
+      ],
+      "sourceText": "(单选)与肺癌相关的间接化学致癌物是 芳香胺类 亚硝胺类 多环芳烃 黄曲霉素",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-07",
+      "page": 52,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 7,
+      "title": "以下属于真性肿瘤的有",
+      "kind": "A",
+      "kindLabel": "多项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "葡萄胎"
+        },
+        {
+          "key": "B",
+          "label": "蕈样肉芽肿病"
+        },
+        {
+          "key": "C",
+          "label": "动脉瘤"
+        },
+        {
+          "key": "D",
+          "label": "创伤性神经瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "text": "(多选)以下属于真性肿瘤的有",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "explanation": "葡萄胎为滋养细胞相关肿瘤性病变，蕈样肉芽肿为皮肤T细胞淋巴瘤，选AB。动脉瘤是血管局部扩张，创伤性神经瘤是损伤后神经再生紊乱，均非真性肿瘤。",
+          "knowledgeConnections": [
+            "名称中带“瘤”不代表肿瘤；名称带“肉芽肿”也不一定是炎症。",
+            "蕈样肉芽肿与Sézary综合征均联系皮肤T细胞淋巴瘤谱系。"
+          ]
+        }
+      ],
+      "sourceText": "(多选)以下属于真性肿瘤的有 葡萄胎 蕈样肉芽肿病 动脉瘤 创伤性神经瘤",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-08",
+      "page": 53,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 8,
+      "title": "恶性程度最高的体表肿瘤是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "黑色素瘤"
+        },
+        {
+          "key": "B",
+          "label": "纤维肉瘤"
+        },
+        {
+          "key": "C",
+          "label": "基底细胞癌"
+        },
+        {
+          "key": "D",
+          "label": "皮肤鳞状细胞癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "text": "(单选)恶性程度最高的体表肿瘤是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "在所列体表肿瘤中黑色素瘤通常侵袭、转移能力最强，选A。基底细胞癌局部浸润明显但极少远处转移；皮肤鳞癌可转移，纤维肉瘤程度不一，均不如黑色素瘤符合经典“最高”问法。",
+          "knowledgeConnections": [
+            "黑色素瘤风险评估看浸润厚度、溃疡及转移，不仅看表面黑色或大小。",
+            "基底细胞癌“局部破坏强、转移少”与黑色素瘤“可早期转移”对照。"
+          ]
+        }
+      ],
+      "sourceText": "(单选)恶性程度最高的体表肿瘤是 黑色素瘤 纤维肉瘤 基底细胞癌 皮肤鳞状细胞癌",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-09",
+      "page": 53,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 9,
+      "title": "肿瘤免疫组织化学标记CD31、CD34阳性,提示其最可能的来源是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "B淋巴细胞"
+        },
+        {
+          "key": "B",
+          "label": "T淋巴细胞"
+        },
+        {
+          "key": "C",
+          "label": "内皮细胞"
+        },
+        {
+          "key": "D",
+          "label": "肌细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "text": "(单选)肿瘤免疫组织化学标记CD31、CD34阳性,提示其最可能的来源是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "CD31和CD34共同阳性支持血管内皮分化，选C。B细胞常用CD20、T细胞CD3、肌源性常用desmin等。CD34单独并不完全特异，须结合形态及其他标记。",
+          "knowledgeConnections": [
+            "血管源性肿瘤需寻找不规则血管腔、内皮异型等形态证据。",
+            "免疫组化是分化方向的证据，不能以一个阳性标记直接等同良性或恶性。"
+          ]
+        }
+      ],
+      "sourceText": "(单选)肿瘤免疫组织化学标记CD31、CD34阳性,提示其最可能的来源是 B淋巴细胞 T淋巴细胞 内皮细胞 肌细胞",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    },
+    {
+      "id": "path-teacher-09-10",
+      "page": 53,
+      "sourceKey": "teacher-2026-08",
+      "sourceName": "西综课后巩固（教师补充）.pdf",
+      "sourceSection": "肿瘤",
+      "sourceQuestion": 10,
+      "title": "与着色性干皮病患者发生皮肤癌最相关的机制是",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "options": [
+        {
+          "key": "A",
+          "label": "遗传性ATM基因受累"
+        },
+        {
+          "key": "B",
+          "label": "端粒酶活性增高"
+        },
+        {
+          "key": "C",
+          "label": "BCL-2过度表达"
+        },
+        {
+          "key": "D",
+          "label": "DNA修复基因异常"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "text": "(单选)与着色性干皮病患者发生皮肤癌最相关的机制是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "着色性干皮病的经典机制是核苷酸切除修复异常，紫外线诱导的DNA损伤不能有效清除，故皮肤癌风险高，选D。ATM异常联系共济失调毛细血管扩张症；端粒酶或BCL-2异常不是该遗传病核心机制。",
+          "knowledgeConnections": [
+            "紫外线→嘧啶二聚体等损伤→正常需核苷酸切除修复。",
+            "修复缺陷使突变累积，说明遗传缺陷与环境暴露可共同促癌。"
+          ]
+        }
+      ],
+      "sourceText": "(单选)与着色性干皮病患者发生皮肤癌最相关的机制是 遗传性ATM基因受累 端粒酶活性增高 BCL-2过度表达 DNA修复基因异常",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "reviewState": "教师资料答案，未按讲义逐项复核",
+      "answerSourceLabel": "教师资料答案",
+      "supplement": true,
+      "supplementNotice": "教师资料答案，尚未按讲义逐项复核"
+    }
+  ]
+}

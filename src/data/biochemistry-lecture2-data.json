@@ -1,0 +1,1489 @@
+{
+  "meta": {
+    "title": "生物化学第 02 讲题库",
+    "sourceLabel": "生化第 02 讲学成选择题（辨析版）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 17,
+    "stemCount": 53,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture2.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 02 讲《氧化磷酸化》范围内题目；选项与答案已按讲义复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "胞浆还原当量穿梭与 ATP",
+    "呼吸链组成与 P/O 比值",
+    "氧化磷酸化调节与抑制",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "searchText": "穿梭系统：组织分布 穿梭系统：中间产物"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "searchText": "核苷三磷酸：代谢用途 ATP生成：磷酸化方式"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "呼吸链组成与 P/O 比值",
+      "searchText": "递 H 与递电子体辨析"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "呼吸链组成与 P/O 比值",
+      "searchText": "呼吸链复合体：酶的名称 呼吸链复合体：电子传递组分 呼吸链复合体：质子泵"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "呼吸链组成与 P/O 比值",
+      "searchText": "流动电子载体：溶解性 流动电子载体：传递电子数 ATP合酶：亚部功能 化学渗透：质子的流动"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "呼吸链组成与 P/O 比值",
+      "searchText": "呼吸链：P/O比值 呼吸链：各复合体泵出的H⁺数 呼吸链：每对电子泵出的H⁺总数"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "氧化磷酸化调节与抑制",
+      "searchText": "呼吸链抑制剂、解偶联剂与 ATP 合酶抑制剂"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "氧化磷酸化调节与抑制",
+      "searchText": "氧化磷酸化调节与解偶联机制"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-02-01",
+      "page": 1,
+      "title": "穿梭系统：组织分布",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肾"
+        },
+        {
+          "key": "B",
+          "label": "骨骼肌"
+        },
+        {
+          "key": "C",
+          "label": "肝"
+        },
+        {
+          "key": "D",
+          "label": "脑"
+        },
+        {
+          "key": "E",
+          "label": "心"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "α-磷酸甘油-磷酸二羟丙酮穿梭：组织",
+          "answer": [
+            "D",
+            "B"
+          ],
+          "answerRaw": "D、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "苹果酸-天冬氨酸穿梭：组织",
+          "answer": [
+            "C",
+            "E",
+            "A"
+          ],
+          "answerRaw": "C、E、A",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "胞浆 H 穿梭进入线粒体",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-02-page-01.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-02-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-02-01-focus-2",
+      "page": 1,
+      "title": "穿梭系统：中间产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "α-磷酸甘油"
+        },
+        {
+          "key": "B",
+          "label": "丙酮酸"
+        },
+        {
+          "key": "C",
+          "label": "草酰乙酸"
+        },
+        {
+          "key": "D",
+          "label": "磷酸二羟丙酮"
+        },
+        {
+          "key": "E",
+          "label": "苹果酸"
+        },
+        {
+          "key": "F",
+          "label": "天冬氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "α-磷酸甘油-磷酸二羟丙酮穿梭：直接参与的重要中间产物",
+          "answer": [
+            "D",
+            "A"
+          ],
+          "answerRaw": "D、A",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "苹果酸-天冬氨酸穿梭：直接参与的重要中间产物",
+          "answer": [
+            "C",
+            "F",
+            "E"
+          ],
+          "answerRaw": "C、F、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "胞浆 H 穿梭进入线粒体",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-02-page-01.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-02-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-02-02",
+      "page": 2,
+      "title": "核苷三磷酸：代谢用途",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "CTP"
+        },
+        {
+          "key": "B",
+          "label": "UTP"
+        },
+        {
+          "key": "C",
+          "label": "GTP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "在ATP以外，翻译起始、进位及转位等过程还直接消耗哪种核苷三磷酸？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "合成糖原需要",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "合成磷脂需要",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "ATP 与产生 ATP 的方式",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-02-page-01.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-02"
+    },
+    {
+      "id": "bio-02-02-focus-2",
+      "page": 2,
+      "title": "ATP生成：磷酸化方式",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "底物水平磷酸化"
+        },
+        {
+          "key": "B",
+          "label": "氧化磷酸化/生物氧化（最主要）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "呼吸链电子传递与ATP合成相耦联的方式",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "高能底物直接将磷酸基转移给ADP或GDP的方式",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "ATP 与产生 ATP 的方式",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "胞浆还原当量穿梭与 ATP",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-02-page-01.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-02"
+    },
+    {
+      "id": "bio-02-03",
+      "page": 3,
+      "title": "递 H 与递电子体辨析",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "CoQ"
+        },
+        {
+          "key": "B",
+          "label": "细胞色素 Cyt"
+        },
+        {
+          "key": "C",
+          "label": "铁硫蛋白 Fe-S"
+        },
+        {
+          "key": "D",
+          "label": "NAD+"
+        },
+        {
+          "key": "E",
+          "label": "FH₄"
+        },
+        {
+          "key": "F",
+          "label": "FAD"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "不参与递 H 的有",
+          "answerRaw": "E、B、C",
+          "answer": [
+            "E",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "在呼吸链中可传递电子的有",
+          "answerRaw": "A、B、F、C、D",
+          "answer": [
+            "A",
+            "B",
+            "F",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "单递电子体",
+          "answerRaw": "B、C",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "递 H 与递电子体辨析",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-02-04",
+      "page": 4,
+      "title": "呼吸链复合体：酶的名称",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "琥珀酸-泛醌还原酶"
+        },
+        {
+          "key": "B",
+          "label": "细胞色素 c 氧化酶"
+        },
+        {
+          "key": "C",
+          "label": "泛醌-细胞色素 c 还原酶"
+        },
+        {
+          "key": "D",
+          "label": "NADH-泛醌还原酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "复合体Ⅰ的名称",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "复合体Ⅱ的名称",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "复合体Ⅲ的名称",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "复合体Ⅳ的名称",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "呼吸链复合体Ⅰ～Ⅳ对比",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-04"
+    },
+    {
+      "id": "bio-02-04-focus-2",
+      "page": 4,
+      "title": "呼吸链复合体：氧化还原辅基",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Fe-S"
+        },
+        {
+          "key": "B",
+          "label": "血红素"
+        },
+        {
+          "key": "C",
+          "label": "FMN"
+        },
+        {
+          "key": "D",
+          "label": "CuB"
+        },
+        {
+          "key": "E",
+          "label": "CuA"
+        },
+        {
+          "key": "F",
+          "label": "FAD"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "复合体Ⅰ含有哪些氧化还原辅基？",
+          "answer": [
+            "C",
+            "A"
+          ],
+          "answerRaw": "C、A",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "复合体Ⅱ含有哪些氧化还原辅基？",
+          "answer": [
+            "F",
+            "A",
+            "B"
+          ],
+          "answerRaw": "F、A、B",
+          "answerMode": "多选",
+          "explanation": "哺乳动物复合体Ⅱ含FAD、铁硫中心和血红素b。血红素b位于膜锚定部分；本题问辅基组成，不要求它处于琥珀酸向泛醌传递电子的必经路径。"
+        },
+        {
+          "number": 3,
+          "text": "复合体Ⅲ含有哪些氧化还原辅基？",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "A、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "复合体Ⅳ含有哪些氧化还原辅基？",
+          "answer": [
+            "B",
+            "D",
+            "E"
+          ],
+          "answerRaw": "B、D、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "呼吸链复合体Ⅰ～Ⅳ对比",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "复合体Ⅱ补回血红素b；题干改问辅基组成，避免把存在的辅基等同于必经电子路线。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-02-04",
+      "contentReviewReferences": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10161127/"
+      ]
+    },
+    {
+      "id": "bio-02-04-focus-3",
+      "page": 4,
+      "title": "呼吸链复合体：质子泵",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "琥珀酸-泛醌还原酶"
+        },
+        {
+          "key": "B",
+          "label": "细胞色素 c 氧化酶"
+        },
+        {
+          "key": "C",
+          "label": "泛醌-细胞色素 c 还原酶"
+        },
+        {
+          "key": "D",
+          "label": "NADH-泛醌还原酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "具有质子泵功能的复合体对应哪些酶？",
+          "answer": [
+            "D",
+            "C",
+            "B"
+          ],
+          "answerRaw": "D、C、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "不具有质子泵功能的复合体对应哪种酶？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "呼吸链复合体Ⅰ～Ⅳ对比",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-04"
+    },
+    {
+      "id": "bio-02-05",
+      "page": 5,
+      "title": "流动电子载体：溶解性",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "水溶性（与线粒体内膜结合疏松）"
+        },
+        {
+          "key": "B",
+          "label": "脂溶性强（在线粒体内膜自由扩散）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "细胞色素c的溶解性",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "辅酶Q的溶解性",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "CoQ、Cyt c、ATP 合酶与化学渗透假说",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-05"
+    },
+    {
+      "id": "bio-02-05-focus-2",
+      "page": 5,
+      "title": "流动电子载体：传递电子数",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "仅进行单电子转移"
+        },
+        {
+          "key": "B",
+          "label": "可进行单电子和双电子转移"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "细胞色素c属于哪类电子载体？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "辅酶Q属于哪类电子载体？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "CoQ、Cyt c、ATP 合酶与化学渗透假说",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "辅酶Q可单电子和双电子转移，不将两者错误设为排他分类。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-02-05"
+    },
+    {
+      "id": "bio-02-05-focus-3",
+      "page": 5,
+      "title": "ATP合酶：亚部功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "F₁"
+        },
+        {
+          "key": "B",
+          "label": "F₀"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "ATP合酶中催化ATP生成的部分",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "ATP合酶中形成质子通道的部分",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "CoQ、Cyt c、ATP 合酶与化学渗透假说",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-05"
+    },
+    {
+      "id": "bio-02-05-focus-4",
+      "page": 5,
+      "title": "化学渗透：质子的流动",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "复合体Ⅰ、Ⅲ、Ⅳ将 H⁺从线粒体基质泵至线粒体膜间隙"
+        },
+        {
+          "key": "B",
+          "label": "H⁺经ATP合酶沿电化学梯度回流，驱动ATP合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "呼吸链释放的能量驱动哪种质子流动？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "ATP合成由哪种质子流动驱动？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "CoQ、Cyt c、ATP 合酶与化学渗透假说",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "ATP合成驱动力明确为质子电化学梯度，不只浓度差。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-02-page-02.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-02-05"
+    },
+    {
+      "id": "bio-02-06",
+      "page": 6,
+      "title": "呼吸链：P/O比值",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "2.5"
+        },
+        {
+          "key": "B",
+          "label": "1.5"
+        },
+        {
+          "key": "C",
+          "label": "1"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "NADH+H⁺ 呼吸链：P/O",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "FADH₂ 呼吸链：P/O",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "抗坏血酸的 P/O",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "NADH+H⁺、FADH₂ 呼吸链与 P/O 比值",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-02-page-03.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-06"
+    },
+    {
+      "id": "bio-02-06-focus-2",
+      "page": 6,
+      "title": "呼吸链：各复合体泵出的H⁺数",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "0"
+        },
+        {
+          "key": "B",
+          "label": "2"
+        },
+        {
+          "key": "C",
+          "label": "4"
+        },
+        {
+          "key": "D",
+          "label": "6"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "每传递一对电子，复合体Ⅰ泵出的H⁺数",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "每传递一对电子，复合体Ⅱ泵出的H⁺数",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "每传递一对电子，复合体Ⅲ泵出的H⁺数",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "每传递一对电子，复合体Ⅳ泵出的H⁺数",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "NADH+H⁺、FADH₂ 呼吸链与 P/O 比值",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-02-page-03.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-06"
+    },
+    {
+      "id": "bio-02-06-focus-3",
+      "page": 6,
+      "title": "呼吸链：每对电子泵出的H⁺总数",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "10H⁺"
+        },
+        {
+          "key": "B",
+          "label": "6H⁺"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "NADH经复合体Ⅰ、Ⅲ、Ⅳ传递一对电子，泵出的H⁺总数",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "琥珀酸经复合体Ⅱ进入呼吸链，每对电子泵出的H⁺总数",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "NADH+H⁺、FADH₂ 呼吸链与 P/O 比值",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "呼吸链组成与 P/O 比值",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-02-page-03.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-02-06"
+    },
+    {
+      "id": "bio-02-07",
+      "page": 7,
+      "title": "呼吸链抑制剂、解偶联剂与 ATP 合酶抑制剂",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "鱼藤酮"
+        },
+        {
+          "key": "B",
+          "label": "寡霉素"
+        },
+        {
+          "key": "C",
+          "label": "游离脂肪酸"
+        },
+        {
+          "key": "D",
+          "label": "粘噻唑菌醇"
+        },
+        {
+          "key": "E",
+          "label": "二硝基苯酚"
+        },
+        {
+          "key": "F",
+          "label": "二环己基碳二亚胺 DCCD"
+        },
+        {
+          "key": "G",
+          "label": "萎锈灵"
+        },
+        {
+          "key": "H",
+          "label": "ADP"
+        },
+        {
+          "key": "I",
+          "label": "抗霉素"
+        },
+        {
+          "key": "J",
+          "label": "新生儿褐/棕色脂肪组织的解偶联蛋白"
+        },
+        {
+          "key": "K",
+          "label": "粉蝶霉素"
+        },
+        {
+          "key": "L",
+          "label": "CO 阻断还原型 a₃-O₂"
+        },
+        {
+          "key": "M",
+          "label": "异戊巴比妥"
+        },
+        {
+          "key": "N",
+          "label": "CN⁻阻断氧化型 a₃"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "抑制呼吸链复合体Ⅰ的物质",
+          "answerRaw": "A、M、K",
+          "answer": [
+            "A",
+            "M",
+            "K"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "抑制呼吸链复合体Ⅱ的物质",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "抑制呼吸链复合体Ⅲ的物质",
+          "answerRaw": "I、D",
+          "answer": [
+            "I",
+            "D"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "直接抑制呼吸链末端复合体Ⅳ、使电子不能最终传给O₂的物质",
+          "answerRaw": "N、L",
+          "answer": [
+            "N",
+            "L"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 5,
+          "text": "ATP 合酶抑制剂",
+          "answerRaw": "B、F",
+          "answer": [
+            "B",
+            "F"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 6,
+          "text": "解偶联剂",
+          "answerRaw": "C、E、J",
+          "answer": [
+            "C",
+            "E",
+            "J"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 7,
+          "text": "氧化磷酸化调节最重要的物质",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "呼吸链抑制剂、解偶联剂与 ATP 合酶抑制剂",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "氧化磷酸化调节与抑制",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-02-page-03.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    },
+    {
+      "id": "bio-02-08",
+      "page": 8,
+      "title": "氧化磷酸化调节与解偶联机制",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "解偶联时电子传递和耗氧可继续，但氧化磷酸化合成ATP显著减少或停止"
+        },
+        {
+          "key": "B",
+          "label": "结合 F₀ 的 c 亚基"
+        },
+        {
+          "key": "C",
+          "label": "能在线粒体内膜自由移动、破坏 H⁺电化学梯度"
+        },
+        {
+          "key": "D",
+          "label": "线粒体 mtDNA 突变"
+        },
+        {
+          "key": "E",
+          "label": "形成质子通道"
+        },
+        {
+          "key": "F",
+          "label": "促进 H⁺经解偶联蛋白回流"
+        },
+        {
+          "key": "G",
+          "label": "诱导解偶联蛋白→电子传递能量转化为热能→基础代谢率和产热↑"
+        },
+        {
+          "key": "H",
+          "label": "不能维持体温→新生儿硬肿症"
+        },
+        {
+          "key": "I",
+          "label": "甲状腺激素激动核受体→促进基因表达"
+        },
+        {
+          "key": "J",
+          "label": "线粒体内膜选择性协调转运：影响 H⁺、ATP-ADP 转位酶等"
+        },
+        {
+          "key": "K",
+          "label": "ADP"
+        },
+        {
+          "key": "L",
+          "label": "诱导钠钾泵→利用 ATP↑→ADP↑→氧化磷酸化速率↑"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "甲状腺激素调节能量代谢的机制",
+          "answerRaw": "I、L、G",
+          "answer": [
+            "I",
+            "L",
+            "G"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "解偶联后的结果",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "二硝基苯酚",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "新生儿褐/棕色脂肪组织的解偶联蛋白",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "游离脂肪酸",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "新生儿缺乏棕色脂肪组织",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "寡霉素",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "氧化磷酸化调节与解偶联机制",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "补选甲状腺激素核受体介导基因表达这一正确选项。"
+      ],
+      "topic": "氧化磷酸化调节与抑制",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-02",
+        "lectureNumber": 2,
+        "lectureTitle": "生化 氧化磷酸化",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-02-page-03.webp",
+        "title": "第 02 讲《生化 氧化磷酸化》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 02 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-02-08"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-02",
+      "number": 2,
+      "title": "生化 氧化磷酸化",
+      "pageCount": 8
+    }
+  ]
+}

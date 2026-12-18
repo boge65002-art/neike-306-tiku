@@ -1,0 +1,891 @@
+{
+  "meta": {
+    "title": "生物化学第 13 讲题库",
+    "sourceLabel": "生化第 13 讲学成选择题（维生素）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 6,
+    "stemCount": 38,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture13.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 13 讲《维生素》范围内题目；每组选项均已打散，答案按讲义、真题与辅因子表复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "维生素",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "维生素",
+      "searchText": "维生素总体性质"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "维生素",
+      "searchText": "维生素缺乏"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "维生素",
+      "searchText": "维生素：辅因子形式 维生素B₆与生物素：依赖酶 维生素：参与的反应"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "维生素",
+      "searchText": "辅酶：转移的基团或催化作用"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-13-01",
+      "page": 1,
+      "title": "维生素总体性质",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "扩张血管"
+        },
+        {
+          "key": "B",
+          "label": "治疗高胆固醇血症"
+        },
+        {
+          "key": "C",
+          "label": "VitC"
+        },
+        {
+          "key": "D",
+          "label": "VitE"
+        },
+        {
+          "key": "E",
+          "label": "VitD"
+        },
+        {
+          "key": "F",
+          "label": "构成视觉细胞内的感光物质"
+        },
+        {
+          "key": "G",
+          "label": "色氨酸可转变为 VitPP"
+        },
+        {
+          "key": "H",
+          "label": "部分分子形式或代谢产物可与核受体作用，参与基因表达调节"
+        },
+        {
+          "key": "I",
+          "label": "VitB₁"
+        },
+        {
+          "key": "J",
+          "label": "作为辅酶参与糖有氧氧化"
+        },
+        {
+          "key": "K",
+          "label": "有效的抗氧化剂"
+        },
+        {
+          "key": "L",
+          "label": "胃肠不适"
+        },
+        {
+          "key": "M",
+          "label": "VitB₁₂"
+        },
+        {
+          "key": "N",
+          "label": "抑制脂肪动员"
+        },
+        {
+          "key": "O",
+          "label": "排泄少、易蓄积"
+        },
+        {
+          "key": "P",
+          "label": "VitK"
+        },
+        {
+          "key": "Q",
+          "label": "化学本质是类固醇"
+        },
+        {
+          "key": "R",
+          "label": "VLDL 合成↓"
+        },
+        {
+          "key": "S",
+          "label": "VitA"
+        },
+        {
+          "key": "T",
+          "label": "调节体内钙、磷代谢"
+        },
+        {
+          "key": "U",
+          "label": "VitPP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "抗氧化维生素",
+          "answerRaw": "S、C、D",
+          "answer": [
+            "S",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "脂溶性维生素",
+          "answerRaw": "S、E、D、P",
+          "answer": [
+            "S",
+            "E",
+            "D",
+            "P"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "按本讲义归类，可通过部分分子形式/代谢产物与核受体作用的脂溶性维生素类别",
+          "answerRaw": "S、E、D、P",
+          "answer": [
+            "S",
+            "E",
+            "D",
+            "P"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "本讲义归纳的脂溶性维生素类别特点（不表示每一种分子形式的全部作用均相同）",
+          "answerRaw": "H、O",
+          "answer": [
+            "H",
+            "O"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "维生素总体性质",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-13-01"
+    },
+    {
+      "id": "bio-13-02",
+      "page": 2,
+      "title": "维生素缺乏",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "巨幼贫"
+        },
+        {
+          "key": "B",
+          "label": "易出血"
+        },
+        {
+          "key": "C",
+          "label": "溶血性贫血"
+        },
+        {
+          "key": "D",
+          "label": "坏血病"
+        },
+        {
+          "key": "E",
+          "label": "夜盲症"
+        },
+        {
+          "key": "F",
+          "label": "脚气病"
+        },
+        {
+          "key": "G",
+          "label": "佝偻病"
+        },
+        {
+          "key": "H",
+          "label": "糙皮病"
+        },
+        {
+          "key": "I",
+          "label": "暗适应时间延长"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "VitA 缺乏",
+          "answerRaw": "I、E",
+          "answer": [
+            "I",
+            "E"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "VitB₁ 缺乏",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "VitB₁₂ 缺乏",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "叶酸缺乏",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "VitPP 缺乏",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "VitC 缺乏",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "VitD 缺乏",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "VitE 缺乏",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "VitK 缺乏",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "维生素缺乏",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      }
+    },
+    {
+      "id": "bio-13-03",
+      "page": 3,
+      "title": "维生素：辅因子形式",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "FAD"
+        },
+        {
+          "key": "B",
+          "label": "FMN"
+        },
+        {
+          "key": "C",
+          "label": "磷酸吡哆醛"
+        },
+        {
+          "key": "D",
+          "label": "辅酶 A（CoA）"
+        },
+        {
+          "key": "E",
+          "label": "四氢叶酸（FH₄）"
+        },
+        {
+          "key": "F",
+          "label": "生物素"
+        },
+        {
+          "key": "G",
+          "label": "钴胺素"
+        },
+        {
+          "key": "H",
+          "label": "焦磷酸硫胺素（TPP）"
+        },
+        {
+          "key": "I",
+          "label": "酰基载体蛋白（ACP）"
+        },
+        {
+          "key": "J",
+          "label": "NAD"
+        },
+        {
+          "key": "K",
+          "label": "NADP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "维生素B₁形成的辅因子",
+          "answer": [
+            "H"
+          ],
+          "answerRaw": "H",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "维生素B₂形成的辅因子",
+          "answer": [
+            "B",
+            "A"
+          ],
+          "answerRaw": "B、A",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "烟酸、烟酰胺形成的辅因子",
+          "answer": [
+            "J",
+            "K"
+          ],
+          "answerRaw": "J、K",
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "泛酸参与组成的辅因子或载体",
+          "answer": [
+            "D",
+            "I"
+          ],
+          "answerRaw": "D、I",
+          "answerMode": "多选"
+        },
+        {
+          "number": 5,
+          "text": "维生素B₆形成的辅因子",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "叶酸形成的活性辅酶",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "维生素B₁₂的化学本质",
+          "answer": [
+            "G"
+          ],
+          "answerRaw": "G",
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "讲义列出的含腺嘌呤辅因子",
+          "answer": [
+            "A",
+            "D",
+            "I",
+            "J",
+            "K"
+          ],
+          "answerRaw": "A、D、I、J、K",
+          "answerMode": "多选",
+          "explanation": "本题按讲义列举选择A、D、I、J、K。结构上须区分：脂肪酸合成中的ACP由蛋白质及4′-磷酸泛酰巯基乙胺辅基组成，并不含腺嘌呤；某些其他ACP（如柠檬酸裂解酶ACP）的辅基结构不同。不能将讲义这一列表推广为所有ACP的结构结论。"
+        }
+      ],
+      "sourceText": "辅因子小结：B族维生素、VitK 与 VitC",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "保留用户与讲义指定的I选项，同时说明脂肪酸ACP不含腺嘌呤的结构边界。"
+      ],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-13-03",
+      "contentReviewReferences": [
+        "https://www.ncbi.nlm.nih.gov/mesh/68000213",
+        "https://pubmed.ncbi.nlm.nih.gov/179809/"
+      ]
+    },
+    {
+      "id": "bio-13-03-focus-2",
+      "page": 3,
+      "title": "维生素B₆与生物素：依赖酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "转氨酶"
+        },
+        {
+          "key": "B",
+          "label": "氨基酸脱羧酶"
+        },
+        {
+          "key": "C",
+          "label": "ALA合酶"
+        },
+        {
+          "key": "D",
+          "label": "糖原磷酸化酶"
+        },
+        {
+          "key": "E",
+          "label": "丙酮酸羧化酶"
+        },
+        {
+          "key": "F",
+          "label": "乙酰CoA羧化酶"
+        },
+        {
+          "key": "G",
+          "label": "丙酮酸脱氢酶复合体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "依赖磷酸吡哆醛的酶",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerRaw": "A、B、C、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "依赖生物素的酶",
+          "answer": [
+            "E",
+            "F"
+          ],
+          "answerRaw": "E、F",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "辅因子小结：B族维生素、VitK 与 VitC",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-13-03"
+    },
+    {
+      "id": "bio-13-03-focus-3",
+      "page": 3,
+      "title": "维生素：参与的反应",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "α-酮酸（丙酮酸、α-酮戊二酸等）脱羧"
+        },
+        {
+          "key": "B",
+          "label": "转移醛基"
+        },
+        {
+          "key": "C",
+          "label": "转移酰基"
+        },
+        {
+          "key": "D",
+          "label": "转移一碳单位"
+        },
+        {
+          "key": "E",
+          "label": "dUMP → dTMP"
+        },
+        {
+          "key": "F",
+          "label": "SAM 循环：同型半胱氨酸 + N⁵-CH₃-FH₄ → 甲硫氨酸"
+        },
+        {
+          "key": "G",
+          "label": "前胶原分子中脯氨酸、赖氨酸的羟化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "TPP参与的反应",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "A、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "辅酶A参与哪类基团转移？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "四氢叶酸参与哪类基团转移？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "叶酸参与的胸苷酸合成反应",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "甲基钴胺素参与的反应",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "维生素C参与的胶原蛋白修饰反应",
+          "answer": [
+            "G"
+          ],
+          "answerRaw": "G",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "辅因子小结：B族维生素、VitK 与 VitC",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-13-03"
+    },
+    {
+      "id": "bio-13-04",
+      "page": 4,
+      "title": "辅酶：转移的基团或催化作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "一碳单位"
+        },
+        {
+          "key": "B",
+          "label": "甲基"
+        },
+        {
+          "key": "C",
+          "label": "相邻碳原子上氢原子、烷基、羧基的互换"
+        },
+        {
+          "key": "D",
+          "label": "可在单电子与双电子转移之间衔接"
+        },
+        {
+          "key": "E",
+          "label": "酰基"
+        },
+        {
+          "key": "F",
+          "label": "二氧化碳"
+        },
+        {
+          "key": "G",
+          "label": "氨基"
+        },
+        {
+          "key": "H",
+          "label": "醛基"
+        },
+        {
+          "key": "I",
+          "label": "通常以氢负离子（H⁻，含两个电子）形式转移还原当量"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "NAD⁺、NADP⁺在典型脱氢反应中的递氢方式",
+          "answer": [
+            "I"
+          ],
+          "answerRaw": "I",
+          "answerMode": "单选",
+          "explanation": "典型脱氢反应中，烟酰胺辅酶接受或提供一个氢负离子，即两个电子和一个质子；另一个质子通常进入介质。"
+        },
+        {
+          "number": 2,
+          "text": "FMN、FAD在氧化还原链中的电子传递特点",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选",
+          "explanation": "黄素可处于氧化态、半醌态及完全还原态，因而能够衔接双电子供体和单电子受体，不宜与烟酰胺辅酶用两个重叠的“递氢”选项强行区分。"
+        },
+        {
+          "number": 3,
+          "text": "TPP参与转移什么？",
+          "answer": [
+            "H"
+          ],
+          "answerRaw": "H",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "磷酸吡哆醛参与转移什么？",
+          "answer": [
+            "G"
+          ],
+          "answerRaw": "G",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "辅酶A参与转移什么？",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "生物素参与转移什么？",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "四氢叶酸参与转移什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "甲基钴胺素参与转移什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "5′-脱氧腺苷钴胺素参与哪类反应？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "表 2-1 部分辅酶 / 辅基在催化中的作用",
+      "reviewState": "已按维生素讲义、真题要点与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "替换氢原子/氢原子与电子的重叠选项，明确典型递氢方式和黄素电子转移特点。"
+      ],
+      "topic": "维生素",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "lectureNumber": 13,
+        "lectureTitle": "生化 维生素",
+        "page": "思维导图",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "title": "第 13 讲《生化 维生素》· 思维导图",
+        "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
+        "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-13-04",
+      "contentReviewReferences": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6890364/"
+      ]
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-13",
+      "number": 13,
+      "title": "生化 维生素",
+      "pageCount": 2
+    }
+  ]
+}

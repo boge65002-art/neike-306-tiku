@@ -1,0 +1,1374 @@
+{
+  "meta": {
+    "title": "生物化学第 06 讲题库",
+    "sourceLabel": "生化第 06 讲学成选择题（脂肪代谢）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 17,
+    "stemCount": 45,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture6.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 06 讲《脂肪代谢》范围内题目；选项已逐组打散，答案已按讲义复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "脂代谢",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "甘油三酯合成：甘油骨架来源"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "乙酰 CoA 羧化酶与脂肪酸合成原料"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "脂肪酸合成：脂酰基载体 脂肪酸合成：亚细胞部位"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "脂肪动员：水解反应 脂肪动员：激素调节"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "甘油的利用"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "脂肪酸活化与转运：相关酶 脂肪酸β氧化：调节物"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "β氧化：还原当量 β氧化：催化酶 β氧化：反应类型"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "脂肪酸β氧化：终产物"
+    },
+    {
+      "page": 9,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "酮体：组成与合成原料 酮体代谢：亚细胞部位 酮体代谢：相关酶"
+    },
+    {
+      "page": 10,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "必需脂肪酸"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-06-01",
+      "page": 1,
+      "title": "甘油三酯合成：甘油骨架来源",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "既可来自糖酵解的 3-磷酸甘油，也可来自脂肪动员的甘油"
+        },
+        {
+          "key": "B",
+          "label": "主要由糖酵解中间物磷酸二羟丙酮生成3-磷酸甘油"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "脂肪细胞合成甘油三酯时，甘油骨架的主要来源",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "肝细胞合成甘油三酯时，甘油骨架的来源",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪合成途径与甘油来源",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "去掉脂肪细胞甘油骨架只能来自糖酵解的绝对化表述。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-06-page-01.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-01",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-06-02",
+      "page": 2,
+      "title": "乙酰 CoA 羧化酶与脂肪酸合成原料",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "胰高血糖素（磷酸化）"
+        },
+        {
+          "key": "B",
+          "label": "异柠檬酸"
+        },
+        {
+          "key": "C",
+          "label": "生物素（VitB7）"
+        },
+        {
+          "key": "D",
+          "label": "磷酸戊糖途径"
+        },
+        {
+          "key": "E",
+          "label": "柠檬酸"
+        },
+        {
+          "key": "F",
+          "label": "ATP"
+        },
+        {
+          "key": "G",
+          "label": "柠檬酸-丙酮酸循环"
+        },
+        {
+          "key": "H",
+          "label": "乙酰 CoA"
+        },
+        {
+          "key": "I",
+          "label": "糖"
+        },
+        {
+          "key": "J",
+          "label": "长链脂酰 CoA"
+        },
+        {
+          "key": "K",
+          "label": "氨基酸"
+        },
+        {
+          "key": "L",
+          "label": "丙二酰 CoA"
+        },
+        {
+          "key": "M",
+          "label": "乙酰 CoA→丙二酰 CoA（丙二酸单酰 CoA）"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "乙酰 CoA 羧化酶催化",
+          "answerRaw": "M",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "乙酰 CoA 羧化酶的辅因子",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第43页列出的乙酰CoA羧化酶激活剂",
+          "answerRaw": "E、B、H、L",
+          "answer": [
+            "E",
+            "B",
+            "H",
+            "L"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "乙酰 CoA 羧化酶的抑制剂",
+          "answerRaw": "A、J",
+          "answer": [
+            "A",
+            "J"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 5,
+          "text": "脂肪酸合成的乙酰 CoA 来源",
+          "answerRaw": "I、K",
+          "answer": [
+            "I",
+            "K"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 6,
+          "text": "脂肪酸合成的 NADPH 来源",
+          "answerRaw": "G、D",
+          "answer": [
+            "G",
+            "D"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 7,
+          "text": "脂肪酸合成还需要",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "乙酰 CoA 羧化酶与脂肪酸合成原料",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-06-page-01.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    },
+    {
+      "id": "bio-06-03",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "page": 3,
+      "title": "脂肪酸合成：脂酰基载体",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "辅酶 A/HSCoA"
+        },
+        {
+          "key": "B",
+          "label": "酰基载体蛋白/ACP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "胞质脂肪酸从头合成时的脂酰基载体",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "脂肪酸碳链延长时的脂酰基载体",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂酰基的载体",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-06-page-01.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-03"
+    },
+    {
+      "id": "bio-06-03-focus-2",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "page": 3,
+      "title": "脂肪酸合成：亚细胞部位",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "线粒体"
+        },
+        {
+          "key": "B",
+          "label": "内质网"
+        },
+        {
+          "key": "C",
+          "label": "胞浆"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "脂肪酸从头合成的部位",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "脂肪酸碳链延长的部位",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "A、B",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "脂酰基的载体",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-06-page-01.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-03"
+    },
+    {
+      "id": "bio-06-04",
+      "page": 4,
+      "title": "脂肪动员：水解反应",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "甘油一酯→甘油+脂肪酸"
+        },
+        {
+          "key": "B",
+          "label": "甘油三酯→甘油二酯+脂肪酸"
+        },
+        {
+          "key": "C",
+          "label": "甘油二酯→甘油一酯+脂肪酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "ATGL 催化",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "HSL 催化",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "甘油一酯脂肪酶催化",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪动员的酶与调节",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-06-page-02.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-04"
+    },
+    {
+      "id": "bio-06-04-focus-2",
+      "page": 4,
+      "title": "脂肪动员：激素调节",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "儿茶酚胺"
+        },
+        {
+          "key": "B",
+          "label": "前列腺素"
+        },
+        {
+          "key": "C",
+          "label": "胰高血糖素"
+        },
+        {
+          "key": "D",
+          "label": "胰岛素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "促进脂解的激素",
+          "answer": [
+            "A",
+            "C"
+          ],
+          "answerRaw": "A、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "抑制脂解的激素",
+          "answer": [
+            "D",
+            "B"
+          ],
+          "answerRaw": "D、B",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "脂肪动员的酶与调节",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-06-page-02.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-04"
+    },
+    {
+      "id": "bio-06-05",
+      "page": 5,
+      "title": "甘油的利用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "生成 18.5/16.5 个 ATP"
+        },
+        {
+          "key": "B",
+          "label": "脂肪和骨骼肌细胞"
+        },
+        {
+          "key": "C",
+          "label": "合成脂肪"
+        },
+        {
+          "key": "D",
+          "label": "氧化分解供能"
+        },
+        {
+          "key": "E",
+          "label": "糖异生"
+        },
+        {
+          "key": "F",
+          "label": "肝脏"
+        },
+        {
+          "key": "G",
+          "label": "消耗 2 个 ATP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "甘油可用于",
+          "answerRaw": "C、D、E",
+          "answer": [
+            "C",
+            "D",
+            "E"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "2 分子甘油糖异生净消耗",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "1 分子甘油完全氧化可生成",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "甘油激酶活性最高的组织",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "甘油激酶活性很低或缺乏的组织",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "甘油的利用",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-06-page-02.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-06-06",
+      "page": 6,
+      "title": "脂肪酸活化与转运：相关酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肉碱脂酰转移酶Ⅱ"
+        },
+        {
+          "key": "B",
+          "label": "脂酰 CoA 合成酶"
+        },
+        {
+          "key": "C",
+          "label": "肉碱脂酰转移酶Ⅰ"
+        },
+        {
+          "key": "D",
+          "label": "肉碱-脂酰肉碱转位酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化脂肪酸活化的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "长链脂酰基经肉碱穿梭进入线粒体基质所需的酶/转位酶",
+          "answer": [
+            "D",
+            "C",
+            "A"
+          ],
+          "answerRaw": "D、C、A",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "脂肪酸 β 氧化的关键酶",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪酸 β 氧化：活化、转运与组织特点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-06"
+    },
+    {
+      "id": "bio-06-06-focus-2",
+      "page": 6,
+      "title": "脂肪酸β氧化：调节物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "丙二酰 CoA"
+        },
+        {
+          "key": "B",
+          "label": "肉碱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "抑制肉碱脂酰转移酶Ⅰ的物质",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "长链脂酰基进入线粒体所需的载体",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪酸 β 氧化：活化、转运与组织特点",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-06"
+    },
+    {
+      "id": "bio-06-07",
+      "page": 7,
+      "title": "β氧化：还原当量",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "FADH₂"
+        },
+        {
+          "key": "B",
+          "label": "NADH"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "第一次脱氢生成的还原当量",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "脂肪酸 β 氧化第二次脱氢产物",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪酸 β 氧化的四步反应",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-06-07-focus-2",
+      "page": 7,
+      "title": "β氧化：催化酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "β-酮脂酰 CoA 硫解酶"
+        },
+        {
+          "key": "B",
+          "label": "脂酰 CoA 脱氢酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化第一次脱氢的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "催化硫解反应的酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪酸 β 氧化的四步反应",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-06-07-focus-3",
+      "page": 7,
+      "title": "β氧化：反应类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "硫解"
+        },
+        {
+          "key": "B",
+          "label": "加水"
+        },
+        {
+          "key": "C",
+          "label": "脱羧"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "β氧化第二步的反应类型",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "β氧化第四步的反应类型",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂肪酸 β 氧化的四步反应",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-06-08",
+      "page": 8,
+      "title": "脂肪酸β氧化：终产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "琥珀酰 CoA"
+        },
+        {
+          "key": "B",
+          "label": "乙酰 CoA"
+        },
+        {
+          "key": "C",
+          "label": "丙酰 CoA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "偶数碳脂肪酸β氧化生成的二碳产物",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "奇数碳脂肪酸β氧化最后一次硫解生成的产物",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerRaw": "B、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "丙酰CoA经羧化、异构等反应形成的三羧酸循环中间物",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "偶数碳与奇数碳脂肪酸",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-06-page-03.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-06-08",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-06-09",
+      "page": 9,
+      "title": "酮体：组成与合成原料",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "乙酰乙酸"
+        },
+        {
+          "key": "B",
+          "label": "β-羟丁酸"
+        },
+        {
+          "key": "C",
+          "label": "乙酰 CoA"
+        },
+        {
+          "key": "D",
+          "label": "丙酮"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酮体包括",
+          "answer": [
+            "B",
+            "A",
+            "D"
+          ],
+          "answerRaw": "B、A、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "酮体合成原料",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酮体的合成、分解与意义",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-06-page-05.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-09"
+    },
+    {
+      "id": "bio-06-09-focus-2",
+      "page": 9,
+      "title": "酮体代谢：亚细胞部位",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肝外线粒体"
+        },
+        {
+          "key": "B",
+          "label": "肝线粒体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酮体合成部位",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "酮体分解部位",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酮体的合成、分解与意义",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-06-page-05.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-09"
+    },
+    {
+      "id": "bio-06-09-focus-3",
+      "page": 9,
+      "title": "酮体代谢：相关酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "HMG CoA 裂解酶"
+        },
+        {
+          "key": "B",
+          "label": "琥珀酰 CoA 转硫酶"
+        },
+        {
+          "key": "C",
+          "label": "乙酰乙酰 CoA 硫解酶"
+        },
+        {
+          "key": "D",
+          "label": "HMG CoA 合酶"
+        },
+        {
+          "key": "E",
+          "label": "乙酰乙酸硫激酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "参与酮体合成的酶",
+          "answer": [
+            "A",
+            "D",
+            "C"
+          ],
+          "answerRaw": "A、D、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "参与酮体分解的酶",
+          "answer": [
+            "C",
+            "B",
+            "E"
+          ],
+          "answerRaw": "C、B、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "酮体的合成、分解与意义",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-06-page-05.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-09"
+    },
+    {
+      "id": "bio-06-10",
+      "page": 10,
+      "title": "必需脂肪酸",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "只能从食物获取"
+        },
+        {
+          "key": "B",
+          "label": "前列腺素 PG"
+        },
+        {
+          "key": "C",
+          "label": "主要存在于植物油脂"
+        },
+        {
+          "key": "D",
+          "label": "不能在体内合成"
+        },
+        {
+          "key": "E",
+          "label": "亚油酸"
+        },
+        {
+          "key": "F",
+          "label": "亚麻酸"
+        },
+        {
+          "key": "G",
+          "label": "白三烯 LT"
+        },
+        {
+          "key": "H",
+          "label": "血栓素 TXA₂"
+        },
+        {
+          "key": "I",
+          "label": "花生四烯酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "讲义第47页列出的必需脂肪酸",
+          "answerRaw": "E、F、I",
+          "answer": [
+            "E",
+            "F",
+            "I"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "花生四烯酸的衍生物",
+          "answerRaw": "H、B、G",
+          "answer": [
+            "H",
+            "B",
+            "G"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "必需脂肪酸",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-06",
+        "lectureNumber": 6,
+        "lectureTitle": "生化 脂肪代谢",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-06-page-05.webp",
+        "title": "第 06 讲《生化 脂肪代谢》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 06 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-06-10"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-06",
+      "number": 6,
+      "title": "生化 脂肪代谢",
+      "pageCount": 10
+    }
+  ]
+}

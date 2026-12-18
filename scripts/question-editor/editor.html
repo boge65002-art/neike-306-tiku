@@ -1,0 +1,1514 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>题库编辑器 · neike-306-tiku</title>
+<style>
+  :root {
+    --bg: #f3f5f9;
+    --panel: #ffffff;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #1c2430;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-weak: #eaf1ff;
+    --danger: #dc2626;
+    --danger-weak: #fef2f2;
+    --ok: #059669;
+    --ok-weak: #ecfdf5;
+    --warn: #b45309;
+    --warn-weak: #fffbeb;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.55 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  button { font: inherit; cursor: pointer; }
+  input, textarea, select { font: inherit; color: inherit; }
+
+  /* ---------- 顶栏 ---------- */
+  header {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 18px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    z-index: 10;
+  }
+  .brand { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+  .brand b { font-size: 16px; letter-spacing: .2px; }
+  .brand span { font-size: 12px; color: var(--muted); }
+  .search-wrap { flex: 1; max-width: 620px; position: relative; margin: 0 auto; }
+  .search-wrap input {
+    width: 100%;
+    height: 36px;
+    padding: 0 74px 0 34px;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: #f8fafc;
+    outline: none;
+    transition: border-color .15s, box-shadow .15s, background .15s;
+  }
+  .search-wrap input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .14); background: #fff; }
+  .search-wrap .s-ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .search-wrap kbd {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    font-size: 11px; color: var(--muted); background: #eef2f7; border: 1px solid var(--border);
+    border-radius: 5px; padding: 1px 6px; pointer-events: none;
+  }
+  .head-stats { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+  /* ---------- 布局 ---------- */
+  .layout { flex: 1; display: flex; min-height: 0; }
+  aside {
+    width: 300px; flex: none;
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+    overflow-y: auto;
+    padding: 10px 8px 24px;
+  }
+  main { flex: 1; overflow-y: auto; min-width: 0; }
+  .main-inner { max-width: 1040px; margin: 0 auto; padding: 20px 26px 60px; }
+
+  /* ---------- 侧边栏 ---------- */
+  .file-group { margin-bottom: 6px; }
+  .file-group-title {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 10px 4px; font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: .5px;
+  }
+  .file-group-title .fg-count { font-weight: 400; color: #94a3b8; }
+  .file-item {
+    display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto;
+    column-gap: 8px; width: 100%; text-align: left;
+    padding: 7px 10px; margin: 1px 0; border: 0; border-radius: 8px; background: transparent;
+    transition: background .12s;
+  }
+  .file-item:hover { background: #f1f5f9; }
+  .file-item.active { background: var(--accent-weak); }
+  .file-item.active .fi-label { color: var(--accent); font-weight: 600; }
+  .fi-label { font-size: 13.5px; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fi-count {
+    grid-row: 1 / span 2; align-self: center;
+    font-size: 11.5px; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: 1px 8px;
+  }
+  .file-item.active .fi-count { background: #dbe7ff; color: var(--accent); }
+  .fi-name { font-size: 11px; color: #94a3b8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; grid-column: 1; }
+
+  /* ---------- 通用 ---------- */
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    height: 34px; padding: 0 14px;
+    border: 1px solid var(--border-strong); border-radius: 8px;
+    background: #fff; color: var(--text); white-space: nowrap;
+    transition: background .12s, border-color .12s, box-shadow .12s;
+  }
+  .btn:hover { background: #f8fafc; border-color: #94a3b8; }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-hover); }
+  .btn.small { height: 30px; padding: 0 11px; font-size: 13px; }
+  .btn.ghost { border-color: transparent; background: transparent; padding: 0 8px; color: var(--accent); }
+  .btn.ghost:hover { background: var(--accent-weak); }
+  .btn kbd { font-size: 10.5px; opacity: .75; margin-left: 2px; }
+  .icon-btn {
+    flex: none; height: 30px; padding: 0 8px; border: 1px solid transparent; border-radius: 6px;
+    background: transparent; color: var(--muted); font-size: 12.5px;
+  }
+  .icon-btn:hover { color: var(--danger); background: var(--danger-weak); border-color: #fecaca; }
+
+  .badge {
+    display: inline-flex; align-items: center; height: 21px; padding: 0 8px;
+    border-radius: 999px; font-size: 11.5px; background: #eef2f7; color: #475569; white-space: nowrap;
+  }
+  .badge.topic { background: var(--accent-weak); color: var(--accent); }
+  .badge.kind { background: #f3e8ff; color: #7c3aed; }
+  .badge.ok { background: var(--ok-weak); color: var(--ok); }
+
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 16px 18px; margin-bottom: 14px;
+  }
+  .card-title { font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .card-title .count { font-weight: 500; color: var(--muted); font-size: 12px; }
+  .hint { color: var(--muted); font-size: 12px; margin: 4px 0 0; }
+
+  .error-bar {
+    background: var(--danger-weak); border: 1px solid #fecaca; color: #b91c1c;
+    padding: 9px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 13px;
+    display: flex; justify-content: space-between; gap: 12px; align-items: flex-start;
+  }
+  .error-bar button { border: 0; background: none; color: inherit; font-size: 12px; text-decoration: underline; flex: none; }
+
+  /* ---------- 主区域通用头部 ---------- */
+  .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 14px; flex-wrap: wrap; }
+  .page-head h1 { margin: 0; font-size: 20px; }
+  .page-head .sub { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
+  .page-head .sub code { font-size: 12px; background: #eef2f7; padding: 1px 6px; border-radius: 5px; }
+
+  /* ---------- 欢迎页 ---------- */
+  .welcome { padding: 40px 8px; }
+  .welcome h1 { font-size: 24px; margin: 0 0 8px; }
+  .welcome p { color: var(--muted); max-width: 680px; }
+  .welcome ul { color: var(--muted); max-width: 680px; padding-left: 20px; }
+  .welcome li { margin: 4px 0; }
+  .welcome code { background: #e9eef5; padding: 1px 6px; border-radius: 5px; font-size: 12.5px; color: #334155; }
+
+  /* ---------- 题组列表 ---------- */
+  .list-tools { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+  .list-tools input {
+    flex: 1; height: 36px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 8px; background: #fff; outline: none;
+  }
+  .list-tools input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+  .list-tools .res-count { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+
+  .group-list { display: flex; flex-direction: column; gap: 8px; }
+  .group-card {
+    display: block; width: 100%; text-align: left;
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 11px 14px; transition: border-color .12s, box-shadow .12s, transform .05s;
+  }
+  .group-card:hover { border-color: #93b4f5; box-shadow: 0 2px 10px rgba(37, 99, 235, .08); }
+  .group-card:active { transform: scale(.998); }
+  .gc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .gc-title { font-size: 14.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .gc-id { flex: none; font-size: 11.5px; color: #94a3b8; font-family: ui-monospace, Consolas, monospace; }
+  .gc-meta { display: flex; align-items: center; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .gc-n { font-size: 12px; color: var(--muted); margin-left: 2px; }
+  .gc-preview { margin-top: 6px; font-size: 12.5px; color: #64748b; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+
+  /* ---------- 编辑器 ---------- */
+  .editor-top { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+  .ed-crumb { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); min-width: 0; }
+  .ed-crumb code { background: #eef2f7; padding: 1px 6px; border-radius: 5px; color: #334155; font-size: 12px; }
+  .ed-crumb .crumb-sep { color: #cbd5e1; }
+  .ed-crumb .crumb-id { font-family: ui-monospace, Consolas, monospace; color: var(--accent); }
+  .ed-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .dirty-flag { color: var(--warn); font-size: 12.5px; background: var(--warn-weak); border: 1px solid #fde68a; padding: 2px 9px; border-radius: 999px; }
+
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); }
+  .field input {
+    height: 36px; padding: 0 11px; border: 1px solid var(--border-strong); border-radius: 8px; background: #fff; color: var(--text); outline: none; font-size: 14px;
+  }
+  .field input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+  .meta-line { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+  .meta-line .mono { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--muted); }
+  .source-details { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+  .source-details summary { cursor: pointer; user-select: none; }
+  .source-details pre {
+    margin: 8px 0 0; padding: 10px 12px; background: #f8fafc; border: 1px solid var(--border); border-radius: 8px;
+    white-space: pre-wrap; word-break: break-word; max-height: 220px; overflow: auto; font-size: 12px; color: #475569;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+
+  .opt-row { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px; }
+  .opt-key {
+    flex: none; width: 46px; height: 34px; text-align: center;
+    border: 1px solid var(--border-strong); border-radius: 8px; background: #fff; font-weight: 600; outline: none;
+  }
+  .opt-key:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+  .opt-label, .stem-text, .stem-expl, .answer-lines {
+    width: 100%; resize: vertical; padding: 7px 10px; border: 1px solid var(--border-strong); border-radius: 8px;
+    background: #fff; outline: none; line-height: 1.55; min-height: 34px; overflow: hidden;
+  }
+  .opt-label:focus, .stem-text:focus, .stem-expl:focus, .answer-lines:focus, .answer-input:focus, .stem-mode:focus {
+    border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12);
+  }
+
+  .stem-card {
+    border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 10px; background: #fbfcfe;
+  }
+  .stem-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .stem-no { font-weight: 700; color: var(--accent); font-size: 13px; flex: none; }
+  .mode-wrap { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); }
+  .stem-mode {
+    height: 28px; padding: 0 6px; border: 1px solid var(--border-strong); border-radius: 7px; background: #fff; font-size: 12.5px; outline: none;
+  }
+  .stem-head .grow { flex: 1; }
+  .stem-meta { font-size: 11.5px; color: #94a3b8; }
+  .stem-text { font-size: 14px; margin-bottom: 8px; }
+  .stem-expl { font-size: 13px; color: #475569; margin-top: 8px; background: #fcfcfd; }
+
+  .answer-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .ans-label { font-size: 12.5px; color: var(--muted); flex: none; }
+  .answer-input {
+    width: 170px; height: 32px; padding: 0 10px; border: 1px solid var(--border-strong); border-radius: 8px; background: #fff; outline: none;
+    font-family: ui-monospace, Consolas, monospace; font-size: 13px;
+  }
+  .answer-line .hint { margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 5px; max-width: 100%;
+    padding: 3px 10px; border: 1px solid var(--border-strong); border-radius: 999px; background: #fff;
+    font-size: 12.5px; color: #334155; transition: all .1s;
+  }
+  .chip b { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; }
+  .chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 260px; color: var(--muted); }
+  .chip:hover { border-color: var(--accent); }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chip.active span { color: #dbeafe; }
+  .answer-lines-wrap { display: flex; flex-direction: column; gap: 4px; }
+  .answer-lines { min-height: 32px; font-size: 13px; }
+
+  #json-text {
+    width: 100%; min-height: 480px; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 8px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.55; outline: none; resize: vertical;
+    background: #fbfcfe; tab-size: 2;
+  }
+  #json-text:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+
+  /* ---------- 搜索结果 ---------- */
+  .sr-item {
+    display: block; width: 100%; text-align: left; background: var(--panel); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 11px 14px; margin-bottom: 8px; transition: border-color .12s, box-shadow .12s;
+  }
+  .sr-item:hover { border-color: #93b4f5; box-shadow: 0 2px 10px rgba(37, 99, 235, .08); }
+  .sr-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+  .sr-top .sr-file { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: #94a3b8; }
+  .sr-top .sr-id { margin-left: auto; font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: #94a3b8; }
+  .sr-title { font-weight: 600; margin-top: 5px; }
+  .sr-snippet { margin-top: 4px; font-size: 13px; color: #475569; word-break: break-word; }
+  .sr-where { margin-top: 5px; font-size: 11.5px; color: #94a3b8; }
+  mark { background: #fde68a; color: inherit; border-radius: 3px; padding: 0 2px; }
+
+  /* ---------- GitHub 上传弹窗 ---------- */
+  .modal-mask {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, .45);
+    display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 50;
+  }
+  .modal-mask[hidden] { display: none; }
+  .modal {
+    background: var(--panel); border-radius: 12px; width: min(660px, 100%); max-height: calc(100vh - 40px);
+    display: flex; flex-direction: column; box-shadow: 0 20px 60px rgba(15, 23, 42, .3);
+  }
+  .modal-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 13px 18px; border-bottom: 1px solid var(--border);
+  }
+  .modal-head b { font-size: 15px; }
+  .modal-body { padding: 16px 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+  .modal-foot {
+    display: flex; justify-content: flex-end; gap: 8px;
+    padding: 12px 18px; border-top: 1px solid var(--border);
+  }
+  .gh-row { display: grid; grid-template-columns: 1fr 150px; gap: 10px; }
+  .gh-field { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); }
+  .gh-field input {
+    height: 36px; padding: 0 11px; border: 1px solid var(--border-strong); border-radius: 8px;
+    background: #fff; color: var(--text); outline: none; font-size: 13.5px;
+  }
+  .gh-field input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
+  .gh-section-title { font-size: 13px; font-weight: 700; color: #334155; margin-bottom: 6px; }
+  .gh-files { border: 1px solid var(--border); border-radius: 8px; max-height: 190px; overflow-y: auto; }
+  .gh-file { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-bottom: 1px solid var(--border); font-size: 12.5px; }
+  .gh-file:last-child { border-bottom: 0; }
+  .gh-file .fname { font-family: ui-monospace, Consolas, monospace; font-size: 12px; word-break: break-all; }
+  .gh-file .fstatus { margin-left: auto; flex: none; }
+  .gh-empty { padding: 16px 10px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  .gh-msg { padding: 9px 12px; border-radius: 8px; font-size: 13px; white-space: pre-wrap; word-break: break-word; }
+  .gh-msg.ok { background: var(--ok-weak); border: 1px solid #a7f3d0; color: #065f46; }
+  .gh-msg.err { background: var(--danger-weak); border: 1px solid #fecaca; color: #b91c1c; }
+  .gh-msg a, .gh-last a { color: var(--accent); font-weight: 600; }
+  .gh-last { font-size: 12px; color: var(--muted); word-break: break-word; }
+  .gh-last:empty { display: none; }
+  .gh-tip { color: var(--muted); font-size: 12px; margin: -4px 0 0; }
+
+  /* ---------- 提示 ---------- */
+  #toast {
+    position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(20px);
+    background: #1e293b; color: #fff; padding: 9px 16px; border-radius: 10px; font-size: 13px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .25); opacity: 0; pointer-events: none;
+    transition: opacity .2s, transform .2s; max-width: min(80vw, 640px); z-index: 99; word-break: break-word;
+  }
+  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  #toast.err { background: #b91c1c; }
+  #toast.ok { background: #065f46; }
+
+  .loading { color: var(--muted); padding: 30px 4px; }
+
+  @media (max-width: 900px) {
+    body { overflow: auto; }
+    .layout { flex-direction: column; }
+    aside { width: 100%; max-height: 220px; border-right: 0; border-bottom: 1px solid var(--border); }
+    main { overflow: visible; }
+    .main-inner { padding: 14px; }
+    .form-grid { grid-template-columns: 1fr; }
+    .head-stats { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><b>📝 题库编辑器</b><span>neike-306-tiku</span></div>
+  <div class="search-wrap">
+    <span class="s-ico">🔍</span>
+    <input id="global-search" type="text" placeholder="全局搜索题目：题干 / 选项 / 标题 / ID（多个关键词用空格分隔）" autocomplete="off" />
+    <kbd>Ctrl K</kbd>
+  </div>
+  <div class="head-stats" id="head-stats"></div>
+  <button class="btn small" id="btn-github" title="把修改过的题目文件上传到另一个 GitHub 仓库">☁ 上传到 GitHub</button>
+</header>
+<div class="layout">
+  <aside id="sidebar"></aside>
+  <main id="main"><div class="main-inner" id="main-inner"></div></main>
+</div>
+<div id="toast"></div>
+<div class="modal-mask" id="gh-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="gh-modal-title">
+    <div class="modal-head">
+      <b id="gh-modal-title">☁ 上传题目修改到 GitHub</b>
+      <button class="icon-btn" id="gh-close" title="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="gh-row">
+        <label class="gh-field"><span>目标仓库地址</span>
+          <input id="gh-repo-url" type="text" placeholder="https://github.com/用户名/仓库名.git" autocomplete="off" spellcheck="false" />
+        </label>
+        <label class="gh-field"><span>分支</span>
+          <input id="gh-branch" type="text" placeholder="main" autocomplete="off" spellcheck="false" />
+        </label>
+      </div>
+      <p class="gh-tip">只会把 <code>src/data</code> 里<b>修改过的题目文件</b>上传到该仓库，首次上传会自动创建分支。可在 GitHub 新建一个空仓库（不勾选 README），也可以直接使用已有仓库。</p>
+      <div>
+        <div class="gh-section-title">本地修改过的题目文件 <span id="gh-file-count"></span></div>
+        <div class="gh-files" id="gh-files"><div class="gh-empty">正在读取修改…</div></div>
+      </div>
+      <div id="gh-result" class="gh-msg" hidden></div>
+      <div class="gh-last" id="gh-last"></div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" id="gh-cancel">关闭</button>
+      <button class="btn primary" id="gh-upload" disabled>上传</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  const KEY_MODES = new Set(['单选', '多选', '排序', '判断'])
+  const ALL_MODES = ['单选', '多选', '判断', '排序', '填空', '自评', '待核对']
+
+  const state = {
+    files: [],
+    file: null,
+    summaries: [],
+    fileTopics: [],
+    listQuery: '',
+    view: 'welcome',
+    editing: null,
+    lastNonSearch: null,
+    search: { query: '', results: null, total: 0, loading: false },
+    saving: false,
+  }
+
+  const $ = sel => document.querySelector(sel)
+  const mainInner = () => $('#main-inner')
+
+  function esc(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+  }
+
+  async function api(url, opts) {
+    opts = opts || {}
+    const res = await fetch(url, {
+      method: opts.method || 'GET',
+      headers: opts.body ? { 'Content-Type': 'application/json' } : undefined,
+      body: opts.body ? JSON.stringify(opts.body) : undefined,
+    })
+    let data = null
+    try { data = await res.json() } catch (e) { /* ignore */ }
+    if (!res.ok) throw new Error((data && data.error) || ('请求失败 (' + res.status + ')'))
+    return data
+  }
+
+  let toastTimer = null
+  function toast(message, kind) {
+    const el = $('#toast')
+    el.textContent = message
+    el.className = 'show' + (kind === 'err' ? ' err' : kind === 'ok' ? ' ok' : '')
+    clearTimeout(toastTimer)
+    toastTimer = setTimeout(() => { el.className = '' }, kind === 'err' ? 4200 : 2600)
+  }
+
+  function autoGrow(el) {
+    if (!el) return
+    el.style.height = 'auto'
+    el.style.height = Math.min(el.scrollHeight + 2, 2000) + 'px'
+  }
+  function autoGrowAll(root) {
+    (root || document).querySelectorAll('textarea').forEach(autoGrow)
+  }
+
+  function fileMeta(file) {
+    return state.files.find(f => f.file === file) || null
+  }
+
+  // ================= 侧边栏 =================
+
+  function renderSidebar() {
+    const groups = []
+    const bySubject = new Map()
+    for (const f of state.files) {
+      if (!bySubject.has(f.subjectLabel)) {
+        const arr = []
+        bySubject.set(f.subjectLabel, arr)
+        groups.push([f.subjectLabel, arr])
+      }
+      bySubject.get(f.subjectLabel).push(f)
+    }
+    let html = ''
+    for (const [label, files] of groups) {
+      html += '<div class="file-group">'
+      html += '<div class="file-group-title"><span>' + esc(label) + '</span><span class="fg-count">' + files.length + '</span></div>'
+      for (const f of files) {
+        const active = state.file === f.file && state.view !== 'search' ? ' active' : ''
+        html += '<button class="file-item' + active + '" data-file="' + esc(f.file) + '" title="' + esc(f.file) + '">'
+        html += '<span class="fi-label">' + esc(f.label) + '</span>'
+        html += '<span class="fi-count">' + f.groups + '</span>'
+        html += '<span class="fi-name">' + esc(f.file) + ' · ' + f.stems + ' 小题</span>'
+        html += '</button>'
+      }
+      html += '</div>'
+    }
+    $('#sidebar').innerHTML = html
+    $('#sidebar').querySelectorAll('.file-item').forEach(btn => {
+      btn.addEventListener('click', () => selectFile(btn.dataset.file))
+    })
+    const totalGroups = state.files.reduce((n, f) => n + f.groups, 0)
+    const totalStems = state.files.reduce((n, f) => n + f.stems, 0)
+    $('#head-stats').textContent = state.files.length + ' 个文件 · ' + totalGroups + ' 题组 · ' + totalStems + ' 小题'
+  }
+
+  // ================= 欢迎页 =================
+
+  function showWelcome() {
+    state.view = 'welcome'
+    state.lastNonSearch = 'welcome'
+    clearHash()
+    renderSidebar()
+    const totalGroups = state.files.reduce((n, f) => n + f.groups, 0)
+    mainInner().innerHTML =
+      '<div class="welcome">' +
+        '<h1>题库编辑器</h1>' +
+        '<p>在左侧选择题库文件，或在顶部搜索框中搜索题目，即可直接修改题目内容。所有修改都会写回仓库的 <code>src/data/*.json</code> 源文件，并在保存前自动备份到 <code>.editor-backups/</code>。</p>' +
+        '<ul>' +
+          '<li>共 <b>' + state.files.length + '</b> 个可编辑的题库文件、<b>' + totalGroups + '</b> 个题组。</li>' +
+          '<li>可修改：题组标题、主题、选项文字、题干文字、答案、解析、题型；支持增删选项与小题。</li>' +
+          '<li>每道题也可切换到「原始 JSON」模式，直接编辑整个题组的完整字段。</li>' +
+          '<li>保存只重写被修改的题组片段，文件其余部分保持原样。</li>' +
+          '<li>快捷键：<b>Ctrl+K</b> 聚焦搜索，<b>Ctrl+S</b> 保存当前题组。</li>' +
+        '</ul>' +
+      '</div>'
+  }
+
+  // ================= 题组列表 =================
+
+  async function selectFile(file) {
+    if (!confirmLeaveEditing()) return
+    const meta = fileMeta(file)
+    if (!meta) return
+    state.view = 'list'
+    state.file = file
+    state.listQuery = ''
+    state.lastNonSearch = 'list'
+    clearHash()
+    renderSidebar()
+    mainInner().innerHTML = '<div class="loading">正在加载 ' + esc(file) + ' …</div>'
+    try {
+      const data = await api('/api/groups?file=' + encodeURIComponent(file))
+      state.summaries = data.summaries
+      state.fileTopics = data.topics || []
+      renderList()
+    } catch (e) {
+      mainInner().innerHTML = '<div class="error-bar"><span>加载失败：' + esc(e.message) + '</span></div>'
+    }
+  }
+
+  function filteredSummaries() {
+    const q = state.listQuery.trim().toLowerCase()
+    if (!q) return state.summaries
+    const terms = q.split(/\s+/).filter(Boolean)
+    return state.summaries.filter(s => {
+      const hay = (s.title + '\n' + s.id + '\n' + s.topic + '\n' + s.preview).toLowerCase()
+      return terms.every(t => hay.includes(t))
+    })
+  }
+
+  function renderList() {
+    const meta = fileMeta(state.file)
+    const label = meta ? meta.subjectLabel + ' · ' + meta.label : state.file
+    mainInner().innerHTML =
+      '<div class="page-head">' +
+        '<div>' +
+          '<h1>' + esc(label) + '</h1>' +
+          '<div class="sub"><code>' + esc(state.file) + '</code> · ' + state.summaries.length + ' 题组</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="list-tools">' +
+        '<input id="list-filter" type="text" placeholder="在当前文件内筛选：标题 / 题干 / ID / 主题" value="' + esc(state.listQuery) + '" />' +
+        '<span class="res-count" id="list-count"></span>' +
+      '</div>' +
+      '<div class="group-list" id="group-list"></div>'
+    const input = $('#list-filter')
+    input.addEventListener('input', () => {
+      state.listQuery = input.value
+      renderGroupCards()
+    })
+    renderGroupCards()
+  }
+
+  function renderGroupCards() {
+    const list = filteredSummaries()
+    const total = state.summaries.length
+    $('#list-count').textContent = state.listQuery.trim() ? ('筛选 ' + list.length + ' / ' + total) : ('共 ' + total + ' 组')
+    const container = $('#group-list')
+    if (!list.length) {
+      container.innerHTML = '<div class="loading">没有匹配的题组</div>'
+      return
+    }
+    let html = ''
+    for (const s of list) {
+      const title = s.title || '（无标题）'
+      html += '<button class="group-card" data-index="' + s.index + '">' +
+        '<div class="gc-top"><span class="gc-title">' + esc(title) + '</span><span class="gc-id">' + esc(s.id) + '</span></div>' +
+        '<div class="gc-meta">' +
+          (s.topic ? '<span class="badge topic">' + esc(s.topic) + '</span>' : '') +
+          (s.kindLabel ? '<span class="badge kind">' + esc(s.kindLabel) + '</span>' : '') +
+          '<span class="gc-n">' + s.stemCount + ' 小题' + (s.optionCount ? ' · ' + s.optionCount + ' 选项' : '') + '</span>' +
+        '</div>' +
+        (s.preview ? '<div class="gc-preview">' + esc(s.preview) + '</div>' : '') +
+      '</button>'
+    }
+    container.innerHTML = html
+    container.querySelectorAll('.group-card').forEach(card => {
+      card.addEventListener('click', () => openGroup(state.file, Number(card.dataset.index)))
+    })
+  }
+
+  // ================= 编辑器 =================
+
+  function isDirty() {
+    const ed = state.editing
+    if (!ed) return false
+    return JSON.stringify(ed.group) !== ed.snapshot
+  }
+
+  function confirmLeaveEditing() {
+    if (state.editing && isDirty()) {
+      return window.confirm('当前题组有未保存的修改，确定要放弃这些修改吗？')
+    }
+    return true
+  }
+
+  async function openGroup(file, index) {
+    if (!confirmLeaveEditing()) return
+    try {
+      const data = await api('/api/group?file=' + encodeURIComponent(file) + '&index=' + index)
+      state.file = file
+      state.view = 'editor'
+      state.lastNonSearch = 'editor'
+      state.editing = {
+        file,
+        index: data.index,
+        originalId: data.group.id,
+        group: data.group,
+        snapshot: JSON.stringify(data.group),
+        jsonMode: false,
+      }
+      if (!state.summaries.length || state.summaries.__file !== file) {
+        // 通过搜索直接打开时，后台载入该文件列表以便返回
+        loadSummariesQuietly(file)
+      }
+      setHash(file, data.index)
+      renderSidebar()
+      renderEditor()
+    } catch (e) {
+      toast('打开失败：' + e.message, 'err')
+    }
+  }
+
+  async function loadSummariesQuietly(file) {
+    try {
+      const data = await api('/api/groups?file=' + encodeURIComponent(file))
+      if (state.file === file || state.view === 'editor') {
+        state.summaries = data.summaries
+        state.fileTopics = data.topics || []
+      }
+    } catch (e) { /* ignore */ }
+  }
+
+  function setHash(file, index) {
+    const hash = '#/f/' + encodeURIComponent(file) + '/' + index
+    if (location.hash !== hash) {
+      try { history.replaceState(null, '', hash) } catch (e) { location.hash = hash }
+    }
+  }
+  function clearHash() {
+    if (location.hash) {
+      try { history.replaceState(null, '', location.pathname + location.search) } catch (e) { /* ignore */ }
+    }
+  }
+  function routeFromHash() {
+    const m = location.hash.match(/^#\/f\/([^/]+)\/(\d+)$/)
+    if (!m) return false
+    const file = decodeURIComponent(m[1])
+    const index = Number(m[2])
+    if (!fileMeta(file)) { clearHash(); return false }
+    if (state.editing && state.editing.file === file && state.editing.index === index) return true
+    if (!confirmLeaveEditing()) { clearHash(); return false }
+    openGroup(file, index)
+    return true
+  }
+
+  function updateDirty() {
+    const flag = $('#dirty-flag')
+    if (flag) flag.hidden = !isDirty()
+  }
+
+  function showEditorError(message) {
+    const bar = $('#editor-error')
+    if (!bar) return
+    if (!message) { bar.hidden = true; bar.innerHTML = ''; return }
+    bar.hidden = false
+    bar.innerHTML = '<span>' + esc(message) + '</span><button type="button" id="err-close">关闭</button>'
+    $('#err-close').addEventListener('click', () => showEditorError(''))
+  }
+
+  function renderEditor() {
+    const ed = state.editing
+    if (!ed) { showWelcome(); return }
+    const meta = fileMeta(ed.file)
+    const g = ed.group
+    const topicsHtml = state.fileTopics.map(t => '<option value="' + esc(t) + '"></option>').join('')
+
+    mainInner().innerHTML =
+      '<div class="editor-top">' +
+        '<button class="btn ghost" id="btn-back">← 返回列表</button>' +
+        '<div class="ed-crumb">' +
+          '<span>' + esc(meta ? meta.subjectLabel + ' · ' + meta.label : ed.file) + '</span>' +
+          '<span class="crumb-sep">/</span><code>' + esc(ed.file) + '</code>' +
+          '<span class="crumb-sep">/</span><span class="crumb-id">' + esc(g.id) + '</span>' +
+        '</div>' +
+        '<div class="ed-actions">' +
+          '<span id="dirty-flag" class="dirty-flag" hidden>● 未保存</span>' +
+          '<button class="btn" id="btn-json">编辑原始 JSON</button>' +
+          '<button class="btn" id="btn-reset">重置</button>' +
+          '<button class="btn primary" id="btn-save">保存 <kbd>Ctrl+S</kbd></button>' +
+        '</div>' +
+      '</div>' +
+      '<div id="editor-error" class="error-bar" hidden></div>' +
+      '<div id="editor-form">' +
+        '<section class="card">' +
+          '<div class="card-title">基本信息</div>' +
+          '<div class="form-grid">' +
+            '<label class="field"><span>题组标题</span><input id="f-title" type="text" value="' + esc(g.title || '') + '" placeholder="题组标题" /></label>' +
+            '<label class="field"><span>主题 / 章节</span><input id="f-topic" type="text" list="topic-datalist" value="' + esc(g.topic || '') + '" placeholder="主题" /></label>' +
+          '</div>' +
+          '<datalist id="topic-datalist">' + topicsHtml + '</datalist>' +
+          '<div class="meta-line">' +
+            '<span class="mono">ID: ' + esc(g.id) + '</span>' +
+            (g.kindLabel ? '<span class="badge kind">' + esc(g.kindLabel) + '</span>' : '') +
+            (g.kind ? '<span class="badge">' + esc(g.kind) + '</span>' : '') +
+            (g.page != null ? '<span class="badge">原书页 ' + esc(g.page) + '</span>' : '') +
+          '</div>' +
+          (g.sourceText ? '<details class="source-details"><summary>原始来源文本（只读参考）</summary><pre>' + esc(g.sourceText) + '</pre></details>' : '') +
+        '</section>' +
+        '<section class="card" id="card-options" hidden></section>' +
+        '<section class="card" id="card-stems"></section>' +
+      '</div>' +
+      '<div id="editor-json" hidden>' +
+        '<section class="card">' +
+          '<div class="card-title">原始 JSON（整组）</div>' +
+          '<p class="hint">直接编辑整个题组的 JSON。切回表单或保存时会解析并校验；除常用字段外的其他字段也会原样保留。</p>' +
+          '<textarea id="json-text" spellcheck="false"></textarea>' +
+        '</section>' +
+      '</div>'
+
+    $('#btn-back').addEventListener('click', () => {
+      if (!confirmLeaveEditing()) return
+      state.editing = null
+      selectFile(ed.file)
+    })
+    $('#btn-json').addEventListener('click', toggleJsonMode)
+    $('#btn-reset').addEventListener('click', resetEditing)
+    $('#btn-save').addEventListener('click', saveGroup)
+
+    $('#f-title').addEventListener('input', e => { ed.group.title = e.target.value; updateDirty() })
+    $('#f-topic').addEventListener('input', e => { ed.group.topic = e.target.value; updateDirty() })
+
+    renderOptionsSection()
+    renderStemsSection()
+    updateDirty()
+  }
+
+  // ---------- 选项 ----------
+
+  function renderOptionsSection() {
+    const ed = state.editing
+    if (!ed) return
+    const card = $('#card-options')
+    if (!card) return
+    const g = ed.group
+    if (!Array.isArray(g.options)) { card.hidden = true; card.innerHTML = ''; return }
+    card.hidden = false
+    card.innerHTML =
+      '<div class="card-title">选项 <span class="count">' + g.options.length + '</span></div>' +
+      '<div id="options-list"></div>' +
+      '<button class="btn small" id="btn-add-option">＋ 添加选项</button>'
+
+    const list = $('#options-list')
+    g.options.forEach((opt, i) => {
+      const row = document.createElement('div')
+      row.className = 'opt-row'
+      row.innerHTML =
+        '<input class="opt-key" maxlength="6" value="' + esc(opt.key || '') + '" title="选项 key" />' +
+        '<textarea class="opt-label" rows="1" placeholder="选项内容">' + esc(opt.label || '') + '</textarea>' +
+        '<button class="icon-btn del-option" title="删除该选项">✕</button>'
+      const keyInput = row.querySelector('.opt-key')
+      const labelInput = row.querySelector('.opt-label')
+      keyInput.addEventListener('input', () => {
+        const oldKey = opt.key
+        const newKey = keyInput.value.trim()
+        opt.key = newKey
+        if (oldKey && newKey && oldKey !== newKey) {
+          for (const stem of g.stems) {
+            if (Array.isArray(stem.answer)) {
+              stem.answer = stem.answer.map(a => (a === oldKey ? newKey : a))
+            }
+          }
+          renderStemsSection()
+        }
+        updateDirty()
+      })
+      labelInput.addEventListener('input', () => { opt.label = labelInput.value; autoGrow(labelInput); updateDirty() })
+      row.querySelector('.del-option').addEventListener('click', () => {
+        const key = opt.key
+        let used = 0
+        for (const stem of g.stems) {
+          if (Array.isArray(stem.answer) && stem.answer.includes(key)) used++
+        }
+        const msg = used > 0
+          ? '选项 ' + key + ' 被 ' + used + ' 个小题的答案引用，删除后会同时从这些答案中移除。确定删除？'
+          : '确定删除选项 ' + key + '？'
+        if (!window.confirm(msg)) return
+        g.options.splice(i, 1)
+        if (used > 0) {
+          for (const stem of g.stems) {
+            if (Array.isArray(stem.answer)) stem.answer = stem.answer.filter(a => a !== key)
+          }
+        }
+        renderOptionsSection()
+        renderStemsSection()
+        updateDirty()
+      })
+      list.appendChild(row)
+      autoGrow(labelInput)
+    })
+
+    $('#btn-add-option').addEventListener('click', () => {
+      const used = new Set(g.options.map(o => o.key))
+      let key = ''
+      for (let c = 0; c < 26; c++) {
+        const cand = String.fromCharCode(65 + c)
+        if (!used.has(cand)) { key = cand; break }
+      }
+      if (!key) key = 'O' + (g.options.length + 1)
+      g.options.push({ key, label: '' })
+      renderOptionsSection()
+      renderStemsSection()
+      updateDirty()
+      const rows = $('#options-list').querySelectorAll('.opt-row')
+      const last = rows[rows.length - 1]
+      if (last) last.querySelector('.opt-label').focus()
+    })
+  }
+
+  // ---------- 小题 / 题干 ----------
+
+  function answerUsesKeys(group, stem) {
+    const hasOptions = Array.isArray(group.options) && group.options.length > 0
+    if (!hasOptions) return false
+    const mode = stem.answerMode || ''
+    return KEY_MODES.has(mode) || !mode
+  }
+
+  function renderStemsSection() {
+    const ed = state.editing
+    if (!ed) return
+    const card = $('#card-stems')
+    if (!card) return
+    const g = ed.group
+    if (!Array.isArray(g.stems)) g.stems = []
+
+    card.innerHTML =
+      '<div class="card-title">小题 / 题干 <span class="count">' + g.stems.length + '</span></div>' +
+      '<div id="stems-list"></div>' +
+      '<button class="btn small" id="btn-add-stem">＋ 添加小题</button>'
+
+    const list = $('#stems-list')
+    g.stems.forEach((stem, i) => {
+      const self = { i }
+      const wrap = document.createElement('div')
+      wrap.className = 'stem-card'
+      const hasOptions = Array.isArray(g.options) && g.options.length > 0
+      const useKeys = answerUsesKeys(g, stem)
+      const mode = stem.answerMode || ''
+      const modeOptions = ALL_MODES.includes(mode) || !mode ? ALL_MODES : ALL_MODES.concat([mode])
+      const modeHtml = '<option value="">（未设置）</option>' + modeOptions.map(m =>
+        '<option value="' + esc(m) + '"' + (m === mode ? ' selected' : '') + '>' + esc(m) + '</option>'
+      ).join('')
+
+      let answerHtml = ''
+      if (useKeys) {
+        const answerSet = new Set(Array.isArray(stem.answer) ? stem.answer : [])
+        const chips = g.options.map(opt => {
+          const label = String(opt.label || '').replace(/\s+/g, ' ')
+          return '<button type="button" class="chip' + (answerSet.has(opt.key) ? ' active' : '') + '" data-key="' + esc(opt.key) + '" title="' + esc(opt.key + '. ' + label) + '">' +
+            '<b>' + esc(opt.key) + '</b><span>' + esc(label.slice(0, 26)) + (label.length > 26 ? '…' : '') + '</span></button>'
+        }).join('')
+        const hint = mode === '排序' ? '按正确顺序用逗号分隔，如 D,A,C,B' : mode === '单选' ? '单选：点击选项，或填写一个 key' : '多个答案用逗号分隔，如 A,C'
+        answerHtml =
+          '<div class="answer-line">' +
+            '<span class="ans-label">答案</span>' +
+            '<input class="answer-input" type="text" value="' + esc((stem.answer || []).join(',')) + '" placeholder="如 A 或 A,C" />' +
+            '<span class="hint">' + hint + '</span>' +
+          '</div>' +
+          (chips ? '<div class="chips">' + chips + '</div>' : '')
+      } else if (hasOptions) {
+        // 有选项但题型是 填空/自评/待核对：允许任意文本答案
+        const lines = Array.isArray(stem.answer) ? stem.answer.join('\n') : ''
+        answerHtml =
+          '<div class="answer-lines-wrap">' +
+            '<span class="ans-label">答案' + (mode ? '（' + esc(mode) + '）' : '') + '：每行一个</span>' +
+            '<textarea class="answer-lines" rows="' + Math.max(1, Math.min(6, (stem.answer || []).length || 1)) + '" placeholder="每行填写一个答案">' + esc(lines) + '</textarea>' +
+          '</div>'
+      } else {
+        const lines = Array.isArray(stem.answer) ? stem.answer.join('\n') : ''
+        answerHtml =
+          '<div class="answer-lines-wrap">' +
+            '<span class="ans-label">答案（填空题等，每行一个，按空格顺序对应）</span>' +
+            '<textarea class="answer-lines" rows="' + Math.max(1, Math.min(6, (stem.answer || []).length || 1)) + '" placeholder="每行填写一个答案">' + esc(lines) + '</textarea>' +
+          '</div>'
+      }
+
+      wrap.innerHTML =
+        '<div class="stem-head">' +
+          '<span class="stem-no">#' + (i + 1) + '</span>' +
+          '<label class="mode-wrap">题型 <select class="stem-mode">' + modeHtml + '</select></label>' +
+          '<span class="grow"></span>' +
+          (stem.number != null ? '<span class="stem-meta">原题号 ' + esc(stem.number) + '</span>' : '') +
+          '<button type="button" class="icon-btn del-stem" title="删除该小题">✕ 删除</button>' +
+        '</div>' +
+        '<textarea class="stem-text" rows="2" placeholder="题干内容">' + esc(stem.text || '') + '</textarea>' +
+        answerHtml +
+        '<textarea class="stem-expl" rows="1" placeholder="解析（可选，留空则不保存解析）">' + esc(stem.explanation || '') + '</textarea>'
+
+      const textEl = wrap.querySelector('.stem-text')
+      const explEl = wrap.querySelector('.stem-expl')
+      const modeEl = wrap.querySelector('.stem-mode')
+      textEl.addEventListener('input', () => { stem.text = textEl.value; autoGrow(textEl); updateDirty() })
+      explEl.addEventListener('input', () => {
+        if (explEl.value.trim() === '') delete stem.explanation
+        else stem.explanation = explEl.value
+        autoGrow(explEl)
+        updateDirty()
+      })
+      modeEl.addEventListener('change', () => {
+        if (modeEl.value) stem.answerMode = modeEl.value
+        else delete stem.answerMode
+        renderStemsSection()
+        updateDirty()
+      })
+      wrap.querySelector('.del-stem').addEventListener('click', () => {
+        if (g.stems.length <= 1) { toast('至少保留一个小题', 'err'); return }
+        if (!window.confirm('确定删除第 ' + (i + 1) + ' 题？')) return
+        g.stems.splice(i, 1)
+        renderStemsSection()
+        updateDirty()
+      })
+
+      if (useKeys) {
+        const answerInput = wrap.querySelector('.answer-input')
+        const chips = Array.from(wrap.querySelectorAll('.chip'))
+        const syncChips = () => {
+          const set = new Set(Array.isArray(stem.answer) ? stem.answer : [])
+          chips.forEach(chip => chip.classList.toggle('active', set.has(chip.dataset.key)))
+        }
+        answerInput.addEventListener('input', () => {
+          stem.answer = answerInput.value.split(/[,，、\s]+/).map(s => s.trim()).filter(Boolean)
+          syncChips()
+          updateDirty()
+        })
+        chips.forEach(chip => {
+          chip.addEventListener('click', () => {
+            const key = chip.dataset.key
+            const cur = Array.isArray(stem.answer) ? stem.answer : []
+            if (mode === '单选') {
+              stem.answer = [key]
+            } else if (cur.includes(key)) {
+              stem.answer = cur.filter(k => k !== key)
+            } else {
+              stem.answer = cur.concat([key])
+            }
+            answerInput.value = stem.answer.join(',')
+            syncChips()
+            updateDirty()
+          })
+        })
+      } else {
+        const linesEl = wrap.querySelector('.answer-lines')
+        if (linesEl) {
+          linesEl.addEventListener('input', () => {
+            stem.answer = linesEl.value.split('\n').map(s => s.trim()).filter(Boolean)
+            autoGrow(linesEl)
+            updateDirty()
+          })
+          autoGrow(linesEl)
+        }
+      }
+
+      list.appendChild(wrap)
+      autoGrow(textEl)
+      autoGrow(explEl)
+    })
+
+    $('#btn-add-stem').addEventListener('click', () => {
+      const hasOptions = Array.isArray(g.options) && g.options.length > 0
+      const last = g.stems[g.stems.length - 1]
+      const newStem = { text: '', answer: [], answerMode: (last && last.answerMode) || (hasOptions ? '单选' : '填空') }
+      g.stems.push(newStem)
+      renderStemsSection()
+      updateDirty()
+      const cards = $('#stems-list').querySelectorAll('.stem-card')
+      const lastCard = cards[cards.length - 1]
+      if (lastCard) {
+        lastCard.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+        lastCard.querySelector('.stem-text').focus()
+      }
+    })
+  }
+
+  // ---------- JSON 模式 ----------
+
+  function toggleJsonMode() {
+    const ed = state.editing
+    if (!ed) return
+    if (!ed.jsonMode) {
+      $('#json-text').value = JSON.stringify(ed.group, null, 2)
+      ed.jsonMode = true
+      $('#editor-form').hidden = true
+      $('#editor-json').hidden = false
+      $('#btn-json').textContent = '返回表单编辑'
+    } else {
+      try {
+        const parsed = JSON.parse($('#json-text').value)
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('最外层必须是一个 JSON 对象')
+        ed.group = parsed
+        ed.jsonMode = false
+        showEditorError('')
+        $('#editor-form').hidden = false
+        $('#editor-json').hidden = true
+        $('#btn-json').textContent = '编辑原始 JSON'
+        // 用最新数据重绘表单区（保留顶部工具栏）
+        const back = $('#editor-form')
+        if (back) {
+          renderEditorFormSections()
+        }
+        updateDirty()
+      } catch (e) {
+        showEditorError('JSON 解析失败：' + e.message)
+      }
+    }
+  }
+
+  function renderEditorFormSections() {
+    const ed = state.editing
+    if (!ed) return
+    const g = ed.group
+    const titleEl = $('#f-title')
+    const topicEl = $('#f-topic')
+    if (titleEl) titleEl.value = g.title || ''
+    if (topicEl) topicEl.value = g.topic || ''
+    renderOptionsSection()
+    renderStemsSection()
+  }
+
+  function resetEditing() {
+    const ed = state.editing
+    if (!ed) return
+    if (!isDirty()) { toast('当前没有未保存的修改'); return }
+    if (!window.confirm('放弃当前修改并恢复为上次保存的内容？')) return
+    ed.group = JSON.parse(ed.snapshot)
+    ed.jsonMode = false
+    showEditorError('')
+    $('#editor-form').hidden = false
+    $('#editor-json').hidden = true
+    $('#btn-json').textContent = '编辑原始 JSON'
+    renderEditorFormSections()
+    updateDirty()
+  }
+
+  // ---------- 校验与保存 ----------
+
+  function normalizeGroup(group) {
+    const copy = JSON.parse(JSON.stringify(group))
+    if (copy.title === '') delete copy.title
+    if (copy.topic === '') delete copy.topic
+    if (Array.isArray(copy.stems)) {
+      for (const stem of copy.stems) {
+        if (typeof stem.explanation === 'string' && stem.explanation.trim() === '') delete stem.explanation
+        if (Array.isArray(stem.answer)) stem.answer = stem.answer.map(a => String(a).trim())
+      }
+    }
+    if (Array.isArray(copy.options)) {
+      for (const opt of copy.options) if (typeof opt.key === 'string') opt.key = opt.key.trim()
+    }
+    return copy
+  }
+
+  function clientValidate(group) {
+    if (!group || typeof group !== 'object' || Array.isArray(group)) return '题组必须是一个 JSON 对象'
+    if (typeof group.id !== 'string' || !group.id) return '题组缺少 id'
+    let keys = null
+    if (group.options !== undefined) {
+      if (!Array.isArray(group.options)) return 'options 必须是数组'
+      keys = new Set()
+      for (let i = 0; i < group.options.length; i++) {
+        const opt = group.options[i]
+        if (!opt || typeof opt !== 'object') return '第 ' + (i + 1) + ' 个选项格式错误'
+        if (typeof opt.key !== 'string' || !opt.key.trim()) return '第 ' + (i + 1) + ' 个选项缺少 key'
+        if (keys.has(opt.key.trim())) return '选项 key 重复：' + opt.key
+        keys.add(opt.key.trim())
+        if (typeof opt.label !== 'string') return '选项 ' + opt.key + ' 的内容必须是字符串'
+      }
+    }
+    if (!Array.isArray(group.stems) || group.stems.length === 0) return '至少需要保留一个小题'
+    for (let i = 0; i < group.stems.length; i++) {
+      const stem = group.stems[i]
+      const no = '第 ' + (i + 1) + ' 题'
+      if (!stem || typeof stem !== 'object' || Array.isArray(stem)) return no + '格式错误'
+      if (typeof stem.text !== 'string') return no + '的题干必须是字符串'
+      if (!Array.isArray(stem.answer)) return no + '的 answer 必须是数组'
+      for (const a of stem.answer) if (typeof a !== 'string') return no + '的答案项必须是字符串'
+      const mode = stem.answerMode || ''
+      if (keys && keys.size > 0 && KEY_MODES.has(mode)) {
+        for (const a of stem.answer) {
+          if (!keys.has(String(a).trim())) return no + '的答案 "' + a + '" 不在选项 key（' + Array.from(keys).join(' / ') + '）中'
+        }
+      }
+      if (mode === '单选' && stem.answer.length > 1) return no + '是单选题，但填写了多个答案'
+    }
+    return null
+  }
+
+  function setSaveBusy(busy) {
+    const btn = $('#btn-save')
+    if (!btn) return
+    btn.disabled = busy
+    btn.textContent = busy ? '保存中…' : '保存'
+    if (!busy) {
+      const kbd = document.createElement('kbd')
+      kbd.textContent = 'Ctrl+S'
+      btn.appendChild(document.createTextNode(' '))
+      btn.appendChild(kbd)
+    }
+  }
+
+  async function saveGroup() {
+    const ed = state.editing
+    if (!ed || state.saving) return
+    showEditorError('')
+    let rawGroup = ed.group
+    if (ed.jsonMode) {
+      try {
+        rawGroup = JSON.parse($('#json-text').value)
+      } catch (e) {
+        showEditorError('JSON 解析失败，未保存：' + e.message)
+        return
+      }
+    }
+    const payload = normalizeGroup(rawGroup)
+    const err = clientValidate(payload)
+    if (err) {
+      showEditorError('无法保存：' + err)
+      toast('无法保存：' + err, 'err')
+      return
+    }
+    // 软提醒：空题干且无图片的题（图片题干如心电图题允许 text 为空）
+    const emptyTexts = []
+    payload.stems.forEach((stem, i) => {
+      if (!stem.text.trim() && !stem.image) emptyTexts.push(i + 1)
+    })
+    if (emptyTexts.length && !window.confirm('第 ' + emptyTexts.join('、') + ' 题的题干为空且没有图片，确定继续保存吗？')) return
+    state.saving = true
+    setSaveBusy(true)
+    try {
+      const resp = await api('/api/group', {
+        method: 'PUT',
+        body: { file: ed.file, index: ed.index, originalId: ed.originalId, group: payload },
+      })
+      ed.group = resp.group
+      ed.snapshot = JSON.stringify(resp.group)
+      ed.index = resp.index
+      if (ed.jsonMode) $('#json-text').value = JSON.stringify(resp.group, null, 2)
+      // 更新列表摘要
+      const summary = state.summaries[resp.index]
+      if (summary) {
+        summary.title = String(resp.group.title || '')
+        summary.topic = String(resp.group.topic || '')
+        summary.stemCount = resp.group.stems.length
+        summary.optionCount = Array.isArray(resp.group.options) ? resp.group.options.length : 0
+        summary.preview = resp.group.stems[0] && typeof resp.group.stems[0].text === 'string' ? resp.group.stems[0].text.replace(/\s+/g, ' ').slice(0, 90) : ''
+      }
+      if (!ed.jsonMode) renderEditorFormSections()
+      updateDirty()
+      toast('已保存 ✓（备份：' + resp.backup + '）', 'ok')
+    } catch (e) {
+      showEditorError('保存失败：' + e.message)
+      toast('保存失败：' + e.message, 'err')
+    } finally {
+      state.saving = false
+      setSaveBusy(false)
+    }
+  }
+
+  // ================= 全局搜索 =================
+
+  function highlight(text, term) {
+    if (!term) return esc(text)
+    const lower = String(text).toLowerCase()
+    const t = String(term).toLowerCase()
+    let out = ''
+    let i = 0
+    while (true) {
+      const p = lower.indexOf(t, i)
+      if (p === -1) { out += esc(text.slice(i)); break }
+      out += esc(text.slice(i, p)) + '<mark>' + esc(text.slice(p, p + t.length)) + '</mark>'
+      i = p + t.length
+    }
+    return out
+  }
+
+  let searchSeq = 0
+  async function runGlobalSearch() {
+    const q = $('#global-search').value.trim()
+    if (!q) {
+      if (state.view === 'search') leaveSearch()
+      return
+    }
+    state.view = 'search'
+    state.search = { query: q, results: null, total: 0, loading: true }
+    renderSidebar()
+    mainInner().innerHTML = '<div class="loading">正在搜索 “' + esc(q) + '” …</div>'
+    const seq = ++searchSeq
+    try {
+      const data = await api('/api/search?q=' + encodeURIComponent(q))
+      if (seq !== searchSeq) return
+      state.search = { query: q, results: data.results, total: data.total, loading: false }
+      renderSearchResults()
+    } catch (e) {
+      if (seq !== searchSeq) return
+      mainInner().innerHTML = '<div class="error-bar"><span>搜索失败：' + esc(e.message) + '</span></div>'
+    }
+  }
+
+  function renderSearchResults() {
+    const s = state.search
+    const results = s.results || []
+    let html =
+      '<div class="page-head">' +
+        '<div>' +
+          '<h1>搜索：' + esc(s.query) + '</h1>' +
+          '<div class="sub">共 ' + s.total + ' 条结果' + (s.total > results.length ? '（显示前 ' + results.length + ' 条，可增加关键词缩小范围）' : '') + '</div>' +
+        '</div>' +
+        '<button class="btn ghost" id="btn-leave-search">← 返回</button>' +
+      '</div>'
+    if (!results.length) {
+      html += '<div class="loading">没有找到匹配的题目</div>'
+    } else {
+      for (const r of results) {
+        html += '<button class="sr-item" data-file="' + esc(r.file) + '" data-index="' + r.index + '">' +
+          '<div class="sr-top">' +
+            '<span class="badge">' + esc(r.subjectLabel) + '</span>' +
+            '<span class="badge topic">' + esc(r.fileLabel) + '</span>' +
+            (r.kindLabel ? '<span class="badge kind">' + esc(r.kindLabel) + '</span>' : '') +
+            '<span class="sr-file">' + esc(r.file) + '</span>' +
+            '<span class="sr-id">' + esc(r.id) + '</span>' +
+          '</div>' +
+          (r.title ? '<div class="sr-title">' + highlight(r.title, r.term) + '</div>' : '') +
+          (r.snippet ? '<div class="sr-snippet">' + highlight(r.snippet, r.term) + '</div>' : '') +
+          '<div class="sr-where">命中：' + esc(r.where || '内容') + (r.topic ? ' · 主题：' + esc(r.topic) : '') + ' · ' + r.stemCount + ' 小题</div>' +
+        '</button>'
+      }
+    }
+    mainInner().innerHTML = html
+    const leave = $('#btn-leave-search')
+    if (leave) leave.addEventListener('click', leaveSearch)
+    mainInner().querySelectorAll('.sr-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const file = item.dataset.file
+        openGroup(file, Number(item.dataset.index))
+      })
+    })
+  }
+
+  function leaveSearch() {
+    const target = state.lastNonSearch || 'welcome'
+    if (target === 'editor' && state.editing) {
+      state.view = 'editor'
+      renderEditor()
+      setHash(state.editing.file, state.editing.index)
+    } else if (target === 'list' && state.file) {
+      state.view = 'list'
+      renderList()
+      renderSidebar()
+    } else {
+      showWelcome()
+    }
+  }
+
+  // ================= 上传到 GitHub =================
+
+  const ghState = {
+    loading: false,
+    uploading: false,
+    config: { repoUrl: '', branch: 'main' },
+    files: [],
+    lastUpload: null,
+  }
+
+  function ghRepoDisplay(webUrl) {
+    const m = String(webUrl || '').match(/^https?:\/\/github\.com\/([^/]+)\/([^/]+?)(?:\.git)?\/?$/i)
+    return m ? m[1] + '/' + m[2] : String(webUrl || '')
+  }
+
+  function ghLink(webUrl, branch, text) {
+    if (!/^https?:\/\//i.test(webUrl || '')) return esc(text || webUrl || '')
+    const encoded = String(branch || 'main').split('/').map(encodeURIComponent).join('/')
+    return '<a href="' + esc(webUrl + '/tree/' + encoded) + '" target="_blank" rel="noreferrer">' + esc(text || webUrl) + '</a>'
+  }
+
+  function renderGithubFiles() {
+    const box = $('#gh-files')
+    $('#gh-file-count').textContent = ghState.files.length ? '（' + ghState.files.length + '）' : ''
+    if (!ghState.files.length) {
+      box.innerHTML = '<div class="gh-empty">暂无修改过的题目文件。先在编辑器里修改并保存题目，再回来上传。</div>'
+      return
+    }
+    const labels = { modified: '已修改', added: '新增', deleted: '已删除' }
+    box.innerHTML = ghState.files.map(f =>
+      '<div class="gh-file"><span class="fname">' + esc(f.file) + '</span>' +
+      '<span class="fstatus badge' + (f.status === 'deleted' ? '' : ' ok') + '">' + esc(labels[f.status] || f.status) + '</span></div>'
+    ).join('')
+  }
+
+  function renderGithubLast() {
+    const el = $('#gh-last')
+    const last = ghState.lastUpload
+    if (!last || !last.webUrl) { el.innerHTML = ''; return }
+    el.innerHTML = '上次上传：' + esc(last.atText || last.at || '') + ' → ' + ghLink(last.webUrl, last.branch, ghRepoDisplay(last.webUrl)) +
+      '（分支 ' + esc(last.branch || 'main') + (last.commit ? '，提交 ' + esc(last.commit) : '') +
+      (last.files && last.files.length ? '，' + last.files.length + ' 个文件' : '') + '）'
+  }
+
+  function updateGithubButton() {
+    const btn = $('#gh-upload')
+    const url = $('#gh-repo-url').value.trim()
+    const files = ghState.files.length
+    btn.disabled = ghState.uploading || ghState.loading || !url || !files
+    btn.textContent = ghState.uploading ? '上传中…' : (files ? '上传 ' + files + ' 个文件' : '上传')
+  }
+
+  function setGithubBusy(busy) {
+    ghState.uploading = busy
+    ;['gh-close', 'gh-cancel', 'gh-repo-url', 'gh-branch'].forEach(id => { const el = $('#' + id); if (el) el.disabled = busy })
+    updateGithubButton()
+  }
+
+  function showGithubResult(kind, html) {
+    const box = $('#gh-result')
+    if (!html) { box.hidden = true; box.innerHTML = ''; return }
+    box.className = 'gh-msg ' + kind
+    box.innerHTML = html
+    box.hidden = false
+  }
+
+  async function refreshGithubStatus(fillInputs) {
+    ghState.loading = true
+    updateGithubButton()
+    try {
+      const data = await api('/api/github/status')
+      ghState.config = data.config || { repoUrl: '', branch: 'main' }
+      ghState.files = data.files || []
+      ghState.lastUpload = data.lastUpload || null
+      if (fillInputs) {
+        $('#gh-repo-url').value = ghState.config.repoUrl || ''
+        $('#gh-branch').value = ghState.config.branch || 'main'
+      }
+      if (data.filesError) {
+        $('#gh-files').innerHTML = '<div class="gh-empty">读取修改文件失败：' + esc(data.filesError) + '</div>'
+        $('#gh-file-count').textContent = ''
+      } else {
+        renderGithubFiles()
+      }
+      renderGithubLast()
+    } catch (e) {
+      $('#gh-files').innerHTML = '<div class="gh-empty">读取状态失败：' + esc(e.message) + '</div>'
+      $('#gh-file-count').textContent = ''
+    } finally {
+      ghState.loading = false
+      updateGithubButton()
+    }
+  }
+
+  function openGithubModal() {
+    showGithubResult('', '')
+    $('#gh-repo-url').value = ghState.config.repoUrl || ''
+    $('#gh-branch').value = ghState.config.branch || 'main'
+    $('#gh-files').innerHTML = '<div class="gh-empty">正在读取修改…</div>'
+    $('#gh-file-count').textContent = ''
+    $('#gh-modal').hidden = false
+    refreshGithubStatus(true)
+    $('#gh-repo-url').focus()
+  }
+
+  function closeGithubModal() {
+    if (ghState.uploading) return
+    $('#gh-modal').hidden = true
+  }
+
+  async function doGithubUpload() {
+    if (ghState.uploading) return
+    const repoUrl = $('#gh-repo-url').value.trim()
+    const branch = $('#gh-branch').value.trim() || 'main'
+    showGithubResult('', '')
+    setGithubBusy(true)
+    try {
+      const saved = await api('/api/github/config', { method: 'POST', body: { repoUrl, branch } })
+      ghState.config = saved.config
+      $('#gh-repo-url').value = saved.config.repoUrl
+      $('#gh-branch').value = saved.config.branch
+      const res = await api('/api/github/upload', { method: 'POST', body: {} })
+      if (res.lastUpload) ghState.lastUpload = res.lastUpload
+      if (res.changed) {
+        showGithubResult('ok', '✓ ' + esc(res.message) + '<br>仓库：' + ghLink(res.webUrl, res.branch, ghRepoDisplay(res.webUrl)) +
+          '<br>本次文件：' + esc((res.files || []).join('、')))
+        toast('已上传 ' + (res.files || []).length + ' 个文件到 GitHub', 'ok')
+      } else {
+        showGithubResult('ok', '目标仓库已是最新，没有新的改动需要上传。<br>仓库：' + ghLink(res.webUrl, res.branch, ghRepoDisplay(res.webUrl)))
+      }
+      renderGithubLast()
+      await refreshGithubStatus(false)
+    } catch (e) {
+      showGithubResult('err', '上传失败：' + esc(e.message))
+    } finally {
+      setGithubBusy(false)
+    }
+  }
+
+  // ================= 事件绑定 =================
+
+  function bindGlobal() {
+    const search = $('#global-search')
+    let searchTimer = null
+    search.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        clearTimeout(searchTimer)
+        runGlobalSearch()
+      } else if (e.key === 'Escape') {
+        search.value = ''
+        if (state.view === 'search') leaveSearch()
+        search.blur()
+      }
+    })
+    search.addEventListener('input', () => {
+      clearTimeout(searchTimer)
+      const val = search.value.trim()
+      if (!val) {
+        if (state.view === 'search') leaveSearch()
+        return
+      }
+      searchTimer = setTimeout(runGlobalSearch, 420)
+    })
+
+    document.addEventListener('keydown', e => {
+      const mod = e.ctrlKey || e.metaKey
+      if (e.key === 'Escape' && !$('#gh-modal').hidden) {
+        closeGithubModal()
+        return
+      }
+      if (mod && e.key.toLowerCase() === 'k') {
+        e.preventDefault()
+        search.focus()
+        search.select()
+        return
+      }
+      if (mod && e.key.toLowerCase() === 's') {
+        if (!$('#gh-modal').hidden) return
+        if (state.view === 'editor' && state.editing) {
+          e.preventDefault()
+          saveGroup()
+        }
+        return
+      }
+      if (e.key === 'Escape' && state.view === 'editor' && state.editing && state.editing.jsonMode) {
+        // 不拦截，避免误操作
+      }
+    })
+
+    window.addEventListener('beforeunload', e => {
+      if (state.editing && isDirty()) {
+        e.preventDefault()
+        e.returnValue = ''
+      }
+    })
+
+    window.addEventListener('hashchange', () => {
+      if (location.hash) routeFromHash()
+    })
+
+    $('#btn-github').addEventListener('click', openGithubModal)
+    $('#gh-close').addEventListener('click', closeGithubModal)
+    $('#gh-cancel').addEventListener('click', closeGithubModal)
+    $('#gh-upload').addEventListener('click', doGithubUpload)
+    $('#gh-modal').addEventListener('click', e => { if (e.target === e.currentTarget) closeGithubModal() })
+    $('#gh-repo-url').addEventListener('input', updateGithubButton)
+    $('#gh-branch').addEventListener('input', updateGithubButton)
+  }
+
+  async function init() {
+    bindGlobal()
+    try {
+      const data = await api('/api/files')
+      state.files = data.files || []
+    } catch (e) {
+      mainInner().innerHTML = '<div class="error-bar"><span>无法连接到编辑器服务：' + esc(e.message) + '</span></div>'
+      return
+    }
+    renderSidebar()
+    if (location.hash && routeFromHash()) return
+    showWelcome()
+  }
+
+  init()
+})()
+</script>
+</body>
+</html>

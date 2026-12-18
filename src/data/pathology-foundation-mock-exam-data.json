@@ -1,0 +1,3174 @@
+{
+  "meta": {
+    "title": "基础强化摸底考试·病理",
+    "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+    "sourcePages": 28,
+    "answerNote": "答案依据用户提供的答案图；每题附解析、讲义要点和对应讲义原页。",
+    "groupCount": 22,
+    "stemCount": 22,
+    "lectureCount": 14
+  },
+  "groups": [
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q029",
+      "page": 5,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "29",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第29题 · 病理 适应和损伤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "适应与损伤",
+      "lectureIds": [
+        "foundation-pathology-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "缺血缺氧的损伤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "细胞膜的损伤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "线粒体的损伤"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胞质内游离 Ca2+的损伤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 29,
+          "sourceQuestion": 29,
+          "sourcePage": 5,
+          "text": "细胞损伤最常见和最重要的中心环节是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-23",
+          "explanation": "正确答案：A。\n\n本卷标示A。缺血缺氧是细胞损伤的重要原因，可经ATP耗竭引起膜泵障碍、细胞水肿与进一步损伤。B细胞膜损伤、C线粒体损伤及D胞质游离Ca²⁺升高均属损伤机制；题干使用“中心环节”而非“损伤原因”，与答案A的层级不一致，应区分原因与机制，不能据此认定其余机制不重要。",
+          "knowledgeConnections": [
+            "缺氧→ATP减少→Na⁺-K⁺泵障碍→细胞水肿。",
+            "膜通透性增加、线粒体功能障碍和钙稳态失衡可相互加重。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-23",
+              "sourceSubject": "pathology",
+              "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 23,
+              "title": "病理 适应和损伤 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p001.webp",
+              "questionNumbers": [
+                29
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "细胞损伤可表现为变性、坏死及凋亡；本题“中心环节”与缺氧病因存在措辞层级差异。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "本卷标示A。",
+        "缺氧→ATP减少→Na⁺-K⁺泵障碍→细胞水肿。",
+        "膜通透性增加、线粒体功能障碍和钙稳态失衡可相互加重。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-23",
+        "sourceSubject": "pathology",
+        "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 23,
+        "title": "病理 适应和损伤 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p001.webp",
+        "questionNumbers": [
+          29
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "细胞损伤可表现为变性、坏死及凋亡；本题“中心环节”与缺氧病因存在措辞层级差异。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-23",
+          "sourceSubject": "pathology",
+          "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 23,
+          "title": "病理 适应和损伤 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p001.webp",
+          "questionNumbers": [
+            29
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "细胞损伤可表现为变性、坏死及凋亡；本题“中心环节”与缺氧病因存在措辞层级差异。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q030",
+      "page": 5,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "30",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第30题 · 病理 损伤的修复",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "损伤与修复",
+      "lectureIds": [
+        "foundation-pathology-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "巨噬细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "中性粒细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "神经纤维"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "异物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 30,
+          "sourceQuestion": 30,
+          "sourcePage": 5,
+          "text": "肉芽组织中一般不含有",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-22",
+          "explanation": "正确答案：C。\n\n肉芽组织由新生毛细血管、成纤维细胞和炎细胞组成，通常没有神经纤维，故选C。巨噬细胞常见且能分泌生长因子；有感染时可见中性粒细胞；肉芽组织也能包围异物并参与机化。",
+          "knowledgeConnections": [
+            "新生毛细血管多，故肉芽组织鲜红、易出血。",
+            "肉芽组织成熟后血管与细胞减少、胶原增加，形成瘢痕。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-22",
+              "sourceSubject": "pathology",
+              "sourceFile": "22 27考研：病理 损伤的修复 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 22,
+              "title": "病理 损伤的修复 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+              "questionNumbers": [
+                30
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肉芽组织由新生毛细血管、成纤维细胞和炎细胞组成，通常没有神经纤维，故选C。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "肉芽组织由新生毛细血管、成纤维细胞和炎细胞组成，通常没有神经纤维，故选C。",
+        "新生毛细血管多，故肉芽组织鲜红、易出血。",
+        "肉芽组织成熟后血管与细胞减少、胶原增加，形成瘢痕。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-22",
+        "sourceSubject": "pathology",
+        "sourceFile": "22 27考研：病理 损伤的修复 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 22,
+        "title": "病理 损伤的修复 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+        "questionNumbers": [
+          30
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "肉芽组织由新生毛细血管、成纤维细胞和炎细胞组成，通常没有神经纤维，故选C。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-22",
+          "sourceSubject": "pathology",
+          "sourceFile": "22 27考研：病理 损伤的修复 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 22,
+          "title": "病理 损伤的修复 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+          "questionNumbers": [
+            30
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肉芽组织由新生毛细血管、成纤维细胞和炎细胞组成，通常没有神经纤维，故选C。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q031",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "31",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第31题 · 病理 局部血液循环障碍",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "foundation-pathology-24"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肺小动脉内发现角化上皮"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肺小静脉内发现 胎毛和胎脂"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肺毛细血管内发现广泛透明血栓"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肺泡内发现大量嗜酸性粒细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 31,
+          "sourceQuestion": 31,
+          "sourcePage": 6,
+          "text": "病理诊断羊水栓塞的主要依据是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-24",
+          "explanation": "正确答案：A。\n\n分娩时羊水进入母体静脉，经右心到达肺循环，肺小动脉内发现胎儿角化上皮等羊水成分是直接证据，A正确。B把主要栓塞部位写成肺小静脉；C透明血栓反映继发DIC，不能证明羊水来源；D嗜酸性粒细胞没有特异诊断意义。",
+          "knowledgeConnections": [
+            "羊水成分还包括胎毛、胎脂和黏液。",
+            "羊水栓塞可同时引起急性呼吸循环障碍及DIC。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-24",
+              "sourceSubject": "pathology",
+              "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 24,
+              "title": "病理 局部血液循环障碍 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p005.webp",
+              "questionNumbers": [
+                31
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "分娩时羊水进入母体静脉，经右心到达肺循环，肺小动脉内发现胎儿角化上皮等羊水成分是直接证据，A正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "分娩时羊水进入母体静脉，经右心到达肺循环，肺小动脉内发现胎儿角化上皮等羊水成分是直接证据，A正确。",
+        "羊水成分还包括胎毛、胎脂和黏液。",
+        "羊水栓塞可同时引起急性呼吸循环障碍及DIC。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-24",
+        "sourceSubject": "pathology",
+        "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 24,
+        "title": "病理 局部血液循环障碍 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p005.webp",
+        "questionNumbers": [
+          31
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "分娩时羊水进入母体静脉，经右心到达肺循环，肺小动脉内发现胎儿角化上皮等羊水成分是直接证据，A正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-24",
+          "sourceSubject": "pathology",
+          "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 24,
+          "title": "病理 局部血液循环障碍 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p005.webp",
+          "questionNumbers": [
+            31
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "分娩时羊水进入母体静脉，经右心到达肺循环，肺小动脉内发现胎儿角化上皮等羊水成分是直接证据，A正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q032",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "32",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第32题 · 病理 局部血液循环障碍",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "局部血液循环障碍",
+      "lectureIds": [
+        "foundation-pathology-24"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "梗死的原因"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "坏死的类型"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "梗死灶的含血量"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血管的分布方式"
+        }
+      ],
+      "stems": [
+        {
+          "number": 32,
+          "sourceQuestion": 32,
+          "sourcePage": 6,
+          "text": "器官梗死灶的质地主要取决于",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-24",
+          "explanation": "正确答案：B。\n\n梗死灶质地由坏死类型决定：凝固性坏死较实，液化性坏死较软甚至形成囊腔，故选B。含血量主要决定红色或白色；血管分布决定梗死形状；病因本身不能直接规定病灶质地。",
+          "knowledgeConnections": [
+            "心、肾、脾梗死多为凝固性坏死。",
+            "脑梗死为液化性坏死，虽属贫血性梗死仍形成软化灶。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-24",
+              "sourceSubject": "pathology",
+              "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 24,
+              "title": "病理 局部血液循环障碍 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p006.webp",
+              "questionNumbers": [
+                32
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "梗死灶质地由坏死类型决定：凝固性坏死较实，液化性坏死较软甚至形成囊腔，故选B。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "梗死灶质地由坏死类型决定：凝固性坏死较实，液化性坏死较软甚至形成囊腔，故选B。",
+        "心、肾、脾梗死多为凝固性坏死。",
+        "脑梗死为液化性坏死，虽属贫血性梗死仍形成软化灶。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-24",
+        "sourceSubject": "pathology",
+        "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 6,
+        "pageLabel": "PDF第6页",
+        "lectureNumber": 24,
+        "title": "病理 局部血液循环障碍 · 第6页",
+        "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p006.webp",
+        "questionNumbers": [
+          32
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "梗死灶质地由坏死类型决定：凝固性坏死较实，液化性坏死较软甚至形成囊腔，故选B。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-24",
+          "sourceSubject": "pathology",
+          "sourceFile": "24 27考研：病理 局部血液循环障碍 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 24,
+          "title": "病理 局部血液循环障碍 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/pathology-93f05c54da-p006.webp",
+          "questionNumbers": [
+            32
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "梗死灶质地由坏死类型决定：凝固性坏死较实，液化性坏死较软甚至形成囊腔，故选B。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q033",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "33",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第33题 · 病理 肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "畸胎瘤"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "错构瘤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "多形性腺瘤"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "精原细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 33,
+          "sourceQuestion": 33,
+          "sourcePage": 6,
+          "text": "以下属于恶性肿瘤的是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：D。\n\n精原细胞瘤是恶性生殖细胞肿瘤，D正确。畸胎瘤有成熟性与未成熟性之分，不能一概视为恶性；多形性腺瘤通常为良性；错构瘤也不属于本题所指的明确恶性肿瘤。",
+          "knowledgeConnections": [
+            "肿瘤名称带“瘤”不能直接判断良恶性。",
+            "精原细胞瘤、黑色素瘤、淋巴瘤均属恶性。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p008.webp",
+              "questionNumbers": [
+                33
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "精原细胞瘤、黑色素瘤、淋巴瘤等名称带“瘤”但属于恶性肿瘤。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 9,
+              "pageLabel": "PDF第9页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第9页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+              "questionNumbers": [
+                33
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "成熟性畸胎瘤可良性，未成熟性可恶性。",
+                "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "精原细胞瘤是恶性生殖细胞肿瘤，D正确。",
+        "肿瘤名称带“瘤”不能直接判断良恶性。",
+        "精原细胞瘤、黑色素瘤、淋巴瘤均属恶性。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "pathology",
+        "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 8,
+        "pageLabel": "PDF第8页",
+        "lectureNumber": 26,
+        "title": "病理 肿瘤 · 第8页",
+        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p008.webp",
+        "questionNumbers": [
+          33
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "精原细胞瘤、黑色素瘤、淋巴瘤等名称带“瘤”但属于恶性肿瘤。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p008.webp",
+          "questionNumbers": [
+            33
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "精原细胞瘤、黑色素瘤、淋巴瘤等名称带“瘤”但属于恶性肿瘤。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 9,
+          "pageLabel": "PDF第9页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第9页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+          "questionNumbers": [
+            33
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "成熟性畸胎瘤可良性，未成熟性可恶性。",
+            "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q034",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "34",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第34题 · 病理 肿瘤",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "EMA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Ki-67"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Syn"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Keratin"
+        }
+      ],
+      "stems": [
+        {
+          "number": 34,
+          "sourceQuestion": 34,
+          "sourcePage": 6,
+          "text": "能反映肿瘤细胞增殖活性的标记是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：B。\n\nKi-67反映细胞增殖活性，B正确。EMA与Keratin提示上皮分化，Syn提示神经内分泌分化；它们是分化方向标记，不是本题的增殖活性指标。",
+          "knowledgeConnections": [
+            "Ki-67用于评价增殖活跃程度。",
+            "角蛋白、EMA与波形蛋白主要用于鉴别肿瘤来源。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 10,
+              "pageLabel": "PDF第10页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第10页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p010.webp",
+              "questionNumbers": [
+                34
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Ki-67反映细胞增殖活性；EMA、CK提示上皮分化；Syn提示神经内分泌分化。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "Ki-67反映细胞增殖活性，B正确。",
+        "Ki-67用于评价增殖活跃程度。",
+        "角蛋白、EMA与波形蛋白主要用于鉴别肿瘤来源。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "pathology",
+        "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 10,
+        "pageLabel": "PDF第10页",
+        "lectureNumber": 26,
+        "title": "病理 肿瘤 · 第10页",
+        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p010.webp",
+        "questionNumbers": [
+          34
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "Ki-67反映细胞增殖活性；EMA、CK提示上皮分化；Syn提示神经内分泌分化。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 10,
+          "pageLabel": "PDF第10页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第10页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p010.webp",
+          "questionNumbers": [
+            34
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Ki-67反映细胞增殖活性；EMA、CK提示上皮分化；Syn提示神经内分泌分化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q035",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "35",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第35题 · 病理 肺炎",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "foundation-pathology-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "浆液和红细胞"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "纤维蛋白和红细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "浆液和中性粒细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "纤维蛋白和中性粒细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 35,
+          "sourceQuestion": 35,
+          "sourcePage": 6,
+          "text": "在大叶性肺炎的灰色肝样变期，肺泡腔内主要为",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-14",
+          "explanation": "正确答案：D。\n\n灰色肝样变期肺泡内红细胞崩解、纤维蛋白和中性粒细胞增多，D正确。A浆液及红细胞偏向充血水肿期；B大量纤维蛋白及红细胞对应红色肝样变；C未体现灰色肝样变期的纤维蛋白性渗出。",
+          "knowledgeConnections": [
+            "红色肝样变：纤维蛋白、红细胞及中性粒细胞。",
+            "灰色肝样变：红细胞减少，纤维蛋白与中性粒细胞较突出。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-14",
+              "sourceSubject": "pathology",
+              "sourceFile": "14 27考研：病理 肺炎 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 14,
+              "title": "病理 肺炎 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/pathology-ef45c50d5f-p002.webp",
+              "questionNumbers": [
+                35
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "大叶性肺炎属于纤维素性炎；本页含灰色肝样变期病理示图。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "灰色肝样变期肺泡内红细胞崩解、纤维蛋白和中性粒细胞增多，D正确。",
+        "红色肝样变：纤维蛋白、红细胞及中性粒细胞。",
+        "灰色肝样变：红细胞减少，纤维蛋白与中性粒细胞较突出。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-14",
+        "sourceSubject": "pathology",
+        "sourceFile": "14 27考研：病理 肺炎 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 14,
+        "title": "病理 肺炎 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/pathology-ef45c50d5f-p002.webp",
+        "questionNumbers": [
+          35
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "大叶性肺炎属于纤维素性炎；本页含灰色肝样变期病理示图。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-14",
+          "sourceSubject": "pathology",
+          "sourceFile": "14 27考研：病理 肺炎 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 14,
+          "title": "病理 肺炎 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/pathology-ef45c50d5f-p002.webp",
+          "questionNumbers": [
+            35
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "大叶性肺炎属于纤维素性炎；本页含灰色肝样变期病理示图。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q036",
+      "page": 6,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "36",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第36题 · 病理 风湿病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "心血管系统",
+      "lectureIds": [
+        "foundation-pathology-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "绒毛心"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "McCallum 斑"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Osler 小结"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "小舞蹈病"
+        }
+      ],
+      "stems": [
+        {
+          "number": 36,
+          "sourceQuestion": 36,
+          "sourcePage": 6,
+          "text": "不属于风湿病病理变化的是",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-07",
+          "explanation": "正确答案：C。\n\nOsler小结见于感染性心内膜炎，故C不属于风湿病病变。绒毛心为风湿性纤维素性心包炎；McCallum斑为左房内膜病变；小舞蹈病为风湿病的神经系统表现。",
+          "knowledgeConnections": [
+            "风湿病可累及心内膜、心肌和心包。",
+            "感染性心内膜炎可有Osler小结、栓塞和血培养阳性。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-07",
+              "sourceSubject": "pathology",
+              "sourceFile": "07 27考研：病理 风湿病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 7,
+              "title": "病理 风湿病 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/pathology-57d6c19643-p001.webp",
+              "questionNumbers": [
+                36
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "风湿病可累及心内膜、心肌和心包。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-07",
+              "sourceSubject": "pathology",
+              "sourceFile": "07 27考研：病理 风湿病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 7,
+              "title": "病理 风湿病 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/pathology-57d6c19643-p002.webp",
+              "questionNumbers": [
+                36
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "风湿病可累及心内膜、心肌和心包。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "Osler小结见于感染性心内膜炎，故C不属于风湿病病变。",
+        "风湿病可累及心内膜、心肌和心包。",
+        "感染性心内膜炎可有Osler小结、栓塞和血培养阳性。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-07",
+        "sourceSubject": "pathology",
+        "sourceFile": "07 27考研：病理 风湿病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 7,
+        "title": "病理 风湿病 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/pathology-57d6c19643-p001.webp",
+        "questionNumbers": [
+          36
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "风湿病可累及心内膜、心肌和心包。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-07",
+          "sourceSubject": "pathology",
+          "sourceFile": "07 27考研：病理 风湿病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 7,
+          "title": "病理 风湿病 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/pathology-57d6c19643-p001.webp",
+          "questionNumbers": [
+            36
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "风湿病可累及心内膜、心肌和心包。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-07",
+          "sourceSubject": "pathology",
+          "sourceFile": "07 27考研：病理 风湿病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 7,
+          "title": "病理 风湿病 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/pathology-57d6c19643-p002.webp",
+          "questionNumbers": [
+            36
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "风湿病可累及心内膜、心肌和心包。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q037",
+      "page": 7,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "37",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第37题 · 病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "foundation-pathology-01"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "胃黏膜腺体和纤维组织共同修复"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "表面被覆上皮和纤维组织共同修复"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胃黏膜腺体和表面被覆上皮共同修复"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "炎性肉芽肿填充 修复"
+        }
+      ],
+      "stems": [
+        {
+          "number": 37,
+          "sourceQuestion": 37,
+          "sourcePage": 7,
+          "text": "胃溃疡的愈合过程需要",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-01",
+          "explanation": "正确答案：B。\n\n溃疡破坏较深，表面由被覆上皮再生覆盖，深部缺损由肉芽组织及瘢痕修复，故选B。A缺少表面覆盖；C只用上皮再生不能填补深部缺损；D混淆肉芽组织与肉芽肿。",
+          "knowledgeConnections": [
+            "胃溃疡底部依次有渗出、坏死、肉芽组织和瘢痕四层。",
+            "肉芽组织负责纤维性修复，肉芽肿是以巨噬细胞为主的特殊炎症。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-01",
+              "sourceSubject": "pathology",
+              "sourceFile": "01 27考研：病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 1,
+              "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+              "questionNumbers": [
+                37
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "溃疡破坏较深，表面由被覆上皮再生覆盖，深部缺损由肉芽组织及瘢痕修复，故选B。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "溃疡破坏较深，表面由被覆上皮再生覆盖，深部缺损由肉芽组织及瘢痕修复，故选B。",
+        "胃溃疡底部依次有渗出、坏死、肉芽组织和瘢痕四层。",
+        "肉芽组织负责纤维性修复，肉芽肿是以巨噬细胞为主的特殊炎症。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-01",
+        "sourceSubject": "pathology",
+        "sourceFile": "01 27考研：病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 1,
+        "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+        "questionNumbers": [
+          37
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "溃疡破坏较深，表面由被覆上皮再生覆盖，深部缺损由肉芽组织及瘢痕修复，故选B。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-01",
+          "sourceSubject": "pathology",
+          "sourceFile": "01 27考研：病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 1,
+          "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+          "questionNumbers": [
+            37
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "溃疡破坏较深，表面由被覆上皮再生覆盖，深部缺损由肉芽组织及瘢痕修复，故选B。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q038",
+      "page": 7,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "38",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第38题 · 病理 内分泌系统疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌系统",
+      "lectureIds": [
+        "foundation-pathology-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "甲状腺呈均匀肿大，常有疼痛"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "甲状腺广泛破坏、萎缩，胶质外溢"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "类似结核结节肉芽肿，常见异物巨细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "大量淋巴细胞和不等量嗜酸性粒细胞浸润"
+        }
+      ],
+      "stems": [
+        {
+          "number": 38,
+          "sourceQuestion": 38,
+          "sourcePage": 7,
+          "text": "以下符合亚急性甲状腺炎的是",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-16",
+          "explanation": "正确答案：C。\n\n亚急性肉芽肿性甲状腺炎破坏滤泡、胶质外溢，出现异物巨细胞及类结核结节，C最具特征性。A的均匀肿大不能概括其结节性疼痛表现；B广泛萎缩并非典型；D大量淋巴细胞浸润更应鉴别自身免疫性甲状腺炎。",
+          "knowledgeConnections": [
+            "亚急性甲状腺炎也称巨细胞性甲状腺炎。",
+            "桥本甲状腺炎以淋巴滤泡及嗜酸性变的滤泡上皮为特征。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-16",
+              "sourceSubject": "pathology",
+              "sourceFile": "16 27考研：病理 内分泌系统疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 16,
+              "title": "病理 内分泌系统疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+              "questionNumbers": [
+                38
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "亚急性肉芽肿性甲状腺炎破坏滤泡、胶质外溢，出现异物巨细胞及类结核结节，C最具特征性。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "亚急性肉芽肿性甲状腺炎破坏滤泡、胶质外溢，出现异物巨细胞及类结核结节，C最具特征性。",
+        "亚急性甲状腺炎也称巨细胞性甲状腺炎。",
+        "桥本甲状腺炎以淋巴滤泡及嗜酸性变的滤泡上皮为特征。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-16",
+        "sourceSubject": "pathology",
+        "sourceFile": "16 27考研：病理 内分泌系统疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 16,
+        "title": "病理 内分泌系统疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+        "questionNumbers": [
+          38
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "亚急性肉芽肿性甲状腺炎破坏滤泡、胶质外溢，出现异物巨细胞及类结核结节，C最具特征性。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-16",
+          "sourceSubject": "pathology",
+          "sourceFile": "16 27考研：病理 内分泌系统疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 16,
+          "title": "病理 内分泌系统疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+          "questionNumbers": [
+            38
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "亚急性肉芽肿性甲状腺炎破坏滤泡、胶质外溢，出现异物巨细胞及类结核结节，C最具特征性。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q039",
+      "page": 7,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "39",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第39题 · 病理 乳腺疾病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "乳腺疾病",
+      "lectureIds": [
+        "foundation-pathology-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "浸润性导管癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "浸润性小叶癌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "黏液腺癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "实性乳头状癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 39,
+          "sourceQuestion": 39,
+          "sourcePage": 7,
+          "text": "常转移至脑脊液的乳腺癌类型是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-19",
+          "explanation": "正确答案：B。\n\n浸润性小叶癌有转移至脑脊液、浆膜及妇科器官的倾向，B正确。浸润性导管癌最常见，但不以脑脊液转移为此题特征；黏液腺癌和实性乳头状癌也不符合该特征。",
+          "knowledgeConnections": [
+            "浸润性小叶癌常见细胞呈单列、条索样浸润。",
+            "乳腺癌常见转移部位包括淋巴结、骨、肺和肝；本题考查特殊倾向。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-19",
+              "sourceSubject": "pathology",
+              "sourceFile": "19 27考研：病理 乳腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 19,
+              "title": "病理 乳腺疾病 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+              "questionNumbers": [
+                39
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "浸润性小叶癌有转移至脑脊液、浆膜及妇科器官的倾向，B正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "浸润性小叶癌有转移至脑脊液、浆膜及妇科器官的倾向，B正确。",
+        "浸润性小叶癌常见细胞呈单列、条索样浸润。",
+        "乳腺癌常见转移部位包括淋巴结、骨、肺和肝；本题考查特殊倾向。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-19",
+        "sourceSubject": "pathology",
+        "sourceFile": "19 27考研：病理 乳腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 19,
+        "title": "病理 乳腺疾病 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+        "questionNumbers": [
+          39
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "浸润性小叶癌有转移至脑脊液、浆膜及妇科器官的倾向，B正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-19",
+          "sourceSubject": "pathology",
+          "sourceFile": "19 27考研：病理 乳腺疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 19,
+          "title": "病理 乳腺疾病 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+          "questionNumbers": [
+            39
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "浸润性小叶癌有转移至脑脊液、浆膜及妇科器官的倾向，B正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q040",
+      "page": 7,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "40",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第40题 · 病理 其它传染病",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "传染病",
+      "lectureIds": [
+        "foundation-pathology-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "仅见于第三期梅毒"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "朗汉斯巨细胞较少见"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "必有闭塞性动脉内膜炎"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "常见原有血管壁轮廓和钙化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 40,
+          "sourceQuestion": 40,
+          "sourcePage": 7,
+          "text": "以下关于梅毒特征病变树胶样肿的叙述，错误的是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-21",
+          "explanation": "正确答案：D。\n\n梅毒树胶样肿为第三期病变，中心凝固性坏死可保留血管壁轮廓，但很少钙化，D将“钙化”并列为常见表现而错误。A病期、B朗汉斯巨细胞少见及C闭塞性动脉内膜炎符合讲义归纳。",
+          "knowledgeConnections": [
+            "梅毒树胶肿：凝固性坏死、血管轮廓残留、钙化少见。",
+            "结核结节：干酪样坏死、朗汉斯巨细胞，陈旧病灶可钙化。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-21",
+              "sourceSubject": "pathology",
+              "sourceFile": "21 27考研：病理 其它传染病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 21,
+              "title": "病理 其它传染病 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+              "questionNumbers": [
+                40
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "梅毒树胶样肿为第三期病变，中心凝固性坏死可保留血管壁轮廓，但很少钙化，D将“钙化”并列为常见表现而错误。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "梅毒树胶样肿为第三期病变，中心凝固性坏死可保留血管壁轮廓，但很少钙化，D将“钙化”并列为常见表现而错误。",
+        "梅毒树胶肿：凝固性坏死、血管轮廓残留、钙化少见。",
+        "结核结节：干酪样坏死、朗汉斯巨细胞，陈旧病灶可钙化。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-21",
+        "sourceSubject": "pathology",
+        "sourceFile": "21 27考研：病理 其它传染病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 21,
+        "title": "病理 其它传染病 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+        "questionNumbers": [
+          40
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "梅毒树胶样肿为第三期病变，中心凝固性坏死可保留血管壁轮廓，但很少钙化，D将“钙化”并列为常见表现而错误。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-21",
+          "sourceSubject": "pathology",
+          "sourceFile": "21 27考研：病理 其它传染病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 21,
+          "title": "病理 其它传染病 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+          "questionNumbers": [
+            40
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "梅毒树胶样肿为第三期病变，中心凝固性坏死可保留血管壁轮廓，但很少钙化，D将“钙化”并列为常见表现而错误。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q124",
+      "page": 21,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "124",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第124题 · 病理 肿瘤",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "鼻咽癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "淋巴管瘤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "甲状腺滤泡癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "卵巢粒层细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 124,
+          "sourceQuestion": 124,
+          "sourcePage": 21,
+          "text": "呈浸润性生长，不发生淋巴转移的是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：B。\n\n淋巴管瘤可沿组织间隙浸润生长、易局部复发，但不发生转移，B正确。鼻咽癌常淋巴转移；甲状腺滤泡癌偏血道转移；卵巢粒层细胞瘤是低度恶性肿瘤，“很少转移”不等同于“不转移”。",
+          "knowledgeConnections": [
+            "浸润性生长并非恶性肿瘤独有。",
+            "脉管瘤是浸润生长而不转移的良性肿瘤例外。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p004.webp",
+              "questionNumbers": [
+                124
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "淋巴管瘤、血管瘤可浸润生长，但不转移。",
+                "卵巢粒层细胞瘤、皮肤基底细胞癌很少转移。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 9,
+              "pageLabel": "PDF第9页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第9页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+              "questionNumbers": [
+                124
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "成熟性畸胎瘤可良性，未成熟性可恶性。",
+                "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "淋巴管瘤可沿组织间隙浸润生长、易局部复发，但不发生转移，B正确。",
+        "浸润性生长并非恶性肿瘤独有。",
+        "脉管瘤是浸润生长而不转移的良性肿瘤例外。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "pathology",
+        "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 26,
+        "title": "病理 肿瘤 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p004.webp",
+        "questionNumbers": [
+          124
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "淋巴管瘤、血管瘤可浸润生长，但不转移。",
+          "卵巢粒层细胞瘤、皮肤基底细胞癌很少转移。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p004.webp",
+          "questionNumbers": [
+            124
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "淋巴管瘤、血管瘤可浸润生长，但不转移。",
+            "卵巢粒层细胞瘤、皮肤基底细胞癌很少转移。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 9,
+          "pageLabel": "PDF第9页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第9页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+          "questionNumbers": [
+            124
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "成熟性畸胎瘤可良性，未成熟性可恶性。",
+            "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q125",
+      "page": 21,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "125",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第125题 · 病理 肿瘤",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "鼻咽癌"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "淋巴管瘤"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "甲状腺滤泡癌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "卵巢粒层细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 125,
+          "sourceQuestion": 125,
+          "sourcePage": 21,
+          "text": "呈浸润性生长，常发生淋巴转移的是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：A。\n\n鼻咽癌常早期经淋巴道转移至颈部淋巴结，A正确。淋巴管瘤虽可浸润生长却不转移；滤泡癌偏血道转移；卵巢粒层细胞瘤转移较少，不符合常发生淋巴转移。",
+          "knowledgeConnections": [
+            "癌一般以淋巴转移为主，肉瘤一般以血道转移为主。",
+            "甲状腺滤泡癌是较早发生血道转移的癌之一。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "pathology",
+              "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 9,
+              "pageLabel": "PDF第9页",
+              "lectureNumber": 26,
+              "title": "病理 肿瘤 · 第9页",
+              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+              "questionNumbers": [
+                125
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "成熟性畸胎瘤可良性，未成熟性可恶性。",
+                "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "鼻咽癌常早期经淋巴道转移至颈部淋巴结，A正确。",
+        "癌一般以淋巴转移为主，肉瘤一般以血道转移为主。",
+        "甲状腺滤泡癌是较早发生血道转移的癌之一。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "pathology",
+        "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 9,
+        "pageLabel": "PDF第9页",
+        "lectureNumber": 26,
+        "title": "病理 肿瘤 · 第9页",
+        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+        "questionNumbers": [
+          125
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "成熟性畸胎瘤可良性，未成熟性可恶性。",
+          "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "pathology",
+          "sourceFile": "26 27考研：病理 肿瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 9,
+          "pageLabel": "PDF第9页",
+          "lectureNumber": 26,
+          "title": "病理 肿瘤 · 第9页",
+          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p009.webp",
+          "questionNumbers": [
+            125
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "成熟性畸胎瘤可良性，未成熟性可恶性。",
+            "癌一般淋巴转移较早，肉瘤一般血道转移较常见。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q126",
+      "page": 21,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "126",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第126题 · 病理 肿瘤",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "结节性淋巴细胞为主型"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "结节硬化型"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "混合细胞型"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "淋巴细胞减少型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 126,
+          "sourceQuestion": 126,
+          "sourcePage": 21,
+          "text": "上述霍奇金淋巴瘤中镜影细胞最常见于",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：C。\n\n混合细胞型经典霍奇金淋巴瘤可见较多典型RS镜影细胞，C正确。结节性淋巴细胞为主型以爆米花细胞为特征；结节硬化型有陷窝细胞；淋巴细胞减少型背景淋巴细胞少、异型瘤细胞较多。",
+          "knowledgeConnections": [
+            "典型RS细胞常为双核，核仁大而红、周围空晕。",
+            "爆米花细胞与陷窝细胞分别提示不同亚型，不宜统称镜影细胞。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "med",
+              "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 35,
+              "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+              "questionNumbers": [
+                126
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+                "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "med",
+              "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 35,
+              "title": "内科含诊断+病理 淋巴瘤 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p006.webp",
+              "questionNumbers": [
+                126
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "经典型霍奇金淋巴瘤的各组织学亚型在背景细胞与EBV关联上不同。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "混合细胞型经典霍奇金淋巴瘤可见较多典型RS镜影细胞，C正确。",
+        "典型RS细胞常为双核，核仁大而红、周围空晕。",
+        "爆米花细胞与陷窝细胞分别提示不同亚型，不宜统称镜影细胞。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "med",
+        "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 35,
+        "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+        "questionNumbers": [
+          126
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+          "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "med",
+          "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 35,
+          "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+          "questionNumbers": [
+            126
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+            "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "med",
+          "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 35,
+          "title": "内科含诊断+病理 淋巴瘤 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p006.webp",
+          "questionNumbers": [
+            126
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "经典型霍奇金淋巴瘤的各组织学亚型在背景细胞与EBV关联上不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q127",
+      "page": 21,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "127",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第127题 · 病理 肿瘤",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "肿瘤",
+      "lectureIds": [
+        "foundation-pathology-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "结节性淋巴细胞为主型"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "结节硬化型"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "混合细胞型"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "淋巴细胞减少型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 127,
+          "sourceQuestion": 127,
+          "sourcePage": 21,
+          "text": "上述霍奇金淋巴瘤中 EBV 感染最常见于",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-26",
+          "explanation": "正确答案：D。\n\n按本卷与讲义的分型归纳，EBV感染最常见于淋巴细胞减少型，选D。混合细胞型也与EBV密切相关；结节硬化型关联较弱；结节性淋巴细胞为主型不属于经典型霍奇金淋巴瘤。",
+          "knowledgeConnections": [
+            "经典型霍奇金淋巴瘤与EBV有关，但各亚型关联程度不同。",
+            "淋巴细胞减少型预后较差；结节性淋巴细胞为主型预后较好。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "med",
+              "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 35,
+              "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+              "questionNumbers": [
+                127
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+                "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-26",
+              "sourceSubject": "med",
+              "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 35,
+              "title": "内科含诊断+病理 淋巴瘤 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p006.webp",
+              "questionNumbers": [
+                127
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "经典型霍奇金淋巴瘤的各组织学亚型在背景细胞与EBV关联上不同。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "按本卷与讲义的分型归纳，EBV感染最常见于淋巴细胞减少型，选D。",
+        "经典型霍奇金淋巴瘤与EBV有关，但各亚型关联程度不同。",
+        "淋巴细胞减少型预后较差；结节性淋巴细胞为主型预后较好。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-26",
+        "sourceSubject": "med",
+        "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 35,
+        "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+        "questionNumbers": [
+          127
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+          "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "med",
+          "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 35,
+          "title": "内科含诊断+病理 淋巴瘤 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+          "questionNumbers": [
+            127
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "典型RS细胞可为双核镜影细胞，爆米花细胞见于结节性淋巴细胞为主型。",
+            "经典型霍奇金淋巴瘤有典型RS细胞及混合炎细胞背景。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-26",
+          "sourceSubject": "med",
+          "sourceFile": "35 27考研：内科含诊断+病理 淋巴瘤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 35,
+          "title": "内科含诊断+病理 淋巴瘤 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p006.webp",
+          "questionNumbers": [
+            127
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "经典型霍奇金淋巴瘤的各组织学亚型在背景细胞与EBV关联上不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q148",
+      "page": 24,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "148",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第148题 · 病理 适应和损伤",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "适应与损伤",
+      "lectureIds": [
+        "foundation-pathology-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Barrett 食管"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "慢性宫颈炎形成的子宫颈糜烂"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肝胆结石时发生的化生"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胃黏膜上皮转变为肠黏膜上皮"
+        }
+      ],
+      "stems": [
+        {
+          "number": 148,
+          "sourceQuestion": 148,
+          "sourcePage": 24,
+          "text": "下列属于柱状上皮化生的有",
+          "sharedText": null,
+          "answerRaw": "AD",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-23",
+          "explanation": "正确答案：AD。\n\nBarrett食管是下段食管鳞状上皮被柱状上皮取代；胃肠化生是胃上皮向肠型柱状上皮转变，故选AD。B宫颈糜烂样改变是柱状上皮外移，不能直接算作化生；C结石刺激常引起鳞状上皮化生。",
+          "knowledgeConnections": [
+            "化生是成熟细胞类型被另一成熟细胞类型取代。",
+            "宫颈柱状上皮外移、上皮异型增生与化生是不同概念。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-23",
+              "sourceSubject": "pathology",
+              "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 23,
+              "title": "病理 适应和损伤 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p005.webp",
+              "questionNumbers": [
+                148
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Barrett食管是下段食管鳞状上皮被柱状上皮取代；胃肠化生是胃上皮向肠型柱状上皮转变，故选AD。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "Barrett食管是下段食管鳞状上皮被柱状上皮取代；胃肠化生是胃上皮向肠型柱状上皮转变，故选AD。",
+        "化生是成熟细胞类型被另一成熟细胞类型取代。",
+        "宫颈柱状上皮外移、上皮异型增生与化生是不同概念。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-23",
+        "sourceSubject": "pathology",
+        "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 23,
+        "title": "病理 适应和损伤 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p005.webp",
+        "questionNumbers": [
+          148
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "Barrett食管是下段食管鳞状上皮被柱状上皮取代；胃肠化生是胃上皮向肠型柱状上皮转变，故选AD。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-23",
+          "sourceSubject": "pathology",
+          "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 23,
+          "title": "病理 适应和损伤 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p005.webp",
+          "questionNumbers": [
+            148
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Barrett食管是下段食管鳞状上皮被柱状上皮取代；胃肠化生是胃上皮向肠型柱状上皮转变，故选AD。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q149",
+      "page": 25,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "149",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第149题 · 病理 适应和损伤",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "适应与损伤",
+      "lectureIds": [
+        "foundation-pathology-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "子宫内膜异位症患者卵巢的巧克力囊肿"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胆汁性肝硬化患者羽毛状变性的肝细胞"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "蛋白尿患者肾近端小管细胞的玻璃样小体"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "营养耗竭性患者 萎缩的心肌细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 149,
+          "sourceQuestion": 149,
+          "sourcePage": 25,
+          "text": "与溶酶体关系密切的病变包括",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-23",
+          "explanation": "正确答案：ACD。\n\nA陈旧出血形成的含铁血黄素由巨噬细胞溶酶体分解血红蛋白产生；C近端小管重吸收蛋白与溶酶体融合形成玻璃样小体；D萎缩细胞内自噬溶酶体残体形成脂褐素，故选ACD。B羽毛状变性主要与胆汁淤积损伤有关。",
+          "knowledgeConnections": [
+            "含铁血黄素对应血红蛋白分解，脂褐素对应自噬残体。",
+            "肾小管玻璃样小体是细胞内蛋白蓄积，不是间质淀粉样变。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-23",
+              "sourceSubject": "pathology",
+              "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 23,
+              "title": "病理 适应和损伤 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p003.webp",
+              "questionNumbers": [
+                149
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "脂褐素来自自噬溶酶体未被彻底消化的残体，常见于萎缩的心肌和肝细胞。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-23",
+              "sourceSubject": "pathology",
+              "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 7,
+              "pageLabel": "PDF第7页",
+              "lectureNumber": 23,
+              "title": "病理 适应和损伤 · 第7页",
+              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p007.webp",
+              "questionNumbers": [
+                149
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肾近端小管重吸收蛋白与溶酶体融合形成玻璃样小体。",
+                "淀粉样变为间质内淀粉样蛋白和黏多糖沉积。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-23",
+              "sourceSubject": "pathology",
+              "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 23,
+              "title": "病理 适应和损伤 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p008.webp",
+              "questionNumbers": [
+                149
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "含铁血黄素来自巨噬细胞溶酶体分解血红蛋白。",
+                "陈旧出血和溶血性疾病可出现含铁血黄素沉着。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "A陈旧出血形成的含铁血黄素由巨噬细胞溶酶体分解血红蛋白产生；C近端小管重吸收蛋白与溶酶体融合形成玻璃样小体；D萎缩细胞内自噬溶酶体残体形成脂褐素，故选ACD。",
+        "含铁血黄素对应血红蛋白分解，脂褐素对应自噬残体。",
+        "肾小管玻璃样小体是细胞内蛋白蓄积，不是间质淀粉样变。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-23",
+        "sourceSubject": "pathology",
+        "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 23,
+        "title": "病理 适应和损伤 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p003.webp",
+        "questionNumbers": [
+          149
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "脂褐素来自自噬溶酶体未被彻底消化的残体，常见于萎缩的心肌和肝细胞。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-23",
+          "sourceSubject": "pathology",
+          "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 23,
+          "title": "病理 适应和损伤 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p003.webp",
+          "questionNumbers": [
+            149
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "脂褐素来自自噬溶酶体未被彻底消化的残体，常见于萎缩的心肌和肝细胞。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-23",
+          "sourceSubject": "pathology",
+          "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 7,
+          "pageLabel": "PDF第7页",
+          "lectureNumber": 23,
+          "title": "病理 适应和损伤 · 第7页",
+          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p007.webp",
+          "questionNumbers": [
+            149
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肾近端小管重吸收蛋白与溶酶体融合形成玻璃样小体。",
+            "淀粉样变为间质内淀粉样蛋白和黏多糖沉积。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-23",
+          "sourceSubject": "pathology",
+          "sourceFile": "23 27考研：病理 适应和损伤 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 23,
+          "title": "病理 适应和损伤 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p008.webp",
+          "questionNumbers": [
+            149
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "含铁血黄素来自巨噬细胞溶酶体分解血红蛋白。",
+            "陈旧出血和溶血性疾病可出现含铁血黄素沉着。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q150",
+      "page": 25,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "150",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第150题 · 病理 炎症",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "炎症",
+      "lectureIds": [
+        "foundation-pathology-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "扩张血管"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "趋化作用"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "引起发热"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "引起疼痛"
+        }
+      ],
+      "stems": [
+        {
+          "number": 150,
+          "sourceQuestion": 150,
+          "sourcePage": 25,
+          "text": "前列腺素在炎症的发生发展中主要参与",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-25",
+          "explanation": "正确答案：ACD。\n\n前列腺素可扩血管、参与发热并使痛觉敏感，ACD正确。趋化主要与白三烯B4、C5a、细菌产物及趋化因子等有关，B不是前列腺素的主要作用。",
+          "knowledgeConnections": [
+            "PGE₂参与发热和痛觉敏化。",
+            "白三烯B4偏趋化，组胺偏血管扩张和通透性增加。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-25",
+              "sourceSubject": "pathology",
+              "sourceFile": "25 27考研：病理 炎症 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 7,
+              "pageLabel": "PDF第7页",
+              "lectureNumber": 25,
+              "title": "病理 炎症 · 第7页",
+              "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.webp",
+              "questionNumbers": [
+                150
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "前列腺素可扩血管、参与发热并使痛觉敏感，ACD正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "前列腺素可扩血管、参与发热并使痛觉敏感，ACD正确。",
+        "PGE₂参与发热和痛觉敏化。",
+        "白三烯B4偏趋化，组胺偏血管扩张和通透性增加。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-25",
+        "sourceSubject": "pathology",
+        "sourceFile": "25 27考研：病理 炎症 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 7,
+        "pageLabel": "PDF第7页",
+        "lectureNumber": 25,
+        "title": "病理 炎症 · 第7页",
+        "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.webp",
+        "questionNumbers": [
+          150
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "前列腺素可扩血管、参与发热并使痛觉敏感，ACD正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-25",
+          "sourceSubject": "pathology",
+          "sourceFile": "25 27考研：病理 炎症 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 7,
+          "pageLabel": "PDF第7页",
+          "lectureNumber": 25,
+          "title": "病理 炎症 · 第7页",
+          "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.webp",
+          "questionNumbers": [
+            150
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "前列腺素可扩血管、参与发热并使痛觉敏感，ACD正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q151",
+      "page": 25,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "151",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第151题 · 病理 肝硬化",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "foundation-pathology-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "结节直径一般在 3mm 以下，纤维间隔较细"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "假小叶大小相仿，其内肝细胞排列紊乱"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "假小叶内的中央静脉缺如、偏位、两个以上"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "再生的肝细胞体积大，有双核、核大、深染"
+        }
+      ],
+      "stems": [
+        {
+          "number": 151,
+          "sourceQuestion": 151,
+          "sourcePage": 25,
+          "text": "下列符合小结节性肝硬化特点描述的是",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-03",
+          "explanation": "正确答案：ACD。\n\nA小结节性肝硬化肉眼再生结节多≤3mm、大小相仿、纤维间隔细；C假小叶中央静脉可缺如、偏位或多于一个；D再生肝细胞可体积大、核大深染、双核，均正确。B错在“假小叶大小相仿”：讲义明确区分肉眼再生结节与镜下假小叶，假小叶大小不等；“肝细胞排列紊乱”本身符合讲义，不能将它当作B的错误依据。",
+          "knowledgeConnections": [
+            "肉眼再生结节：小结节性可大小相仿，大结节性常大小不等。",
+            "镜下假小叶：大小不等、肝细胞索排列紊乱、中央静脉位置及数量异常。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-03",
+              "sourceSubject": "pathology",
+              "sourceFile": "03 27考研：病理 肝硬化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 3,
+              "title": "病理 肝硬化 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+              "questionNumbers": [
+                151
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "假小叶大小不等、肝细胞索排列紊乱，中央静脉可缺如、偏位或多个。",
+                "胆汁、淤血及血吸虫性肝纤维化少有肝细胞再生结节与假小叶。"
+              ]
+            },
+            {
+              "lectureId": "foundation-pathology-03",
+              "sourceSubject": "pathology",
+              "sourceFile": "03 27考研：病理 肝硬化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 3,
+              "title": "病理 肝硬化 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.webp",
+              "questionNumbers": [
+                151
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "小结节性肝硬化的肉眼再生结节多≤3mm、大小相仿，纤维间隔细。",
+                "肉眼再生结节不能与镜下假小叶混为一谈。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "A小结节性肝硬化肉眼再生结节多≤3mm、大小相仿、纤维间隔细；C假小叶中央静脉可缺如、偏位或多于一个；D再生肝细胞可体积大、核大深染、双核，均正确。",
+        "肉眼再生结节：小结节性可大小相仿，大结节性常大小不等。",
+        "镜下假小叶：大小不等、肝细胞索排列紊乱、中央静脉位置及数量异常。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-03",
+        "sourceSubject": "pathology",
+        "sourceFile": "03 27考研：病理 肝硬化 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 3,
+        "title": "病理 肝硬化 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+        "questionNumbers": [
+          151
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "假小叶大小不等、肝细胞索排列紊乱，中央静脉可缺如、偏位或多个。",
+          "胆汁、淤血及血吸虫性肝纤维化少有肝细胞再生结节与假小叶。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-03",
+          "sourceSubject": "pathology",
+          "sourceFile": "03 27考研：病理 肝硬化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 3,
+          "title": "病理 肝硬化 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+          "questionNumbers": [
+            151
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "假小叶大小不等、肝细胞索排列紊乱，中央静脉可缺如、偏位或多个。",
+            "胆汁、淤血及血吸虫性肝纤维化少有肝细胞再生结节与假小叶。"
+          ]
+        },
+        {
+          "lectureId": "foundation-pathology-03",
+          "sourceSubject": "pathology",
+          "sourceFile": "03 27考研：病理 肝硬化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 3,
+          "title": "病理 肝硬化 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.webp",
+          "questionNumbers": [
+            151
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "小结节性肝硬化的肉眼再生结节多≤3mm、大小相仿，纤维间隔细。",
+            "肉眼再生结节不能与镜下假小叶混为一谈。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q152",
+      "page": 25,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "152",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第152题 · 病理 结核",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "结核",
+      "lectureIds": [
+        "foundation-pathology-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "淋巴细胞几乎消失"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "见大量分枝杆菌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "明显的结核结节"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "残留少许浆细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 152,
+          "sourceQuestion": 152,
+          "sourcePage": 25,
+          "text": "符合 HIV 合并肺结核者的晚期淋巴组织病理变化是",
+          "sharedText": null,
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-pathology-20",
+          "explanation": "正确答案：ABD。\n\nHIV晚期细胞免疫严重受损，淋巴组织中淋巴细胞大量减少，仅残留少许浆细胞、巨噬细胞；并发结核时可见大量分枝杆菌，故ABD正确。C需较完整细胞免疫形成的典型结核结节往往不明显。",
+          "knowledgeConnections": [
+            "结核结节形成依赖T细胞介导免疫。",
+            "免疫极低下时菌量可多，而典型肉芽肿反应反而弱。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-pathology-20",
+              "sourceSubject": "pathology",
+              "sourceFile": "17 27考研：病理 免疫性疾病 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 17,
+              "title": "病理 免疫性疾病 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p003.webp",
+              "questionNumbers": [
+                152
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "HIV晚期细胞免疫严重受损，淋巴组织中淋巴细胞大量减少，仅残留少许浆细胞、巨噬细胞；并发结核时可见大量分枝杆菌，故ABD正确。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "HIV晚期细胞免疫严重受损，淋巴组织中淋巴细胞大量减少，仅残留少许浆细胞、巨噬细胞；并发结核时可见大量分枝杆菌，故ABD正确。",
+        "结核结节形成依赖T细胞介导免疫。",
+        "免疫极低下时菌量可多，而典型肉芽肿反应反而弱。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-pathology-20",
+        "sourceSubject": "pathology",
+        "sourceFile": "17 27考研：病理 免疫性疾病 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 17,
+        "title": "病理 免疫性疾病 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p003.webp",
+        "questionNumbers": [
+          152
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "HIV晚期细胞免疫严重受损，淋巴组织中淋巴细胞大量减少，仅残留少许浆细胞、巨噬细胞；并发结核时可见大量分枝杆菌，故ABD正确。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-pathology-20",
+          "sourceSubject": "pathology",
+          "sourceFile": "17 27考研：病理 免疫性疾病 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 17,
+          "title": "病理 免疫性疾病 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p003.webp",
+          "questionNumbers": [
+            152
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "HIV晚期细胞免疫严重受损，淋巴组织中淋巴细胞大量减少，仅残留少许浆细胞、巨噬细胞；并发结核时可见大量分枝杆菌，故ABD正确。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pathology-foundation-mock-exam-20260907-q153",
+      "page": 25,
+      "sourceKey": "pathology-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "病理",
+      "sourceQuestion": "153",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第153题 · 内科 尿路感染",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "foundation-med-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "不规则瘢痕"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肾小管“甲状腺化”"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "颗粒性固缩肾"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "细小动脉壁玻璃样变性"
+        }
+      ],
+      "stems": [
+        {
+          "number": 153,
+          "sourceQuestion": 153,
+          "sourcePage": 25,
+          "text": "慢性肾盂肾炎可出现的病变有",
+          "sharedText": null,
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-med-25",
+          "explanation": "正确答案：ABD。\n\n慢性肾盂肾炎的间质炎症、纤维化使肾表面形成不规则瘢痕，萎缩肾小管内胶样管型呈甲状腺化，并可继发细小动脉玻璃样变，ABD正确。C颗粒性固缩肾主要见于高血压或慢性肾小球病，不是本病典型外观。",
+          "knowledgeConnections": [
+            "慢性肾盂肾炎以肾盂、肾间质和肾小管病变为主。",
+            "不规则瘢痕伴肾盂肾盏变形，与对称细颗粒固缩肾鉴别。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-med-25",
+              "sourceSubject": "med",
+              "sourceFile": "27跟课版内科合集【带导图】.pdf",
+              "page": 180,
+              "pageLabel": "PDF第180页",
+              "lectureNumber": 27,
+              "title": "27跟课版内科合集【带导图】 · 第180页",
+              "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p180.webp",
+              "questionNumbers": [
+                153
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "慢性肾盂肾炎可出现肾外形不规则瘢痕、肾盂肾盏变形及不对称改变。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "慢性肾盂肾炎的间质炎症、纤维化使肾表面形成不规则瘢痕，萎缩肾小管内胶样管型呈甲状腺化，并可继发细小动脉玻璃样变，ABD正确。",
+        "慢性肾盂肾炎以肾盂、肾间质和肾小管病变为主。",
+        "不规则瘢痕伴肾盂肾盏变形，与对称细颗粒固缩肾鉴别。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-med-25",
+        "sourceSubject": "med",
+        "sourceFile": "27跟课版内科合集【带导图】.pdf",
+        "page": 180,
+        "pageLabel": "PDF第180页",
+        "lectureNumber": 27,
+        "title": "27跟课版内科合集【带导图】 · 第180页",
+        "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p180.webp",
+        "questionNumbers": [
+          153
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "慢性肾盂肾炎可出现肾外形不规则瘢痕、肾盂肾盏变形及不对称改变。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-med-25",
+          "sourceSubject": "med",
+          "sourceFile": "27跟课版内科合集【带导图】.pdf",
+          "page": 180,
+          "pageLabel": "PDF第180页",
+          "lectureNumber": 27,
+          "title": "27跟课版内科合集【带导图】 · 第180页",
+          "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p180.webp",
+          "questionNumbers": [
+            153
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "慢性肾盂肾炎可出现肾外形不规则瘢痕、肾盂肾盏变形及不对称改变。"
+          ]
+        }
+      ],
+      "lectureEvidenceNotice": "本页可核对慢性肾盂肾炎的临床与形态特点；肾小管甲状腺化等镜下改变在解析中另行归纳。"
+    }
+  ],
+  "pages": [],
+  "lectures": [
+    {
+      "id": "foundation-pathology-23",
+      "number": 23,
+      "title": "病理 适应和损伤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-22",
+      "number": 22,
+      "title": "病理 损伤的修复",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-24",
+      "number": 24,
+      "title": "病理 局部血液循环障碍",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-26",
+      "number": 26,
+      "title": "病理 肿瘤",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-14",
+      "number": 14,
+      "title": "病理 肺炎",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-07",
+      "number": 7,
+      "title": "病理 风湿病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-01",
+      "number": 1,
+      "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-16",
+      "number": 16,
+      "title": "病理 内分泌系统疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-19",
+      "number": 19,
+      "title": "病理 乳腺疾病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-21",
+      "number": 21,
+      "title": "病理 其它传染病",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-25",
+      "number": 25,
+      "title": "病理 炎症",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-03",
+      "number": 3,
+      "title": "病理 肝硬化",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-pathology-20",
+      "number": 20,
+      "title": "病理 结核",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-med-25",
+      "number": 25,
+      "title": "内科 尿路感染",
+      "pageCount": 1
+    }
+  ],
+  "topics": [
+    "适应与损伤",
+    "损伤与修复",
+    "局部血液循环障碍",
+    "肿瘤",
+    "呼吸系统",
+    "心血管系统",
+    "消化系统",
+    "内分泌系统",
+    "乳腺疾病",
+    "传染病",
+    "炎症",
+    "结核",
+    "泌尿系统"
+  ]
+}

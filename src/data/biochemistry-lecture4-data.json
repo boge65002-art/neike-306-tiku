@@ -1,0 +1,712 @@
+{
+  "meta": {
+    "title": "生物化学第 04 讲题库",
+    "sourceLabel": "生化第 04 讲学成选择题（血浆脂蛋白）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 7,
+    "stemCount": 27,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture4.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 04 讲《血浆脂蛋白》范围内题目；选项已逐组打散，答案已按讲义复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "脂代谢",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "血浆脂蛋白：脂质运输 血浆脂蛋白：来源 血浆脂蛋白：电泳位置"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "四类血浆脂蛋白的成分排序"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "载脂蛋白与脂蛋白代谢酶"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "LDL摄取：受体识别"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "脂代谢",
+      "searchText": "脂蛋白的作用与小肠脂质吸收"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-04-01",
+      "page": 1,
+      "title": "血浆脂蛋白：脂质运输",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "主要运输内源性脂肪"
+        },
+        {
+          "key": "B",
+          "label": "运输内源性胆固醇"
+        },
+        {
+          "key": "C",
+          "label": "将胆固醇逆向转运至肝内降解"
+        },
+        {
+          "key": "D",
+          "label": "运输外源性脂肪和胆固醇"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "CM主要运输什么？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "VLDL主要运输什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "LDL主要运输什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "HDL的主要运输作用是什么？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "四类血浆脂蛋白的来源、转运与电泳",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-04-page-01.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-04-01"
+    },
+    {
+      "id": "bio-04-01-focus-2",
+      "page": 1,
+      "title": "血浆脂蛋白：来源",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "可在血浆中经脂质与载脂蛋白重组形成或成熟"
+        },
+        {
+          "key": "B",
+          "label": "由小肠合成"
+        },
+        {
+          "key": "C",
+          "label": "由肝合成"
+        },
+        {
+          "key": "D",
+          "label": "在血浆中由 VLDL→IDL→LDL 转变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "CM的合成来源",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "VLDL的合成来源",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "LDL的形成来源",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "HDL形成与成熟的来源",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerRaw": "A、B、C",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "四类血浆脂蛋白的来源、转运与电泳",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "区分肝肠合成与血浆中HDL的重组、成熟。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-04-page-01.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-04-01"
+    },
+    {
+      "id": "bio-04-01-focus-3",
+      "page": 1,
+      "title": "血浆脂蛋白：电泳位置",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "前β"
+        },
+        {
+          "key": "B",
+          "label": "α"
+        },
+        {
+          "key": "C",
+          "label": "β"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "VLDL的电泳位置",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "LDL的电泳位置",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "HDL的电泳位置",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "四类血浆脂蛋白的来源、转运与电泳",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-04-page-01.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-04-01"
+    },
+    {
+      "id": "bio-04-02",
+      "page": 2,
+      "title": "四类血浆脂蛋白的成分排序",
+      "kind": "RANK",
+      "kindLabel": "排序题",
+      "options": [
+        {
+          "key": "A",
+          "label": "LDL"
+        },
+        {
+          "key": "B",
+          "label": "CM"
+        },
+        {
+          "key": "C",
+          "label": "VLDL"
+        },
+        {
+          "key": "D",
+          "label": "HDL"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "按蛋白质含量由高到低排序",
+          "answerRaw": "D＞A＞C＞B",
+          "answer": [
+            "D",
+            "A",
+            "C",
+            "B"
+          ],
+          "answerMode": "排序",
+          "answerDisplay": "HDL＞LDL＞VLDL＞CM"
+        },
+        {
+          "number": 2,
+          "text": "按脂肪含量由高到低排序",
+          "answerRaw": "B＞C＞A＞D",
+          "answer": [
+            "B",
+            "C",
+            "A",
+            "D"
+          ],
+          "answerMode": "排序",
+          "answerDisplay": "CM＞VLDL＞LDL＞HDL"
+        },
+        {
+          "number": 3,
+          "text": "按胆固醇含量由高到低排序",
+          "answerRaw": "A＞D＞C＞B",
+          "answer": [
+            "A",
+            "D",
+            "C",
+            "B"
+          ],
+          "answerMode": "排序",
+          "answerDisplay": "LDL＞HDL＞VLDL＞CM"
+        }
+      ],
+      "sourceText": "四类脂蛋白的蛋白质、脂肪和胆固醇含量排序",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-04-page-02.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-04-03",
+      "page": 3,
+      "title": "载脂蛋白与脂蛋白代谢酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "ApoAⅠ"
+        },
+        {
+          "key": "B",
+          "label": "转运甘油三酯"
+        },
+        {
+          "key": "C",
+          "label": "调节酶活性"
+        },
+        {
+          "key": "D",
+          "label": "ApoB48"
+        },
+        {
+          "key": "E",
+          "label": "ApoCⅡ"
+        },
+        {
+          "key": "F",
+          "label": "脂蛋白脂肪酶（LPL）"
+        },
+        {
+          "key": "G",
+          "label": "受体识别"
+        },
+        {
+          "key": "H",
+          "label": "卵磷脂胆固醇酰基转移酶（LCAT）"
+        },
+        {
+          "key": "I",
+          "label": "白蛋白"
+        },
+        {
+          "key": "J",
+          "label": "ApoE"
+        },
+        {
+          "key": "K",
+          "label": "脂质交换的连接物"
+        },
+        {
+          "key": "L",
+          "label": "ApoB100"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "载脂蛋白的功能",
+          "answerRaw": "B、K、C、G",
+          "answer": [
+            "B",
+            "K",
+            "C",
+            "G"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "HDL 受体的配体",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "LDL 受体的配体",
+          "answerRaw": "L、J",
+          "answer": [
+            "L",
+            "J"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "LCAT 的激活剂",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "LPL 的激活剂",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "乳糜微粒的特征性载脂蛋白",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "血浆游离脂肪酸的主要载体",
+          "answerRaw": "I",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "血浆中胆固醇酯化所需酶",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "载脂蛋白与脂蛋白代谢酶",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-04-page-02.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      }
+    },
+    {
+      "id": "bio-04-04",
+      "page": 4,
+      "title": "LDL摄取：受体识别",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "LDL 受体"
+        },
+        {
+          "key": "B",
+          "label": "清道夫受体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "摄取正常LDL的主要受体",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "巨噬细胞摄取修饰LDL的主要受体",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂蛋白的代谢去路",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-04-page-02.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 2 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      },
+      "sourceGroupId": "bio-04-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-04-05",
+      "page": 5,
+      "title": "脂蛋白的作用与小肠脂质吸收",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "参与细胞信号转导"
+        },
+        {
+          "key": "B",
+          "label": "脂肪消化产物（2-甘油一酯、脂肪酸）"
+        },
+        {
+          "key": "C",
+          "label": "甘油二酯"
+        },
+        {
+          "key": "D",
+          "label": "供能"
+        },
+        {
+          "key": "E",
+          "label": "甘油一酯途径"
+        },
+        {
+          "key": "F",
+          "label": "构成生物膜"
+        },
+        {
+          "key": "G",
+          "label": "维持体温"
+        },
+        {
+          "key": "H",
+          "label": "胆固醇"
+        },
+        {
+          "key": "I",
+          "label": "协助脂溶性维生素吸收"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "text": "可作为第二信使的脂质",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "小肠吸收的外源性脂质原料",
+          "answerRaw": "H、B",
+          "answer": [
+            "H",
+            "B"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "小肠黏膜细胞将吸收的2-甘油一酯重新合成甘油三酯的主要途径",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "脂蛋白的作用与小肠脂质吸收",
+      "reviewState": "已按 2027 考研讲义核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "小肠吸收的是脂肪消化产物，不能写成直接吸收甘油三酯。"
+      ],
+      "topic": "脂代谢",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "lectureNumber": 4,
+        "lectureTitle": "生化 血浆脂蛋白",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-04-page-01.webp",
+        "title": "第 04 讲《生化 血浆脂蛋白》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按知识点人工映射至 2027 考研生化第 04 讲，并逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-04-05"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-04",
+      "number": 4,
+      "title": "生化 血浆脂蛋白",
+      "pageCount": 4
+    }
+  ]
+}

@@ -1,0 +1,1546 @@
+{
+  "meta": {
+    "title": "生物化学第 18 讲题库",
+    "sourceLabel": "《生化_翻译_学成选择题》",
+    "sourcePages": 8,
+    "lectureCount": 1,
+    "groupCount": 19,
+    "stemCount": 56,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture18.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "按讲义和提供的Word复核；2026-10-17修正歧义、错误机制及重复题，题目数量以当前题组为准。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "氨基酸与蛋白质",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "原核翻译定位：S-D序列"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "核糖体：A、P、E位点 肽酰转移酶：具有催化活性的rRNA 多聚核糖体：合成效率"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "原核翻译：蛋白因子的作用 释放因子：终止密码子识别 翻译因子：GTP酶活性"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "翻译延长：进位、成肽与转位 翻译：高能磷酸键消耗"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "翻译起始：起始氨酰-tRNA 翻译起始：小亚基结合顺序 真核翻译起始：帽结合蛋白"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "翻译后修饰：氨基酸残基 蛋白质折叠：辅助蛋白的作用"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "蛋白质定位：定位信号"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "翻译抑制：分子机制 原核翻译抑制：延长步骤 干扰素：抗病毒的分子机制"
+    },
+    {
+      "page": 9,
+      "image": "",
+      "topic": "氨基酸与蛋白质",
+      "searchText": "含RNA的酶系统：功能"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-18-01",
+      "page": 1,
+      "title": "原核翻译定位：S-D序列",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "AGGAGG"
+        },
+        {
+          "key": "B",
+          "label": "TATAAT"
+        },
+        {
+          "key": "C",
+          "label": "AAUAAA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "与原核16S rRNA互补、帮助起始定位的mRNA序列",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 1 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-02",
+      "page": 2,
+      "title": "核糖体：A、P、E位点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肽酰tRNA结合处"
+        },
+        {
+          "key": "B",
+          "label": "空载tRNA离开核糖体前暂时停留并被释放"
+        },
+        {
+          "key": "C",
+          "label": "氨酰tRNA进位处"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "A位",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "P位",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "E位",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 2 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-02",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-02-focus-2",
+      "page": 2,
+      "title": "肽酰转移酶：具有催化活性的rRNA",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "28S rRNA"
+        },
+        {
+          "key": "B",
+          "label": "23S rRNA"
+        },
+        {
+          "key": "C",
+          "label": "16S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "原核核糖体中承担肽酰转移酶活性的rRNA",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "真核胞质核糖体中承担肽酰转移酶活性的rRNA",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 2 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-02",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-02-focus-3",
+      "page": 2,
+      "title": "多聚核糖体：合成效率",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "提高蛋白质合成效率，但不缩短单条肽链的合成时间"
+        },
+        {
+          "key": "B",
+          "label": "缩短单条肽链合成所需时间"
+        },
+        {
+          "key": "C",
+          "label": "使每个核糖体同时合成多条肽链"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "多个核糖体同时翻译一条mRNA的意义",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 2 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-02",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-03",
+      "page": 3,
+      "title": "原核翻译：蛋白因子的作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "占据核糖体A位，防止氨酰tRNA过早进入"
+        },
+        {
+          "key": "B",
+          "label": "促进氨酰tRNA进入A位"
+        },
+        {
+          "key": "C",
+          "label": "RF1／RF2使肽链释放后，使终止因子脱离核糖体"
+        },
+        {
+          "key": "D",
+          "label": "促进起始氨酰tRNA进入P位"
+        },
+        {
+          "key": "E",
+          "label": "促进核糖体转位"
+        },
+        {
+          "key": "F",
+          "label": "增强P位结合起始氨酰tRNA的特异性"
+        },
+        {
+          "key": "G",
+          "label": "防止核糖体大、小亚基过早结合"
+        },
+        {
+          "key": "H",
+          "label": "促进EF-Tu释放GDP、重新结合GTP的鸟嘌呤核苷酸交换因子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "IF1",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "IF2的主要作用",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "IF3",
+          "answer": [
+            "G",
+            "F"
+          ],
+          "answerRaw": "G、F",
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "EF-Tu的主要作用",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "EF-Ts",
+          "answer": [
+            "H"
+          ],
+          "answerRaw": "H",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "EF-G的主要作用",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "RF3的主要作用",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 3 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "EF-Ts是EF-Tu的核苷酸交换因子，不是其调节亚基。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-18-03",
+      "contentReviewReferences": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087732/"
+      ]
+    },
+    {
+      "id": "bio-18-03-focus-2",
+      "page": 3,
+      "title": "释放因子：终止密码子识别",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "识别UAA、UGA"
+        },
+        {
+          "key": "B",
+          "label": "识别UAA、UAG"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RF1识别的终止密码子",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "RF2识别的终止密码子",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 3 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-03"
+    },
+    {
+      "id": "bio-18-03-focus-3",
+      "page": 3,
+      "title": "翻译因子：GTP酶活性",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "IF2"
+        },
+        {
+          "key": "B",
+          "label": "EF-Tu"
+        },
+        {
+          "key": "C",
+          "label": "EF-G"
+        },
+        {
+          "key": "D",
+          "label": "RF3"
+        },
+        {
+          "key": "E",
+          "label": "IF1"
+        },
+        {
+          "key": "F",
+          "label": "EF-Ts"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "哪些翻译因子具有GTP酶活性？",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerRaw": "A、B、D",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 3 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-03"
+    },
+    {
+      "id": "bio-18-04",
+      "page": 4,
+      "title": "翻译延长：进位、成肽与转位",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "EF-Tu、EF-Ts帮助氨酰tRNA进入A位"
+        },
+        {
+          "key": "B",
+          "label": "23S rRNA催化P位肽酰基转移至A位并形成肽键"
+        },
+        {
+          "key": "C",
+          "label": "EF-G使核糖体沿mRNA向3′端移动一个密码子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "氨酰-tRNA进位时发生什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "成肽时发生什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "核糖体转位时发生什么？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 4 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-04"
+    },
+    {
+      "id": "bio-18-04-focus-2",
+      "page": 4,
+      "title": "翻译：高能磷酸键消耗",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "0"
+        },
+        {
+          "key": "B",
+          "label": "1"
+        },
+        {
+          "key": "C",
+          "label": "2"
+        },
+        {
+          "key": "D",
+          "label": "4"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "一分子氨基酸活化为氨酰-tRNA，消耗几个高能磷酸键？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "延长过程中一次进位消耗几个高能磷酸键？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "延长过程中一次转位消耗几个高能磷酸键？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "成肽反应本身额外消耗几个高能磷酸键？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "不计起始、终止，活化并延长一个氨基酸残基共消耗几个高能磷酸键？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 4 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-04"
+    },
+    {
+      "id": "bio-18-05",
+      "page": 5,
+      "title": "翻译起始：起始氨酰-tRNA",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Met-tRNAi"
+        },
+        {
+          "key": "B",
+          "label": "fMet-tRNAfMet"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "原核起始氨酰tRNA",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "真核起始氨酰tRNA",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 5 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-05"
+    },
+    {
+      "id": "bio-18-05-focus-2",
+      "page": 5,
+      "title": "翻译起始：小亚基结合顺序",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "小亚基先与起始氨酰tRNA结合，再与mRNA结合"
+        },
+        {
+          "key": "B",
+          "label": "小亚基先与mRNA结合，再与起始氨酰tRNA结合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "原核起始结合顺序",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "真核起始结合顺序",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 5 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-05"
+    },
+    {
+      "id": "bio-18-05-focus-3",
+      "page": 5,
+      "title": "真核翻译起始：帽结合蛋白",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "eIF4E"
+        },
+        {
+          "key": "B",
+          "label": "eIF4B"
+        },
+        {
+          "key": "C",
+          "label": "eIF2"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "直接识别mRNA 5′帽结构的起始因子",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 5 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-05"
+    },
+    {
+      "id": "bio-18-06",
+      "page": 6,
+      "title": "翻译后修饰：氨基酸残基",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "丝氨酸、苏氨酸、酪氨酸"
+        },
+        {
+          "key": "B",
+          "label": "赖氨酸、丝氨酸"
+        },
+        {
+          "key": "C",
+          "label": "脯氨酸、赖氨酸"
+        },
+        {
+          "key": "D",
+          "label": "半胱氨酸"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "可发生乙酰化的残基组合",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "胶原蛋白中可发生羟化的残基组合",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "可发生磷酸化的残基组合",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "参与二硫键形成的残基",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-06-focus-2",
+      "page": 6,
+      "title": "蛋白质折叠：辅助蛋白的作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "避免蛋白质因高温变性而聚集，并可帮助解开异常聚集"
+        },
+        {
+          "key": "B",
+          "label": "提供正确折叠的微环境，并非单纯加速折叠"
+        },
+        {
+          "key": "C",
+          "label": "催化形成正确的二硫键"
+        },
+        {
+          "key": "D",
+          "label": "促进肽链在脯氨酸弯折处正确折叠"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "Hsp70的蛋白质保护作用",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "Hsp60／GroE的折叠辅助作用",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "二硫键异构酶",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "肽脯氨酰基顺反异构酶",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-18-07",
+      "page": 7,
+      "title": "蛋白质定位：定位信号",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "C端具有内质网滞留信号"
+        },
+        {
+          "key": "B",
+          "label": "N端具有信号肽"
+        },
+        {
+          "key": "C",
+          "label": "核定位序列位置不固定"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "典型分泌蛋白进入内质网的信号位置",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "可溶性内质网驻留蛋白的典型保留信号位置",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "核定位序列的位置特点",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 7 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-07"
+    },
+    {
+      "id": "bio-18-08",
+      "page": 8,
+      "title": "翻译抑制：分子机制",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "抑制成肽（与酪氨酰tRNA结构相似，取代它进位）"
+        },
+        {
+          "key": "B",
+          "label": "抑制EF-G"
+        },
+        {
+          "key": "C",
+          "label": "抑制翻译起始复合物"
+        },
+        {
+          "key": "D",
+          "label": "使eEF2糖基化失活"
+        },
+        {
+          "key": "E",
+          "label": "讲义归纳为降解28S rRNA，使真核60S亚基失活"
+        },
+        {
+          "key": "F",
+          "label": "结合真核60S亚基而抑制成肽"
+        },
+        {
+          "key": "G",
+          "label": "抑制EF-Tu"
+        },
+        {
+          "key": "H",
+          "label": "间接激活核酸内切酶，降解病毒mRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "伊短菌素的作用机制",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "讲义第167页表中，嘌呤霉素的作用",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "讲义第167页表中，白喉毒素的作用",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "讲义第167页表中，蓖麻毒蛋白的作用",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "讲义第167页表中，放线菌酮的作用",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "黄色霉素／粉霉素的作用机制",
+          "answer": [
+            "G"
+          ],
+          "answerRaw": "G",
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "夫西地酸／微球菌素的作用机制",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 8、9 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "放线菌酮改为结合60S亚基E位区域并阻断延长转位。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-18-08",
+      "contentReviewReferences": [
+        "https://www.nature.com/articles/s41467-021-25411-y"
+      ]
+    },
+    {
+      "id": "bio-18-08-focus-2",
+      "page": 8,
+      "title": "原核翻译抑制：延长步骤",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "抑制转位"
+        },
+        {
+          "key": "B",
+          "label": "抑制进位"
+        },
+        {
+          "key": "C",
+          "label": "导致读码错误"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "氨基糖苷类可造成什么后果？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "四环素主要抑制哪一步？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "大观霉素主要抑制哪一步？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 8、9 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-18-08"
+    },
+    {
+      "id": "bio-18-08-focus-3",
+      "page": 8,
+      "title": "干扰素：抗病毒的分子机制",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "催化eEF2发生ADP-核糖基化而失活"
+        },
+        {
+          "key": "B",
+          "label": "诱导eIF2磷酸化失活"
+        },
+        {
+          "key": "C",
+          "label": "间接激活核酸内切酶，降解病毒mRNA"
+        },
+        {
+          "key": "D",
+          "label": "促进eIF2去磷酸化并增强病毒蛋白翻译"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "干扰素诱导的抗病毒反应包括哪些机制？",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerRaw": "B、C",
+          "answerMode": "多选",
+          "explanation": "干扰素诱导的抗病毒蛋白可通过PKR使eIF2α磷酸化、抑制翻译起始；也可通过OAS—2-5A—RNase L通路促进RNA降解。ADP-核糖基化eEF2是白喉毒素的机制。"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 8、9 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "删除正确但未计入答案的eIF2同义选项，换成明确错误的干扰项。"
+      ],
+      "contentReviewReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/12582177/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7307175/"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-18-08"
+    },
+    {
+      "id": "bio-18-09",
+      "page": 9,
+      "title": "含RNA的酶系统：功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "切除前体tRNA 5′端多余核苷酸"
+        },
+        {
+          "key": "B",
+          "label": "自带RNA模板、逆转录酶及协同蛋白"
+        },
+        {
+          "key": "C",
+          "label": "催化肽键形成"
+        },
+        {
+          "key": "D",
+          "label": "催化自身从前体RNA中切除"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "RNase P的催化功能",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "端粒酶延长端粒时的模板来源与催化方式",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "核糖体肽酰转移酶的功能",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "自身剪接内含子的功能",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_翻译_学成选择题》原第 10 组",
+      "reviewState": "已按用户提供的 Word、精编版讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-18",
+        "lectureNumber": 18,
+        "lectureTitle": "生化 翻译",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+        "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
+        "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。"
+      },
+      "sourceGroupId": "bio-18-09",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-18",
+      "number": 18,
+      "title": "生化 翻译",
+      "pageCount": 1
+    }
+  ]
+}

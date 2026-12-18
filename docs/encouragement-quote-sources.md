@@ -1,0 +1,110 @@
+# 鼓励弹窗引文核对资料
+
+共 100 条白话表达。核对日期：2026-10-29。
+
+按用户要求，弹窗仅展示句子和作者，不展示作品、出处链接或古诗文。此文件和数据中的来源字段仅用于内部核对。
+外文保留核对用引文（含英语译本）；中文为本站译文，不冒充出版译本。摘录作品中人物的话时，署作品作者。
+每个浏览器独立打乱顺序，每轮覆盖整个句库且不重复；不保证不同浏览器之间绝不抽到相同句子。
+
+| ID | 作者 | 核对作品 | 内部来源 |
+| --- | --- | --- | --- |
+| quote-057 | 拉尔夫·沃尔多·爱默生 | 自立 | [来源](https://www.gutenberg.org/cache/epub/16643/pg16643.txt) |
+| quote-058 | 亨利·戴维·梭罗 | 瓦尔登湖 | [来源](https://www.gutenberg.org/cache/epub/205/pg205.txt) |
+| quote-059 | 沃尔特·惠特曼 | 自我之歌 | [来源](https://www.gutenberg.org/cache/epub/1322/pg1322.txt) |
+| quote-060 | 艾米莉·狄金森 | 黎明（狄金森诗集） | [来源](https://www.gutenberg.org/cache/epub/12242/pg12242.txt) |
+| quote-061 | 艾米莉·勃朗特 | 我的灵魂绝不怯懦 | [来源](https://en.wikiquote.org/wiki/Emily_Bront%C3%AB) |
+| quote-062 | 夏洛蒂·勃朗特 | 简·爱 | [来源](https://en.wikiquote.org/wiki/Charlotte_Bront%C3%AB) |
+| quote-063 | 安妮·勃朗特 | 狭窄的路 | [来源](https://en.wikiquote.org/wiki/Anne_Bront%C3%AB) |
+| quote-064 | 乔治·艾略特 | 米德尔马契 | [来源](https://en.wikiquote.org/wiki/George_Eliot) |
+| quote-065 | 简·奥斯汀 | 理智与情感 | [来源](https://www.gutenberg.org/cache/epub/161/pg161.txt) |
+| quote-066 | 玛丽·雪莱 | 弗兰肯斯坦 | [来源](https://en.wikiquote.org/wiki/Mary_Shelley) |
+| quote-068 | 路易莎·梅·奥尔科特 | 小妇人 | [来源](https://en.wikiquote.org/wiki/Louisa_May_Alcott) |
+| quote-069 | 露西·莫德·蒙哥马利 | 绿山墙的安妮 | [来源](https://www.gutenberg.org/cache/epub/45/pg45.txt) |
+| quote-070 | 弗朗西丝·霍奇森·伯内特 | 秘密花园 | [来源](https://www.gutenberg.org/cache/epub/113/pg113.txt) |
+| quote-072 | 沃尔特·佩特 | 文艺复兴·结语 | [来源](https://en.wikiquote.org/wiki/Walter_Pater) |
+| quote-073 | 罗伯特·路易斯·史蒂文森 | 快乐的念头（一个孩子的诗园） | [来源](https://en.wikiquote.org/wiki/Robert_Louis_Stevenson) |
+| quote-074 | 威廉·布莱克 | 地狱箴言 | [来源](https://en.wikiquote.org/wiki/William_Blake) |
+| quote-075 | 威廉·华兹华斯 | 反其道而行之 | [来源](https://en.wikiquote.org/wiki/William_Wordsworth) |
+| quote-076 | 珀西·比希·雪莱 | 解放了的普罗米修斯 | [来源](https://www.gutenberg.org/cache/epub/4797/pg4797.txt) |
+| quote-077 | 约翰·济慈 | 恩底弥翁 | [来源](https://en.wikiquote.org/wiki/John_Keats) |
+| quote-079 | 阿尔弗雷德·丁尼生 | 尤利西斯 | [来源](https://en.wikiquote.org/wiki/Alfred%2C_Lord_Tennyson) |
+| quote-081 | 马修·阿诺德 | 自立 | [来源](https://en.wikiquote.org/wiki/Matthew_Arnold) |
+| quote-082 | 威廉·巴特勒·叶芝 | 他希求天国的锦缎 | [来源](https://en.wikiquote.org/wiki/William_Butler_Yeats) |
+| quote-084 | 威廉·莫里斯 | 生活之美（1880年演讲） | [来源](https://en.wikiquote.org/wiki/William_Morris) |
+| quote-085 | 约翰·罗斯金 | 现代画家 | [来源](https://en.wikiquote.org/wiki/John_Ruskin) |
+| quote-087 | 约翰·斯图亚特·密尔 | 论自由 | [来源](https://en.wikiquote.org/wiki/John_Stuart_Mill) |
+| quote-088 | 弗朗西斯·培根 | 论仪式与礼节（培根随笔） | [来源](https://www.gutenberg.org/cache/epub/575/pg575.txt) |
+| quote-091 | 伯特兰·罗素 | 我的信仰 | [来源](https://en.wikiquote.org/wiki/Bertrand_Russell) |
+| quote-092 | 西蒙娜·薇依 | 致若埃·布斯凯的信 | [来源](https://en.wikiquote.org/wiki/Simone_Weil) |
+| quote-094 | 阿尔贝·加缪 | 反抗者 | [来源](https://en.wikiquote.org/wiki/Albert_Camus) |
+| quote-095 | 赖纳·马利亚·里尔克 | 给一个青年诗人的十封信·第四封 | [来源](https://en.wikiquote.org/wiki/Rainer_Maria_Rilke) |
+| quote-096 | 约翰·沃尔夫冈·歌德 | 浮士德·天上序曲 | [来源](https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe) |
+| quote-097 | 弗里德里希·席勒 | 审美教育书简 | [来源](https://en.wikiquote.org/wiki/Friedrich_Schiller) |
+| quote-098 | 阿图尔·叔本华 | 论心理观察 | [来源](https://en.wikiquote.org/wiki/Arthur_Schopenhauer) |
+| quote-099 | 巴鲁赫·斯宾诺莎 | 伦理学·第五部分 | [来源](https://en.wikiquote.org/wiki/Baruch_Spinoza) |
+| quote-102 | 伏尔泰 | 老实人 | [来源](https://en.wikiquote.org/wiki/Voltaire) |
+| quote-104 | 居斯塔夫·福楼拜 | 致热特鲁德·坦南特的信 | [来源](https://en.wikiquote.org/wiki/Gustave_Flaubert) |
+| quote-105 | 列夫·托尔斯泰 | 战争与和平 | [来源](https://en.wikiquote.org/wiki/Leo_Tolstoy) |
+| quote-106 | 拉宾德拉纳特·泰戈尔 | 飞鸟集 | [来源](https://en.wikiquote.org/wiki/Rabindranath_Tagore) |
+| quote-107 | 哈利勒·纪伯伦 | 先知·工作 | [来源](https://www.gutenberg.org/cache/epub/58585/pg58585.txt) |
+| quote-108 | 爱比克泰德 | 谈话录·第三卷第二十三章 | [来源](https://en.wikiquote.org/wiki/Epictetus) |
+| quote-109 | 塞涅卡 | 道德书简·第一封 | [来源](https://en.wikiquote.org/wiki/Seneca_the_Younger) |
+| quote-110 | 亚里士多德 | 形而上学·第一卷 | [来源](https://en.wikiquote.org/wiki/Aristotle) |
+| quote-111 | 柏拉图 | 理想国·第二卷 | [来源](https://en.wikiquote.org/wiki/Plato) |
+| quote-112 | 伊壁鸠鲁 | 致美诺寇的信 | [来源](https://en.wikiquote.org/wiki/Epicurus) |
+| quote-115 | 卡尔·萨根 | 为何我们需要理解科学 | [来源](https://en.wikiquote.org/wiki/Carl_Sagan) |
+| quote-116 | 蕾切尔·卡森 | 惊奇之心 | [来源](https://en.wikiquote.org/wiki/Rachel_Carson) |
+| quote-117 | 海伦·凯勒 | 乐观 | [来源](https://en.wikiquote.org/wiki/Helen_Keller) |
+| quote-119 | 埃莉诺·罗斯福 | 我的一天·1936年1月8日 | [来源](https://en.wikiquote.org/wiki/Eleanor_Roosevelt) |
+| quote-120 | 伊迪丝·华顿 | 扎金索斯的维萨里 | [来源](https://en.wikiquote.org/wiki/Edith_Wharton) |
+| quote-121 | 薇拉·凯瑟 | 大主教之死 | [来源](https://en.wikiquote.org/wiki/Willa_Cather) |
+| quote-123 | 罗伯特·弗罗斯特 | 仆人中的仆人 | [来源](https://en.wikiquote.org/wiki/Robert_Frost) |
+| quote-126 | 奥克塔维娅·巴特勒 | 播种者寓言 | [来源](https://en.wikiquote.org/wiki/Octavia_E._Butler) |
+| quote-127 | 詹姆斯·鲍德温 | 尽可能多的真实 | [来源](https://en.wikiquote.org/wiki/James_Baldwin) |
+| quote-128 | 佐拉·尼尔·赫斯顿 | 他们眼望上苍 | [来源](https://en.wikiquote.org/wiki/Zora_Neale_Hurston) |
+| quote-129 | 维斯瓦娃·辛波丝卡 | 诗人与世界·诺贝尔演讲 | [来源](https://en.wikiquote.org/wiki/Wis%C5%82awa_Szymborska) |
+| quote-131 | 切萨雷·帕韦塞 | 生活的技艺 | [来源](https://en.wikiquote.org/wiki/Cesare_Pavese) |
+| quote-132 | 沃尔特·惠特曼 | 开阔道路之歌 | [来源](https://www.gutenberg.org/cache/epub/1322/pg1322.txt) |
+| quote-133 | 艾米莉·狄金森 | 灵魂应当总是虚掩着门（狄金森诗集） | [来源](https://www.gutenberg.org/cache/epub/12242/pg12242.txt) |
+| quote-135 | 爱比克泰德 | 谈话录·第一卷第十五章 | [来源](https://en.wikiquote.org/wiki/Epictetus) |
+| quote-137 | 罗伯特·勃朗宁 | 安德烈亚·德尔·萨托 | [来源](https://en.wikiquote.org/wiki/Robert_Browning) |
+| quote-138 | 约翰·缪尔 | 我们的国家公园 | [来源](https://en.wikiquote.org/wiki/John_Muir) |
+| quote-139 | 托马斯·杰斐逊 | 致约翰·亚当斯的信·1815年6月10日 | [来源](https://en.wikiquote.org/wiki/Thomas_Jefferson) |
+| quote-141 | 威廉·巴特勒·叶芝 | 责任·卷首题词 | [来源](https://en.wikiquote.org/wiki/William_Butler_Yeats) |
+| quote-143 | 温德尔·贝里 | 宣言：疯狂农夫解放阵线 | [来源](https://en.wikiquote.org/wiki/Wendell_Berry) |
+| quote-146 | 华莱士·史蒂文斯 | 最高虚构笔记 | [来源](https://en.wikiquote.org/wiki/Wallace_Stevens) |
+| quote-147 | 伊丽莎白·毕肖普 | 加油站 | [来源](https://en.wikiquote.org/wiki/Elizabeth_Bishop) |
+| quote-148 | 费尔南多·佩索阿 | 欲求伟大，就完整地成为自己（里卡多·雷斯） | [来源](https://en.wikiquote.org/wiki/Fernando_Pessoa) |
+| quote-149 | 安东尼奥·马查多 | 箴言与歌·第二十九首 | [来源](https://en.wikiquote.org/wiki/Antonio_Machado) |
+| quote-153 | 道格拉斯·亚当斯 | 灵魂漫长的黑暗茶点时间 | [来源](https://en.wikiquote.org/wiki/Douglas_Adams) |
+| quote-163 | 苏斯博士 | 老雷斯的故事 | [来源](https://en.wikiquote.org/wiki/Dr._Seuss) |
+| quote-165 | 埃尔文·布鲁克斯·怀特 | 夏洛的网 | [来源](https://en.wikiquote.org/wiki/E._B._White) |
+| quote-167 | 刘易斯·卡罗尔 | 爱丽丝镜中奇遇 | [来源](https://www.gutenberg.org/cache/epub/12/pg12.txt) |
+| quote-168 | J. R. R. 托尔金 | 魔戒·护戒同盟 | [来源](https://en.wikiquote.org/wiki/The_Fellowship_of_the_Ring) |
+| quote-170 | 莱曼·弗兰克·鲍姆 | 绿野仙踪 | [来源](https://en.wikiquote.org/wiki/L._Frank_Baum) |
+| quote-171 | 路易莎·梅·奥尔科特 | 小妇人 | [来源](https://en.wikiquote.org/wiki/Louisa_May_Alcott) |
+| quote-172 | 简·奥斯汀 | 傲慢与偏见 | [来源](https://en.wikiquote.org/wiki/Jane_Austen) |
+| quote-173 | 夏洛蒂·勃朗特 | 简·爱 | [来源](https://en.wikiquote.org/wiki/Charlotte_Bront%C3%AB) |
+| quote-174 | 艾米莉·勃朗特 | 诗节（Stanzas） | [来源](https://en.wikiquote.org/wiki/Emily_Bront%C3%AB) |
+| quote-176 | 哈利勒·纪伯伦 | 先知·欢乐与悲伤 | [来源](https://www.gutenberg.org/cache/epub/58585/pg58585.txt) |
+| quote-177 | 埃莉诺·罗斯福 | 生活教会我 | [来源](https://en.wikiquote.org/wiki/Eleanor_Roosevelt) |
+| quote-179 | 罗伯特·弗罗斯特 | 罗伯特·弗罗斯特的秘密（访谈） | [来源](https://en.wikiquote.org/wiki/Robert_Frost) |
+| quote-181 | 贝尔·胡克斯 | 反叛的文化 | [来源](https://en.wikiquote.org/wiki/Bell_hooks) |
+| quote-184 | 琼·狄迪恩 | 白色相簿 | [来源](https://en.wikiquote.org/wiki/Joan_Didion) |
+| quote-185 | 安妮·迪拉德 | 写作生涯 | [来源](https://en.wikiquote.org/wiki/Annie_Dillard) |
+| quote-186 | 芭芭拉·金索沃 | 动物之梦 | [来源](https://en.wikiquote.org/wiki/Barbara_Kingsolver) |
+| quote-190 | 苏珊·凯恩 | 关于内向者的访谈（2016） | [来源](https://en.wikiquote.org/wiki/Susan_Cain) |
+| quote-198 | 约翰·罗斯金 | 给这最后来的 | [来源](https://en.wikiquote.org/wiki/John_Ruskin) |
+| quote-199 | 威廉·詹姆斯 | 心理学原理 | [来源](https://en.wikiquote.org/wiki/William_James) |
+| quote-200 | 米歇尔·德·蒙田 | 论独处 | [来源](https://en.wikiquote.org/wiki/Michel_de_Montaigne) |
+| quote-208 | 拉尔夫·沃尔多·爱默生 | 社会与孤独 | [来源](https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson) |
+| quote-209 | J. R. R. 托尔金 | 霍比特人 | [来源](https://en.wikiquote.org/wiki/The_Hobbit) |
+| quote-212 | 约翰·济慈 | 致乔治和乔治安娜·济慈的信 | [来源](https://en.wikiquote.org/wiki/John_Keats) |
+| quote-216 | 马可·奥勒留 | 沉思录 | [来源](https://en.wikiquote.org/wiki/Marcus_Aurelius) |
+| quote-220 | 约翰·缪尔 | 致妹妹萨拉的信·1873年9月3日 | [来源](https://en.wikiquote.org/wiki/John_Muir) |
+| quote-221 | 艾米莉·狄金森 | 如果我能阻止一颗心破碎 | [来源](https://en.wikiquote.org/wiki/Emily_Dickinson) |
+| quote-222 | 尼尔·盖曼 | 睡魔·你的游戏 | [来源](https://en.wikiquote.org/wiki/Neil_Gaiman) |
+| quote-223 | 布琳·布朗 | 关于归属感的访谈 | [来源](https://en.wikiquote.org/wiki/Bren%C3%A9_Brown) |
+| quote-224 | 布琳·布朗 | 华盛顿邮报访谈·2012年10月 | [来源](https://en.wikiquote.org/wiki/Bren%C3%A9_Brown) |
+| quote-225 | 卡尔·罗杰斯 | 论人的成长 | [来源](https://en.wikiquote.org/wiki/Carl_Rogers) |
+| quote-226 | 埃里希·弗洛姆 | 为自己的人 | [来源](https://en.wikiquote.org/wiki/Erich_Fromm) |

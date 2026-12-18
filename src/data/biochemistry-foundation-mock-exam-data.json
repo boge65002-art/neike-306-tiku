@@ -1,0 +1,3349 @@
+{
+  "meta": {
+    "title": "基础强化摸底考试·生化",
+    "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+    "sourcePages": 28,
+    "answerNote": "答案依据用户提供的答案图；每题附解析、讲义要点和对应讲义原页。",
+    "groupCount": 22,
+    "stemCount": 22,
+    "lectureCount": 14
+  },
+  "groups": [
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q017",
+      "page": 3,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "17",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第17题 · 生化 蛋白质",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "foundation-biochemistry-08"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "在三级结构的基础上进一步折叠而成"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "分子中必定含有辅因子"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "依赖肽键维系 稳定性"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "一定由两条或两条以上的多肽链组成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "sourceQuestion": 17,
+          "sourcePage": 3,
+          "text": "蛋白质分子中四级结构的特征是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-08",
+          "explanation": "正确答案：D（一定由两条或两条以上的多肽链组成）。\n\nD：四级结构指两条或以上具有各自三级结构的亚基按一定方式聚合。A把三级结构再折叠误当四级结构；B不一定含辅因子；C亚基间主要由非共价作用维持，不靠肽键把亚基连接。",
+          "knowledgeConnections": [
+            "三级结构描述一条多肽链整体构象；四级结构描述亚基间空间排列和相互作用。",
+            "血红蛋白有四级结构，肌红蛋白为单链、没有四级结构。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-08",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 67,
+              "pageLabel": "带导图合集 · PDF第67页",
+              "title": "生化带导图合集 · PDF第67页",
+              "image": "site-assets/biochemistry-collection/page-067.avif",
+              "questionNumbers": [
+                17
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "三级结构描述一条多肽链整体构象；四级结构描述亚基间空间排列和相互作用。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "三级结构描述一条多肽链整体构象；四级结构描述亚基间空间排列和相互作用。",
+        "血红蛋白有四级结构，肌红蛋白为单链、没有四级结构。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-08",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 67,
+        "pageLabel": "带导图合集 · PDF第67页",
+        "title": "生化带导图合集 · PDF第67页",
+        "image": "site-assets/biochemistry-collection/page-067.avif",
+        "questionNumbers": [
+          17
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "三级结构描述一条多肽链整体构象；四级结构描述亚基间空间排列和相互作用。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-08",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 67,
+          "pageLabel": "带导图合集 · PDF第67页",
+          "title": "生化带导图合集 · PDF第67页",
+          "image": "site-assets/biochemistry-collection/page-067.avif",
+          "questionNumbers": [
+            17
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "三级结构描述一条多肽链整体构象；四级结构描述亚基间空间排列和相互作用。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q018",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "18",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第18题 · 生化 核酸",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "正超螺旋"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "负超螺旋"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Z 型双螺旋"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "α-螺旋"
+        }
+      ],
+      "stems": [
+        {
+          "number": 18,
+          "sourceQuestion": 18,
+          "sourcePage": 4,
+          "text": "DNA 在自然条件下的主要存在形式是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-15",
+          "explanation": "正确答案：B（负超螺旋）。\n\nB：自然条件下DNA多呈负超螺旋，有利于局部解链及复制、转录。A正超螺旋是过度缠绕；C Z型是特定条件下的左手双螺旋；D α螺旋主要是蛋白质二级结构形式。",
+          "knowledgeConnections": [
+            "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。",
+            "拓扑异构酶调节超螺旋，参与复制和转录中的拓扑应力解除。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-15",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 121,
+              "pageLabel": "带导图合集 · PDF第121页",
+              "lectureNumber": 15,
+              "title": "生化带导图合集 · PDF第121页",
+              "image": "site-assets/biochemistry-collection/page-121.avif",
+              "questionNumbers": [
+                18
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-15",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 122,
+              "pageLabel": "带导图合集 · PDF第122页",
+              "lectureNumber": 15,
+              "title": "生化带导图合集 · PDF第122页",
+              "image": "site-assets/biochemistry-collection/page-122.avif",
+              "questionNumbers": [
+                18
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。",
+        "拓扑异构酶调节超螺旋，参与复制和转录中的拓扑应力解除。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-15",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 121,
+        "pageLabel": "带导图合集 · PDF第121页",
+        "lectureNumber": 15,
+        "title": "生化带导图合集 · PDF第121页",
+        "image": "site-assets/biochemistry-collection/page-121.avif",
+        "questionNumbers": [
+          18
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-15",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 121,
+          "pageLabel": "带导图合集 · PDF第121页",
+          "lectureNumber": 15,
+          "title": "生化带导图合集 · PDF第121页",
+          "image": "site-assets/biochemistry-collection/page-121.avif",
+          "questionNumbers": [
+            18
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-15",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 122,
+          "pageLabel": "带导图合集 · PDF第122页",
+          "lectureNumber": 15,
+          "title": "生化带导图合集 · PDF第122页",
+          "image": "site-assets/biochemistry-collection/page-122.avif",
+          "questionNumbers": [
+            18
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "DNA二级结构与高级结构分开：B型双螺旋与负超螺旋不是同一层级概念。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q019",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "19",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第19题 · 生化 酶",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "酶与维生素",
+      "lectureIds": [
+        "foundation-biochemistry-12"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "载体的作用"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "维持酶的空间构象"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "促进中间复合物形成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "提供必需基团"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "sourceQuestion": 19,
+          "sourcePage": 4,
+          "text": "辅酶在酶促反应中的作用是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-12",
+          "explanation": "正确答案：A（载体的作用）。\n\nA：辅酶在反应中转移电子、质子或特定化学基团，起载体作用。B稳定蛋白构象、C促复合物形成不是辅酶的核心概括；D酶必需基团通常是酶蛋白的化学基团，不应与辅酶承担的基团转移混同。",
+          "knowledgeConnections": [
+            "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。",
+            "NAD⁺/NADP⁺载氢，CoA转移酰基，磷酸吡哆醛参与氨基酸代谢。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-12",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 94,
+              "pageLabel": "带导图合集 · PDF第94页",
+              "lectureNumber": 12,
+              "title": "生化带导图合集 · PDF第94页",
+              "image": "site-assets/biochemistry-collection/page-094.avif",
+              "questionNumbers": [
+                19
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-12",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 107,
+              "pageLabel": "带导图合集 · PDF第107页",
+              "lectureNumber": 13,
+              "title": "生化带导图合集 · PDF第107页",
+              "image": "site-assets/biochemistry-collection/page-107.avif",
+              "questionNumbers": [
+                19
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。",
+        "NAD⁺/NADP⁺载氢，CoA转移酰基，磷酸吡哆醛参与氨基酸代谢。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-12",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 94,
+        "pageLabel": "带导图合集 · PDF第94页",
+        "lectureNumber": 12,
+        "title": "生化带导图合集 · PDF第94页",
+        "image": "site-assets/biochemistry-collection/page-094.avif",
+        "questionNumbers": [
+          19
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-12",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 94,
+          "pageLabel": "带导图合集 · PDF第94页",
+          "lectureNumber": 12,
+          "title": "生化带导图合集 · PDF第94页",
+          "image": "site-assets/biochemistry-collection/page-094.avif",
+          "questionNumbers": [
+            19
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-12",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 107,
+          "pageLabel": "带导图合集 · PDF第107页",
+          "lectureNumber": 13,
+          "title": "生化带导图合集 · PDF第107页",
+          "image": "site-assets/biochemistry-collection/page-107.avif",
+          "questionNumbers": [
+            19
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "辅酶结合较疏松、可在不同酶之间转移；辅基与酶结合较紧。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q020",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "20",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第20题 · 生化 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "糖代谢与生物氧化",
+      "lectureIds": [
+        "foundation-biochemistry-01"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "丙酮酸"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "草酰乙酸"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "葡糖-6-磷酸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "磷酸二羟丙酮"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "sourceQuestion": 20,
+          "sourcePage": 4,
+          "text": "联系糖、脂代谢的重要枢纽物质是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-01",
+          "explanation": "正确答案：D（磷酸二羟丙酮）。\n\nD：磷酸二羟丙酮可还原为3-磷酸甘油，形成甘油三酯的甘油骨架，直接连接糖代谢与脂肪合成。A丙酮酸、B草酰乙酸也参与多途径，但不是题目所指甘油骨架的连接点；C葡糖-6-磷酸主要是糖代谢分支点。",
+          "knowledgeConnections": [
+            "糖酵解磷酸二羟丙酮→3-磷酸甘油→甘油三酯。",
+            "脂肪组织甘油激酶活性低，甘油骨架主要依赖葡萄糖代谢。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-01",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 43,
+              "pageLabel": "带导图合集 · PDF第43页",
+              "lectureNumber": 6,
+              "title": "生化带导图合集 · PDF第43页",
+              "image": "site-assets/biochemistry-collection/page-043.avif",
+              "questionNumbers": [
+                20
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "糖酵解磷酸二羟丙酮→3-磷酸甘油→甘油三酯。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "糖酵解磷酸二羟丙酮→3-磷酸甘油→甘油三酯。",
+        "脂肪组织甘油激酶活性低，甘油骨架主要依赖葡萄糖代谢。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-01",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 43,
+        "pageLabel": "带导图合集 · PDF第43页",
+        "lectureNumber": 6,
+        "title": "生化带导图合集 · PDF第43页",
+        "image": "site-assets/biochemistry-collection/page-043.avif",
+        "questionNumbers": [
+          20
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "糖酵解磷酸二羟丙酮→3-磷酸甘油→甘油三酯。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-01",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 43,
+          "pageLabel": "带导图合集 · PDF第43页",
+          "lectureNumber": 6,
+          "title": "生化带导图合集 · PDF第43页",
+          "image": "site-assets/biochemistry-collection/page-043.avif",
+          "questionNumbers": [
+            20
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "糖酵解磷酸二羟丙酮→3-磷酸甘油→甘油三酯。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q021",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "21",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第21题 · 生化 血浆脂蛋白",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "脂代谢",
+      "lectureIds": [
+        "foundation-biochemistry-04"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "脂蛋白脂肪酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "HMG-CoA 还原酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "apoB 受体 100"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "apoB 48"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "sourceQuestion": 21,
+          "sourcePage": 4,
+          "text": "血浆乳糜微粒含量增高时，最可能发生缺陷的是",
+          "sharedText": null,
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-04",
+          "explanation": "正确答案：A（脂蛋白脂肪酶）。\n\nA：LPL水解乳糜微粒、VLDL中的甘油三酯，缺陷时CM清除受阻。B HMG-CoA还原酶参与胆固醇合成；C apoB100受体主要识别LDL等；D apoB48为CM组装所需，缺陷通常不能解释CM在血浆堆积。",
+          "knowledgeConnections": [
+            "CM运输外源性甘油三酯，VLDL运输内源性甘油三酯。",
+            "apoCⅡ激活LPL；apoAⅠ激活LCAT，分别针对甘油三酯水解与胆固醇酯化。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-04",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 33,
+              "pageLabel": "带导图合集 · PDF第33页",
+              "lectureNumber": 4,
+              "title": "生化带导图合集 · PDF第33页",
+              "image": "site-assets/biochemistry-collection/page-033.avif",
+              "questionNumbers": [
+                21
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "CM运输外源性甘油三酯，VLDL运输内源性甘油三酯。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "CM运输外源性甘油三酯，VLDL运输内源性甘油三酯。",
+        "apoCⅡ激活LPL；apoAⅠ激活LCAT，分别针对甘油三酯水解与胆固醇酯化。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-04",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 33,
+        "pageLabel": "带导图合集 · PDF第33页",
+        "lectureNumber": 4,
+        "title": "生化带导图合集 · PDF第33页",
+        "image": "site-assets/biochemistry-collection/page-033.avif",
+        "questionNumbers": [
+          21
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "CM运输外源性甘油三酯，VLDL运输内源性甘油三酯。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-04",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 33,
+          "pageLabel": "带导图合集 · PDF第33页",
+          "lectureNumber": 4,
+          "title": "生化带导图合集 · PDF第33页",
+          "image": "site-assets/biochemistry-collection/page-033.avif",
+          "questionNumbers": [
+            21
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "CM运输外源性甘油三酯，VLDL运输内源性甘油三酯。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q022",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "22",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第22题 · 生化 氨基酸代谢 & 氨基酸",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "foundation-biochemistry-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "VitB₁、VitB₂"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "VitB₂、VitB₆"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "VitB₆、VitB₁₂"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "VitB₆、VitPP"
+        }
+      ],
+      "stems": [
+        {
+          "number": 22,
+          "sourceQuestion": 22,
+          "sourcePage": 4,
+          "text": "参与氨基酸联合脱氨基作用的维生素有",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-07",
+          "explanation": "正确答案：D（VitB₆、VitPP）。转氨酶的辅因子是磷酸吡哆醛（VitB₆）。L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。",
+          "knowledgeConnections": [
+            "转氨酶的辅因子是磷酸吡哆醛（VitB₆）。",
+            "L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-07",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 54,
+              "pageLabel": "带导图合集 · PDF第54页",
+              "lectureNumber": 7,
+              "title": "生化带导图合集 · PDF第54页",
+              "image": "site-assets/biochemistry-collection/page-054.avif",
+              "questionNumbers": [
+                22
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。"
+              ]
+            },
+            {
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 105,
+              "pageLabel": "带导图合集 · PDF第105页",
+              "title": "生化带导图合集 · PDF第105页 · 维生素",
+              "image": "site-assets/biochemistry-collection/page-105.avif",
+              "lectureId": "lecture-13",
+              "lectureNumber": 13,
+              "questionNumbers": [
+                22
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "转氨酶的辅因子是磷酸吡哆醛（VitB₆）。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "转氨酶的辅因子是磷酸吡哆醛（VitB₆）。",
+        "L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-07",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 54,
+        "pageLabel": "带导图合集 · PDF第54页",
+        "lectureNumber": 7,
+        "title": "生化带导图合集 · PDF第54页",
+        "image": "site-assets/biochemistry-collection/page-054.avif",
+        "questionNumbers": [
+          22
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-07",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 54,
+          "pageLabel": "带导图合集 · PDF第54页",
+          "lectureNumber": 7,
+          "title": "生化带导图合集 · PDF第54页",
+          "image": "site-assets/biochemistry-collection/page-054.avif",
+          "questionNumbers": [
+            22
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "L-谷氨酸脱氢酶可用NAD或NADP作辅因子，两者均含VitPP。"
+          ]
+        },
+        {
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 105,
+          "pageLabel": "带导图合集 · PDF第105页",
+          "title": "生化带导图合集 · PDF第105页 · 维生素",
+          "image": "site-assets/biochemistry-collection/page-105.avif",
+          "lectureId": "lecture-13",
+          "lectureNumber": 13,
+          "questionNumbers": [
+            22
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "转氨酶的辅因子是磷酸吡哆醛（VitB₆）。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q023",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "23",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第23题 · 生化 DNA的合成",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "呈半不连续性"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "冈崎片段较短"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "复制子同步激活"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "需 PCNA 辅助"
+        }
+      ],
+      "stems": [
+        {
+          "number": 23,
+          "sourceQuestion": 23,
+          "sourcePage": 4,
+          "text": "以下关于真核生物染色体 DNA 复制特点的叙述，错误的是",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-16",
+          "explanation": "正确答案：C（复制子同步激活）。\n\nC：真核染色体有多个复制子，其激活有时间先后，并非全部同步。A前导链连续、随从链不连续；B真核冈崎片段较短；D PCNA作为滑动夹辅助聚合酶持续合成，均正确。",
+          "knowledgeConnections": [
+            "真核多起点、多复制子，提高长染色体复制效率。",
+            "半不连续性来自两条模板反向平行，而DNA聚合酶只沿5′→3′延长。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-16",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 133,
+              "pageLabel": "带导图合集 · PDF第133页",
+              "lectureNumber": 16,
+              "title": "生化带导图合集 · PDF第133页",
+              "image": "site-assets/biochemistry-collection/page-133.avif",
+              "questionNumbers": [
+                23
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "真核多起点、多复制子，提高长染色体复制效率。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-16",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 139,
+              "pageLabel": "带导图合集 · PDF第139页",
+              "lectureNumber": 16,
+              "title": "生化带导图合集 · PDF第139页",
+              "image": "site-assets/biochemistry-collection/page-139.avif",
+              "questionNumbers": [
+                23
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "真核多起点、多复制子，提高长染色体复制效率。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "真核多起点、多复制子，提高长染色体复制效率。",
+        "半不连续性来自两条模板反向平行，而DNA聚合酶只沿5′→3′延长。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-16",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 133,
+        "pageLabel": "带导图合集 · PDF第133页",
+        "lectureNumber": 16,
+        "title": "生化带导图合集 · PDF第133页",
+        "image": "site-assets/biochemistry-collection/page-133.avif",
+        "questionNumbers": [
+          23
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "真核多起点、多复制子，提高长染色体复制效率。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-16",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 133,
+          "pageLabel": "带导图合集 · PDF第133页",
+          "lectureNumber": 16,
+          "title": "生化带导图合集 · PDF第133页",
+          "image": "site-assets/biochemistry-collection/page-133.avif",
+          "questionNumbers": [
+            23
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "真核多起点、多复制子，提高长染色体复制效率。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-16",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 139,
+          "pageLabel": "带导图合集 · PDF第139页",
+          "lectureNumber": 16,
+          "title": "生化带导图合集 · PDF第139页",
+          "image": "site-assets/biochemistry-collection/page-139.avif",
+          "questionNumbers": [
+            23
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "真核多起点、多复制子，提高长染色体复制效率。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q024",
+      "page": 4,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "24",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第24题 · 生化 转录",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "45S rRNA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "tRNA"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "piRNA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "DNApol Ⅲ"
+        }
+      ],
+      "stems": [
+        {
+          "number": 24,
+          "sourceQuestion": 24,
+          "sourcePage": 4,
+          "text": "具有Ⅲ类启动子的基因能编码",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-17",
+          "explanation": "正确答案：B（tRNA）。\n\nB：Ⅲ类启动子由RNA聚合酶Ⅲ识别，主要转录tRNA及5S rRNA。A45S rRNA由RNA聚合酶Ⅰ转录；C piRNA不是此经典归类；D DNA聚合酶Ⅲ是原核复制酶，其蛋白编码不属于本题真核RNA聚合酶Ⅲ产物。",
+          "knowledgeConnections": [
+            "RNApolⅠ：45S rRNA；Ⅱ：hnRNA及多种非编码RNA；Ⅲ：tRNA、5S rRNA。",
+            "45S前体加工形成18S、5.8S、28S rRNA，5S rRNA另行转录。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-17",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 150,
+              "pageLabel": "带导图合集 · PDF第150页",
+              "lectureNumber": 17,
+              "title": "生化带导图合集 · PDF第150页",
+              "image": "site-assets/biochemistry-collection/page-150.avif",
+              "questionNumbers": [
+                24
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "RNApolⅠ：45S rRNA；Ⅱ：hnRNA及多种非编码RNA；Ⅲ：tRNA、5S rRNA。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "RNApolⅠ：45S rRNA；Ⅱ：hnRNA及多种非编码RNA；Ⅲ：tRNA、5S rRNA。",
+        "45S前体加工形成18S、5.8S、28S rRNA，5S rRNA另行转录。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-17",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 150,
+        "pageLabel": "带导图合集 · PDF第150页",
+        "lectureNumber": 17,
+        "title": "生化带导图合集 · PDF第150页",
+        "image": "site-assets/biochemistry-collection/page-150.avif",
+        "questionNumbers": [
+          24
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "RNApolⅠ：45S rRNA；Ⅱ：hnRNA及多种非编码RNA；Ⅲ：tRNA、5S rRNA。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-17",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 150,
+          "pageLabel": "带导图合集 · PDF第150页",
+          "lectureNumber": 17,
+          "title": "生化带导图合集 · PDF第150页",
+          "image": "site-assets/biochemistry-collection/page-150.avif",
+          "questionNumbers": [
+            24
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "RNApolⅠ：45S rRNA；Ⅱ：hnRNA及多种非编码RNA；Ⅲ：tRNA、5S rRNA。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q025",
+      "page": 5,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "25",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第25题 · 生化 转录",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "使 RNA 形成茎环或发夹结构"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "结合 RNA polyC 碱基"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "释放结合在启动子上的 RNA 聚合酶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "参与真核生物转录的终止过程"
+        }
+      ],
+      "stems": [
+        {
+          "number": 25,
+          "sourceQuestion": 25,
+          "sourcePage": 5,
+          "text": "ρ 因子的功能是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-17",
+          "explanation": "正确答案：B（结合 RNA polyC 碱基）。\n\nB：ρ因子结合新生RNA富C、少G序列，利用ATP沿RNA移动而促终止。A发夹结构主要是非ρ依赖终止的结构；C辨认启动子和起始释放应联系σ因子；Dρ参与原核而非真核转录终止。",
+          "knowledgeConnections": [
+            "原核转录终止分ρ依赖和非ρ依赖两类。",
+            "σ因子辨认启动子、ρ因子参与终止，二者作用阶段不同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-17",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 148,
+              "pageLabel": "带导图合集 · PDF第148页",
+              "lectureNumber": 17,
+              "title": "生化带导图合集 · PDF第148页",
+              "image": "site-assets/biochemistry-collection/page-148.avif",
+              "questionNumbers": [
+                25
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "原核转录终止分ρ依赖和非ρ依赖两类。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-17",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 149,
+              "pageLabel": "带导图合集 · PDF第149页",
+              "lectureNumber": 17,
+              "title": "生化带导图合集 · PDF第149页",
+              "image": "site-assets/biochemistry-collection/page-149.avif",
+              "questionNumbers": [
+                25
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "原核转录终止分ρ依赖和非ρ依赖两类。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "原核转录终止分ρ依赖和非ρ依赖两类。",
+        "σ因子辨认启动子、ρ因子参与终止，二者作用阶段不同。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-17",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 148,
+        "pageLabel": "带导图合集 · PDF第148页",
+        "lectureNumber": 17,
+        "title": "生化带导图合集 · PDF第148页",
+        "image": "site-assets/biochemistry-collection/page-148.avif",
+        "questionNumbers": [
+          25
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "原核转录终止分ρ依赖和非ρ依赖两类。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-17",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 148,
+          "pageLabel": "带导图合集 · PDF第148页",
+          "lectureNumber": 17,
+          "title": "生化带导图合集 · PDF第148页",
+          "image": "site-assets/biochemistry-collection/page-148.avif",
+          "questionNumbers": [
+            25
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "原核转录终止分ρ依赖和非ρ依赖两类。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-17",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 149,
+          "pageLabel": "带导图合集 · PDF第149页",
+          "lectureNumber": 17,
+          "title": "生化带导图合集 · PDF第149页",
+          "image": "site-assets/biochemistry-collection/page-149.avif",
+          "questionNumbers": [
+            25
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "原核转录终止分ρ依赖和非ρ依赖两类。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q026",
+      "page": 5,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "26",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第26题 · 生化 基因表达调控",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "形成茎-环结构"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "组蛋白泛素化修饰"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "对核酸酶不敏感"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "CpG 岛甲基化活跃"
+        }
+      ],
+      "stems": [
+        {
+          "number": 26,
+          "sourceQuestion": 26,
+          "sourcePage": 5,
+          "text": "活性基因染色质结构的变化有",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-19",
+          "explanation": "正确答案：B（组蛋白泛素化修饰）。\n\nB：讲义将组蛋白泛素化等修饰列为活性染色质相关变化。A茎环是核酸局部结构，不是此处染色质开放的特征；C活性染色质对核酸酶更敏感；D CpG岛高甲基化通常使转录受抑。",
+          "knowledgeConnections": [
+            "染色质开放有利于转录装置接近DNA。",
+            "DNA甲基化和组蛋白修饰须区分：不同位点修饰的转录效应可不同，不可一概等同激活。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-19",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 172,
+              "pageLabel": "带导图合集 · PDF第172页",
+              "lectureNumber": 19,
+              "title": "生化带导图合集 · PDF第172页",
+              "image": "site-assets/biochemistry-collection/page-172.avif",
+              "questionNumbers": [
+                26
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "染色质开放有利于转录装置接近DNA。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "染色质开放有利于转录装置接近DNA。",
+        "DNA甲基化和组蛋白修饰须区分：不同位点修饰的转录效应可不同，不可一概等同激活。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-19",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 172,
+        "pageLabel": "带导图合集 · PDF第172页",
+        "lectureNumber": 19,
+        "title": "生化带导图合集 · PDF第172页",
+        "image": "site-assets/biochemistry-collection/page-172.avif",
+        "questionNumbers": [
+          26
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "染色质开放有利于转录装置接近DNA。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-19",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 172,
+          "pageLabel": "带导图合集 · PDF第172页",
+          "lectureNumber": 19,
+          "title": "生化带导图合集 · PDF第172页",
+          "image": "site-assets/biochemistry-collection/page-172.avif",
+          "questionNumbers": [
+            26
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "染色质开放有利于转录装置接近DNA。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q027",
+      "page": 5,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "27",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第27题 · 生化 小基因",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "质粒"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "噬菌体"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "人类 DNA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "逆转录病毒"
+        }
+      ],
+      "stems": [
+        {
+          "number": 27,
+          "sourceQuestion": 27,
+          "sourcePage": 5,
+          "text": "用于基因治疗较为理想的载体是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-14",
+          "explanation": "正确答案：D（逆转录病毒）。\n\nD：按讲义基因治疗载体比较，逆转录病毒可高效导入并整合外源基因。A质粒是常用重组载体但转导特点不同；B噬菌体主要用于细菌系统；C人类DNA本身不具备完整载体递送功能。",
+          "knowledgeConnections": [
+            "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+            "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-14",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 111,
+              "pageLabel": "带导图合集 · PDF第111页",
+              "title": "生化带导图合集 · PDF第111页",
+              "image": "site-assets/biochemistry-collection/page-111.avif",
+              "questionNumbers": [
+                27
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+                "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-14",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 141,
+              "pageLabel": "带导图合集 · PDF第141页",
+              "title": "生化带导图合集 · PDF第141页",
+              "image": "site-assets/biochemistry-collection/page-141.avif",
+              "questionNumbers": [
+                27
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+                "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+        "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-14",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 111,
+        "pageLabel": "带导图合集 · PDF第111页",
+        "title": "生化带导图合集 · PDF第111页",
+        "image": "site-assets/biochemistry-collection/page-111.avif",
+        "questionNumbers": [
+          27
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+          "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-14",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 111,
+          "pageLabel": "带导图合集 · PDF第111页",
+          "title": "生化带导图合集 · PDF第111页",
+          "image": "site-assets/biochemistry-collection/page-111.avif",
+          "questionNumbers": [
+            27
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+            "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-14",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 141,
+          "pageLabel": "带导图合集 · PDF第141页",
+          "title": "生化带导图合集 · PDF第141页",
+          "image": "site-assets/biochemistry-collection/page-141.avif",
+          "questionNumbers": [
+            27
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "逆转录病毒RNA先逆转录为DNA，再形成可整合的双链DNA。",
+            "基因重组的克隆载体与基因治疗递送载体用途不同；整合也须联系插入突变风险。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q028",
+      "page": 5,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "28",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第28题 · 生化 蛋白质",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "foundation-biochemistry-08"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "透析"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "盐析"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "超速离心"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "凝胶过滤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 28,
+          "sourceQuestion": 28,
+          "sourcePage": 5,
+          "text": "以下蛋白质分离和纯化的方法与另外的方法原理不同的是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-08",
+          "explanation": "正确答案：B（盐析）。\n\nB：盐析利用蛋白质溶解度随盐浓度变化而沉淀。A透析利用分子大小及膜通透性；C超速离心主要利用沉降差异；D凝胶过滤按分子大小分离，故盐析与其余按大小/物理迁移差异的方式不同。",
+          "knowledgeConnections": [
+            "低盐可盐溶，高盐破坏水化层并降低溶解度而盐析。",
+            "盐析一般不必然使蛋白变性，纯化与变性不能混同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-08",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 69,
+              "pageLabel": "带导图合集 · PDF第69页",
+              "title": "生化带导图合集 · PDF第69页",
+              "image": "site-assets/biochemistry-collection/page-069.avif",
+              "questionNumbers": [
+                28
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "低盐可盐溶，高盐破坏水化层并降低溶解度而盐析。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-08",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 74,
+              "pageLabel": "带导图合集 · PDF第74页",
+              "title": "生化带导图合集 · PDF第74页",
+              "image": "site-assets/biochemistry-collection/page-074.avif",
+              "questionNumbers": [
+                28
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "盐析一般不必然使蛋白变性，纯化与变性不能混同。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "低盐可盐溶，高盐破坏水化层并降低溶解度而盐析。",
+        "盐析一般不必然使蛋白变性，纯化与变性不能混同。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-08",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 69,
+        "pageLabel": "带导图合集 · PDF第69页",
+        "title": "生化带导图合集 · PDF第69页",
+        "image": "site-assets/biochemistry-collection/page-069.avif",
+        "questionNumbers": [
+          28
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "低盐可盐溶，高盐破坏水化层并降低溶解度而盐析。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-08",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 69,
+          "pageLabel": "带导图合集 · PDF第69页",
+          "title": "生化带导图合集 · PDF第69页",
+          "image": "site-assets/biochemistry-collection/page-069.avif",
+          "questionNumbers": [
+            28
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "低盐可盐溶，高盐破坏水化层并降低溶解度而盐析。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-08",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 74,
+          "pageLabel": "带导图合集 · PDF第74页",
+          "title": "生化带导图合集 · PDF第74页",
+          "image": "site-assets/biochemistry-collection/page-074.avif",
+          "questionNumbers": [
+            28
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "盐析一般不必然使蛋白变性，纯化与变性不能混同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q120",
+      "page": 21,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "120",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第120题 · 生化 氧化磷酸化",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "糖代谢与生物氧化",
+      "lectureIds": [
+        "foundation-biochemistry-02"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "异柠檬酸脱氢酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "6-磷酸葡萄糖酸脱氢酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "琥珀酸脱氢酶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "丙酮酸脱氢酶复合体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 120,
+          "sourceQuestion": 120,
+          "sourcePage": 21,
+          "text": "以上脱氢酶催化的反应不伴脱羧的是",
+          "sharedText": null,
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-02",
+          "explanation": "正确答案：C（琥珀酸脱氢酶）。\n\nC：琥珀酸脱氢为延胡索酸，只脱氢、不释放CO₂。A异柠檬酸氧化脱羧；B6-磷酸葡萄糖酸氧化脱羧产生核酮糖-5-磷酸；D丙酮酸氧化脱羧为乙酰CoA，均伴脱羧。",
+          "knowledgeConnections": [
+            "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。",
+            "脱氢不一定脱羧，判断时看反应底物与产物是否减少一个碳。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-02",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 7,
+              "pageLabel": "带导图合集 · PDF第7页",
+              "lectureNumber": 1,
+              "title": "生化带导图合集 · PDF第7页",
+              "image": "site-assets/biochemistry-collection/page-007.avif",
+              "questionNumbers": [
+                120
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-02",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 24,
+              "pageLabel": "带导图合集 · PDF第24页",
+              "lectureNumber": 2,
+              "title": "生化带导图合集 · PDF第24页",
+              "image": "site-assets/biochemistry-collection/page-024.avif",
+              "questionNumbers": [
+                120
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。",
+        "脱氢不一定脱羧，判断时看反应底物与产物是否减少一个碳。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-02",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 7,
+        "pageLabel": "带导图合集 · PDF第7页",
+        "lectureNumber": 1,
+        "title": "生化带导图合集 · PDF第7页",
+        "image": "site-assets/biochemistry-collection/page-007.avif",
+        "questionNumbers": [
+          120
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-02",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 7,
+          "pageLabel": "带导图合集 · PDF第7页",
+          "lectureNumber": 1,
+          "title": "生化带导图合集 · PDF第7页",
+          "image": "site-assets/biochemistry-collection/page-007.avif",
+          "questionNumbers": [
+            120
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-02",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 24,
+          "pageLabel": "带导图合集 · PDF第24页",
+          "lectureNumber": 2,
+          "title": "生化带导图合集 · PDF第24页",
+          "image": "site-assets/biochemistry-collection/page-024.avif",
+          "questionNumbers": [
+            120
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "琥珀酸脱氢酶以FAD为辅基，同时属于三羧酸循环及呼吸链复合体Ⅱ。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q121",
+      "page": 21,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "121",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第121题 · 生化 磷酸戊糖途径、糖原、糖异生",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "糖代谢与生物氧化",
+      "lectureIds": [
+        "foundation-biochemistry-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "异柠檬酸脱氢酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "6-磷酸葡萄糖酸脱氢酶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "琥珀酸脱氢酶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "丙酮酸脱氢酶复合体"
+        }
+      ],
+      "stems": [
+        {
+          "number": 121,
+          "sourceQuestion": 121,
+          "sourcePage": 21,
+          "text": "以上脱氢酶需以 NADP+ 作为辅酶的是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-03",
+          "explanation": "正确答案：B（6-磷酸葡萄糖酸脱氢酶）。\n\nB：6-磷酸葡萄糖酸脱氢酶处于磷酸戊糖途径，以NADP⁺为受氢体生成NADPH。A本题代谢归类的异柠檬酸脱氢酶及D丙酮酸脱氢酶使用NAD⁺；C琥珀酸脱氢酶使用FAD。",
+          "knowledgeConnections": [
+            "磷酸戊糖途径生成NADPH和核糖-5-磷酸。",
+            "NADPH用于还原合成及维持还原型谷胱甘肽，NADH主要用于氧化供能。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-03",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 15,
+              "pageLabel": "带导图合集 · PDF第15页",
+              "lectureNumber": 3,
+              "title": "生化带导图合集 · PDF第15页",
+              "image": "site-assets/biochemistry-collection/page-015.avif",
+              "questionNumbers": [
+                121
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "磷酸戊糖途径生成NADPH和核糖-5-磷酸。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "磷酸戊糖途径生成NADPH和核糖-5-磷酸。",
+        "NADPH用于还原合成及维持还原型谷胱甘肽，NADH主要用于氧化供能。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-03",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 15,
+        "pageLabel": "带导图合集 · PDF第15页",
+        "lectureNumber": 3,
+        "title": "生化带导图合集 · PDF第15页",
+        "image": "site-assets/biochemistry-collection/page-015.avif",
+        "questionNumbers": [
+          121
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "磷酸戊糖途径生成NADPH和核糖-5-磷酸。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-03",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 15,
+          "pageLabel": "带导图合集 · PDF第15页",
+          "lectureNumber": 3,
+          "title": "生化带导图合集 · PDF第15页",
+          "image": "site-assets/biochemistry-collection/page-015.avif",
+          "questionNumbers": [
+            121
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "磷酸戊糖途径生成NADPH和核糖-5-磷酸。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q122",
+      "page": 21,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "122",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第122题 · 生化 翻译",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "5S rRNA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "16S rRNA"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "18S rRNA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "28S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 122,
+          "sourceQuestion": 122,
+          "sourcePage": 21,
+          "text": "在蛋白质生物合成的起始阶段，识别 S-D 序列的是",
+          "sharedText": null,
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-18",
+          "explanation": "正确答案：B（16S rRNA）。\n\nB：原核小亚基16S rRNA的3′端与mRNA的S-D序列配对，帮助选择起始位置。A5S属于大亚基；C18S为真核小亚基rRNA；D28S为真核大亚基主要rRNA，均不执行原核S-D识别。",
+          "knowledgeConnections": [
+            "原核核糖体70S＝30S＋50S；真核80S＝40S＋60S。",
+            "起始定位决定阅读框；S-D序列不是起始密码子本身。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-18",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 160,
+              "pageLabel": "带导图合集 · PDF第160页",
+              "lectureNumber": 18,
+              "title": "生化带导图合集 · PDF第160页",
+              "image": "site-assets/biochemistry-collection/page-160.avif",
+              "questionNumbers": [
+                122
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "原核核糖体70S＝30S＋50S；真核80S＝40S＋60S。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "原核核糖体70S＝30S＋50S；真核80S＝40S＋60S。",
+        "起始定位决定阅读框；S-D序列不是起始密码子本身。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-18",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 160,
+        "pageLabel": "带导图合集 · PDF第160页",
+        "lectureNumber": 18,
+        "title": "生化带导图合集 · PDF第160页",
+        "image": "site-assets/biochemistry-collection/page-160.avif",
+        "questionNumbers": [
+          122
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "原核核糖体70S＝30S＋50S；真核80S＝40S＋60S。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-18",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 160,
+          "pageLabel": "带导图合集 · PDF第160页",
+          "lectureNumber": 18,
+          "title": "生化带导图合集 · PDF第160页",
+          "image": "site-assets/biochemistry-collection/page-160.avif",
+          "questionNumbers": [
+            122
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "原核核糖体70S＝30S＋50S；真核80S＝40S＋60S。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q123",
+      "page": 21,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "123",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第123题 · 生化 翻译",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "5S rRNA"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "16S rRNA"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "18S rRNA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "28S rRNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 123,
+          "sourceQuestion": 123,
+          "sourcePage": 21,
+          "text": "在蛋白质生物合成的延长阶段，催化成肽过程的是",
+          "sharedText": null,
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-18",
+          "explanation": "正确答案：D（28S rRNA）。\n\nD：真核大亚基28S rRNA承担肽酰转移酶中心功能，催化肽键生成。A5S不作为该催化核心；B16S和C18S分别属于原核、真核小亚基，主要参与mRNA识别与解码。",
+          "knowledgeConnections": [
+            "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。",
+            "原核对应催化rRNA为23S，真核为28S；勿与识别S-D的16S混淆。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-18",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 160,
+              "pageLabel": "带导图合集 · PDF第160页",
+              "lectureNumber": 18,
+              "title": "生化带导图合集 · PDF第160页",
+              "image": "site-assets/biochemistry-collection/page-160.avif",
+              "questionNumbers": [
+                123
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-18",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 163,
+              "pageLabel": "带导图合集 · PDF第163页",
+              "lectureNumber": 18,
+              "title": "生化带导图合集 · PDF第163页",
+              "image": "site-assets/biochemistry-collection/page-163.avif",
+              "questionNumbers": [
+                123
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。",
+        "原核对应催化rRNA为23S，真核为28S；勿与识别S-D的16S混淆。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-18",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 160,
+        "pageLabel": "带导图合集 · PDF第160页",
+        "lectureNumber": 18,
+        "title": "生化带导图合集 · PDF第160页",
+        "image": "site-assets/biochemistry-collection/page-160.avif",
+        "questionNumbers": [
+          123
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-18",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 160,
+          "pageLabel": "带导图合集 · PDF第160页",
+          "lectureNumber": 18,
+          "title": "生化带导图合集 · PDF第160页",
+          "image": "site-assets/biochemistry-collection/page-160.avif",
+          "questionNumbers": [
+            123
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-18",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 163,
+          "pageLabel": "带导图合集 · PDF第163页",
+          "lectureNumber": 18,
+          "title": "生化带导图合集 · PDF第163页",
+          "image": "site-assets/biochemistry-collection/page-163.avif",
+          "questionNumbers": [
+            123
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肽酰转移酶本质为rRNA核酶，不是普通蛋白酶。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q142",
+      "page": 23,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "142",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第142题 · 生化 酶",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "酶与维生素",
+      "lectureIds": [
+        "foundation-biochemistry-12"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "关键酶常位于代谢途径的 第一个反应"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "若一代谢物有几条代谢途径，则在分叉点的第一个反应常是关键酶所在"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "代谢途径中关键酶的活性最高，对整个代谢途径的流量起决定作用"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "关键酶常是别构酶，受激素调节的酶也常是关键酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 142,
+          "sourceQuestion": 142,
+          "sourcePage": 23,
+          "text": "以下关于关键酶的叙述，正确的有",
+          "sharedText": null,
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-12",
+          "explanation": "正确答案：ABD（关键酶常位于代谢途径的 第一个反应；若一代谢物有几条代谢途径，则在分叉点的第一个反应常是关键酶所在；关键酶常是别构酶，受激素调节的酶也常是关键酶）。\n\nA、B：关键酶常位于途径起始或分叉后第一个不可逆步骤；D常受别构或激素调控。C“活性最高”错误：限速步骤通常相对较慢，其活性决定总体流量，不是越快越能限速。",
+          "knowledgeConnections": [
+            "关键酶决定通路流量和方向，通常催化远离平衡的反应。",
+            "酶原激活、化学修饰和别构调节是不同的快速活性调节方式。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-12",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 96,
+              "pageLabel": "带导图合集 · PDF第96页",
+              "lectureNumber": 12,
+              "title": "生化带导图合集 · PDF第96页",
+              "image": "site-assets/biochemistry-collection/page-096.avif",
+              "questionNumbers": [
+                142
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "关键酶决定通路流量和方向，通常催化远离平衡的反应。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-12",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 6,
+              "pageLabel": "带导图合集 · PDF第6页",
+              "lectureNumber": 1,
+              "title": "生化带导图合集 · PDF第6页",
+              "image": "site-assets/biochemistry-collection/page-006.avif",
+              "questionNumbers": [
+                142
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "关键酶决定通路流量和方向，通常催化远离平衡的反应。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "关键酶决定通路流量和方向，通常催化远离平衡的反应。",
+        "酶原激活、化学修饰和别构调节是不同的快速活性调节方式。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-12",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 96,
+        "pageLabel": "带导图合集 · PDF第96页",
+        "lectureNumber": 12,
+        "title": "生化带导图合集 · PDF第96页",
+        "image": "site-assets/biochemistry-collection/page-096.avif",
+        "questionNumbers": [
+          142
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "关键酶决定通路流量和方向，通常催化远离平衡的反应。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-12",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 96,
+          "pageLabel": "带导图合集 · PDF第96页",
+          "lectureNumber": 12,
+          "title": "生化带导图合集 · PDF第96页",
+          "image": "site-assets/biochemistry-collection/page-096.avif",
+          "questionNumbers": [
+            142
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "关键酶决定通路流量和方向，通常催化远离平衡的反应。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-12",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 6,
+          "pageLabel": "带导图合集 · PDF第6页",
+          "lectureNumber": 1,
+          "title": "生化带导图合集 · PDF第6页",
+          "image": "site-assets/biochemistry-collection/page-006.avif",
+          "questionNumbers": [
+            142
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "关键酶决定通路流量和方向，通常催化远离平衡的反应。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q143",
+      "page": 24,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "143",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第143题 · 生化 氧化磷酸化",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "糖代谢与生物氧化",
+      "lectureIds": [
+        "foundation-biochemistry-02"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "NADH"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "草酰乙酸"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脂酰 CoA"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "磷酸二羟丙酮"
+        }
+      ],
+      "stems": [
+        {
+          "number": 143,
+          "sourceQuestion": 143,
+          "sourcePage": 24,
+          "text": "不能自由通过线粒体膜的物质有",
+          "sharedText": null,
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-02",
+          "explanation": "正确答案：ABC（NADH；草酰乙酸；脂酰 CoA）。\n\nA NADH不能自由通过线粒体内膜，靠穿梭转移还原当量；B草酰乙酸需转为苹果酸或天冬氨酸转运；C长链脂酰CoA需肉碱穿梭。D磷酸二羟丙酮参与磷酸甘油穿梭，本题不列入上述三类受限物质。",
+          "knowledgeConnections": [
+            "线粒体外膜与内膜通透性不同，代谢题所称膜转运限制主要指内膜。",
+            "NADH穿梭转移的是还原当量；肉碱穿梭转移的是脂酰基。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-02",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 23,
+              "pageLabel": "带导图合集 · PDF第23页",
+              "lectureNumber": 2,
+              "title": "生化带导图合集 · PDF第23页",
+              "image": "site-assets/biochemistry-collection/page-023.avif",
+              "questionNumbers": [
+                143
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胞质NADH的还原当量通过磷酸甘油穿梭或苹果酸-天冬氨酸穿梭进入线粒体。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-02",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 45,
+              "pageLabel": "带导图合集 · PDF第45页",
+              "title": "生化带导图合集 · PDF第45页",
+              "image": "site-assets/biochemistry-collection/page-045.avif",
+              "questionNumbers": [
+                143
+              ],
+              "optionKeys": [
+                "C"
+              ],
+              "knowledgePoints": [
+                "长链脂酰CoA经肉碱转运进入线粒体，在线粒体内进行β氧化。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "线粒体外膜与内膜通透性不同，代谢题所称膜转运限制主要指内膜。",
+        "NADH穿梭转移的是还原当量；肉碱穿梭转移的是脂酰基。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-02",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 23,
+        "pageLabel": "带导图合集 · PDF第23页",
+        "lectureNumber": 2,
+        "title": "生化带导图合集 · PDF第23页",
+        "image": "site-assets/biochemistry-collection/page-023.avif",
+        "questionNumbers": [
+          143
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胞质NADH的还原当量通过磷酸甘油穿梭或苹果酸-天冬氨酸穿梭进入线粒体。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-02",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 23,
+          "pageLabel": "带导图合集 · PDF第23页",
+          "lectureNumber": 2,
+          "title": "生化带导图合集 · PDF第23页",
+          "image": "site-assets/biochemistry-collection/page-023.avif",
+          "questionNumbers": [
+            143
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胞质NADH的还原当量通过磷酸甘油穿梭或苹果酸-天冬氨酸穿梭进入线粒体。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-02",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 45,
+          "pageLabel": "带导图合集 · PDF第45页",
+          "title": "生化带导图合集 · PDF第45页",
+          "image": "site-assets/biochemistry-collection/page-045.avif",
+          "questionNumbers": [
+            143
+          ],
+          "optionKeys": [
+            "C"
+          ],
+          "knowledgePoints": [
+            "长链脂酰CoA经肉碱转运进入线粒体，在线粒体内进行β氧化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q144",
+      "page": 24,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "144",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第144题 · 生化 核苷酸代谢",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "核苷酸代谢",
+      "lectureIds": [
+        "foundation-biochemistry-09"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "UTP→CTP"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "dUMP→dTMP"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "IMP→GMP"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "PRPP→PRA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 144,
+          "sourceQuestion": 144,
+          "sourcePage": 24,
+          "text": "使用氮杂丝氨酸作为核苷酸抗代谢物时，能阻断的有",
+          "sharedText": null,
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-09",
+          "explanation": "正确答案：ACD（UTP→CTP；IMP→GMP；PRPP→PRA）。\n\n氮杂丝氨酸为谷氨酰胺类似物，抑制利用其酰胺氮的反应：A UTP→CTP、C IMP→GMP、D PRPP→PRA均需谷氨酰胺。B dUMP→dTMP的一碳单位来自N⁵,N¹⁰-甲烯四氢叶酸，不是谷氨酰胺供氮。",
+          "knowledgeConnections": [
+            "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。",
+            "dTMP合成联系叶酸循环；甲氨蝶呤、5-FU的靶点与氮杂丝氨酸不同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-09",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 76,
+              "pageLabel": "带导图合集 · PDF第76页",
+              "lectureNumber": 9,
+              "title": "生化带导图合集 · PDF第76页",
+              "image": "site-assets/biochemistry-collection/page-076.avif",
+              "questionNumbers": [
+                144
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-09",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 77,
+              "pageLabel": "带导图合集 · PDF第77页",
+              "lectureNumber": 9,
+              "title": "生化带导图合集 · PDF第77页",
+              "image": "site-assets/biochemistry-collection/page-077.avif",
+              "questionNumbers": [
+                144
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-09",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 80,
+              "pageLabel": "带导图合集 · PDF第80页",
+              "lectureNumber": 9,
+              "title": "生化带导图合集 · PDF第80页",
+              "image": "site-assets/biochemistry-collection/page-080.avif",
+              "questionNumbers": [
+                144
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "氮杂丝氨酸是谷氨酰胺类似物，可抑制核苷酸从头合成中依赖谷氨酰胺供氮的反应。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。",
+        "dTMP合成联系叶酸循环；甲氨蝶呤、5-FU的靶点与氮杂丝氨酸不同。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-09",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 76,
+        "pageLabel": "带导图合集 · PDF第76页",
+        "lectureNumber": 9,
+        "title": "生化带导图合集 · PDF第76页",
+        "image": "site-assets/biochemistry-collection/page-076.avif",
+        "questionNumbers": [
+          144
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-09",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 76,
+          "pageLabel": "带导图合集 · PDF第76页",
+          "lectureNumber": 9,
+          "title": "生化带导图合集 · PDF第76页",
+          "image": "site-assets/biochemistry-collection/page-076.avif",
+          "questionNumbers": [
+            144
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-09",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 77,
+          "pageLabel": "带导图合集 · PDF第77页",
+          "lectureNumber": 9,
+          "title": "生化带导图合集 · PDF第77页",
+          "image": "site-assets/biochemistry-collection/page-077.avif",
+          "questionNumbers": [
+            144
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "核苷酸抗代谢药可针对供氮、供一碳单位或核糖核苷酸还原等环节。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-09",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 80,
+          "pageLabel": "带导图合集 · PDF第80页",
+          "lectureNumber": 9,
+          "title": "生化带导图合集 · PDF第80页",
+          "image": "site-assets/biochemistry-collection/page-080.avif",
+          "questionNumbers": [
+            144
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "氮杂丝氨酸是谷氨酰胺类似物，可抑制核苷酸从头合成中依赖谷氨酰胺供氮的反应。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q145",
+      "page": 24,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "145",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第145题 · 生化 蛋白质",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "氨基酸与蛋白质",
+      "lectureIds": [
+        "foundation-biochemistry-08"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "氨基酸的序列储存着折叠的信息"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "需要肽脯氨酰基顺反异构酶的协助"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "分子伴侣主要加速折叠反应的速度"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "伴侣蛋白 提供正确折叠的微环境"
+        }
+      ],
+      "stems": [
+        {
+          "number": 145,
+          "sourceQuestion": 145,
+          "sourcePage": 24,
+          "text": "以下有关新生多肽链折叠的叙述，正确的有",
+          "sharedText": null,
+          "answerRaw": "ABD",
+          "answer": [
+            "A",
+            "B",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-08",
+          "explanation": "正确答案：ABD（氨基酸的序列储存着折叠的信息；需要肽脯氨酰基顺反异构酶的协助；伴侣蛋白 提供正确折叠的微环境）。\n\nA一级结构储存折叠所需信息；B肽脯氨酰顺反异构酶帮助相关肽键异构化；D伴侣蛋白提供隔离环境促进正确折叠。C把分子伴侣主要作用概括为加速折叠反应不当，关键在防止错误折叠和聚集。",
+          "knowledgeConnections": [
+            "分子伴侣与伴侣蛋白帮助折叠，但不决定目标蛋白最终一级结构。",
+            "蛋白质二硫键异构酶与肽脯氨酰异构酶分别处理二硫键和脯氨酸肽键相关折叠。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-08",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 165,
+              "pageLabel": "带导图合集 · PDF第165页",
+              "title": "生化带导图合集 · PDF第165页",
+              "image": "site-assets/biochemistry-collection/page-165.avif",
+              "questionNumbers": [
+                145
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "分子伴侣与伴侣蛋白帮助折叠，但不决定目标蛋白最终一级结构。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "分子伴侣与伴侣蛋白帮助折叠，但不决定目标蛋白最终一级结构。",
+        "蛋白质二硫键异构酶与肽脯氨酰异构酶分别处理二硫键和脯氨酸肽键相关折叠。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-08",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 165,
+        "pageLabel": "带导图合集 · PDF第165页",
+        "title": "生化带导图合集 · PDF第165页",
+        "image": "site-assets/biochemistry-collection/page-165.avif",
+        "questionNumbers": [
+          145
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "分子伴侣与伴侣蛋白帮助折叠，但不决定目标蛋白最终一级结构。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-08",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 165,
+          "pageLabel": "带导图合集 · PDF第165页",
+          "title": "生化带导图合集 · PDF第165页",
+          "image": "site-assets/biochemistry-collection/page-165.avif",
+          "questionNumbers": [
+            145
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "分子伴侣与伴侣蛋白帮助折叠，但不决定目标蛋白最终一级结构。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q146",
+      "page": 24,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "146",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第146题 · 生化 基因表达调控",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "是与被调控基因在同一条链上的顺式作用元件"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "方向倒置的增强子依然能发挥作用"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "对启动子没有严格的专一性和方向性"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "可不与转录因子结合即可发挥增强转录的作用"
+        }
+      ],
+      "stems": [
+        {
+          "number": 146,
+          "sourceQuestion": 146,
+          "sourcePage": 24,
+          "text": "以下关于增强子特点的叙述，正确的有",
+          "sharedText": null,
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-19",
+          "explanation": "正确答案：ABC（是与被调控基因在同一条链上的顺式作用元件；方向倒置的增强子依然能发挥作用；对启动子没有严格的专一性和方向性）。\n\nA增强子为顺式DNA元件；B方向倒置仍可发挥增强作用；C对启动子无严格专一性与方向限制。D错误，增强子需结合转录因子，通过蛋白相互作用影响转录装置。",
+          "knowledgeConnections": [
+            "增强子可位于上游、下游或内含子内，是远端调控元件。",
+            "顺式元件为DNA序列，反式作用因子多为识别并结合该序列的蛋白质。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-19",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 177,
+              "pageLabel": "带导图合集 · PDF第177页",
+              "lectureNumber": 19,
+              "title": "生化带导图合集 · PDF第177页",
+              "image": "site-assets/biochemistry-collection/page-177.avif",
+              "questionNumbers": [
+                146
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "增强子可位于上游、下游或内含子内，是远端调控元件。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-19",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 178,
+              "pageLabel": "带导图合集 · PDF第178页",
+              "lectureNumber": 19,
+              "title": "生化带导图合集 · PDF第178页",
+              "image": "site-assets/biochemistry-collection/page-178.avif",
+              "questionNumbers": [
+                146
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "增强子可位于上游、下游或内含子内，是远端调控元件。"
+              ]
+            },
+            {
+              "lectureId": "foundation-biochemistry-19",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 179,
+              "pageLabel": "带导图合集 · PDF第179页",
+              "lectureNumber": 19,
+              "title": "生化带导图合集 · PDF第179页",
+              "image": "site-assets/biochemistry-collection/page-179.avif",
+              "questionNumbers": [
+                146
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "增强子可位于上游、下游或内含子内，是远端调控元件。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "增强子可位于上游、下游或内含子内，是远端调控元件。",
+        "顺式元件为DNA序列，反式作用因子多为识别并结合该序列的蛋白质。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-19",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 177,
+        "pageLabel": "带导图合集 · PDF第177页",
+        "lectureNumber": 19,
+        "title": "生化带导图合集 · PDF第177页",
+        "image": "site-assets/biochemistry-collection/page-177.avif",
+        "questionNumbers": [
+          146
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "增强子可位于上游、下游或内含子内，是远端调控元件。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-19",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 177,
+          "pageLabel": "带导图合集 · PDF第177页",
+          "lectureNumber": 19,
+          "title": "生化带导图合集 · PDF第177页",
+          "image": "site-assets/biochemistry-collection/page-177.avif",
+          "questionNumbers": [
+            146
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "增强子可位于上游、下游或内含子内，是远端调控元件。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-19",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 178,
+          "pageLabel": "带导图合集 · PDF第178页",
+          "lectureNumber": 19,
+          "title": "生化带导图合集 · PDF第178页",
+          "image": "site-assets/biochemistry-collection/page-178.avif",
+          "questionNumbers": [
+            146
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "增强子可位于上游、下游或内含子内，是远端调控元件。"
+          ]
+        },
+        {
+          "lectureId": "foundation-biochemistry-19",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 179,
+          "pageLabel": "带导图合集 · PDF第179页",
+          "lectureNumber": 19,
+          "title": "生化带导图合集 · PDF第179页",
+          "image": "site-assets/biochemistry-collection/page-179.avif",
+          "questionNumbers": [
+            146
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "增强子可位于上游、下游或内含子内，是远端调控元件。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biochemistry-foundation-mock-exam-20260907-q147",
+      "page": 24,
+      "sourceKey": "biochemistry-foundation-mock-exam-20260907",
+      "sourceName": "【基础强化】摸底考试 天天师兄27考研 冲刺押题见！.pdf",
+      "sourceSection": "生化",
+      "sourceQuestion": "147",
+      "sourceLabel": "基础强化摸底卷",
+      "title": "基础摸底卷 · 第147题 · 生化 小基因",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "分子生物学",
+      "lectureIds": [
+        "foundation-biochemistry-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "已录入完整题干、答案、解析和对应讲义",
+      "answerSourceLabel": "基础摸底卷答案",
+      "answerSourceName": "用户提供的答案图",
+      "hideSource": true,
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "RT-PCR"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "实时荧光定量 PCR"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "探针的标记与合成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Western blotting"
+        }
+      ],
+      "stems": [
+        {
+          "number": 147,
+          "sourceQuestion": 147,
+          "sourcePage": 24,
+          "text": "以下技术或方法可能使用 DNA 聚合酶的有",
+          "sharedText": null,
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按用户提供的答案图录入",
+          "lectureId": "foundation-biochemistry-14",
+          "explanation": "正确答案：ABC（RT-PCR；实时荧光定量 PCR；探针的标记与合成）。\n\nA RT-PCR先逆转录形成cDNA，再由DNA聚合酶扩增；B实时荧光定量PCR同样需要DNA扩增；C探针标记、合成可利用DNA聚合酶掺入标记核苷酸。D Western blot通过抗原-抗体反应检测蛋白，不需要DNA聚合酶。",
+          "knowledgeConnections": [
+            "PCR扩增DNA；RT-PCR增加RNA→cDNA的逆转录步骤。",
+            "Southern检测DNA、Northern检测RNA、Western检测蛋白，检测对象与工具酶分开。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "foundation-biochemistry-14",
+              "sourceSubject": "biochemistry",
+              "sourceFile": "27生化跟课版合集【带导图】.pdf",
+              "page": 110,
+              "pageLabel": "带导图合集 · PDF第110页",
+              "title": "生化带导图合集 · PDF第110页",
+              "image": "site-assets/biochemistry-collection/page-110.avif",
+              "questionNumbers": [
+                147
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "PCR扩增DNA；RT-PCR增加RNA→cDNA的逆转录步骤。",
+                "Southern检测DNA、Northern检测RNA、Western检测蛋白，检测对象与工具酶分开。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureSummary": [
+        "PCR扩增DNA；RT-PCR增加RNA→cDNA的逆转录步骤。",
+        "Southern检测DNA、Northern检测RNA、Western检测蛋白，检测对象与工具酶分开。"
+      ],
+      "lectureEvidence": {
+        "lectureId": "foundation-biochemistry-14",
+        "sourceSubject": "biochemistry",
+        "sourceFile": "27生化跟课版合集【带导图】.pdf",
+        "page": 110,
+        "pageLabel": "带导图合集 · PDF第110页",
+        "title": "生化带导图合集 · PDF第110页",
+        "image": "site-assets/biochemistry-collection/page-110.avif",
+        "questionNumbers": [
+          147
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "PCR扩增DNA；RT-PCR增加RNA→cDNA的逆转录步骤。",
+          "Southern检测DNA、Northern检测RNA、Western检测蛋白，检测对象与工具酶分开。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "foundation-biochemistry-14",
+          "sourceSubject": "biochemistry",
+          "sourceFile": "27生化跟课版合集【带导图】.pdf",
+          "page": 110,
+          "pageLabel": "带导图合集 · PDF第110页",
+          "title": "生化带导图合集 · PDF第110页",
+          "image": "site-assets/biochemistry-collection/page-110.avif",
+          "questionNumbers": [
+            147
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "PCR扩增DNA；RT-PCR增加RNA→cDNA的逆转录步骤。",
+            "Southern检测DNA、Northern检测RNA、Western检测蛋白，检测对象与工具酶分开。"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [],
+  "lectures": [
+    {
+      "id": "foundation-biochemistry-08",
+      "number": 8,
+      "title": "生化 蛋白质",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-15",
+      "number": 15,
+      "title": "生化 核酸",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-12",
+      "number": 12,
+      "title": "生化 酶",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-01",
+      "number": 1,
+      "title": "生化 糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-04",
+      "number": 4,
+      "title": "生化 血浆脂蛋白",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-07",
+      "number": 7,
+      "title": "生化 氨基酸代谢 & 氨基酸",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-16",
+      "number": 16,
+      "title": "生化 DNA的合成",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-17",
+      "number": 17,
+      "title": "生化 转录",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-19",
+      "number": 19,
+      "title": "生化 基因表达调控",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-14",
+      "number": 14,
+      "title": "生化 小基因",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-02",
+      "number": 2,
+      "title": "生化 氧化磷酸化",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-03",
+      "number": 3,
+      "title": "生化 磷酸戊糖途径、糖原、糖异生",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-18",
+      "number": 18,
+      "title": "生化 翻译",
+      "pageCount": 1
+    },
+    {
+      "id": "foundation-biochemistry-09",
+      "number": 9,
+      "title": "生化 核苷酸代谢",
+      "pageCount": 1
+    }
+  ],
+  "topics": [
+    "氨基酸与蛋白质",
+    "分子生物学",
+    "酶与维生素",
+    "糖代谢与生物氧化",
+    "脂代谢",
+    "核苷酸代谢"
+  ]
+}

@@ -1,0 +1,1700 @@
+{
+  "meta": {
+    "title": "生物化学第 12 讲题库",
+    "sourceLabel": "生化第 12 讲学成选择题（酶）",
+    "sourcePages": 1,
+    "lectureCount": 1,
+    "groupCount": 21,
+    "stemCount": 53,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture12.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "仅收录第 12 讲《酶》范围内题目；新增酶与一般催化剂共同点/不同点汇总题，选项均已打散，答案已按讲义复核。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "酶",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "酶",
+      "searchText": "葡萄糖激酶：底物亲和力 LDH同工酶：亚基组成 LDH同工酶：组织分布"
+    },
+    {
+      "page": 9,
+      "image": "",
+      "topic": "酶",
+      "searchText": "酶 VS 一般催化剂"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "酶",
+      "searchText": "酶与一般催化剂的不同点"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "酶",
+      "searchText": "酶调节：活性与含量 酶调节：分子机制 酶的共价修饰：类型"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "酶",
+      "searchText": "酶动力学：曲线类型 酶动力学：Km定义 酶动力学：Km影响因素 酶动力学：Km与亲和力"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "酶",
+      "searchText": "抑制剂总分类"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "酶",
+      "searchText": "不可逆抑制：反应基团 不可逆抑制：解毒药物"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "酶",
+      "searchText": "可逆抑制：Vmax变化 可逆抑制：Km变化 可逆抑制：结合对象 可逆抑制：实例"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "酶",
+      "searchText": "结合酶：酶蛋白与辅因子的作用 辅酶：参与的基团转移"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-12-01",
+      "page": 1,
+      "title": "葡萄糖激酶：底物亲和力",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "对葡萄糖亲和力较低"
+        },
+        {
+          "key": "B",
+          "label": "Km较低"
+        },
+        {
+          "key": "C",
+          "label": "Km较高"
+        },
+        {
+          "key": "D",
+          "label": "对葡萄糖亲和力较高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "与多数己糖激酶相比，葡萄糖激酶的Km有何特点？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "与多数己糖激酶相比，葡萄糖激酶对葡萄糖的亲和力有何特点？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "活性中心、同工酶与葡萄糖激酶",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-12-page-01.webp",
+        "title": "第 12 讲《生化 酶》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-01-focus-2",
+      "page": 1,
+      "title": "LDH同工酶：亚基组成",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "H₄型"
+        },
+        {
+          "key": "B",
+          "label": "M₄型"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "LDH₁的亚基组成",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "LDH₅的亚基组成",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "活性中心、同工酶与葡萄糖激酶",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-12-page-01.webp",
+        "title": "第 12 讲《生化 酶》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-01-focus-3",
+      "page": 1,
+      "title": "LDH同工酶：组织分布",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "富含于心肌"
+        },
+        {
+          "key": "B",
+          "label": "富含于骨骼肌、肝"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "LDH₁较丰富的组织",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "LDH₅较丰富的组织",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "活性中心、同工酶与葡萄糖激酶",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-12-page-01.webp",
+        "title": "第 12 讲《生化 酶》· 第 1 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-09",
+      "page": 9,
+      "title": "酶 VS 一般催化剂",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "不能改变反应进行的方向（不能改变反应平衡点）"
+        },
+        {
+          "key": "B",
+          "label": "反应前后化学性质、质量不发生改变"
+        },
+        {
+          "key": "C",
+          "label": "催化效率更高：更有效降低反应活化能"
+        },
+        {
+          "key": "D",
+          "label": "邻近效应与定向排列：使诸底物正确定位在活性中心"
+        },
+        {
+          "key": "E",
+          "label": "提高反应速率（缩短达到反应平衡点的时间）"
+        },
+        {
+          "key": "F",
+          "label": "关键酶/限速酶（催化单向反应）可被调节"
+        },
+        {
+          "key": "G",
+          "label": "特异性更高：绝对特异性、相对特异性"
+        },
+        {
+          "key": "H",
+          "label": "促使过渡态形成来降低反应活化能"
+        },
+        {
+          "key": "I",
+          "label": "多元催化：酸碱催化、共价催化"
+        },
+        {
+          "key": "J",
+          "label": "诱导契合：底物和酶相互诱导导致构象改变"
+        },
+        {
+          "key": "K",
+          "label": "不稳定性：反应条件更温和"
+        },
+        {
+          "key": "L",
+          "label": "只催化热力学允许的反应"
+        },
+        {
+          "key": "M",
+          "label": "表面效应：防止形成水化膜"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "本讲义归纳的酶催化特点及其高效催化机制",
+          "answerRaw": "C、J、D、M、I、G、K、F",
+          "answer": [
+            "C",
+            "J",
+            "D",
+            "M",
+            "I",
+            "G",
+            "K",
+            "F"
+          ],
+          "answerMode": "多选",
+          "explanation": "本题匹配讲义归纳的酶催化特点，不将每一条都视为酶所独有。酸碱催化、共价催化等机制也可见于非酶催化；高效率、高特异性及生理可调节性是比较时的重要特征。"
+        },
+        {
+          "number": 2,
+          "text": "酶与一般催化剂共有的催化规律",
+          "answerRaw": "L、E、A、B、H",
+          "answer": [
+            "L",
+            "E",
+            "A",
+            "B",
+            "H"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "酶与一般催化剂的共同点和不同点",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "共同点 5 项、不同点 8 项均取自讲义第 2–3 页，选项已混合打散。",
+        "酸碱催化、共价催化并非酶所独有，限定为讲义概括的特点而非排他性不同点。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-12-page-02-03.webp",
+        "title": "第 12 讲《生化 酶》· 第 2–3 页",
+        "description": "酶与一般催化剂的共同点和不同点；点击可查看对应讲义原页。",
+        "method": "按 2027 考研生化第 12 讲第 2–3 页逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-12-02",
+      "page": 2,
+      "title": "酶与一般催化剂的不同点",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "相对特异性：针对一类化合物或一种化学键"
+        },
+        {
+          "key": "B",
+          "label": "绝对特异性：针对特定结构或立体异构体"
+        },
+        {
+          "key": "C",
+          "label": "底物与酶相互诱导"
+        },
+        {
+          "key": "D",
+          "label": "使诸底物正确定位于活性中心"
+        },
+        {
+          "key": "E",
+          "label": "活性中心形成疏水环境"
+        },
+        {
+          "key": "F",
+          "label": "更有效地降低反应活化能"
+        },
+        {
+          "key": "G",
+          "label": "不改变反应平衡点"
+        },
+        {
+          "key": "H",
+          "label": "使底物去溶剂化"
+        },
+        {
+          "key": "I",
+          "label": "酸碱催化：发生质子转移"
+        },
+        {
+          "key": "J",
+          "label": "反应前后催化剂的质量和化学性质不变"
+        },
+        {
+          "key": "K",
+          "label": "可被调节"
+        },
+        {
+          "key": "L",
+          "label": "防止形成水化膜"
+        },
+        {
+          "key": "M",
+          "label": "使诸底物彼此接近"
+        },
+        {
+          "key": "N",
+          "label": "反应条件较温和"
+        },
+        {
+          "key": "O",
+          "label": "引起酶或底物构象改变"
+        },
+        {
+          "key": "P",
+          "label": "共价催化：涉及亲核 / 亲电子作用"
+        },
+        {
+          "key": "Q",
+          "label": "催化单向反应"
+        },
+        {
+          "key": "R",
+          "label": "只催化热力学允许的反应"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化效率更高",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "诱导契合",
+          "answerRaw": "O、C",
+          "answer": [
+            "O",
+            "C"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "邻近效应与定向排列",
+          "answerRaw": "D、M",
+          "answer": [
+            "D",
+            "M"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "表面效应",
+          "answerRaw": "E、L、H",
+          "answer": [
+            "E",
+            "L",
+            "H"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 5,
+          "text": "多元催化",
+          "answerRaw": "P、I",
+          "answer": [
+            "P",
+            "I"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 6,
+          "text": "特异性更高",
+          "answerRaw": "B、A",
+          "answer": [
+            "B",
+            "A"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 7,
+          "text": "不稳定性",
+          "answerRaw": "N",
+          "answer": [
+            "N"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "关键酶 / 限速酶",
+          "answerRaw": "Q、K",
+          "answer": [
+            "Q",
+            "K"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "酶与一般催化剂的不同点",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-12-page-03.webp",
+        "title": "第 12 讲《生化 酶》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      }
+    },
+    {
+      "id": "bio-12-03",
+      "page": 3,
+      "title": "酶调节：活性与含量",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "主要改变酶的活性"
+        },
+        {
+          "key": "B",
+          "label": "主要改变酶的含量"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酶合成与降解调节主要改变什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "变构调节主要改变什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "酶的可逆共价修饰主要改变什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶的调节",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-12-page-03.webp",
+        "title": "第 12 讲《生化 酶》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-03"
+    },
+    {
+      "id": "bio-12-03-focus-2",
+      "page": 3,
+      "title": "酶调节：分子机制",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "水解特定肽链"
+        },
+        {
+          "key": "B",
+          "label": "共价键发生变化"
+        },
+        {
+          "key": "C",
+          "label": "调节物非共价结合后，引起酶的构象改变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酶原激活的关键分子事件",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "可逆共价修饰的键变化",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "变构调节的关键分子事件",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶的调节",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-12-page-03.webp",
+        "title": "第 12 讲《生化 酶》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-03"
+    },
+    {
+      "id": "bio-12-03-focus-3",
+      "page": 3,
+      "title": "酶的共价修饰：类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "甲基化 / 去甲基化"
+        },
+        {
+          "key": "B",
+          "label": "乙酰化 / 去乙酰化"
+        },
+        {
+          "key": "C",
+          "label": "腺苷化 / 去腺苷化"
+        },
+        {
+          "key": "D",
+          "label": "-SH 与 -S-S- 互变"
+        },
+        {
+          "key": "E",
+          "label": "磷酸化／去磷酸化"
+        },
+        {
+          "key": "F",
+          "label": "调节物非共价结合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "属于可逆共价修饰的有哪些？",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answerRaw": "A、B、C、D、E",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "最常见的可逆共价修饰方式",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶的调节",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-12-page-03.webp",
+        "title": "第 12 讲《生化 酶》· 第 3 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-03"
+    },
+    {
+      "id": "bio-12-04",
+      "page": 4,
+      "title": "酶动力学：曲线类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "直线"
+        },
+        {
+          "key": "B",
+          "label": "S型曲线"
+        },
+        {
+          "key": "C",
+          "label": "钟形曲线"
+        },
+        {
+          "key": "D",
+          "label": "矩形双曲线"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酶量固定、符合米氏方程的非变构酶，其初速v与底物浓度[S]的关系曲线",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "底物足量、其他条件恒定时，酶促反应初速与酶浓度的关系",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "具有正协同性的变构酶，其v-[S]关系常呈",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "温度、pH对酶促反应速率的影响",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶促反应速率与Km",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-12-page-04.webp",
+        "title": "第 12 讲《生化 酶》· 第 4 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-04"
+    },
+    {
+      "id": "bio-12-04-focus-2",
+      "page": 4,
+      "title": "酶动力学：Km定义",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "V＝1/2 Vmax 时的底物浓度"
+        },
+        {
+          "key": "B",
+          "label": "达到最大反应速率所需的酶浓度"
+        },
+        {
+          "key": "C",
+          "label": "最大反应速率的一半"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "米氏常数Km的定义",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶促反应速率与Km",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-12-page-04.webp",
+        "title": "第 12 讲《生化 酶》· 第 4 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-04"
+    },
+    {
+      "id": "bio-12-04-focus-3",
+      "page": 4,
+      "title": "酶动力学：Km影响因素",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "只与底物浓度有关"
+        },
+        {
+          "key": "B",
+          "label": "与温度、pH、离子强度等反应环境有关"
+        },
+        {
+          "key": "C",
+          "label": "与酶浓度无关"
+        },
+        {
+          "key": "D",
+          "label": "与底物结构有关"
+        },
+        {
+          "key": "E",
+          "label": "与酶结构有关"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "影响某酶Km值的因素有哪些？",
+          "answer": [
+            "B",
+            "D",
+            "E"
+          ],
+          "answerRaw": "B、D、E",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "酶促反应速率与Km",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-12-page-04.webp",
+        "title": "第 12 讲《生化 酶》· 第 4 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-04"
+    },
+    {
+      "id": "bio-12-04-focus-4",
+      "page": 4,
+      "title": "酶动力学：Km与亲和力",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Km越高，酶与底物的亲和力越高"
+        },
+        {
+          "key": "B",
+          "label": "Km越高，酶与底物的亲和力越低"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "用Km比较同一种酶对不同底物的表观亲和力时，正确的关系是",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "酶促反应速率与Km",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 4,
+        "image": "biochemistry/lecture-pages/lecture-12-page-04.webp",
+        "title": "第 12 讲《生化 酶》· 第 4 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-04"
+    },
+    {
+      "id": "bio-12-05",
+      "page": 5,
+      "title": "抑制剂总分类",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "必然导致酶蛋白变性"
+        },
+        {
+          "key": "B",
+          "label": "包括反竞争性抑制"
+        },
+        {
+          "key": "C",
+          "label": "与酶非共价结合"
+        },
+        {
+          "key": "D",
+          "label": "包括竞争性抑制"
+        },
+        {
+          "key": "E",
+          "label": "增加底物浓度均可解除抑制"
+        },
+        {
+          "key": "F",
+          "label": "使酶活性下降"
+        },
+        {
+          "key": "G",
+          "label": "不能用透析或超滤去除"
+        },
+        {
+          "key": "H",
+          "label": "不引起酶蛋白变性"
+        },
+        {
+          "key": "I",
+          "label": "能用透析或超滤去除"
+        },
+        {
+          "key": "J",
+          "label": "与酶活性中心的必需基团共价结合"
+        },
+        {
+          "key": "K",
+          "label": "包括非竞争性抑制"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酶抑制作用区别于酶变性的基本特征",
+          "answerRaw": "H、F",
+          "answer": [
+            "H",
+            "F"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "讲义第98页归纳的不可逆抑制剂特点",
+          "answerRaw": "J、G",
+          "answer": [
+            "J",
+            "G"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "可逆抑制",
+          "answerRaw": "I、D、C、K、B",
+          "answer": [
+            "I",
+            "D",
+            "C",
+            "K",
+            "B"
+          ],
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "抑制剂总分类",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "酶抑制剂的宽泛题干会使竞争性分类选项也成立，改问区别于变性的基本特征。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29"
+    },
+    {
+      "id": "bio-12-06",
+      "page": 6,
+      "title": "不可逆抑制：反应基团",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "巯基"
+        },
+        {
+          "key": "B",
+          "label": "丝氨酸羟基"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "有机磷使胆碱酯酶失活时修饰的基团",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "重金属离子使含巯基酶失活时结合的基团",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "不可逆抑制剂",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-06-focus-2",
+      "page": 6,
+      "title": "不可逆抑制：解毒药物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "二巯基丙醇"
+        },
+        {
+          "key": "B",
+          "label": "解磷定"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "有机磷中毒可采用的胆碱酯酶复活剂",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "路易士气中毒可采用的解毒剂",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "不可逆抑制剂",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-06",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-07",
+      "page": 7,
+      "title": "可逆抑制：Vmax变化",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Vmax不变"
+        },
+        {
+          "key": "B",
+          "label": "Vmax降低"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "竞争性抑制对Vmax的影响",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "纯非竞争性抑制对Vmax的影响",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "反竞争性抑制对Vmax的影响",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "三种可逆抑制",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-07"
+    },
+    {
+      "id": "bio-12-07-focus-2",
+      "page": 7,
+      "title": "可逆抑制：Km变化",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Km升高"
+        },
+        {
+          "key": "B",
+          "label": "Km降低"
+        },
+        {
+          "key": "C",
+          "label": "Km不变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "竞争性抑制对表观Km的影响",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "纯非竞争性抑制对表观Km的影响",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "反竞争性抑制对表观Km的影响",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "三种可逆抑制",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-07"
+    },
+    {
+      "id": "bio-12-07-focus-3",
+      "page": 7,
+      "title": "可逆抑制：结合对象",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "以相同亲和力与游离酶和酶-底物复合物结合"
+        },
+        {
+          "key": "B",
+          "label": "抑制剂仅与游离酶结合"
+        },
+        {
+          "key": "C",
+          "label": "抑制剂仅与酶-底物复合物结合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "竞争性抑制剂与哪种形式的酶结合？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "纯非竞争性抑制剂如何与酶结合？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "反竞争性抑制剂与哪种形式的酶结合？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "三种可逆抑制",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-07"
+    },
+    {
+      "id": "bio-12-07-focus-4",
+      "page": 7,
+      "title": "可逆抑制：实例",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "磺胺抑制二氢蝶酸合酶"
+        },
+        {
+          "key": "B",
+          "label": "苯丙氨酸抑制胎盘型碱性磷酸酶"
+        },
+        {
+          "key": "C",
+          "label": "麦芽糖抑制淀粉酶"
+        },
+        {
+          "key": "D",
+          "label": "丙二酸抑制琥珀酸脱氢酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "属于竞争性抑制的实例",
+          "answer": [
+            "A",
+            "D"
+          ],
+          "answerRaw": "A、D",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "属于非竞争性抑制的实例",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "属于反竞争性抑制的实例",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "三种可逆抑制",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 5,
+        "image": "biochemistry/lecture-pages/lecture-12-page-05.webp",
+        "title": "第 12 讲《生化 酶》· 第 5 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-12-07"
+    },
+    {
+      "id": "bio-12-08",
+      "page": 8,
+      "title": "结合酶：酶蛋白与辅因子的作用",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "决定反应类型"
+        },
+        {
+          "key": "B",
+          "label": "决定酶的特异性"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "酶蛋白",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "辅因子主要决定什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "结合酶、酶蛋白与辅因子",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 6,
+        "image": "biochemistry/lecture-pages/lecture-12-page-06.webp",
+        "title": "第 12 讲《生化 酶》· 第 6 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-08",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-12-08-focus-2",
+      "page": 8,
+      "title": "辅酶：参与的基团转移",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "传递氢"
+        },
+        {
+          "key": "B",
+          "label": "传递电子"
+        },
+        {
+          "key": "C",
+          "label": "传递基团（如甲基）"
+        },
+        {
+          "key": "D",
+          "label": "没有辅因子"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "维生素B类辅因子",
+          "answer": [
+            "A",
+            "C",
+            "B"
+          ],
+          "answerRaw": "A、C、B",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "结合酶、酶蛋白与辅因子",
+      "reviewState": "已按 2027 考研讲义与思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "酶",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-12",
+        "lectureNumber": 12,
+        "lectureTitle": "生化 酶",
+        "page": 6,
+        "image": "biochemistry/lecture-pages/lecture-12-page-06.webp",
+        "title": "第 12 讲《生化 酶》· 第 6 页",
+        "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
+        "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。"
+      },
+      "sourceGroupId": "bio-12-08",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-12",
+      "number": 12,
+      "title": "生化 酶",
+      "pageCount": 9
+    }
+  ]
+}

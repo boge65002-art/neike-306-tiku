@@ -1,0 +1,1123 @@
+{
+  "meta": {
+    "title": "生物化学第 19 讲题库",
+    "sourceLabel": "《生化_基因表达调控_学成选择题_修订版》",
+    "sourcePages": 8,
+    "lectureCount": 1,
+    "groupCount": 13,
+    "stemCount": 42,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture19.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "按讲义和提供的Word复核；2026-10-17修正歧义、错误机制及重复题，题目数量以当前题组为准。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "核酸",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "基因表达：表达模式"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "乳糖操纵子的结构"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "乳糖操纵子：四种培养条件"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "色氨酸操纵子：衰减结构 色氨酸操纵子：调节环节"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "顺式作用元件：功能"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "转录因子：结构域类型"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "上游转录因子：识别序列 特异转录因子：作用情境"
+    },
+    {
+      "page": 8,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "RNApol Ⅱ结合启动子——参加该过程的蛋白质"
+    },
+    {
+      "page": 9,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "基本转录因子：主要功能"
+    },
+    {
+      "page": 10,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "RNA干扰：靶RNA的结局 RNA干扰：前体来源"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-19-01",
+      "page": 1,
+      "title": "基因表达：表达模式",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "如 DNA 损伤时修复酶的编码基因是可诱导基因"
+        },
+        {
+          "key": "B",
+          "label": "在几乎所有细胞持续表达（时空特异性差），称为基本/组成性表达（很少受环境影响）"
+        },
+        {
+          "key": "C",
+          "label": "如编码胰岛素的基因只在胰岛 β 细胞表达"
+        },
+        {
+          "key": "D",
+          "label": "如编码甲胎蛋白 AFP 的基因在胎儿肝细胞表达活跃，成年后这一基因表达水平很低"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "时间／阶段特异性的例子",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "空间／组织特异性的例子",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "管家基因的表达特点",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "可诱导表达的例子",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 1 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 3,
+        "image": "biochemistry/lecture-pages/lecture-19-page-03.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 276 页",
+        "description": "基因表达的时空特异性、管家基因、诱导基因及各调控层次。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-01",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-19-02",
+      "page": 2,
+      "title": "乳糖操纵子的结构",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "通透酶"
+        },
+        {
+          "key": "B",
+          "label": "同一启动子→同一条 mRNA"
+        },
+        {
+          "key": "C",
+          "label": "乙酰基转移酶"
+        },
+        {
+          "key": "D",
+          "label": "分解物基因激活蛋白结合位点"
+        },
+        {
+          "key": "E",
+          "label": "阻遏蛋白结合"
+        },
+        {
+          "key": "F",
+          "label": "属于诱导型操纵子"
+        },
+        {
+          "key": "G",
+          "label": "编码阻遏蛋白"
+        },
+        {
+          "key": "H",
+          "label": "RNApol 结合"
+        },
+        {
+          "key": "I",
+          "label": "mRNA（多顺反子）"
+        },
+        {
+          "key": "J",
+          "label": "β-半乳糖苷酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "调节基因 I",
+          "answerRaw": "G",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "P（启动子）",
+          "answerRaw": "H",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "O（操纵序列）",
+          "answerRaw": "E",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "Z",
+          "answerRaw": "J",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "Y",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "A",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 2 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "题干、选项和答案按 Word 原文录入；网页选项顺序重新打散。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-19-page-01.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 273 页",
+        "description": "乳糖操纵子的调节基因、调控序列与结构基因。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-19-02"
+    },
+    {
+      "id": "bio-19-03",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "page": 3,
+      "title": "乳糖操纵子：四种培养条件",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "可转录，但活性很低"
+        },
+        {
+          "key": "B",
+          "label": "转录活性很高"
+        },
+        {
+          "key": "C",
+          "label": "受阻遏，转录关闭"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "无乳糖、无葡萄糖时的转录状态",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "有乳糖、无葡萄糖时的转录状态",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "无乳糖、有葡萄糖时的转录状态",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "有乳糖、有葡萄糖时的转录状态",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 3 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-19-page-01.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 273 页",
+        "description": "乳糖操纵子的负性、正性及葡萄糖-乳糖协同调节。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-03"
+    },
+    {
+      "id": "bio-19-04",
+      "page": 4,
+      "title": "色氨酸操纵子：衰减结构",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "3-4 形成发夹结构"
+        },
+        {
+          "key": "B",
+          "label": "2-3 形成发夹结构"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "色氨酸不足时，前导RNA倾向形成哪种配对结构？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "色氨酸充足时，前导RNA倾向形成哪种配对结构？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 4 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-19-page-01.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 273 页",
+        "description": "色氨酸操纵子的阻遏粗调与衰减精调。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-19-04-focus-2",
+      "page": 4,
+      "title": "色氨酸操纵子：调节环节",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "阻止转录起始"
+        },
+        {
+          "key": "B",
+          "label": "使已起始的转录提前终止"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "阻遏作用主要阻断哪一转录环节？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "衰减作用主要阻断哪一转录环节？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 4 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-19-page-01.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 273 页",
+        "description": "色氨酸操纵子的阻遏粗调与衰减精调。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-19-05",
+      "page": 5,
+      "title": "顺式作用元件：功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "在增强子与启动子之间、或在沉默子与启动子之间，以阻碍增强子或沉默子对启动子的作用"
+        },
+        {
+          "key": "B",
+          "label": "增强转录"
+        },
+        {
+          "key": "C",
+          "label": "抑制转录"
+        },
+        {
+          "key": "D",
+          "label": "提供转录起始信号"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "启动子的主要功能",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "增强子的主要功能",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "沉默子的主要功能",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "绝缘子位于增强子与启动子之间时的作用",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 5 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "真核启动子、增强子、沉默子与绝缘子。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-05",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-19-06",
+      "page": 6,
+      "title": "转录因子：结构域类型",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "螺旋-环-螺旋"
+        },
+        {
+          "key": "B",
+          "label": "富含谷氨酰胺结构域"
+        },
+        {
+          "key": "C",
+          "label": "富含脯氨酸结构域"
+        },
+        {
+          "key": "D",
+          "label": "锌指结构"
+        },
+        {
+          "key": "E",
+          "label": "酸性激活结构域"
+        },
+        {
+          "key": "F",
+          "label": "二聚化结构域"
+        },
+        {
+          "key": "G",
+          "label": "亮氨酸拉链"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "DNA结合结构域的典型结构有哪些？",
+          "answer": [
+            "D",
+            "A",
+            "G"
+          ],
+          "answerRaw": "D、A、G",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "转录激活结构域常有哪些类型？",
+          "answer": [
+            "B",
+            "E",
+            "C"
+          ],
+          "answerRaw": "B、E、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "介导蛋白质-蛋白质相互作用结构域",
+          "answer": [
+            "F"
+          ],
+          "answerRaw": "F",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 6 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "转录因子的 DNA 结合、转录激活及蛋白互作结构域。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-19-06"
+    },
+    {
+      "id": "bio-19-07",
+      "page": 7,
+      "title": "上游转录因子：识别序列",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "GC盒"
+        },
+        {
+          "key": "B",
+          "label": "CAAT盒"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "SP1识别的序列",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "C/EBP识别的序列",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 7 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "通用、上游、激活、抑制及可诱导转录因子。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-07",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-19-07-focus-2",
+      "page": 7,
+      "title": "特异转录因子：作用情境",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "缺氧时HIF-α降解减少、稳定积累并激活缺氧应答基因"
+        },
+        {
+          "key": "B",
+          "label": "在肌细胞高表达"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "生肌决定因子 MyoD",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "缺氧诱导因子 HIF",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 7 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "HIF缺氧应答的关键是α亚基稳定积累，不能仅写高表达。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "通用、上游、激活、抑制及可诱导转录因子。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-19-07",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "contentReviewReferences": [
+        "https://www.nobelprize.org/prizes/medicine/2019/advanced-information/"
+      ]
+    },
+    {
+      "id": "bio-19-08",
+      "page": 8,
+      "title": "RNApol Ⅱ结合启动子——参加该过程的蛋白质",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "在上游因子、转录激活因子与 RNApol Ⅱ-TFⅡ复合物之间起中介和桥梁作用"
+        },
+        {
+          "key": "B",
+          "label": "结合增强子"
+        },
+        {
+          "key": "C",
+          "label": "结合启动子、RNApol Ⅱ"
+        },
+        {
+          "key": "D",
+          "label": "结合启动子上游元件"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "TFⅡ（通用/基本转录因子）",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "上游因子",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "转录激活因子（如可诱导因子）",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "中介子、TAF",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 8 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "题干、选项和答案按 Word 原文录入；网页选项顺序重新打散。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "RNApolⅡ结合启动子所需的转录因子、中介子与 TAF。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      }
+    },
+    {
+      "id": "bio-19-09",
+      "page": 9,
+      "title": "基本转录因子：主要功能",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "募集TFⅡH"
+        },
+        {
+          "key": "B",
+          "label": "结合 RNApol Ⅱ"
+        },
+        {
+          "key": "C",
+          "label": "募集 RNApol Ⅱ-F"
+        },
+        {
+          "key": "D",
+          "label": "稳定TBP与DNA的结合"
+        },
+        {
+          "key": "E",
+          "label": "使RNA聚合酶Ⅱ的CTD磷酸化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "TFⅡA的主要作用",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "TFⅡB募集的复合物",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "TFⅡF结合的聚合酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "TFⅡE募集的转录因子",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "TFⅡH促进启动子逃逸的机制",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 9 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "RNApolⅡ转录起始复合体的装配顺序与进入延长阶段。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-19-09"
+    },
+    {
+      "id": "bio-19-10",
+      "page": 10,
+      "title": "RNA干扰：靶RNA的结局",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "结合靶 mRNA→降解 mRNA（完全互补）"
+        },
+        {
+          "key": "B",
+          "label": "结合靶 mRNA 3′端非翻译区→抑制翻译"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "引导RNA与靶mRNA完全互补时，可引起什么？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "miRNA与靶mRNA 3′UTR不完全互补时，可引起什么？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 10 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "miRNA、siRNA、RISC 与转录后基因沉默。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-19-10"
+    },
+    {
+      "id": "bio-19-10-focus-2",
+      "page": 10,
+      "title": "RNA干扰：前体来源",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "成熟tRNA"
+        },
+        {
+          "key": "B",
+          "label": "长双链RNA"
+        },
+        {
+          "key": "C",
+          "label": "发夹状前体RNA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "典型siRNA的前体形式",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "典型miRNA的前体形式",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_基因表达调控_学成选择题_修订版》原第 10 组",
+      "reviewState": "已按修订版 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-19",
+        "lectureNumber": 19,
+        "lectureTitle": "生化 基因表达调控",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-19-page-02.webp",
+        "title": "第 19 讲《生化 基因表达调控》· 思维导图第 274 页",
+        "description": "miRNA、siRNA、RISC 与转录后基因沉默。 点击可查看对应思维导图。",
+        "method": "以用户提供的修订版 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-19-10"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-19",
+      "number": 19,
+      "title": "生化 基因表达调控",
+      "pageCount": 3
+    }
+  ]
+}

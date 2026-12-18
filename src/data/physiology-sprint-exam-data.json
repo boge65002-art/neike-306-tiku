@@ -1,0 +1,3861 @@
+{
+  "meta": {
+    "title": "冲刺押题阶段考试·生理",
+    "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+    "sourcePages": 29,
+    "answerNote": "答案依据用户提供的答案速查表；解析区保留已发现的选项歧义与旧题口径。",
+    "groupCount": 26,
+    "stemCount": 26
+  },
+  "groups": [
+    {
+      "id": "physiology-sprint-exam-20261021-q001",
+      "page": 1,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "1",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        1
+      ],
+      "title": "冲刺押题卷 · 第1题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "绪论",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "不会失误"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "速度快、准确性高"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "有预见性、适应性强"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "避免矫枉过正产生的波动"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "sourceQuestion": 1,
+          "sourcePage": 1,
+          "text": "与反馈控制系统相比，前馈的优点不具有",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-01",
+          "explanation": "正确答案：A（不会失误）。\n\nA：前馈按预测信息预先调节，速度快、有预见性，可减少滞后和波动，但预测可能错误，不能保证“不会失误”。B、C、D为讲义列举的优点。",
+          "knowledgeConnections": [
+            "前馈在偏差发生前行动，反馈在输出变化后纠偏。",
+            "前馈不是反馈的替代，机体常把二者结合。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-01",
+              "sourceSubject": "physiology",
+              "sourceFile": "1 27考研：生理 绪论 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 9,
+              "pageLabel": "PDF第9页",
+              "lectureNumber": 1,
+              "title": "生理 绪论 · 第9页",
+              "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+              "questionNumbers": [
+                1
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "前馈在偏差发生前行动，反馈在输出变化后纠偏。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-01",
+        "sourceSubject": "physiology",
+        "sourceFile": "1 27考研：生理 绪论 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 9,
+        "pageLabel": "PDF第9页",
+        "lectureNumber": 1,
+        "title": "生理 绪论 · 第9页",
+        "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+        "questionNumbers": [
+          1
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "前馈在偏差发生前行动，反馈在输出变化后纠偏。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-01",
+          "sourceSubject": "physiology",
+          "sourceFile": "1 27考研：生理 绪论 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 9,
+          "pageLabel": "PDF第9页",
+          "lectureNumber": 1,
+          "title": "生理 绪论 · 第9页",
+          "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+          "questionNumbers": [
+            1
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "前馈在偏差发生前行动，反馈在输出变化后纠偏。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "前馈在偏差发生前行动，反馈在输出变化后纠偏。",
+        "前馈不是反馈的替代，机体常把二者结合。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q002",
+      "page": 1,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "2",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        1
+      ],
+      "title": "冲刺押题卷 · 第2题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "膜内电位负值增大"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Na+-K+泵活动减弱"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "K+电导增大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Na+电导增大"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "sourceQuestion": 2,
+          "sourcePage": 1,
+          "text": "细胞外 K+浓度明显升高将导致神经细胞",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-03",
+          "explanation": "正确答案：C（K+电导增大）。\n\nC：细胞外K⁺明显增高可增加K⁺电导。A错误，K⁺外流的浓度驱动力减小，静息电位负值减小；B高K⁺可激活Na⁺-K⁺泵；D持续去极化使Na⁺通道失活，不能概括为Na⁺电导增大。",
+          "knowledgeConnections": [
+            "高钾对膜电位与通道状态的影响须分开：去极化不等于持续兴奋性增强。",
+            "严重高钾可因Na⁺通道失活造成兴奋性下降和传导障碍。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-03",
+              "sourceSubject": "physiology",
+              "sourceFile": "3 27考研：生理 细胞电活动 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 16,
+              "pageLabel": "PDF第16页",
+              "lectureNumber": 3,
+              "title": "生理 细胞电活动 · 第16页",
+              "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p016.webp",
+              "questionNumbers": [
+                2
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "高钾对膜电位与通道状态的影响须分开：去极化不等于持续兴奋性增强。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-03",
+        "sourceSubject": "physiology",
+        "sourceFile": "3 27考研：生理 细胞电活动 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 16,
+        "pageLabel": "PDF第16页",
+        "lectureNumber": 3,
+        "title": "生理 细胞电活动 · 第16页",
+        "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p016.webp",
+        "questionNumbers": [
+          2
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "高钾对膜电位与通道状态的影响须分开：去极化不等于持续兴奋性增强。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-03",
+          "sourceSubject": "physiology",
+          "sourceFile": "3 27考研：生理 细胞电活动 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 16,
+          "pageLabel": "PDF第16页",
+          "lectureNumber": 3,
+          "title": "生理 细胞电活动 · 第16页",
+          "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p016.webp",
+          "questionNumbers": [
+            2
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "高钾对膜电位与通道状态的影响须分开：去极化不等于持续兴奋性增强。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "高钾对膜电位与通道状态的影响须分开：去极化不等于持续兴奋性增强。",
+        "严重高钾可因Na⁺通道失活造成兴奋性下降和传导障碍。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q003",
+      "page": 1,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "3",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        1
+      ],
+      "title": "冲刺押题卷 · 第3题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "每个肌细胞每次收缩幅度增加"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "产生动作电位的幅度增大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "兴奋经更多的闰盘在细胞间传导"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "收缩的频率加快"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "sourceQuestion": 3,
+          "sourcePage": 1,
+          "text": "机体增强骨骼肌收缩程度是通过",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-04",
+          "explanation": "正确答案：D（收缩的频率加快）。\n\nD：提高刺激和收缩频率，单收缩发生时间总和，可形成强直收缩、增强肌力。A、B单个肌纤维动作电位及单次反应具有全或无特点；C闰盘属于心肌，骨骼肌不依靠闰盘在细胞间传导。",
+          "knowledgeConnections": [
+            "整体肌力可通过募集更多运动单位或提高放电频率调节。",
+            "骨骼肌有效不应期短于机械收缩期，因此能发生收缩总和及强直收缩。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-04",
+              "sourceSubject": "physiology",
+              "sourceFile": "4 27考研：生理 骨骼肌收缩 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 10,
+              "pageLabel": "PDF第10页",
+              "lectureNumber": 4,
+              "title": "生理 骨骼肌收缩 · 第10页",
+              "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p010.webp",
+              "questionNumbers": [
+                3
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "整体肌力可通过募集更多运动单位或提高放电频率调节。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-04",
+        "sourceSubject": "physiology",
+        "sourceFile": "4 27考研：生理 骨骼肌收缩 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 10,
+        "pageLabel": "PDF第10页",
+        "lectureNumber": 4,
+        "title": "生理 骨骼肌收缩 · 第10页",
+        "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p010.webp",
+        "questionNumbers": [
+          3
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "整体肌力可通过募集更多运动单位或提高放电频率调节。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-04",
+          "sourceSubject": "physiology",
+          "sourceFile": "4 27考研：生理 骨骼肌收缩 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 10,
+          "pageLabel": "PDF第10页",
+          "lectureNumber": 4,
+          "title": "生理 骨骼肌收缩 · 第10页",
+          "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p010.webp",
+          "questionNumbers": [
+            3
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "整体肌力可通过募集更多运动单位或提高放电频率调节。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "整体肌力可通过募集更多运动单位或提高放电频率调节。",
+        "骨骼肌有效不应期短于机械收缩期，因此能发生收缩总和及强直收缩。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q004",
+      "page": 1,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "4",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        1
+      ],
+      "title": "冲刺押题卷 · 第4题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "血液",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "在体内抑制凝血因子的产生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "在体内促进 TFPI 的释放"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "在体内促进抗凝血酶的产生"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "在体外与抗凝血酶的亲和性低"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "sourceQuestion": 4,
+          "sourcePage": 1,
+          "text": "静脉注射肝素所引起的体内抗凝作用大于其体外抗凝作用，这主要是因为肝素",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-08",
+          "explanation": "正确答案：B（在体内促进 TFPI 的释放）。\n\nB：肝素除增强抗凝血酶外，在体内还能促血管内皮释放TFPI，故体内抗凝更强。A抑制凝血因子合成是维生素K拮抗药的机制；C肝素增强抗凝血酶活性而非促进其合成；D体内外亲和力差异不是主要原因。",
+          "knowledgeConnections": [
+            "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。",
+            "TFPI抑制组织因子途径，区别于蛋白C系统灭活Ⅴa、Ⅷa。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-08",
+              "sourceSubject": "physiology",
+              "sourceFile": "8 27考研：生理 生理性止血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 8,
+              "title": "生理 生理性止血 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+              "questionNumbers": [
+                4
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。"
+              ]
+            },
+            {
+              "lectureId": "lecture-08",
+              "sourceSubject": "physiology",
+              "sourceFile": "8 27考研：生理 生理性止血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 8,
+              "title": "生理 生理性止血 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+              "questionNumbers": [
+                4
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-08",
+        "sourceSubject": "physiology",
+        "sourceFile": "8 27考研：生理 生理性止血 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 8,
+        "title": "生理 生理性止血 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+        "questionNumbers": [
+          4
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-08",
+          "sourceSubject": "physiology",
+          "sourceFile": "8 27考研：生理 生理性止血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 8,
+          "title": "生理 生理性止血 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+          "questionNumbers": [
+            4
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。"
+          ]
+        },
+        {
+          "lectureId": "lecture-08",
+          "sourceSubject": "physiology",
+          "sourceFile": "8 27考研：生理 生理性止血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 8,
+          "title": "生理 生理性止血 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+          "questionNumbers": [
+            4
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "抗凝血酶灭活凝血酶及多种活化凝血因子，肝素显著增强其作用。",
+        "TFPI抑制组织因子途径，区别于蛋白C系统灭活Ⅴa、Ⅷa。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q005",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "5",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第5题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "窦神经传入冲动减少"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "房室延搁时间缩短"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "房室交界区有效不应期延长"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "窦房结细胞 4 期自动去极化减弱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "sourceQuestion": 5,
+          "sourcePage": 2,
+          "text": "临床上通过按压左侧颈动脉窦治疗阵发性室上性心动过速，最主要的机制是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-13",
+          "explanation": "正确答案：C（房室交界区有效不应期延长）。\n\nC：按压窦部增加感受器传入，迷走活动增强，使房室交界区传导减慢、有效不应期延长，可阻断依赖房室结的折返。A传入应增加；B房室延搁应延长；D虽可减慢窦率，但不是终止本题室上速的主要环节。",
+          "knowledgeConnections": [
+            "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。",
+            "心迷走兴奋产生负性频率、负性传导及对心房较明显的负性肌力作用。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-13",
+              "sourceSubject": "physiology",
+              "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 13,
+              "title": "生理 心血管调节 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+              "questionNumbers": [
+                5
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。"
+              ]
+            },
+            {
+              "lectureId": "lecture-13",
+              "sourceSubject": "physiology",
+              "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 13,
+              "title": "生理 心血管调节 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p002.webp",
+              "questionNumbers": [
+                5
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "sourceSubject": "physiology",
+        "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 13,
+        "title": "生理 心血管调节 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+        "questionNumbers": [
+          5
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-13",
+          "sourceSubject": "physiology",
+          "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 13,
+          "title": "生理 心血管调节 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+          "questionNumbers": [
+            5
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。"
+          ]
+        },
+        {
+          "lectureId": "lecture-13",
+          "sourceSubject": "physiology",
+          "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 13,
+          "title": "生理 心血管调节 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p002.webp",
+          "questionNumbers": [
+            5
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "窦弓反射：舌咽神经或迷走传入→延髓→迷走增强、交感减弱。",
+        "心迷走兴奋产生负性频率、负性传导及对心房较明显的负性肌力作用。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q006",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "6",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第6题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "较为持久的舒张小动脉作用"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "正性肌力作用，使冠脉血流量增加"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "促进肾小球滤过和肾排钠排水"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血管紧张素Ⅱ抑制肾上腺髓质素的分泌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "sourceQuestion": 6,
+          "sourcePage": 2,
+          "text": "以下关于肾上腺髓质素的描述，错误的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-13",
+          "explanation": "正确答案：D（血管紧张素Ⅱ抑制肾上腺髓质素的分泌）。\n\nD：讲义列血管紧张素Ⅱ促进肾上腺髓质素分泌，“抑制”写反。A髓质素舒张小动脉较持久；B有正性肌力及增加冠脉血流作用；C可促进肾滤过及排钠排水，均属其效应。",
+          "knowledgeConnections": [
+            "肾上腺髓质素为舒血管活性肽，与儿茶酚胺作用不同。",
+            "血管活性体液因子要区分缩血管的血管紧张素Ⅱ与舒血管的髓质素、NO等。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-13",
+              "sourceSubject": "physiology",
+              "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 10,
+              "pageLabel": "PDF第10页",
+              "lectureNumber": 13,
+              "title": "生理 心血管调节 · 第10页",
+              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p010.webp",
+              "questionNumbers": [
+                6
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "肾上腺髓质素为舒血管活性肽，与儿茶酚胺作用不同。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-13",
+        "sourceSubject": "physiology",
+        "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 10,
+        "pageLabel": "PDF第10页",
+        "lectureNumber": 13,
+        "title": "生理 心血管调节 · 第10页",
+        "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p010.webp",
+        "questionNumbers": [
+          6
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "肾上腺髓质素为舒血管活性肽，与儿茶酚胺作用不同。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-13",
+          "sourceSubject": "physiology",
+          "sourceFile": "13 27考研：生理 心血管调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 10,
+          "pageLabel": "PDF第10页",
+          "lectureNumber": 13,
+          "title": "生理 心血管调节 · 第10页",
+          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p010.webp",
+          "questionNumbers": [
+            6
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "肾上腺髓质素为舒血管活性肽，与儿茶酚胺作用不同。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "肾上腺髓质素为舒血管活性肽，与儿茶酚胺作用不同。",
+        "血管活性体液因子要区分缩血管的血管紧张素Ⅱ与舒血管的髓质素、NO等。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q007",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "7",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第7题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "吸气时肺弹性阻力减小，呼气时肺弹性阻力增大"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "吸气时胸廓弹性阻力减小，呼气时胸廓弹性阻力增大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "吸气时气道阻力减小，呼气时气道阻力增大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "吸气时胸内负压减小，呼气时胸内负压增大"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "sourceQuestion": 7,
+          "sourcePage": 2,
+          "text": "支气管哮喘患者呼气比吸气更为困难， 其原因是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-15",
+          "explanation": "正确答案：C（吸气时气道阻力减小，呼气时气道阻力增大）。\n\nC：吸气时肺扩张牵拉小气道，气道阻力减小；呼气时牵拉减弱且胸膜腔压力上升，小气道更易变窄。A、B把主要机制归于弹性阻力不当；D吸气时胸腔负压通常增大而非减小。",
+          "knowledgeConnections": [
+            "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。",
+            "气道阻力同时阻碍吸、呼气；肺弹性回缩力则是吸气阻力、呼气动力。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-15",
+              "sourceSubject": "physiology",
+              "sourceFile": "15 27考研：生理 肺通气 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 7,
+              "pageLabel": "PDF第7页",
+              "lectureNumber": 15,
+              "title": "生理 肺通气 · 第7页",
+              "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.webp",
+              "questionNumbers": [
+                7
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。"
+              ]
+            },
+            {
+              "lectureId": "lecture-15",
+              "sourceSubject": "physiology",
+              "sourceFile": "15 27考研：生理 肺通气 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 15,
+              "title": "生理 肺通气 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p008.webp",
+              "questionNumbers": [
+                7
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-15",
+        "sourceSubject": "physiology",
+        "sourceFile": "15 27考研：生理 肺通气 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 7,
+        "pageLabel": "PDF第7页",
+        "lectureNumber": 15,
+        "title": "生理 肺通气 · 第7页",
+        "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.webp",
+        "questionNumbers": [
+          7
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-15",
+          "sourceSubject": "physiology",
+          "sourceFile": "15 27考研：生理 肺通气 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 7,
+          "pageLabel": "PDF第7页",
+          "lectureNumber": 15,
+          "title": "生理 肺通气 · 第7页",
+          "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.webp",
+          "questionNumbers": [
+            7
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。"
+          ]
+        },
+        {
+          "lectureId": "lecture-15",
+          "sourceSubject": "physiology",
+          "sourceFile": "15 27考研：生理 肺通气 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 15,
+          "title": "生理 肺通气 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p008.webp",
+          "questionNumbers": [
+            7
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "气道阻力与半径关系密切，气道狭窄时呼气性阻塞更明显。",
+        "气道阻力同时阻碍吸、呼气；肺弹性回缩力则是吸气阻力、呼气动力。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q008",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "8",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第8题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "迷走神经兴奋"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "促胰液素分泌减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肠-胃反射减弱"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胃酸对 G 细胞的抑制作用减弱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "sourceQuestion": 8,
+          "sourcePage": 2,
+          "text": "自身免疫性慢性萎缩性胃炎患者血中促胃液素水平增高，其原因是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-20",
+          "explanation": "正确答案：D（胃酸对 G 细胞的抑制作用减弱）。\n\nD：自身免疫损伤壁细胞，胃酸减少，解除酸对G细胞的抑制，促胃液素代偿升高。A不是迷走持续兴奋所致；B、C不是其核心病因。",
+          "knowledgeConnections": [
+            "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。",
+            "A型胃炎以胃体、胃底萎缩为主，低胃酸与高促胃液素可并存。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-20",
+              "sourceSubject": "physiology",
+              "sourceFile": "20 27考研：生理 胃内消化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 20,
+              "title": "生理 胃内消化 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p005.webp",
+              "questionNumbers": [
+                8
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。"
+              ]
+            },
+            {
+              "lectureId": "lecture-20",
+              "sourceSubject": "physiology",
+              "sourceFile": "20 27考研：生理 胃内消化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 20,
+              "title": "生理 胃内消化 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p006.webp",
+              "questionNumbers": [
+                8
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "sourceSubject": "physiology",
+        "sourceFile": "20 27考研：生理 胃内消化 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 20,
+        "title": "生理 胃内消化 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p005.webp",
+        "questionNumbers": [
+          8
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-20",
+          "sourceSubject": "physiology",
+          "sourceFile": "20 27考研：生理 胃内消化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 20,
+          "title": "生理 胃内消化 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p005.webp",
+          "questionNumbers": [
+            8
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。"
+          ]
+        },
+        {
+          "lectureId": "lecture-20",
+          "sourceSubject": "physiology",
+          "sourceFile": "20 27考研：生理 胃内消化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 20,
+          "title": "生理 胃内消化 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p006.webp",
+          "questionNumbers": [
+            8
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "壁细胞减少还使内因子不足，可影响维生素B₁₂吸收并导致巨幼细胞贫血。",
+        "A型胃炎以胃体、胃底萎缩为主，低胃酸与高促胃液素可并存。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q009",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "9",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第9题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "能量代谢与体温",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "蒸发散热"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "辐射散热"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "传导散热"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "对流散热"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "sourceQuestion": 9,
+          "sourcePage": 2,
+          "text": "用酒精给高热病人擦浴的散热方式是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-23",
+          "explanation": "正确答案：A（蒸发散热）。\n\nA：酒精挥发带走汽化潜热，属于蒸发散热。辐射为红外线传热；传导为直接接触传热；对流为周围空气或液体流动带走热量，都不是酒精擦浴题所指的主要方式。",
+          "knowledgeConnections": [
+            "蒸发散热取决于液体汽化，不等同于出汗量本身。",
+            "环境温度等于或高于皮温时，蒸发仍可散热；辐射、传导、对流作用受温差限制。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-23",
+              "sourceSubject": "physiology",
+              "sourceFile": "23 27考研：生理 能量代谢和体温 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 23,
+              "title": "生理 能量代谢和体温 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p004.webp",
+              "questionNumbers": [
+                9
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "蒸发散热取决于液体汽化，不等同于出汗量本身。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-23",
+        "sourceSubject": "physiology",
+        "sourceFile": "23 27考研：生理 能量代谢和体温 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 23,
+        "title": "生理 能量代谢和体温 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p004.webp",
+        "questionNumbers": [
+          9
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "蒸发散热取决于液体汽化，不等同于出汗量本身。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-23",
+          "sourceSubject": "physiology",
+          "sourceFile": "23 27考研：生理 能量代谢和体温 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 23,
+          "title": "生理 能量代谢和体温 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p004.webp",
+          "questionNumbers": [
+            9
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "蒸发散热取决于液体汽化，不等同于出汗量本身。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "蒸发散热取决于液体汽化，不等同于出汗量本身。",
+        "环境温度等于或高于皮温时，蒸发仍可散热；辐射、传导、对流作用受温差限制。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q010",
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "10",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        2
+      ],
+      "title": "冲刺押题卷 · 第10题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肾血浆流量增大"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "滤过膜上的裂孔素减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "滤过膜的有效滤过面积增大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肾小管对蛋白质的重吸收减少"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "sourceQuestion": 10,
+          "sourcePage": 2,
+          "text": "肾病患者出现尿蛋白的主要原因是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-25",
+          "explanation": "正确答案：B（滤过膜上的裂孔素减少）。\n\nB：足细胞裂孔膜及裂孔素受损削弱滤过屏障，蛋白滤过增加。A肾血浆流量及C滤过面积改变不直接等于蛋白屏障破坏；D可造成肾小管性蛋白尿，但不是本题肾小球病变的主要原因。",
+          "knowledgeConnections": [
+            "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。",
+            "肾小球性蛋白尿侧重滤过屏障；小管性蛋白尿侧重低分子蛋白重吸收不足。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-25",
+              "sourceSubject": "physiology",
+              "sourceFile": "25 27考研：生理 肾小球滤过 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 25,
+              "title": "生理 肾小球滤过 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/physiology-fe6d116041-p001.webp",
+              "questionNumbers": [
+                10
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。"
+              ]
+            },
+            {
+              "lectureId": "lecture-25",
+              "sourceSubject": "physiology",
+              "sourceFile": "25 27考研：生理 肾小球滤过 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 25,
+              "title": "生理 肾小球滤过 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-fe6d116041-p002.webp",
+              "questionNumbers": [
+                10
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-25",
+        "sourceSubject": "physiology",
+        "sourceFile": "25 27考研：生理 肾小球滤过 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 25,
+        "title": "生理 肾小球滤过 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/physiology-fe6d116041-p001.webp",
+        "questionNumbers": [
+          10
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-25",
+          "sourceSubject": "physiology",
+          "sourceFile": "25 27考研：生理 肾小球滤过 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 25,
+          "title": "生理 肾小球滤过 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/physiology-fe6d116041-p001.webp",
+          "questionNumbers": [
+            10
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。"
+          ]
+        },
+        {
+          "lectureId": "lecture-25",
+          "sourceSubject": "physiology",
+          "sourceFile": "25 27考研：生理 肾小球滤过 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 25,
+          "title": "生理 肾小球滤过 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-fe6d116041-p002.webp",
+          "questionNumbers": [
+            10
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "滤过膜由内皮、基膜、足细胞裂孔膜组成，具有分子大小和电荷选择性。",
+        "肾小球性蛋白尿侧重滤过屏障；小管性蛋白尿侧重低分子蛋白重吸收不足。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q011",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "11",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第11题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肾小球滤过率增加"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "近端小管重吸收减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "集合管重吸收减少"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "醛固酮的分泌减少"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "sourceQuestion": 11,
+          "sourcePage": 3,
+          "text": "渗透性利尿时，球-管平衡被破坏，尿量增多的主要机制是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-26",
+          "explanation": "正确答案：B（近端小管重吸收减少）。\n\nB：管腔难重吸收溶质增加，降低近端小管水、Na⁺重吸收，破坏近端球管平衡而利尿。A不是GFR增加；C集合管重吸收可受影响，但不是题干所问球管平衡的主要部位；D不以醛固酮减少为主要机制。",
+          "knowledgeConnections": [
+            "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。",
+            "葡萄糖超过肾糖阈或甘露醇留在管腔均可产生渗透性利尿。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-26",
+              "sourceSubject": "physiology",
+              "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 26,
+              "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p002.webp",
+              "questionNumbers": [
+                11
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。"
+              ]
+            },
+            {
+              "lectureId": "lecture-26",
+              "sourceSubject": "physiology",
+              "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 26,
+              "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p003.webp",
+              "questionNumbers": [
+                11
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-26",
+        "sourceSubject": "physiology",
+        "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 26,
+        "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p002.webp",
+        "questionNumbers": [
+          11
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-26",
+          "sourceSubject": "physiology",
+          "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 26,
+          "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p002.webp",
+          "questionNumbers": [
+            11
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。"
+          ]
+        },
+        {
+          "lectureId": "lecture-26",
+          "sourceSubject": "physiology",
+          "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 26,
+          "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p003.webp",
+          "questionNumbers": [
+            11
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "球管平衡指近端小管重吸收量随滤过量变化而保持一定比例。",
+        "葡萄糖超过肾糖阈或甘露醇留在管腔均可产生渗透性利尿。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q012",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "12",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第12题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "皮肤麦斯纳小体"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "关节囊感受器"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脑渗透压感受器"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "颈动脉体化学感受器"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "sourceQuestion": 12,
+          "sourcePage": 3,
+          "text": "对刺激变化十分灵敏，有利于探索新异事物的感受器是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-29",
+          "explanation": "正确答案：A（皮肤麦斯纳小体）。\n\nA：麦斯纳小体为快适应感受器，对刺激变化灵敏，有利于探索。B关节囊、C渗透压及D化学感受器需持续监测内环境或姿势，属于慢适应类。",
+          "knowledgeConnections": [
+            "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。",
+            "适应是持续刺激时传入放电逐渐减弱，不等同于感受器疲劳。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-29",
+              "sourceSubject": "physiology",
+              "sourceFile": "29 27考研：生理 其它感觉 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 5,
+              "pageLabel": "PDF第5页",
+              "lectureNumber": 29,
+              "title": "生理 其它感觉 · 第5页",
+              "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p005.webp",
+              "questionNumbers": [
+                12
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。"
+              ]
+            },
+            {
+              "lectureId": "lecture-29",
+              "sourceSubject": "physiology",
+              "sourceFile": "29 27考研：生理 其它感觉 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 29,
+              "title": "生理 其它感觉 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p006.webp",
+              "questionNumbers": [
+                12
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-29",
+        "sourceSubject": "physiology",
+        "sourceFile": "29 27考研：生理 其它感觉 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 5,
+        "pageLabel": "PDF第5页",
+        "lectureNumber": 29,
+        "title": "生理 其它感觉 · 第5页",
+        "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p005.webp",
+        "questionNumbers": [
+          12
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-29",
+          "sourceSubject": "physiology",
+          "sourceFile": "29 27考研：生理 其它感觉 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 5,
+          "pageLabel": "PDF第5页",
+          "lectureNumber": 29,
+          "title": "生理 其它感觉 · 第5页",
+          "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p005.webp",
+          "questionNumbers": [
+            12
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。"
+          ]
+        },
+        {
+          "lectureId": "lecture-29",
+          "sourceSubject": "physiology",
+          "sourceFile": "29 27考研：生理 其它感觉 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 29,
+          "title": "生理 其它感觉 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p006.webp",
+          "questionNumbers": [
+            12
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "快适应感受器强调刺激的开始、结束和变化；慢适应感受器持续报告刺激。",
+        "适应是持续刺激时传入放电逐渐减弱，不等同于感受器疲劳。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q013",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "13",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第13题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-30"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "修复和再生"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "绝缘和屏障"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "营养性作用"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "泵 K+能力"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "sourceQuestion": 13,
+          "sourcePage": 3,
+          "text": "当神经胶质细胞过度增生时，可因下列哪项功能减弱而形成局部癫痫病灶",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-30",
+          "explanation": "正确答案：D（泵 K+能力）。\n\nD：星形胶质细胞缓冲细胞外K⁺，泵K⁺能力减弱使局部K⁺蓄积、神经元去极化，易出现异常同步放电。A修复、B屏障、C营养均为胶质功能，但不能直接解释本题膜兴奋性变化。",
+          "knowledgeConnections": [
+            "胶质细胞维持神经元周围离子和递质微环境。",
+            "细胞外K⁺升高使静息电位负值减小；持续严重升高又可使Na⁺通道失活。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-30",
+              "sourceSubject": "physiology",
+              "sourceFile": "30 27考研：生理 神经元及胶质细胞 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 30,
+              "title": "生理 神经元及胶质细胞 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p004.webp",
+              "questionNumbers": [
+                13
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胶质细胞维持神经元周围离子和递质微环境。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-30",
+        "sourceSubject": "physiology",
+        "sourceFile": "30 27考研：生理 神经元及胶质细胞 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 30,
+        "title": "生理 神经元及胶质细胞 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p004.webp",
+        "questionNumbers": [
+          13
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胶质细胞维持神经元周围离子和递质微环境。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-30",
+          "sourceSubject": "physiology",
+          "sourceFile": "30 27考研：生理 神经元及胶质细胞 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 30,
+          "title": "生理 神经元及胶质细胞 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p004.webp",
+          "questionNumbers": [
+            13
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胶质细胞维持神经元周围离子和递质微环境。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "胶质细胞维持神经元周围离子和递质微环境。",
+        "细胞外K⁺升高使静息电位负值减小；持续严重升高又可使Na⁺通道失活。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q014",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "14",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第14题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-34"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Broca 区"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Wernicke 区"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "颞上回后部"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "右侧顶叶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "sourceQuestion": 14,
+          "sourcePage": 3,
+          "text": "女性，56 岁， 右利手。突然语言困难 2 天，有心房颤动病史 7 年。查体： 神志清楚， 四肢运动感觉无异常。 门诊医生问诊：“生什么病？”， 答：“呀！ 吃饭吗？”； 医生：“把右手举起来”， 答：“是”， 却向门口走去。 该患者最可能受损的语言中枢是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-34",
+          "explanation": "正确答案：C（颞上回后部）。\n\n按本卷答案选C。患者能发声但答非所问、不能理解口头指令，符合感觉性失语，定位优势半球颞上回后部。A Broca区损伤以表达困难为主；D右侧顶叶不符合右利手常见语言优势侧。B Wernicke区与C颞上回后部在此语境存在重叠，不能据此把B医学上硬判为无关。",
+          "knowledgeConnections": [
+            "Broca失语以表达障碍为主，感觉性失语以语言理解障碍为主。",
+            "右利手语言优势半球通常在左侧，语言内容异常应与构音障碍区分。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-34",
+              "sourceSubject": "physiology",
+              "sourceFile": "34 27考研：生理 脑电波、睡眠、脑高级功能、下丘脑 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 34,
+              "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+              "questionNumbers": [
+                14
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "Broca失语以表达障碍为主，感觉性失语以语言理解障碍为主。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-34",
+        "sourceSubject": "physiology",
+        "sourceFile": "34 27考研：生理 脑电波、睡眠、脑高级功能、下丘脑 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 34,
+        "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+        "questionNumbers": [
+          14
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "Broca失语以表达障碍为主，感觉性失语以语言理解障碍为主。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-34",
+          "sourceSubject": "physiology",
+          "sourceFile": "34 27考研：生理 脑电波、睡眠、脑高级功能、下丘脑 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 34,
+          "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+          "questionNumbers": [
+            14
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "Broca失语以表达障碍为主，感觉性失语以语言理解障碍为主。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "Broca失语以表达障碍为主，感觉性失语以语言理解障碍为主。",
+        "右利手语言优势半球通常在左侧，语言内容异常应与构音障碍区分。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q015",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "15",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第15题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-35"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "胺类"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肽类"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "蛋白质"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "类固醇"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "sourceQuestion": 15,
+          "sourcePage": 3,
+          "text": "褪黑素的化学本质是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-35",
+          "explanation": "正确答案：A（胺类）。\n\nA：褪黑素由色氨酸衍生，为胺类激素。B、C肽与蛋白质类由氨基酸链构成；D类固醇由胆固醇衍生，均不符合褪黑素。",
+          "knowledgeConnections": [
+            "松果体褪黑素参与昼夜节律，分泌受光暗周期影响。",
+            "胺类包括儿茶酚胺、甲状腺激素、褪黑素，但不同胺类的受体和运输方式不完全相同。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-35",
+              "sourceSubject": "physiology",
+              "sourceFile": "35 27考研：生理 内分泌概述 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 35,
+              "title": "生理 内分泌概述 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-3ed46cf94a-p004.webp",
+              "questionNumbers": [
+                15
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "松果体褪黑素参与昼夜节律，分泌受光暗周期影响。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-35",
+        "sourceSubject": "physiology",
+        "sourceFile": "35 27考研：生理 内分泌概述 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 35,
+        "title": "生理 内分泌概述 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-3ed46cf94a-p004.webp",
+        "questionNumbers": [
+          15
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "松果体褪黑素参与昼夜节律，分泌受光暗周期影响。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-35",
+          "sourceSubject": "physiology",
+          "sourceFile": "35 27考研：生理 内分泌概述 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 35,
+          "title": "生理 内分泌概述 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-3ed46cf94a-p004.webp",
+          "questionNumbers": [
+            15
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "松果体褪黑素参与昼夜节律，分泌受光暗周期影响。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "松果体褪黑素参与昼夜节律，分泌受光暗周期影响。",
+        "胺类包括儿茶酚胺、甲状腺激素、褪黑素，但不同胺类的受体和运输方式不完全相同。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q016",
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "16",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        3
+      ],
+      "title": "冲刺押题卷 · 第16题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-41"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "子宫内膜"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "胎盘"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "睾丸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肾上腺皮质"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "sourceQuestion": 16,
+          "sourcePage": 3,
+          "text": "体内可产生雌激素的部位不包括",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-41",
+          "explanation": "正确答案：A（子宫内膜）。\n\nA：子宫内膜是雌激素靶组织，不是本讲列举的雌激素来源。B胎盘可与胎儿共同合成雌激素；C睾丸可经芳香化产生雌激素；D肾上腺皮质参与性激素来源。",
+          "knowledgeConnections": [
+            "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。",
+            "妊娠中后期雌激素来源须联系胎盘-胎儿单位，不能只记卵巢。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-41",
+              "sourceSubject": "physiology",
+              "sourceFile": "41 27考研：生理 生殖 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 7,
+              "pageLabel": "PDF第7页",
+              "lectureNumber": 41,
+              "title": "生理 生殖 · 第7页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p007.webp",
+              "questionNumbers": [
+                16
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。"
+              ]
+            },
+            {
+              "lectureId": "lecture-41",
+              "sourceSubject": "physiology",
+              "sourceFile": "41 27考研：生理 生殖 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 41,
+              "title": "生理 生殖 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p008.webp",
+              "questionNumbers": [
+                16
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-41",
+        "sourceSubject": "physiology",
+        "sourceFile": "41 27考研：生理 生殖 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 7,
+        "pageLabel": "PDF第7页",
+        "lectureNumber": 41,
+        "title": "生理 生殖 · 第7页",
+        "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p007.webp",
+        "questionNumbers": [
+          16
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-41",
+          "sourceSubject": "physiology",
+          "sourceFile": "41 27考研：生理 生殖 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 7,
+          "pageLabel": "PDF第7页",
+          "lectureNumber": 41,
+          "title": "生理 生殖 · 第7页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p007.webp",
+          "questionNumbers": [
+            16
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。"
+          ]
+        },
+        {
+          "lectureId": "lecture-41",
+          "sourceSubject": "physiology",
+          "sourceFile": "41 27考研：生理 生殖 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 41,
+          "title": "生理 生殖 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p008.webp",
+          "questionNumbers": [
+            16
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "卵巢雌激素合成：LH作用内泡膜细胞生成雄激素，FSH作用颗粒细胞芳香化。",
+        "妊娠中后期雌激素来源须联系胎盘-胎儿单位，不能只记卵巢。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q136",
+      "page": 24,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "136",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        24
+      ],
+      "title": "冲刺押题卷 · 第136题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "血液",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "表面积/体积比降低"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "可塑变形性下降"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "渗透脆性变大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血沉加快"
+        }
+      ],
+      "stems": [
+        {
+          "number": 136,
+          "sourceQuestion": 136,
+          "sourcePage": 24,
+          "text": "遗传性球形红细胞增多症患者的红细胞",
+          "answerRaw": "ABC",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-07",
+          "explanation": "正确答案：ABC（表面积/体积比降低；可塑变形性下降；渗透脆性变大）。\n\nA球形红细胞表面积/体积比降低；B变形能力下降；C在低渗溶液中容积扩张余地小，渗透脆性增大。D球形细胞不易形成缗钱状聚集，不能据此判断血沉加快。",
+          "knowledgeConnections": [
+            "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。",
+            "渗透脆性与变形能力是不同指标；血沉主要反映红细胞悬浮稳定性。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-07",
+              "sourceSubject": "physiology",
+              "sourceFile": "7 27考研：生理 血液特性 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 7,
+              "title": "生理 血液特性 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/physiology-8a4d42f17c-p001.webp",
+              "questionNumbers": [
+                136
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。"
+              ]
+            },
+            {
+              "lectureId": "lecture-07",
+              "sourceSubject": "physiology",
+              "sourceFile": "7 27考研：生理 血液特性 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 7,
+              "title": "生理 血液特性 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-8a4d42f17c-p002.webp",
+              "questionNumbers": [
+                136
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-07",
+        "sourceSubject": "physiology",
+        "sourceFile": "7 27考研：生理 血液特性 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 7,
+        "title": "生理 血液特性 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/physiology-8a4d42f17c-p001.webp",
+        "questionNumbers": [
+          136
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-07",
+          "sourceSubject": "physiology",
+          "sourceFile": "7 27考研：生理 血液特性 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 7,
+          "title": "生理 血液特性 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/physiology-8a4d42f17c-p001.webp",
+          "questionNumbers": [
+            136
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。"
+          ]
+        },
+        {
+          "lectureId": "lecture-07",
+          "sourceSubject": "physiology",
+          "sourceFile": "7 27考研：生理 血液特性 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 7,
+          "title": "生理 血液特性 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-8a4d42f17c-p002.webp",
+          "questionNumbers": [
+            136
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "可塑变形性影响红细胞通过微循环，球形细胞易在脾内滞留破坏。",
+        "渗透脆性与变形能力是不同指标；血沉主要反映红细胞悬浮稳定性。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q137",
+      "page": 24,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "137",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        24
+      ],
+      "title": "冲刺押题卷 · 第137题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "使静脉回流量与搏出量维持平衡"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "防止心室舒张末期压力发生过久的改变"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "通过改变心肌兴奋-收缩耦联来调节心脏泵血功能"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "心肌可增加活化的横桥数目来增强心肌收缩力"
+        }
+      ],
+      "stems": [
+        {
+          "number": 137,
+          "sourceQuestion": 137,
+          "sourcePage": 24,
+          "text": "下列关于心肌异长自身调节的叙述，正确的有",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-09",
+          "explanation": "正确答案：AB（使静脉回流量与搏出量维持平衡；防止心室舒张末期压力发生过久的改变）。\n\nA、B：静脉回流增加使舒张末容积和初长度增加，随之搏出量增大，使心脏输出与回流平衡、避免舒张末压长期改变。C改变兴奋-收缩耦联、D增加活化横桥数是心肌收缩能力调节的表述，不是本题异长调节的讲义归类。",
+          "knowledgeConnections": [
+            "异长调节依赖前负荷、初长度，即Frank-Starling机制。",
+            "等长调节改变心肌收缩能力，与单纯改变初长度区分。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-09",
+              "sourceSubject": "physiology",
+              "sourceFile": "9 27考研：生理 心脏泵血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 9,
+              "title": "生理 心脏泵血 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-99226f2740-p004.webp",
+              "questionNumbers": [
+                137
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "异长调节依赖前负荷、初长度，即Frank-Starling机制。"
+              ]
+            },
+            {
+              "lectureId": "lecture-09",
+              "sourceSubject": "physiology",
+              "sourceFile": "9 27考研：生理 心脏泵血 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 9,
+              "title": "生理 心脏泵血 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/physiology-99226f2740-p006.webp",
+              "questionNumbers": [
+                137
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "异长调节依赖前负荷、初长度，即Frank-Starling机制。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-09",
+        "sourceSubject": "physiology",
+        "sourceFile": "9 27考研：生理 心脏泵血 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 4,
+        "pageLabel": "PDF第4页",
+        "lectureNumber": 9,
+        "title": "生理 心脏泵血 · 第4页",
+        "image": "exams/reviewed-mocks-20261104/physiology-99226f2740-p004.webp",
+        "questionNumbers": [
+          137
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "异长调节依赖前负荷、初长度，即Frank-Starling机制。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-09",
+          "sourceSubject": "physiology",
+          "sourceFile": "9 27考研：生理 心脏泵血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 9,
+          "title": "生理 心脏泵血 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-99226f2740-p004.webp",
+          "questionNumbers": [
+            137
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "异长调节依赖前负荷、初长度，即Frank-Starling机制。"
+          ]
+        },
+        {
+          "lectureId": "lecture-09",
+          "sourceSubject": "physiology",
+          "sourceFile": "9 27考研：生理 心脏泵血 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 9,
+          "title": "生理 心脏泵血 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/physiology-99226f2740-p006.webp",
+          "questionNumbers": [
+            137
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "异长调节依赖前负荷、初长度，即Frank-Starling机制。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "异长调节依赖前负荷、初长度，即Frank-Starling机制。",
+        "等长调节改变心肌收缩能力，与单纯改变初长度区分。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q138",
+      "page": 24,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "138",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        24
+      ],
+      "title": "冲刺押题卷 · 第138题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "脂肪的消化分解"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "水溶性维生素的吸收"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胃酸的中和"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "视黄醛的合成"
+        }
+      ],
+      "stems": [
+        {
+          "number": 138,
+          "sourceQuestion": 138,
+          "sourcePage": 24,
+          "text": "肝损伤的患者胆汁分泌减少，主要影响",
+          "answerRaw": "ACD",
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-21",
+          "explanation": "正确答案：ACD（脂肪的消化分解；胃酸的中和；视黄醛的合成）。\n\nA胆盐乳化脂肪并促进脂肪酶作用；C胆汁中的HCO₃⁻参与中和胃酸；D胆盐不足使维生素A吸收受影响，进而影响视黄醛合成。B胆汁主要影响脂溶性维生素而非水溶性维生素吸收。",
+          "knowledgeConnections": [
+            "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。",
+            "胆汁不含消化酶，促脂肪消化主要依靠乳化和微胶粒作用。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-21",
+              "sourceSubject": "physiology",
+              "sourceFile": "21 27考研：生理 肠内消化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 21,
+              "title": "生理 肠内消化 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/physiology-0d363b62b0-p003.webp",
+              "questionNumbers": [
+                138
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。"
+              ]
+            },
+            {
+              "lectureId": "lecture-21",
+              "sourceSubject": "physiology",
+              "sourceFile": "21 27考研：生理 肠内消化 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 21,
+              "title": "生理 肠内消化 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-0d363b62b0-p004.webp",
+              "questionNumbers": [
+                138
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-21",
+        "sourceSubject": "physiology",
+        "sourceFile": "21 27考研：生理 肠内消化 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 21,
+        "title": "生理 肠内消化 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/physiology-0d363b62b0-p003.webp",
+        "questionNumbers": [
+          138
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-21",
+          "sourceSubject": "physiology",
+          "sourceFile": "21 27考研：生理 肠内消化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 21,
+          "title": "生理 肠内消化 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/physiology-0d363b62b0-p003.webp",
+          "questionNumbers": [
+            138
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。"
+          ]
+        },
+        {
+          "lectureId": "lecture-21",
+          "sourceSubject": "physiology",
+          "sourceFile": "21 27考研：生理 肠内消化 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 21,
+          "title": "生理 肠内消化 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-0d363b62b0-p004.webp",
+          "questionNumbers": [
+            138
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "胆盐参与混合微胶粒形成，促进脂肪消化产物及A、D、E、K吸收。",
+        "胆汁不含消化酶，促脂肪消化主要依靠乳化和微胶粒作用。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q139",
+      "page": 25,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "139",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        25
+      ],
+      "title": "冲刺押题卷 · 第139题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "大量出汗"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "ADH 分泌明显减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "胰岛素分泌明显减少"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "有效循环血量增多"
+        }
+      ],
+      "stems": [
+        {
+          "number": 139,
+          "sourceQuestion": 139,
+          "sourcePage": 25,
+          "text": "可引起尿量增多和大量饮水的是",
+          "answerRaw": "BC",
+          "answer": [
+            "B",
+            "C"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-26",
+          "explanation": "正确答案：BC（ADH 分泌明显减少；胰岛素分泌明显减少）。\n\nB：ADH明显不足导致大量稀尿，失水提高渗透压而口渴。C胰岛素不足可使血糖升高、尿糖增多，产生渗透性利尿和口渴。A出汗通常使ADH增加、尿量减少；D有效血容量增多可利尿，但不同时造成大量饮水。",
+          "knowledgeConnections": [
+            "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。",
+            "口渴主要受血浆渗透压升高及血容量减少刺激。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-26",
+              "sourceSubject": "physiology",
+              "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 8,
+              "pageLabel": "PDF第8页",
+              "lectureNumber": 26,
+              "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第8页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p008.webp",
+              "questionNumbers": [
+                139
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。"
+              ]
+            },
+            {
+              "lectureId": "lecture-26",
+              "sourceSubject": "physiology",
+              "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 9,
+              "pageLabel": "PDF第9页",
+              "lectureNumber": 26,
+              "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第9页",
+              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p009.webp",
+              "questionNumbers": [
+                139
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-26",
+        "sourceSubject": "physiology",
+        "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 8,
+        "pageLabel": "PDF第8页",
+        "lectureNumber": 26,
+        "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第8页",
+        "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p008.webp",
+        "questionNumbers": [
+          139
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-26",
+          "sourceSubject": "physiology",
+          "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 8,
+          "pageLabel": "PDF第8页",
+          "lectureNumber": 26,
+          "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第8页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p008.webp",
+          "questionNumbers": [
+            139
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。"
+          ]
+        },
+        {
+          "lectureId": "lecture-26",
+          "sourceSubject": "physiology",
+          "sourceFile": "26 27考研：生理 小管重吸收和分泌、尿浓缩稀释、调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 9,
+          "pageLabel": "PDF第9页",
+          "lectureNumber": 26,
+          "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第9页",
+          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p009.webp",
+          "questionNumbers": [
+            139
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "尿崩症：水重吸收不足；糖尿病：管腔葡萄糖造成渗透性利尿。",
+        "口渴主要受血浆渗透压升高及血容量减少刺激。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q140",
+      "page": 25,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "140",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        25
+      ],
+      "title": "冲刺押题卷 · 第140题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "前庭窗膜外移，蜗窗膜内移"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "K+内流入毛细胞，产生去极化感受器电位"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "外毛细胞可释放递质，引起听神经产生动作电位"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "内毛细胞可加强基底膜的振动，起放大器的作用"
+        }
+      ],
+      "stems": [
+        {
+          "number": 140,
+          "sourceQuestion": 140,
+          "sourcePage": 25,
+          "text": "当耳蜗基底膜上移时",
+          "answerRaw": "AB",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-28",
+          "explanation": "正确答案：AB（前庭窗膜外移，蜗窗膜内移；K+内流入毛细胞，产生去极化感受器电位）。\n\nA：基底膜上移时对应前庭窗与蜗窗的反向运动。B毛细胞纤毛向兴奋方向偏转，机械门控通道开放，富K⁺内淋巴中的K⁺内流使毛细胞去极化。C、D将内、外毛细胞职能颠倒：内毛细胞主要向听神经传递，外毛细胞主要放大振动。",
+          "knowledgeConnections": [
+            "毛细胞去极化主要由K⁺而非Na⁺内流，因内淋巴液富K⁺。",
+            "外毛细胞具有电运动性，为耳蜗放大器；内毛细胞承担主要听觉传入。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-28",
+              "sourceSubject": "physiology",
+              "sourceFile": "28 27考研：生理 听觉 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 6,
+              "pageLabel": "PDF第6页",
+              "lectureNumber": 28,
+              "title": "生理 听觉 · 第6页",
+              "image": "exams/reviewed-mocks-20261104/physiology-4833f3a54f-p006.webp",
+              "questionNumbers": [
+                140
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "毛细胞去极化主要由K⁺而非Na⁺内流，因内淋巴液富K⁺。"
+              ]
+            },
+            {
+              "lectureId": "lecture-28",
+              "sourceSubject": "physiology",
+              "sourceFile": "28 27考研：生理 听觉 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 7,
+              "pageLabel": "PDF第7页",
+              "lectureNumber": 28,
+              "title": "生理 听觉 · 第7页",
+              "image": "exams/reviewed-mocks-20261104/physiology-4833f3a54f-p007.webp",
+              "questionNumbers": [
+                140
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "外毛细胞具有电运动性，为耳蜗放大器；内毛细胞承担主要听觉传入。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-28",
+        "sourceSubject": "physiology",
+        "sourceFile": "28 27考研：生理 听觉 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 6,
+        "pageLabel": "PDF第6页",
+        "lectureNumber": 28,
+        "title": "生理 听觉 · 第6页",
+        "image": "exams/reviewed-mocks-20261104/physiology-4833f3a54f-p006.webp",
+        "questionNumbers": [
+          140
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "毛细胞去极化主要由K⁺而非Na⁺内流，因内淋巴液富K⁺。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-28",
+          "sourceSubject": "physiology",
+          "sourceFile": "28 27考研：生理 听觉 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 6,
+          "pageLabel": "PDF第6页",
+          "lectureNumber": 28,
+          "title": "生理 听觉 · 第6页",
+          "image": "exams/reviewed-mocks-20261104/physiology-4833f3a54f-p006.webp",
+          "questionNumbers": [
+            140
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "毛细胞去极化主要由K⁺而非Na⁺内流，因内淋巴液富K⁺。"
+          ]
+        },
+        {
+          "lectureId": "lecture-28",
+          "sourceSubject": "physiology",
+          "sourceFile": "28 27考研：生理 听觉 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 7,
+          "pageLabel": "PDF第7页",
+          "lectureNumber": 28,
+          "title": "生理 听觉 · 第7页",
+          "image": "exams/reviewed-mocks-20261104/physiology-4833f3a54f-p007.webp",
+          "questionNumbers": [
+            140
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "外毛细胞具有电运动性，为耳蜗放大器；内毛细胞承担主要听觉传入。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "毛细胞去极化主要由K⁺而非Na⁺内流，因内淋巴液富K⁺。",
+        "外毛细胞具有电运动性，为耳蜗放大器；内毛细胞承担主要听觉传入。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q141",
+      "page": 25,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "141",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        25
+      ],
+      "title": "冲刺押题卷 · 第141题",
+      "kind": "X",
+      "kindLabel": "多项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-33"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "参与运动的执行过程"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "参与姿势平衡的调节"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "调节肌紧张"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "处理本体感觉传入"
+        }
+      ],
+      "stems": [
+        {
+          "number": 141,
+          "sourceQuestion": 141,
+          "sourcePage": 25,
+          "text": "基底神经节的功能主要有",
+          "answerRaw": "CD",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerMode": "多选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-33",
+          "explanation": "正确答案：CD（调节肌紧张；处理本体感觉传入）。\n\nC、D：基底神经节调节肌紧张并处理本体感觉信息，参与运动方案选择与整合。A不直接承担运动执行；B姿势平衡的主要调节须联系小脑、前庭及脑干环路，不能作为本题基底神经节主要功能。",
+          "knowledgeConnections": [
+            "基底神经节经皮质-纹状体-苍白球/黑质-丘脑环路调节运动。",
+            "基底神经节损害可表现运动过少或过多，与小脑共济失调区分。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-33",
+              "sourceSubject": "physiology",
+              "sourceFile": "33 27考研：生理 神经系统调控躯体运动 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 13,
+              "pageLabel": "PDF第13页",
+              "lectureNumber": 33,
+              "title": "生理 神经系统调控躯体运动 · 第13页",
+              "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p013.webp",
+              "questionNumbers": [
+                141
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "基底神经节经皮质-纹状体-苍白球/黑质-丘脑环路调节运动。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-33",
+        "sourceSubject": "physiology",
+        "sourceFile": "33 27考研：生理 神经系统调控躯体运动 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 13,
+        "pageLabel": "PDF第13页",
+        "lectureNumber": 33,
+        "title": "生理 神经系统调控躯体运动 · 第13页",
+        "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p013.webp",
+        "questionNumbers": [
+          141
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "基底神经节经皮质-纹状体-苍白球/黑质-丘脑环路调节运动。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-33",
+          "sourceSubject": "physiology",
+          "sourceFile": "33 27考研：生理 神经系统调控躯体运动 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 13,
+          "pageLabel": "PDF第13页",
+          "lectureNumber": 33,
+          "title": "生理 神经系统调控躯体运动 · 第13页",
+          "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p013.webp",
+          "questionNumbers": [
+            141
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "基底神经节经皮质-纹状体-苍白球/黑质-丘脑环路调节运动。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "基底神经节经皮质-纹状体-苍白球/黑质-丘脑环路调节运动。",
+        "基底神经节损害可表现运动过少或过多，与小脑共济失调区分。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q116",
+      "page": 22,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "116",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        22
+      ],
+      "title": "冲刺押题卷 · 第116题（B型共用选项 116—117）",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "动脉血中 PaO2 的降低"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "动脉血中 PaCO2 的升高"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "动脉血中[H+]的升高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "动脉血中[HCO3-]的升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 116,
+          "sourceQuestion": 116,
+          "sourcePage": 22,
+          "text": "肺源性心脏病患者长期出现低氧血症和 CO2 潴留，此时刺激呼吸的主要因素是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-17",
+          "explanation": "正确答案：A（动脉血中 PaO2 的降低）。\n\nA：慢性高碳酸血症时中枢化学感受器对CO₂反应适应，低氧对外周化学感受器的刺激成为主要呼吸驱动。B更符合急性CO₂升高；C血H⁺主要作用外周、不是本题主要因素；D HCO₃⁻不是直接的主要呼吸兴奋因素。",
+          "knowledgeConnections": [
+            "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。",
+            "低氧主要刺激颈动脉体等外周化学感受器；慢性高碳酸血症需与急性情况区分。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-17",
+              "sourceSubject": "physiology",
+              "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 17,
+              "title": "生理 呼吸调节 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+              "questionNumbers": [
+                116
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。"
+              ]
+            },
+            {
+              "lectureId": "lecture-17",
+              "sourceSubject": "physiology",
+              "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 17,
+              "title": "生理 呼吸调节 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p004.webp",
+              "questionNumbers": [
+                116
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "sourceSubject": "physiology",
+        "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 17,
+        "title": "生理 呼吸调节 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+        "questionNumbers": [
+          116
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-17",
+          "sourceSubject": "physiology",
+          "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 17,
+          "title": "生理 呼吸调节 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+          "questionNumbers": [
+            116
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。"
+          ]
+        },
+        {
+          "lectureId": "lecture-17",
+          "sourceSubject": "physiology",
+          "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 17,
+          "title": "生理 呼吸调节 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p004.webp",
+          "questionNumbers": [
+            116
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "CO₂易过血脑屏障，主要通过脑脊液H⁺刺激中枢化学感受器。",
+        "低氧主要刺激颈动脉体等外周化学感受器；慢性高碳酸血症需与急性情况区分。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q117",
+      "page": 22,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "117",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        22
+      ],
+      "title": "冲刺押题卷 · 第117题（B型共用选项 116—117）",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "动脉血中 PaO2 的降低"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "动脉血中 PaCO2 的升高"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "动脉血中[H+]的升高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "动脉血中[HCO3-]的升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 117,
+          "sourceQuestion": 117,
+          "sourcePage": 22,
+          "text": "运动停止后肺通气量不会立即恢复至运动前水平，此时刺激呼吸的主要因素是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-17",
+          "explanation": "正确答案：C（动脉血中[H+]的升高）。\n\nC：运动结束后代谢性H⁺等恢复较慢，仍可刺激外周化学感受器而维持通气。A、B低氧和高CO₂并非正常运动后持续通气的主要普遍原因；D HCO₃⁻升高不是主要刺激。",
+          "knowledgeConnections": [
+            "运动通气增加由神经前馈、运动传入和化学因素共同参与。",
+            "血H⁺不易过血脑屏障，对呼吸的直接刺激主要经外周感受器。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-17",
+              "sourceSubject": "physiology",
+              "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 3,
+              "pageLabel": "PDF第3页",
+              "lectureNumber": 17,
+              "title": "生理 呼吸调节 · 第3页",
+              "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+              "questionNumbers": [
+                117
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "运动通气增加由神经前馈、运动传入和化学因素共同参与。"
+              ]
+            },
+            {
+              "lectureId": "lecture-17",
+              "sourceSubject": "physiology",
+              "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 4,
+              "pageLabel": "PDF第4页",
+              "lectureNumber": 17,
+              "title": "生理 呼吸调节 · 第4页",
+              "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p004.webp",
+              "questionNumbers": [
+                117
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "运动通气增加由神经前馈、运动传入和化学因素共同参与。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-17",
+        "sourceSubject": "physiology",
+        "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 3,
+        "pageLabel": "PDF第3页",
+        "lectureNumber": 17,
+        "title": "生理 呼吸调节 · 第3页",
+        "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+        "questionNumbers": [
+          117
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "运动通气增加由神经前馈、运动传入和化学因素共同参与。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-17",
+          "sourceSubject": "physiology",
+          "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 3,
+          "pageLabel": "PDF第3页",
+          "lectureNumber": 17,
+          "title": "生理 呼吸调节 · 第3页",
+          "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p003.webp",
+          "questionNumbers": [
+            117
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "运动通气增加由神经前馈、运动传入和化学因素共同参与。"
+          ]
+        },
+        {
+          "lectureId": "lecture-17",
+          "sourceSubject": "physiology",
+          "sourceFile": "17 27考研：生理 呼吸调节 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 4,
+          "pageLabel": "PDF第4页",
+          "lectureNumber": 17,
+          "title": "生理 呼吸调节 · 第4页",
+          "image": "exams/reviewed-mocks-20261104/physiology-cb0bb97995-p004.webp",
+          "questionNumbers": [
+            117
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "运动通气增加由神经前馈、运动传入和化学因素共同参与。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "运动通气增加由神经前馈、运动传入和化学因素共同参与。",
+        "血H⁺不易过血脑屏障，对呼吸的直接刺激主要经外周感受器。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q118",
+      "page": 22,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "118",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        22
+      ],
+      "title": "冲刺押题卷 · 第118题（B型共用选项 118—119）",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-40"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "糖皮质激素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "生长激素"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胰岛素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 118,
+          "sourceQuestion": 118,
+          "sourcePage": 22,
+          "text": "促进肝外蛋白质分解、 肝内蛋白质合成的激素是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-40",
+          "explanation": "正确答案：A（糖皮质激素）。\n\nA：糖皮质激素促进肝外蛋白分解，同时促进肝内某些蛋白、酶合成，提供糖异生原料。B甲状腺激素需区分剂量；C生长激素、D胰岛素总体促进蛋白合成，不符合题干肝外分解的特征。",
+          "knowledgeConnections": [
+            "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。",
+            "应激时糖皮质激素有升糖、动员能量并维持血管反应性的作用。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-40",
+              "sourceSubject": "physiology",
+              "sourceFile": "40 27考研：生理 糖皮质激素 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 1,
+              "pageLabel": "PDF第1页",
+              "lectureNumber": 40,
+              "title": "生理 糖皮质激素 · 第1页",
+              "image": "exams/reviewed-mocks-20261104/physiology-3b71ff83ca-p001.webp",
+              "questionNumbers": [
+                118
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。"
+              ]
+            },
+            {
+              "lectureId": "lecture-40",
+              "sourceSubject": "physiology",
+              "sourceFile": "40 27考研：生理 糖皮质激素 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 40,
+              "title": "生理 糖皮质激素 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-3b71ff83ca-p002.webp",
+              "questionNumbers": [
+                118
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-40",
+        "sourceSubject": "physiology",
+        "sourceFile": "40 27考研：生理 糖皮质激素 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 1,
+        "pageLabel": "PDF第1页",
+        "lectureNumber": 40,
+        "title": "生理 糖皮质激素 · 第1页",
+        "image": "exams/reviewed-mocks-20261104/physiology-3b71ff83ca-p001.webp",
+        "questionNumbers": [
+          118
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-40",
+          "sourceSubject": "physiology",
+          "sourceFile": "40 27考研：生理 糖皮质激素 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 1,
+          "pageLabel": "PDF第1页",
+          "lectureNumber": 40,
+          "title": "生理 糖皮质激素 · 第1页",
+          "image": "exams/reviewed-mocks-20261104/physiology-3b71ff83ca-p001.webp",
+          "questionNumbers": [
+            118
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。"
+          ]
+        },
+        {
+          "lectureId": "lecture-40",
+          "sourceSubject": "physiology",
+          "sourceFile": "40 27考研：生理 糖皮质激素 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 40,
+          "title": "生理 糖皮质激素 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-3b71ff83ca-p002.webp",
+          "questionNumbers": [
+            118
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "糖皮质激素使氨基酸转向肝糖异生，长期过量可肌萎缩、负氮平衡。",
+        "应激时糖皮质激素有升糖、动员能量并维持血管反应性的作用。"
+      ]
+    },
+    {
+      "id": "physiology-sprint-exam-20261021-q119",
+      "page": 22,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "sourceName": "27考研【冲刺押题阶段】考试.pdf",
+      "sourceQuestion": "119",
+      "sourceLabel": "冲刺押题卷",
+      "sourcePages": [
+        22
+      ],
+      "title": "冲刺押题卷 · 第119题（B型共用选项 118—119）",
+      "kind": "B",
+      "kindLabel": "配伍单选",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-39"
+      ],
+      "supplement": true,
+      "answerSourceLabel": "本卷答案表",
+      "answerSourceName": "用户提供的答案速查表",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "糖皮质激素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "生长激素"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胰岛素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 119,
+          "sourceQuestion": 119,
+          "sourcePage": 22,
+          "text": "生理量促进蛋白质合成、大剂量促进蛋白质分解的激素是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按本卷答案表录入",
+          "lectureId": "lecture-39",
+          "explanation": "正确答案：B（甲状腺激素）。\n\nB：甲状腺激素生理量促进蛋白合成，过量加速分解。A糖皮质激素有肝外分解、肝内合成的组织差异；C生长激素和D胰岛素主要促蛋白合成，均不以题干剂量关系为典型。",
+          "knowledgeConnections": [
+            "甲亢可出现消瘦和肌无力，联系蛋白质分解及基础代谢升高。",
+            "甲状腺激素是正常生长和神经发育所必需，不能一概视为分解激素。"
+          ],
+          "lectureEvidencePages": [
+            {
+              "lectureId": "lecture-39",
+              "sourceSubject": "physiology",
+              "sourceFile": "39 27考研：生理 甲状腺激素 核心-真题-串联-导图 天天师兄.pdf",
+              "page": 2,
+              "pageLabel": "PDF第2页",
+              "lectureNumber": 39,
+              "title": "生理 甲状腺激素 · 第2页",
+              "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+              "questionNumbers": [
+                119
+              ],
+              "optionKeys": [],
+              "knowledgePoints": [
+                "甲亢可出现消瘦和肌无力，联系蛋白质分解及基础代谢升高。"
+              ]
+            }
+          ]
+        }
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-39",
+        "sourceSubject": "physiology",
+        "sourceFile": "39 27考研：生理 甲状腺激素 核心-真题-串联-导图 天天师兄.pdf",
+        "page": 2,
+        "pageLabel": "PDF第2页",
+        "lectureNumber": 39,
+        "title": "生理 甲状腺激素 · 第2页",
+        "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+        "questionNumbers": [
+          119
+        ],
+        "optionKeys": [],
+        "knowledgePoints": [
+          "甲亢可出现消瘦和肌无力，联系蛋白质分解及基础代谢升高。"
+        ]
+      },
+      "lectureEvidencePages": [
+        {
+          "lectureId": "lecture-39",
+          "sourceSubject": "physiology",
+          "sourceFile": "39 27考研：生理 甲状腺激素 核心-真题-串联-导图 天天师兄.pdf",
+          "page": 2,
+          "pageLabel": "PDF第2页",
+          "lectureNumber": 39,
+          "title": "生理 甲状腺激素 · 第2页",
+          "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+          "questionNumbers": [
+            119
+          ],
+          "optionKeys": [],
+          "knowledgePoints": [
+            "甲亢可出现消瘦和肌无力，联系蛋白质分解及基础代谢升高。"
+          ]
+        }
+      ],
+      "sourceSection": "生理学",
+      "supplementNotice": "本卷答案表；解析附关键依据，歧义题另注",
+      "lectureSummary": [
+        "甲亢可出现消瘦和肌无力，联系蛋白质分解及基础代谢升高。",
+        "甲状腺激素是正常生长和神经发育所必需，不能一概视为分解激素。"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-01.webp"
+    },
+    {
+      "page": 2,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-02.webp"
+    },
+    {
+      "page": 3,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-03.webp"
+    },
+    {
+      "page": 22,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-22.webp"
+    },
+    {
+      "page": 24,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-24.webp"
+    },
+    {
+      "page": 25,
+      "sourceKey": "physiology-sprint-exam-20261021",
+      "image": "exams/sprint-exam-20261021/paper-25.webp"
+    }
+  ],
+  "lectures": [],
+  "topics": [
+    "绪论",
+    "细胞基本功能",
+    "血液",
+    "循环系统",
+    "呼吸系统",
+    "消化系统",
+    "能量代谢与体温",
+    "泌尿系统",
+    "感觉系统",
+    "中枢神经系统",
+    "内分泌",
+    "生殖系统"
+  ]
+}

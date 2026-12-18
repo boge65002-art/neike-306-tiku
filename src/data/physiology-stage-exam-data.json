@@ -1,0 +1,4124 @@
+{
+  "meta": {
+    "title": "生理学·阶段考试",
+    "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+    "sourcePages": 11,
+    "sourceSha256": "15d638257d5636f372d9959929022b0c33600f3ca105b964e3ada38b257f0272",
+    "groupCount": 62,
+    "stemCount": 62,
+    "answerRows": [
+      "BCCCC",
+      "BBDDC",
+      "BDDCA",
+      "DCCDA",
+      "CADDC",
+      "AACDA",
+      "CBDCC",
+      "DCDCD",
+      "CDABA",
+      "CDBCC",
+      "ADACC",
+      "BAACA",
+      "CB"
+    ],
+    "answerNote": "按用户提供的答案图逐题对应，不代表已进行讲义答案勘误。"
+  },
+  "groups": [
+    {
+      "id": "physiology-stage-exam-2026-09-q001",
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "1",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第1题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "绪论",
+      "lectureIds": [
+        "lecture-01"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "控制系统为闭合环路"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "准确性和适应性更大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "无法避免波动和滞后"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "该系统不会发生失误"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "sourceQuestion": 1,
+          "sourcePage": 1,
+          "text": "以下属于前馈控制系统特点的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-01",
+          "explanation": "选B。前馈在干扰尚未使输出明显偏离前便启动调节，可提高反应及时性和适应性；A的闭环是反馈系统特征，C说无法避免滞后与前馈意义相反，D又忽略预测可能失误。",
+          "knowledgeConnections": [
+            "赛跑前心率和通气已增快，是前馈",
+            "赛后根据血气变化再调整则体现反馈。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q002",
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "2",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第2题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-02"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "葡萄糖能促进小肠上皮细胞基底膜的钠泵活动"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "葡萄糖能促进小肠上皮细胞顶端膜 Na+和 Cl-的协同转运"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "葡萄糖和 Na+在小肠上皮细胞顶端膜共转运"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "葡萄糖和 Na+在小肠上皮细胞基底膜共转运"
+        }
+      ],
+      "stems": [
+        {
+          "number": 2,
+          "sourceQuestion": 2,
+          "sourcePage": 1,
+          "text": "临床上腹泻患者服用葡萄糖盐水比服用生理盐水能更有效地防止脱水，主要原因是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-02",
+          "explanation": "选C。小肠顶端膜SGLT1把葡萄糖和Na⁺同向转入细胞，促进溶质及水吸收；基底侧葡萄糖主要经GLUT外运，钠泵间接供能，故A不如C直接。",
+          "knowledgeConnections": [
+            "许多分泌性腹泻中Na⁺-葡萄糖共转运仍能工作，是口服补液盐的生理基础。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q003",
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "3",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第3题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Na+的内向驱动力和 K+的外向驱动力均逐渐减小"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "Na+的内向驱动力和 K+的外向驱动力均逐渐增大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Na+的内向驱动力逐渐减小，K+的外向驱动力逐渐增大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "Na+的内向驱动力逐渐增大，K+的外向驱动力逐渐减小"
+        }
+      ],
+      "stems": [
+        {
+          "number": 3,
+          "sourceQuestion": 3,
+          "sourcePage": 1,
+          "text": "在神经纤维动作电位的上升支",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-03",
+          "explanation": "选C。上升支膜电位逐渐接近E_Na，Na⁺向内电化学驱动力减小；同时远离E_K，使K⁺外向驱动力增大。通道开放率与驱动力是不同变量，不能据Na⁺电流大就判驱动力增加。",
+          "knowledgeConnections": [
+            "越接近某离子平衡电位，其净电化学驱动力越小，这是分析动作电位全过程的通则。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q004",
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "4",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第4题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "将各自通过中点后传导到另一端"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "到达中点后复合成一个更大的动作电位"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "将在中点相遇后停止传导"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "较强的动作电位通过中点而到达另一端"
+        }
+      ],
+      "stems": [
+        {
+          "number": 4,
+          "sourceQuestion": 4,
+          "sourcePage": 1,
+          "text": "实验中，如果同时刺激神经纤维的两端，产生的两个动作电位",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-03",
+          "explanation": "选C。两个动作电位相向传播后，其后方均处于不应期，交会处没有可继续兴奋的前方膜，故相遇后消失；动作电位不叠加成更大波，也不按刺激强弱决定谁通过。",
+          "knowledgeConnections": [
+            "单根轴突的全或无与不应期，和局部电位可时空总和的性质不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q005",
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "5",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        1
+      ],
+      "title": "阶段考试 · 第5题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-03"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "动作电位幅度增大"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "动作电位传导加速"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "细胞兴奋性降低"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "发生兴奋时更多的 Na+通道被激活"
+        }
+      ],
+      "stems": [
+        {
+          "number": 5,
+          "sourceQuestion": 5,
+          "sourcePage": 1,
+          "text": "当细胞阈电位水平抬高时，将引起",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-03",
+          "explanation": "选C。阈电位抬高即变得更不负，在静息电位不变时需要更强去极化才能达到阈值，故兴奋性降低；不必伴动作电位幅度、传导速度或开放通道数增加。",
+          "knowledgeConnections": [
+            "高细胞外Ca²⁺可使阈电位抬高",
+            "高K⁺首先影响静息电位，分析时不可混用。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q006",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "6",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第6题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "维持原水平"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "去极化减小"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "发生超极化"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "发生反极化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 6,
+          "sourceQuestion": 6,
+          "sourcePage": 2,
+          "text": "在骨骼肌标本浸液中加入筒箭毒碱后，刺激支配该肌的运动神经纤维，肌细胞终板电位的变化是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-04",
+          "explanation": "选B。筒箭毒竞争性阻断终板N_M受体，使ACh激活的阳离子电流减少，终板去极化幅度减小；它不是开放抑制性通道，因此并非引起超极化。",
+          "knowledgeConnections": [
+            "终板电位为局部电位，可随受体阻断程度递减，肌膜动作电位则具有全或无性质。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q007",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "7",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第7题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "神经传导的动作电位幅度越来越小"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "神经-肌接头处兴奋传递的能力越来越弱"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肌纤维疲劳，产生动作电位的能力越来越弱"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "肌细胞三联管结构的兴奋-收缩耦联能力越来越弱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 7,
+          "sourceQuestion": 7,
+          "sourcePage": 2,
+          "text": "在蛙坐骨神经-腓肠肌标本的刺激神经观察肌肉收缩实验中，若给予连续刺激则肌肉收缩容易出现疲劳，其原因是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-04",
+          "explanation": "选B。在连续刺激的神经-肌标本中，神经肌接头是相对容易疲劳的环节，递质供给和释放效能下降，难以使终板达到阈值；神经冲动本身不会逐次越来越小。",
+          "knowledgeConnections": [
+            "直接刺激肌肉仍可收缩而刺激神经反应弱，有助定位传递障碍在接头。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q008",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "8",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第8题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-04"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "在收缩期发生动作电位的复合"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "在舒张期发生动作电位的复合"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "连续的阈下刺激发生复合"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胞质中 Ca2+浓度的持续升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 8,
+          "sourceQuestion": 8,
+          "sourcePage": 2,
+          "text": "骨骼肌发生完全性强直收缩是由于",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-04",
+          "explanation": "选D。高频刺激间隔短于机械舒张时间，肌质网释放的Ca²⁺来不及充分回收，胞质Ca²⁺持续高，横桥持续工作。叠加的是机械收缩，不是动作电位相互融合。",
+          "knowledgeConnections": [
+            "骨骼肌不应期短而收缩时程长，允许强直",
+            "心肌不应期覆盖收缩期，不能同样强直。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q009",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "9",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第9题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "催乳素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "醛固酮"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "促甲状腺激素"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "促性腺激素释放激素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 9,
+          "sourceQuestion": 9,
+          "sourcePage": 2,
+          "text": "能以 IP3 和 DAG 作为第二信使的激素是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-05",
+          "explanation": "选D。GnRH受体主要经Gq-PLC使PIP₂裂解为IP₃和DAG，分别促Ca²⁺释放及PKC激活；催乳素常经JAK-STAT，醛固酮主要经核受体，TSH主要经cAMP。",
+          "knowledgeConnections": [
+            "同为垂体轴激素并不使用同一第二信使，需从具体受体耦联判断。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q010",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "10",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第10题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "STAT"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "NF-kB"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "SMAD"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "PKG"
+        }
+      ],
+      "stems": [
+        {
+          "number": 10,
+          "sourceQuestion": 10,
+          "sourcePage": 2,
+          "text": "主要与 TGF-β 信号转导密切相关的蛋白质是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-05",
+          "explanation": "选C。TGF-β受体为Ser/Thr激酶受体，磷酸化SMAD并调节转录；STAT对应JAK相关信号，PKG对应cGMP，NF-κB属另一转录调控系统。",
+          "knowledgeConnections": [
+            "TGF-β促纤维化的效应联系病理学细胞外基质沉积，受体激酶类型不同于胰岛素受体。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q011",
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "11",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        2
+      ],
+      "title": "阶段考试 · 第11题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "Ca2+-CaM 激酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "PTK"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "PKG"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "PKA"
+        }
+      ],
+      "stems": [
+        {
+          "number": 11,
+          "sourceQuestion": 11,
+          "sourcePage": 2,
+          "text": "下列蛋白激酶中不直接受胞内第二信使调节的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-05",
+          "explanation": "选B。PKA受cAMP、PKG受cGMP、CaM激酶受Ca²⁺-CaM直接激活；PTK典型由受体配体结合或受体相关蛋白调节，不直接由这类胞内第二信使启动。",
+          "knowledgeConnections": [
+            "第二信使、蛋白激酶及转录因子处于不同信号层级，不能把所有激酶都当成第二信使。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q012",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "12",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第12题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "细胞基本功能",
+      "lectureIds": [
+        "lecture-05"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "三磷酸鸟苷"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "二磷酸鸟苷"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "鸟苷酸交换因子"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "鸟苷酸环化酶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 12,
+          "sourceQuestion": 12,
+          "sourcePage": 3,
+          "text": "和 RAS 蛋白活性无直接相关性的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-05",
+          "explanation": "选D。RAS是小G蛋白，结合GTP时活化、GDP时失活，GEF促进GDP释放并换上GTP；鸟苷酸环化酶把GTP转为cGMP，不是RAS的直接开关调节器。",
+          "knowledgeConnections": [
+            "RAS-RAF-MEK-ERK调节细胞增殖，RAS水解GTP能力异常可使增殖信号持续。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q013",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "13",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第13题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "血液",
+      "lectureIds": [
+        "lecture-07"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "血小板不能聚集成团"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "血小板黏附减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "血凝块回缩障碍"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "不能保持血管内皮完整性"
+        }
+      ],
+      "stems": [
+        {
+          "number": 13,
+          "sourceQuestion": 13,
+          "sourcePage": 3,
+          "text": "血小板减少导致皮肤自发性出血斑点的主要原因是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-07",
+          "explanation": "选D。血小板除聚集成栓，还提供维持微血管内皮完整性的支持；数量明显减少可出现自发性瘀点。A/B/C分别描述止血或凝块形成过程，不能最直接解释微血管自发渗血。",
+          "knowledgeConnections": [
+            "血小板性出血偏黏膜和瘀点，凝血因子缺陷更常见深部血肿和关节出血。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q014",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "14",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第14题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "血液",
+      "lectureIds": [
+        "lecture-08"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "FⅫ"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "FⅧ"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "FⅤ"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血小板"
+        }
+      ],
+      "stems": [
+        {
+          "number": 14,
+          "sourceQuestion": 14,
+          "sourcePage": 3,
+          "text": "在某凝血功能障碍患者血浆中加入足量组织因子和 Ca2+，血浆凝固时间仍明显较正常人延长，该患者可能缺乏的物质是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-08",
+          "explanation": "选C。加入足量组织因子和Ca²⁺启动外源通路，若仍明显延长应考虑共同通路缺陷，FV为共同通路辅因子；FXII、FVIII属内源系统，血浆试验也不以血小板数量为主要限制。",
+          "knowledgeConnections": [
+            "PT检测外源及共同通路，APTT检测内源及共同通路，二者皆延长可见共同通路缺陷。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q015",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "15",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第15题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "血液",
+      "lectureIds": [
+        "lecture-06"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "H 基因"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "A 基因"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "B 基因"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "D 基因"
+        }
+      ],
+      "stems": [
+        {
+          "number": 15,
+          "sourceQuestion": 15,
+          "sourcePage": 3,
+          "text": "孟买型血型缺损的基因主要为",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-06",
+          "explanation": "选A。H抗原是A/B抗原修饰的基础，H基因缺陷使红细胞无法形成正常H抗原，A/B表达也随之受阻，形成孟买型；D基因对应Rh系统。",
+          "knowledgeConnections": [
+            "孟买型虽可能在常规ABO初筛似O型，却可有抗H，输普通O型血仍可能不相容。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q016",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "16",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第16题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-09"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "等容收缩期初"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "等容收缩期末"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "快速充盈期初"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "快速充盈期末"
+        }
+      ],
+      "stems": [
+        {
+          "number": 16,
+          "sourceQuestion": 16,
+          "sourcePage": 3,
+          "text": "第三心音的出现发生在",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-09",
+          "explanation": "选D。第三心音与快速充盈后期血流突然减速、心室壁和房室结构振动有关，故为快速充盈期末；不是等容收缩期的瓣膜关闭声。",
+          "knowledgeConnections": [
+            "年轻人可有生理性S3，成人新出现病理性S3常提示容量负荷或心衰；S4与心房收缩相关。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q017",
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "17",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        3
+      ],
+      "title": "阶段考试 · 第17题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-10"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "心率增快"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "心肌肥厚"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "Ca2+回收速度加快"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "动脉血压突然升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 17,
+          "sourceQuestion": 17,
+          "sourcePage": 3,
+          "text": "引起静脉回心血量增多的因素有",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-10",
+          "explanation": "选C。Ca²⁺回收加快促进心肌舒张，降低舒张期室内压、增强充盈抽吸，有利静脉回流。过快心率缩短充盈期，心肌肥厚不等于回流增加，后负荷骤增可减少初始搏出。",
+          "knowledgeConnections": [
+            "正性舒张效应与正性肌力效应不同，SERCA回收Ca²⁺使心肌更快舒张。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q018",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "18",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第18题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-12"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "房-室延搁"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "自律细胞兴奋性增加"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "心室肌有效不应期长"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "心内兴奋传导途径多变"
+        }
+      ],
+      "stems": [
+        {
+          "number": 18,
+          "sourceQuestion": 18,
+          "sourcePage": 4,
+          "text": "期前收缩后代偿间歇形成的机制是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-12",
+          "explanation": "选C。期前兴奋引起新的长有效不应期，随后按时到达的窦性激动不能使心室再兴奋，出现代偿间歇；房室延搁不能解释这次刺激失效。",
+          "knowledgeConnections": [
+            "室性早搏不重整窦房结时可形成完全代偿，房性早搏常出现不完全代偿。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q019",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "19",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第19题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-11"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "毛细血管的口径小"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "微动脉位于毛细血管之前"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "毛细血管血压较低"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "微动脉总的横截面积较小"
+        }
+      ],
+      "stems": [
+        {
+          "number": 19,
+          "sourceQuestion": 19,
+          "sourcePage": 4,
+          "text": "血液在毛细血管内流动的速度比在微动脉内慢，是因为",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-11",
+          "explanation": "选D。平均流速等于体积流量除总横截面积；毛细血管数量多、并联总面积大于微动脉，故流速更慢。单根管径小不代表总截面积小，血压低也不是此比较的主要直接原因。",
+          "knowledgeConnections": [
+            "毛细血管低流速延长交换时间，直小血管慢血流还帮助逆流交换保存髓质梯度。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q020",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "20",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第20题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "循环系统",
+      "lectureIds": [
+        "lecture-13"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "具有紧张性活动"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "心迷走神经不含传入纤维"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "在心室肌引起的变力效应比心房肌大"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "电刺激动物心迷走神经将引起心率加快"
+        }
+      ],
+      "stems": [
+        {
+          "number": 20,
+          "sourceQuestion": 20,
+          "sourcePage": 4,
+          "text": "下列关于心迷走神经的描述，正确的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-13",
+          "explanation": "选A。心迷走有基础紧张性活动，抑制其活动可使心率上升；迷走神经包含传入纤维，心室分布较少，电刺激其心脏传出通常使心率下降。",
+          "knowledgeConnections": [
+            "阿托品阻断M₂受体可解除迷走性减慢心率，但并非通过直接激动β₁。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q021",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "21",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第21题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-14"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肺通气量下降"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肺血流量下降"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "解剖无效腔的存在"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "解剖无效腔的增加"
+        }
+      ],
+      "stems": [
+        {
+          "number": 21,
+          "sourceQuestion": 21,
+          "sourcePage": 4,
+          "text": "对于肺换气而言，浅快呼吸不利于呼吸的原因是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-14",
+          "explanation": "选C。每次吸入首先填充固定的解剖无效腔，浅快呼吸中无效腔气量占潮气量比例增大，肺泡通气量下降；解剖无效腔的绝对容积并非必增加，分钟通气也可不变。",
+          "knowledgeConnections": [
+            "肺泡通气量=(潮气量－无效腔量)×频率，解释同样分钟通气下深慢呼吸通常更有效。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q022",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "22",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第22题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "膈肌和肋间外肌舒张"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "膈肌和肋间内肌舒张"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "腹肌和肋间外肌舒张"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "腹肌和肋间内肌舒张"
+        }
+      ],
+      "stems": [
+        {
+          "number": 22,
+          "sourceQuestion": 22,
+          "sourcePage": 4,
+          "text": "用力呼气时",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-15",
+          "explanation": "选A。用力呼气时吸气肌膈肌和肋间外肌舒张，肋间内肌及腹肌等呼气肌收缩，提高胸腹压力；平静呼气才主要靠弹性回缩、不需强烈呼气肌活动。",
+          "knowledgeConnections": [
+            "用力呼气使胸膜腔压可转正，阻塞性疾病可发生气道动态压缩和呼气流量受限。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q023",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "23",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4
+      ],
+      "title": "阶段考试 · 第23题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-15"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "儿茶酚胺释放增加"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "PGE2 释放增加"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "吸气时 O2 含量增加"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "内皮素释放增加"
+        }
+      ],
+      "stems": [
+        {
+          "number": 23,
+          "sourceQuestion": 23,
+          "sourcePage": 4,
+          "text": "支气管哮喘患者因支气管平滑肌收缩导致气道阻力增加，可能的因素是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-15",
+          "explanation": "选D。内皮素有缩支气管作用，可使半径减小、阻力显著升高；儿茶酚胺经β₂和PGE₂通常有舒张作用，吸入氧含量增加不是此题收缩的主要机制。",
+          "knowledgeConnections": [
+            "哮喘为可变气流受限，β₂激动剂和抗胆碱药可从不同受体途径改善气道张力。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q024",
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "24",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "title": "阶段考试 · 第24题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "体内有较多的氧储备"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "呼吸运动增强，摄氧增多"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "组织血流量代偿性增加"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血红蛋白具有变构效应"
+        }
+      ],
+      "stems": [
+        {
+          "number": 24,
+          "sourceQuestion": 24,
+          "sourcePage": 4,
+          "text": "肺泡气 PaO2 发生较大变化时，组织 PaO2 只发生很小变化的原因是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-16",
+          "explanation": "选D。Hb具有协同变构，氧解离曲线呈S形：肺泡PO₂较高时处于平坦段，较大波动对饱和度影响较小；组织段较陡，PO₂稍降即可释放较多O₂，对组织供氧产生缓冲。",
+          "knowledgeConnections": [
+            "肺端平坦段保留摄氧安全余量，组织端陡段有利随代谢需要增加卸氧。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q025",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "25",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第25题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-16"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "表明血液在一定 PaO2 时氧含量降低"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "可发生在贫血时"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "可见于储存了数周的血液"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "可见于组织代谢增加时"
+        }
+      ],
+      "stems": [
+        {
+          "number": 25,
+          "sourceQuestion": 25,
+          "sourcePage": 5,
+          "text": "氧解离曲线由正常位置向左移",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-16",
+          "explanation": "选C。储血红细胞2,3-BPG逐渐下降，使Hb对O₂亲和力增加、曲线左移；贫血及组织代谢增加常使2,3-BPG或CO₂/H⁺增多而右移。A把左移时同PO₂下结合增加写反。",
+          "knowledgeConnections": [
+            "保存较久血液的供氧效果不能只看Hb浓度，还涉及2,3-BPG恢复及组织卸氧。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q026",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "26",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第26题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "呼吸系统",
+      "lectureIds": [
+        "lecture-17"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "低 O2 刺激外周化学感受器的作用消失"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "H+刺激外周化学感受器的作用消失"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "CO2 刺激外周化学感受器的作用消失"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "CO2 刺激中枢化学感受器的作用消失"
+        }
+      ],
+      "stems": [
+        {
+          "number": 26,
+          "sourceQuestion": 26,
+          "sourcePage": 5,
+          "text": "慢性阻塞性肺疾病患者在吸入纯氧时可导致呼吸暂停，最主要的原因是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-17",
+          "explanation": "选A。题设为长期高CO₂潴留的COPD，呼吸中枢对CO₂刺激的敏感性下降，低O₂对外周化学感受器的刺激成为维持通气的重要因素；吸入纯氧骤然消除这一刺激，可使通气明显降低。B/C/D均不对应被氧气直接消除的低氧刺激。",
+          "knowledgeConnections": [
+            "临床是否需控制氧疗取决于血气和高碳酸风险，不能以这道机制题替代个体氧疗判断。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q027",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "27",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第27题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-18"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "慢波的波幅和频率与平滑肌的种类无关"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "在胃肠不收缩的情况下，能记录到慢波"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "慢波起源于纵行肌和环形肌之间的间质细胞"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "动作电位需在慢波去极化的基础上产生"
+        }
+      ],
+      "stems": [
+        {
+          "number": 27,
+          "sourceQuestion": 27,
+          "sourcePage": 5,
+          "text": "关于消化道平滑肌慢波的叙述，错误的是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-18",
+          "explanation": "选A。慢波由Cajal间质细胞产生，部位不同频率和波形不同，故“与平滑肌种类无关”错误；慢波可不引起收缩，叠加达到阈值的动作电位才明显增强Ca²⁺进入和收缩。",
+          "knowledgeConnections": [
+            "胃慢波较慢、小肠较快，慢波限定收缩节律，尖峰频率主要影响强度。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q028",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "28",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第28题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-19"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "唾液分泌的调节包括条件反射和非条件反射"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "阿托品能明显抑制唾液的分泌"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "睡眠时因兴奋唾液分泌中枢而致唾液增加"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "去甲肾上腺素导致固体成分多的黏稠唾液分泌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 28,
+          "sourceQuestion": 28,
+          "sourcePage": 5,
+          "text": "以下关于唾液分泌调节的描述，错误的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-19",
+          "explanation": "选C。睡眠时唾液分泌通常减少，不是因中枢兴奋而增加；条件及非条件反射均可促分泌，阿托品阻M受体减少分泌，交感NE可促进较黏稠唾液。",
+          "knowledgeConnections": [
+            "夜间唾液减少降低口腔冲洗保护，口干也可见于抗胆碱药或腺体疾病。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q029",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "29",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5
+      ],
+      "title": "阶段考试 · 第29题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "迷走神经兴奋"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "促胰液素分泌减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肠-胃反射减弱"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胃酸对 G 细胞的抑制作用减弱"
+        }
+      ],
+      "stems": [
+        {
+          "number": 29,
+          "sourceQuestion": 29,
+          "sourcePage": 5,
+          "text": "慢性萎缩性胃炎患者血中促胃液素水平增高，其原因是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-20",
+          "explanation": "选D。胃体黏膜萎缩、壁细胞减少使胃酸分泌下降，胃酸对G细胞的负反馈减弱，血胃泌素升高；无需以迷走兴奋或肠-胃反射减弱解释。若题干另明确为胃窦G细胞广泛萎缩，则要按分泌细胞减少另作判断。",
+          "knowledgeConnections": [
+            "自身免疫性胃体炎还可缺内因子，形成B12缺乏和巨幼细胞贫血。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q030",
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "30",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        5,
+        6
+      ],
+      "title": "阶段考试 · 第30题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "盐酸"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "葡萄糖"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脂肪酸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "蛋白质分解产物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 30,
+          "sourceQuestion": 30,
+          "sourcePage": 5,
+          "text": "引起促胰液素分泌最强的物质是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "选A。酸性食糜进入十二指肠，H⁺强烈刺激S细胞释放促胰液素，主要促进胰管HCO₃⁻和水分泌以中和酸；脂肪酸、蛋白分解产物也可刺激但不如盐酸。",
+          "knowledgeConnections": [
+            "CCK更突出响应脂肪和蛋白分解产物并促胰酶、胆囊收缩，二者协同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q031",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "31",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第31题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-21"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "促进胰腺导管分泌消化酶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "促进食管-胃括约肌收缩"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "促进胆管上皮细胞分泌胆汁"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "促进 Oddi 括约肌收缩"
+        }
+      ],
+      "stems": [
+        {
+          "number": 31,
+          "sourceQuestion": 31,
+          "sourcePage": 6,
+          "text": "以下属于缩胆囊素的作用是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-21",
+          "explanation": "选C。讲义将CCK列为促进胆汁分泌的因素之一，但其最突出作用仍是胆囊收缩和Oddi括约肌舒张。A把腺泡泌酶写成导管泌酶，B/D也不符合其作用；导管HCO₃⁻/水分泌更典型由促胰液素促进。",
+          "knowledgeConnections": [
+            "胆汁生成与胆囊排空必须分开：胆盐、促胰液素偏利胆，CCK偏排胆。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q032",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "32",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第32题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "大部分维生素在小肠上段吸收"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "大部分脂溶性维生素需依赖 Na+的同向转运体"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "内因子与维生素 B12 结合的亲和力比 R 蛋白小"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "萎缩性胃炎或胃大部切除后可发生巨幼细胞贫血"
+        }
+      ],
+      "stems": [
+        {
+          "number": 32,
+          "sourceQuestion": 32,
+          "sourcePage": 6,
+          "text": "以下关于维生素的吸收，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-22",
+          "explanation": "选B。脂溶性维生素随脂类经胆盐微胶粒帮助吸收，并非普遍依赖Na⁺同向转运体；多数维生素在小肠吸收，B12需先经胃内R蛋白结合、再转内因子并在回肠吸收。",
+          "knowledgeConnections": [
+            "胃萎缩或切除缺内因子、胆汁不足缺脂溶性维生素，两类吸收障碍机制不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q033",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "33",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第33题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "消化系统",
+      "lectureIds": [
+        "lecture-22"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "一酰甘油及脂肪酸"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "二酰甘油及脂肪酸"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "混合微胶粒"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "乳糜微粒"
+        }
+      ],
+      "stems": [
+        {
+          "number": 33,
+          "sourceQuestion": 33,
+          "sourcePage": 6,
+          "text": "长链脂肪酸合成的三酰甘油进入淋巴液的方式是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-22",
+          "explanation": "选D。长链脂肪酸在肠细胞内再酯化为TAG，与载脂蛋白等装配成乳糜微粒，经出胞进入乳糜管；微胶粒是肠腔运送形式，不是进入淋巴的脂蛋白。",
+          "knowledgeConnections": [
+            "短中链脂肪酸较可直接经门静脉转运，长链脂肪主要先走淋巴再入血。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q034",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "34",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第34题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "+20%"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "+30%"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "+50%"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "-20%"
+        }
+      ],
+      "stems": [
+        {
+          "number": 34,
+          "sourceQuestion": 34,
+          "sourcePage": 6,
+          "text": "女性，27 岁，体表面积约 1.5 m²。在基础状态下测得其 1 小时的耗氧量为 16.3 L。我国 20~30 岁正常女性的基础代谢率平均为 146.3 kJ/(m²·h)。该女性的基础代谢率为",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-23",
+          "explanation": "选C。以食物混合氧热价约20.2kJ/L计：实测BMR=16.3×20.2÷1.5≈219.5kJ/(m²·h)，与146.3比较，(219.5－146.3)/146.3≈+50%。不能漏除体表面积或把1小时再除60。",
+          "knowledgeConnections": [
+            "氧热价随底物/RQ改变，BMR比较须在基础状态并按同年龄性别标准校正。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q035",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "35",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第35题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-23"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "基础代谢率减少"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "非战栗产热减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "钠钾泵活性增高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "皮肤血流量增加"
+        }
+      ],
+      "stems": [
+        {
+          "number": 35,
+          "sourceQuestion": 35,
+          "sourcePage": 6,
+          "text": "以下符合冷习服的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-23",
+          "explanation": "选C。冷习服使非战栗产热和基础代谢增强，钠泵等耗能过程活跃；皮肤血流多减少以保温，并非增加。A/B都把产热适应方向写反。",
+          "knowledgeConnections": [
+            "热习服侧重更早出汗、节盐和皮肤散热，冷习服侧重产热与保温。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q036",
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "36",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        6
+      ],
+      "title": "阶段考试 · 第36题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肾小囊内压逐渐升高"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肾小囊内胶体渗透压逐渐升高"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "毛细血管内晶体渗透压逐渐升高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "毛细血管内胶体渗透压逐渐升高"
+        }
+      ],
+      "stems": [
+        {
+          "number": 36,
+          "sourceQuestion": 36,
+          "sourcePage": 6,
+          "text": "肾小球的滤过作用一般只发生在入球端毛细血管的主要原因是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-25",
+          "explanation": "选D。滤液带走水和小溶质，血浆蛋白留在毛细血管内，沿程逐渐浓缩，胶体渗透压上升，使有效滤过压下降到零；因此按题设滤过主要发生在入球端，而非囊内压或晶体渗透压逐渐升高。",
+          "knowledgeConnections": [
+            "肾血浆流量增加时蛋白浓缩变慢，滤过平衡点后移，可使GFR增加。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q037",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "37",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第37题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-25"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "肾小球毛细血管血压升高"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肾小球有效滤过压降低"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "肾小囊内胶体渗透压升高"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "管-球反馈消失"
+        }
+      ],
+      "stems": [
+        {
+          "number": 37,
+          "sourceQuestion": 37,
+          "sourcePage": 7,
+          "text": "肾小球滤过膜通透性增加将导致",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-25",
+          "explanation": "选C。屏障异常使更多蛋白进入肾小囊，提高囊内胶体渗透压；这本身是促进滤过的一项力量，不会直接使毛细血管压升高，也不等于致密斑反馈消失。",
+          "knowledgeConnections": [
+            "正常囊内蛋白很少，公式常把囊内胶体渗透压近似忽略",
+            "蛋白尿时该近似条件改变。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q038",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "38",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第38题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "67%在近端小管被重吸收，且重吸收比例较固定"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "远端小管和集合管可重吸收和分泌 K+"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "阿米洛利使小管液负电位减小而减少 K+分泌"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "酸中毒时肾脏分泌的 K+和 H+增加"
+        }
+      ],
+      "stems": [
+        {
+          "number": 38,
+          "sourceQuestion": 38,
+          "sourcePage": 7,
+          "text": "以下关于 K+重吸收和分泌的描述，错误的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "选D。按讲义酸中毒模型，肾小管H⁺分泌增强而K⁺分泌减少，可伴高钾；因此D把二者均写成增加错误。阿米洛利阻ENaC，使管腔负电位减小而减少K⁺分泌，C为保钾机制。",
+          "knowledgeConnections": [
+            "酸碱失衡对钾有细胞分布及肾排泄两层影响，高钾不代表全身钾储量一定增加。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q039",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "39",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第39题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "降低肾外髓质部分细胞外渗透压"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "降低肾内髓质部分细胞外渗透压"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "降低肾内髓质集合管对尿素的通透性"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "降低肾内髓质集合管对尿素的重吸收"
+        }
+      ],
+      "stems": [
+        {
+          "number": 39,
+          "sourceQuestion": 39,
+          "sourcePage": 7,
+          "text": "下列关于呋塞米作用的叙述，错误的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "选C。呋塞米抑NKCC2，破坏外髓盐梯度并间接影响内髓尿素富集；集合管尿素通透性主要由ADH调控，呋塞米不直接关闭尿素转运通道。梯度下降可减少尿素净重吸收，但不等于通透性下降。",
+          "knowledgeConnections": [
+            "利尿剂改变髓质环境与ADH改变上皮通透性，是浓缩功能的两个独立必要环节。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q040",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "40",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第40题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-26"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "严重呕吐、腹泻"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "回心血量减少"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "吗啡"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "压力感受器受到刺激加强"
+        }
+      ],
+      "stems": [
+        {
+          "number": 40,
+          "sourceQuestion": 40,
+          "sourcePage": 7,
+          "text": "导致抗利尿激素分泌减少的因素是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-26",
+          "explanation": "选D。压力感受器刺激增强提示动脉充盈较足，经中枢抑制ADH；呕吐腹泻、回流减少代表容量丢失，常促ADH，吗啡也可促释放。",
+          "knowledgeConnections": [
+            "低容量刺激可压过低渗对ADH的抑制，故严重脱水时ADH不只取决于血浆渗透压。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q041",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "41",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第41题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "泌尿系统",
+      "lectureIds": [
+        "lecture-24"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "630 ml/min"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "660 ml/min"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "1145 ml/min"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "1400 ml/min"
+        }
+      ],
+      "stems": [
+        {
+          "number": 41,
+          "sourceQuestion": 41,
+          "sourcePage": 7,
+          "text": "假设对氨基马尿酸的血浆浓度为 0.02 mg/ml，尿中浓度为 12.6 mg/ml，1 小时尿量为 60 ml，血细胞比容为 45%，则肾血流量为",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-24",
+          "explanation": "选C。尿流量60/60=1ml/min，PAH清除率=12.6×1/0.02=630ml/min，近似有效肾血浆流量；肾血流量=630/(1－0.45)≈1145ml/min。A遗漏了血细胞比容校正。",
+          "knowledgeConnections": [
+            "GFR与肾血浆流量之比才是滤过分数，不能把PAH清除率直接当肾血流量。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q042",
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "42",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        7
+      ],
+      "title": "阶段考试 · 第42题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-27"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "视交叉"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "右侧视神经"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "左侧视束"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "左侧视皮层"
+        }
+      ],
+      "stems": [
+        {
+          "number": 42,
+          "sourceQuestion": 42,
+          "sourcePage": 7,
+          "text": "眼科检查发现患者两眼右半视野大部分缺失，但右黄斑区视野和两眼左半视野保留，该患者视觉通路受损的部位最可能在",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-27",
+          "explanation": "选D。两眼右半视野缺失为右侧同向偏盲，定位左侧视交叉后通路；伴黄斑回避更支持左枕叶视皮层。左视束虽也致右偏盲，却通常不以黄斑回避为典型。",
+          "knowledgeConnections": [
+            "视交叉病变常双颞偏盲；单侧视神经病变为单眼失明，先辨缺损是单眼还是双眼。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q043",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "43",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第43题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-28"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "不同频率声波引起的行波均从耳蜗底部的基底膜开始传播"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "若前庭窗膜外移，则基底膜下移、蜗窗膜内移"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "毛细胞纤毛摆动引起钾通道开放，产生超极化型感受器电位"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "内毛细胞和外毛细胞释放递质，产生听神经上的动作电位"
+        }
+      ],
+      "stems": [
+        {
+          "number": 43,
+          "sourceQuestion": 43,
+          "sourcePage": 8,
+          "text": "以下有关听觉产生的描述，正确的有",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-28",
+          "explanation": "选A。声波引起的基底膜行波均从蜗底向蜗顶传播，只是高频峰在底、低频峰靠顶。毛细胞机械通道开放时高K⁺内淋巴使细胞去极化；B错在压力位移组合，D混淆以内毛细胞传入与外毛细胞放大为主的分工。",
+          "knowledgeConnections": [
+            "外毛细胞电运动增强基底膜振动和频率选择性，内毛细胞承担绝大多数听觉传入。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q044",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "44",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第44题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "慢动相向左，快动相向右"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "慢动相向右，快动相向左"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "慢动相向左，快动相向左"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "慢动相向右，快动相向右"
+        }
+      ],
+      "stems": [
+        {
+          "number": 44,
+          "sourceQuestion": 44,
+          "sourcePage": 8,
+          "text": "人体向左旋转开始时，关于水平方向眼震颤的叙述，正确的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-29",
+          "explanation": "选B。开始向左旋转时，前庭-眼反射使眼球慢相向右以稳定视像，随后快相向左复位；眼震方向按快相命名，所以是左向眼震。",
+          "knowledgeConnections": [
+            "旋转停止后的后眼震方向相反，分析时先区分开始、匀速和停止三个阶段。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q045",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "45",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第45题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "皮肤麦斯纳小体"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "关节囊感受器"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脑渗透压感受器"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "颈动脉体化学感受器"
+        }
+      ],
+      "stems": [
+        {
+          "number": 45,
+          "sourceQuestion": 45,
+          "sourcePage": 8,
+          "text": "对刺激变化十分灵敏，有利于探索新异事物的感受器是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-29",
+          "explanation": "选A。麦斯纳小体是快适应触觉感受器，对刺激出现、消失及变化灵敏，适于探索触物；渗透压和血气感受器需持续报告内环境，更偏慢适应。",
+          "knowledgeConnections": [
+            "帕西尼小体也快适应；适应发生在感受器环节，不能等同中枢学习中的习惯化。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q046",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "46",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第46题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "感觉系统",
+      "lectureIds": [
+        "lecture-29"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "薄束"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "楔束"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "脊髓丘脑束"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "锥体束"
+        }
+      ],
+      "stems": [
+        {
+          "number": 46,
+          "sourceQuestion": 46,
+          "sourcePage": 8,
+          "text": "脊髓外肿瘤压迫脊髓，早期出现腰骶部痛觉和温度觉缺失，受压的传导束为",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-29",
+          "explanation": "选C。痛温觉经脊髓丘脑束传导，该束腰骶纤维位于较外侧，髓外压迫可先累及；薄束、楔束传精细触觉和本体觉，锥体束属运动通路。",
+          "knowledgeConnections": [
+            "髓内病变可先伤中央交叉痛温纤维，表现节段性分离性感觉障碍，受累顺序不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q047",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "47",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第47题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "破伤风毒素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "肉毒梭菌毒素"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "α-银环蛇毒"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "新斯的明"
+        }
+      ],
+      "stems": [
+        {
+          "number": 47,
+          "sourceQuestion": 47,
+          "sourcePage": 8,
+          "text": "能使递质持续作用于受体而产生毒性作用的是",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-31",
+          "explanation": "选D。新斯的明抑制ACh酯酶，使已释放ACh清除减慢，持续激动受体，过量可出现胆碱能毒性；肉毒毒素减少释放，α银环蛇毒阻受体，破伤风阻抑制性递质释放。",
+          "knowledgeConnections": [
+            "有机磷同样作用于ACh酯酶但结合更持久，治疗需区分M样与N样表现。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q048",
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "48",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        8
+      ],
+      "title": "阶段考试 · 第48题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-31"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "传入侧枝抑制"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "回返抑制"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "突触前抑制"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "侧向抑制"
+        }
+      ],
+      "stems": [
+        {
+          "number": 48,
+          "sourceQuestion": 48,
+          "sourcePage": 8,
+          "text": "破伤风患者骨骼肌出现痉挛主要是因为毒素阻断了",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-31",
+          "explanation": "选B。破伤风毒素抑制脊髓抑制性中间神经元释放甘氨酸/GABA，使对α运动神经元的回返抑制减弱，出现痉挛；不是把肌肉N_M受体直接激活。",
+          "knowledgeConnections": [
+            "闰绍细胞参与回返抑制，士的宁则从甘氨酸受体阻断这一抑制通路。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q049",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "49",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第49题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-32"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "快速型心律失常"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "前列腺肥大"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "严重盗汗"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "青光眼"
+        }
+      ],
+      "stems": [
+        {
+          "number": 49,
+          "sourceQuestion": 49,
+          "sourcePage": 9,
+          "text": "临床使用阿托品可治疗",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-32",
+          "explanation": "选C。汗腺效应器为M受体，阿托品可抑制严重出汗；它可使心率加快、尿潴留及眼压风险增加，不适用于题列快速心律失常、前列腺肥大和闭角型青光眼。",
+          "knowledgeConnections": [
+            "交感支配的汗腺使用ACh-M受体，说明药物作用按受体而非简单按交感/副交感命名判断。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q050",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "50",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第50题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-33"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "伸肌肌梭过度兴奋"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "屈肌肌梭过度兴奋"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "伸肌的腱器官兴奋"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "屈肌的腱器官兴奋"
+        }
+      ],
+      "stems": [
+        {
+          "number": 50,
+          "sourceQuestion": 50,
+          "sourcePage": 9,
+          "text": "当一伸肌受到过度拉长时，其张力突然丧失的原因是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-33",
+          "explanation": "选C。过强张力激活伸肌腱器官，经Ib传入和抑制性中间神经元抑制同名肌α运动神经元，产生反牵张反射、张力骤降；肌梭牵张反射则促进同名肌收缩。",
+          "knowledgeConnections": [
+            "肌梭与肌纤维并联感受长度，腱器官与肌纤维串联感受张力。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q051",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "51",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第51题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-34"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "拒食"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "多食"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "饮水增多"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "变得温和"
+        }
+      ],
+      "stems": [
+        {
+          "number": 51,
+          "sourceQuestion": 51,
+          "sourcePage": 9,
+          "text": "破坏下丘脑外侧区的动物将",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-34",
+          "explanation": "选A。传统下丘脑功能分区中，外侧区参与摄食和动机，破坏可致拒食、消瘦；腹内侧区受损更易出现过食。不能把外侧区损毁与电刺激效应对调。",
+          "knowledgeConnections": [
+            "现代摄食还涉及弓状核NPY/AgRP与POMC神经元，以及瘦素、胰岛素等体液信号。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q052",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "52",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第52题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "中枢神经系统",
+      "lectureIds": [
+        "lecture-34"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "额叶"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "顶叶"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "颞叶"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "枕叶"
+        }
+      ],
+      "stems": [
+        {
+          "number": 52,
+          "sourceQuestion": 52,
+          "sourcePage": 9,
+          "text": "人脑电图中 α 波最明显的部位在",
+          "answerRaw": "D",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-34",
+          "explanation": "选D。成人清醒、安静闭目时α节律在枕叶最明显，睁眼或积极思考后可阻断、转为较快活动；额顶区更常突出β活动。",
+          "knowledgeConnections": [
+            "α阻断反映皮层活动状态变化，不能据低幅快波简单判断一定是清醒，因为REM也可出现。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q053",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "53",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第53题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-35"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "降钙素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "褪黑素"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "前列腺素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 53,
+          "sourceQuestion": 53,
+          "sourcePage": 9,
+          "text": "以下属于肽类激素的为",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-35",
+          "explanation": "选A。降钙素为甲状腺C细胞分泌的肽类激素；甲状腺激素和褪黑素属氨基酸衍生物，前列腺素为花生四烯酸衍生物。",
+          "knowledgeConnections": [
+            "同在甲状腺产生不等于化学类别相同：滤泡TH与C细胞降钙素受体和作用均不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q054",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "54",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9
+      ],
+      "title": "阶段考试 · 第54题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-36"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "最终生成的部位在肝脏"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "升高血钙的作用与小肠无关"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "甲状旁腺激素能促进钙三醇的生成"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "缺乏钙三醇时 PTH 对骨的作用明显增强"
+        }
+      ],
+      "stems": [
+        {
+          "number": 54,
+          "sourceQuestion": 54,
+          "sourcePage": 9,
+          "text": "以下有关钙三醇的描述，正确的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-36",
+          "explanation": "选C。PTH促进肾近端小管1α羟化形成钙三醇；最终活化主要在肾而不是肝，钙三醇通过增加小肠钙吸收升血钙。缺乏活化维D时PTH动员骨钙的完整效应也受限。",
+          "knowledgeConnections": [
+            "肾衰钙三醇生成不足和磷潴留可继发PTH升高，联系肾性矿物骨代谢异常。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q055",
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "55",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        9,
+        10
+      ],
+      "title": "阶段考试 · 第55题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-37"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "REM"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "应激"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "低血糖"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "IGF-1"
+        }
+      ],
+      "stems": [
+        {
+          "number": 55,
+          "sourceQuestion": 55,
+          "sourcePage": 9,
+          "text": "最显著促进 GH 分泌的因素是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-37",
+          "explanation": "选C。急性低血糖是强烈促GH刺激，帮助动员脂肪、减少外周葡萄糖利用；GH较明显的睡眠相关高峰在慢波睡眠而非REM，IGF-1则对GH负反馈。",
+          "knowledgeConnections": [
+            "胰岛素诱导低血糖可用于特定垂体储备评估，不能把胰岛素降血糖效应误当GH自身作用。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q056",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "56",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10
+      ],
+      "title": "阶段考试 · 第56题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-38"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "雌激素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "生长激素"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "胰高血糖素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 56,
+          "sourceQuestion": 56,
+          "sourcePage": 10,
+          "text": "协同胰岛素发挥明显的促生长效应的激素是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-38",
+          "explanation": "选B。GH促进蛋白合成和IGF-1相关生长，但需要胰岛素提供合成代谢及营养支持，二者可协同促生长；胰高血糖素偏动员底物，不能替代这一协同。",
+          "knowledgeConnections": [
+            "GH在糖代谢上拮抗胰岛素，在蛋白和生长上却可协同，作用需按代谢类型区分。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q057",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "57",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10
+      ],
+      "title": "阶段考试 · 第57题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-38"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "促胰液素"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "血氨基酸增加"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "交感神经兴奋"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "饥饿"
+        }
+      ],
+      "stems": [
+        {
+          "number": 57,
+          "sourceQuestion": 57,
+          "sourcePage": 10,
+          "text": "以下可使胰高血糖素分泌减少的因素是",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-38",
+          "explanation": "选A。促胰液素抑制胰高血糖素；氨基酸增加、交感兴奋和饥饿通常促进释放，为肝糖输出提供信号。不能将所有肠源激素都记成促α细胞分泌。",
+          "knowledgeConnections": [
+            "蛋白餐同时升胰岛素和胰高血糖素，避免氨基酸摄取时血糖过度下降。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q058",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "58",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10
+      ],
+      "title": "阶段考试 · 第58题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-39"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "血胆固醇"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "血糖"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "血氨基酸"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "血钙"
+        }
+      ],
+      "stems": [
+        {
+          "number": 58,
+          "sourceQuestion": 58,
+          "sourcePage": 10,
+          "text": "甲亢时降低的指标有",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-39",
+          "explanation": "选A。TH加快胆固醇转化、清除和胆汁酸代谢，血胆固醇常降低；糖生成和吸收增强可升血糖，蛋白和骨转换增加可影响氨基酸及钙，均不是最典型降低项。",
+          "knowledgeConnections": [
+            "甲减常见胆固醇升高，与甲亢方向相反",
+            "甲亢消瘦不等于所有血中营养底物都降低。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q059",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "59",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10
+      ],
+      "title": "阶段考试 · 第59题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "内分泌",
+      "lectureIds": [
+        "lecture-40"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "淋巴细胞性白血病"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "新生儿呼吸窘迫综合征"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "应激性溃疡"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "支气管哮喘"
+        }
+      ],
+      "stems": [
+        {
+          "number": 59,
+          "sourceQuestion": 59,
+          "sourcePage": 10,
+          "text": "糖皮质激素的治疗作用不包括",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-40",
+          "explanation": "选C。GC抗炎、抗免疫，可用于淋巴细胞性白血病和支气管哮喘；促进胎肺表面活性物质生成，联系新生儿呼吸窘迫。GC增加胃酸和胃蛋白酶，可能诱发或加重溃疡，因此不能把应激性溃疡列为其治疗作用。",
+          "knowledgeConnections": [
+            "胎肺成熟涉及Ⅱ型细胞和表面活性物质，消化性溃疡防治则重在抑酸及危险因素处理。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q060",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "60",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10
+      ],
+      "title": "阶段考试 · 第60题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-41"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "排钠、排水"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "促进蛋白质合成"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "对脂代谢有不利影响"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "刺激骨骺发生闭合"
+        }
+      ],
+      "stems": [
+        {
+          "number": 60,
+          "sourceQuestion": 60,
+          "sourcePage": 10,
+          "text": "关于雄激素的叙述，下列错误的有",
+          "answerRaw": "A",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-41",
+          "explanation": "选A。雄激素有一定保钠保水作用，不是排钠排水；它促进蛋白合成和骨成熟，可经芳香化后的雌激素促进骨骺闭合，并可使血脂谱偏不利。",
+          "knowledgeConnections": [
+            "青春期生长加速与最终骨骺闭合可同时由性激素推动，不能只把雄激素记成延长生长。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q061",
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "61",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        10,
+        11
+      ],
+      "title": "阶段考试 · 第61题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-41"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "增强能量代谢"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "促进输卵管分泌黏性液体"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "促进乳腺导管发育"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "抑制母体免疫排斥"
+        }
+      ],
+      "stems": [
+        {
+          "number": 61,
+          "sourceQuestion": 61,
+          "sourcePage": 10,
+          "text": "下列关于孕激素作用的叙述，错误的是",
+          "answerRaw": "C",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-41",
+          "explanation": "选C。孕激素主要促乳腺腺泡/小叶发育，乳腺导管发育主要由雌激素促进；孕激素还促分泌期内膜、输卵管分泌及妊娠免疫耐受，并可升高基础体温。",
+          "knowledgeConnections": [
+            "产后雌孕激素骤降解除对泌乳的抑制，催乳素才得以明显促进乳汁生成。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physiology-stage-exam-2026-09-q062",
+      "page": 11,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "sourceName": "【生理】阶段考试 天天师兄27考研 加油哦！.pdf",
+      "sourceSection": "生理学",
+      "sourceQuestion": "62",
+      "sourceLabel": "阶段考试",
+      "sourcePages": [
+        11
+      ],
+      "title": "阶段考试 · 第62题",
+      "kind": "A",
+      "kindLabel": "单项选择",
+      "answerLayout": "rows",
+      "topic": "生殖系统",
+      "lectureIds": [
+        "lecture-41"
+      ],
+      "supplement": true,
+      "supplementNotice": "答案按提供的答案图录入",
+      "answerSourceLabel": "提供的答案",
+      "answerSourceName": "2026-09-29提供的生理阶段考试答案截图",
+      "options": [
+        {
+          "key": "A",
+          "displayKey": "A",
+          "label": "人绒毛膜促性腺激素在结构和功能上与 LH 相似"
+        },
+        {
+          "key": "B",
+          "displayKey": "B",
+          "label": "人胎盘催乳素有明显的催乳作用"
+        },
+        {
+          "key": "C",
+          "displayKey": "C",
+          "label": "临床检测尿中雌三醇可反映胎盘的功能状态"
+        },
+        {
+          "key": "D",
+          "displayKey": "D",
+          "label": "孕酮是维持妊娠期子宫处于静息状态的主要激素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 62,
+          "sourceQuestion": 62,
+          "sourcePage": 11,
+          "text": "以下关于胎盘内分泌功能的叙述，错误的是",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "answerState": "按提供的答案图录入",
+          "lectureId": "lecture-41",
+          "explanation": "选B。hPL名为胎盘催乳素，但主要有GH样代谢作用，促进母体脂解、减少葡萄糖利用供胎儿，并非具有明显实际催乳效应；hCG类LH、孕酮维持子宫安静，尿雌三醇可反映胎儿-胎盘单位功能。",
+          "knowledgeConnections": [
+            "妊娠时高雌孕激素抑制大量泌乳，胎盘激素升高与产后真正乳汁分泌要区分。"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-01.webp"
+    },
+    {
+      "page": 2,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-02.webp"
+    },
+    {
+      "page": 3,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-03.webp"
+    },
+    {
+      "page": 4,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-04.webp"
+    },
+    {
+      "page": 5,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-05.webp"
+    },
+    {
+      "page": 6,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-06.webp"
+    },
+    {
+      "page": 7,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-07.webp"
+    },
+    {
+      "page": 8,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-08.webp"
+    },
+    {
+      "page": 9,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-09.webp"
+    },
+    {
+      "page": 10,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-10.webp"
+    },
+    {
+      "page": 11,
+      "sourceKey": "physiology-stage-exam-2026-09",
+      "image": "physiology/physiology-stage-exam-2026-09/page-11.webp"
+    }
+  ]
+}

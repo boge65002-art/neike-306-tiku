@@ -1,0 +1,891 @@
+{
+  "meta": {
+    "title": "生物化学第 20 讲题库",
+    "sourceLabel": "《生化_真核基因组与DNA损伤_学成选择题》",
+    "sourcePages": 5,
+    "lectureCount": 1,
+    "groupCount": 11,
+    "stemCount": 29,
+    "correctionGroupCount": 0,
+    "generatedBy": "scripts/build_biochemistry_lecture20.py",
+    "siteIntegrated": true,
+    "lectureLinked": true,
+    "answerNote": "按讲义和提供的Word复核；2026-10-17修正歧义、错误机制及重复题，题目数量以当前题组为准。",
+    "reviewedAt": "2026-10-17",
+    "reviewNote": "逐题审查题干范围、选项及判分；保留原讲义/Word来源，个别错误、简化或歧义表述已作学理澄清，不能视为与原文逐字一致。",
+    "structureReviewedAt": "2026-10-18",
+    "structureReviewVersion": "bio-focused-20261017-v1"
+  },
+  "topics": [
+    "全部",
+    "核酸",
+    "综合"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "结构基因：转录与翻译"
+    },
+    {
+      "page": 2,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "基因组：重复序列分类"
+    },
+    {
+      "page": 3,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "mRNA：顺反子"
+    },
+    {
+      "page": 4,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "DNA损伤：物理与化学因素 DNA碱基脱氨基：产物"
+    },
+    {
+      "page": 5,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "基因突变：对编码产物的影响"
+    },
+    {
+      "page": 6,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "DNA直接修复：酶 DNA切除修复：损伤识别 DNA双链断裂修复：相关蛋白 跨损伤合成：聚合酶"
+    },
+    {
+      "page": 7,
+      "image": "",
+      "topic": "核酸",
+      "searchText": "DNA损伤修复缺陷与疾病"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bio-20-01",
+      "page": 1,
+      "title": "结构基因：转录与翻译",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "被转录，也可被翻译"
+        },
+        {
+          "key": "B",
+          "label": "被转录，不被翻译"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "蛋白质编码区CDS的转录、翻译特点",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "内含子和非翻译区的转录、翻译特点",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 1 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-20-page-01.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 277 页",
+        "description": "真核基因组、断裂基因、重复序列、单顺反子及其他真核基因组特点。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-01"
+    },
+    {
+      "id": "bio-20-02",
+      "page": 2,
+      "title": "基因组：重复序列分类",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "rRNA基因"
+        },
+        {
+          "key": "B",
+          "label": "多数编码蛋白质"
+        },
+        {
+          "key": "C",
+          "label": "卫星DNA"
+        },
+        {
+          "key": "D",
+          "label": "反向重复序列"
+        },
+        {
+          "key": "E",
+          "label": "短散在核元件 SINEs"
+        },
+        {
+          "key": "F",
+          "label": "长散在核元件 LINEs"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "本讲义列举的高度重复序列",
+          "answer": [
+            "D",
+            "C"
+          ],
+          "answerRaw": "D、C",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "中度重复",
+          "answer": [
+            "F",
+            "A",
+            "E"
+          ],
+          "answerRaw": "F、A、E",
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "低度重复／单拷贝",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 2 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-20-page-01.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 277 页",
+        "description": "真核基因组、断裂基因、重复序列、单顺反子及其他真核基因组特点。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-20-02",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18"
+    },
+    {
+      "id": "bio-20-03",
+      "page": 3,
+      "title": "mRNA：顺反子",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "单顺反子：一条mRNA通常编码一种蛋白质"
+        },
+        {
+          "key": "B",
+          "label": "多顺反子：一条mRNA编码多种蛋白质"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "典型真核成熟mRNA的编码组织形式",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "原核操纵子转录形成的mRNA的编码组织形式",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 3 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 1,
+        "image": "biochemistry/lecture-pages/lecture-20-page-01.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 277 页",
+        "description": "真核基因组、断裂基因、重复序列、单顺反子及其他真核基因组特点。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-03"
+    },
+    {
+      "id": "bio-20-04",
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "page": 4,
+      "title": "DNA损伤：物理与化学因素",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "紫外线"
+        },
+        {
+          "key": "B",
+          "label": "亚硝酸"
+        },
+        {
+          "key": "C",
+          "label": "电离辐射"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "可引起碱基脱氨基的化学因素",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "易引起DNA链断裂的辐射",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "易引起嘧啶二聚体的辐射",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 4 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-20-04"
+    },
+    {
+      "id": "bio-20-04-focus-2",
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "page": 4,
+      "title": "DNA碱基脱氨基：产物",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "C→U"
+        },
+        {
+          "key": "B",
+          "label": "腺嘌呤→次黄嘌呤"
+        },
+        {
+          "key": "C",
+          "label": "G→T"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "胞嘧啶脱氨基的结果",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "腺嘌呤脱氨基的结果",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选",
+          "explanation": "腺嘌呤碱基脱氨基生成次黄嘌呤；相应核苷腺苷脱氨基生成肌苷（I）。碱基名称与核苷名称不可混用。"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 4 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "碱基腺嘌呤脱氨基生成次黄嘌呤，不能把核苷I直接写成碱基产物。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "sourceGroupId": "bio-20-04",
+      "contentReviewReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/8016081/"
+      ]
+    },
+    {
+      "id": "bio-20-05",
+      "page": 5,
+      "title": "基因突变：对编码产物的影响",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "氨基酸置换"
+        },
+        {
+          "key": "B",
+          "label": "所编码氨基酸不变"
+        },
+        {
+          "key": "C",
+          "label": "编码氨基酸的密码子变成终止密码子"
+        },
+        {
+          "key": "D",
+          "label": "阅读框移位"
+        },
+        {
+          "key": "E",
+          "label": "增加或缺少氨基酸，后续阅读框不移位"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "同义突变对所编码氨基酸的影响",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "错义突变对所编码氨基酸的影响",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "无义突变的直接结果",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "编码区插入或缺失非3倍数的碱基，可造成什么？",
+          "answer": [
+            "D"
+          ],
+          "answerRaw": "D",
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "编码区整密码子插入或缺失、且不产生终止密码子时，通常造成什么？",
+          "answer": [
+            "E"
+          ],
+          "answerRaw": "E",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 5 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-05"
+    },
+    {
+      "id": "bio-20-06",
+      "page": 6,
+      "title": "DNA直接修复：酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "DNA连接酶"
+        },
+        {
+          "key": "B",
+          "label": "光裂合酶／光复活酶"
+        },
+        {
+          "key": "C",
+          "label": "DNApol"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "催化光复活、修复嘧啶二聚体的酶",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "封闭DNA单链切口的酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-06"
+    },
+    {
+      "id": "bio-20-06-focus-2",
+      "page": 6,
+      "title": "DNA切除修复：损伤识别",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "复制后新生链中的碱基错配"
+        },
+        {
+          "key": "B",
+          "label": "识别损伤对双螺旋造成的扭曲"
+        },
+        {
+          "key": "C",
+          "label": "糖苷酶识别并去除碱基"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "碱基切除修复首先如何识别、去除损伤？",
+          "answer": [
+            "C"
+          ],
+          "answerRaw": "C",
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "核苷酸切除修复主要识别什么结构异常？",
+          "answer": [
+            "B"
+          ],
+          "answerRaw": "B",
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "错配修复识别什么损伤？",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-06"
+    },
+    {
+      "id": "bio-20-06-focus-3",
+      "page": 6,
+      "title": "DNA双链断裂修复：相关蛋白",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "RecA"
+        },
+        {
+          "key": "B",
+          "label": "BRCA"
+        },
+        {
+          "key": "C",
+          "label": "XRCC4"
+        },
+        {
+          "key": "D",
+          "label": "DNA-PK"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "与同源重组修复相关的蛋白",
+          "answer": [
+            "A",
+            "B"
+          ],
+          "answerRaw": "A、B",
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "与非同源末端连接相关的蛋白",
+          "answer": [
+            "C",
+            "D"
+          ],
+          "answerRaw": "C、D",
+          "answerMode": "多选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-focused-20261017-v1",
+      "reviewedAt": "2026-10-18",
+      "sourceGroupId": "bio-20-06"
+    },
+    {
+      "id": "bio-20-06-focus-4",
+      "page": 6,
+      "title": "跨损伤合成：聚合酶",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "DNApol IV／V"
+        },
+        {
+          "key": "B",
+          "label": "DNA聚合酶Ⅰ"
+        },
+        {
+          "key": "C",
+          "label": "DNA聚合酶Ⅲ"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "大肠埃希菌SOS反应中参与跨损伤合成的聚合酶",
+          "answer": [
+            "A"
+          ],
+          "answerRaw": "A",
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 6 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "按独立考点重整；保留原始来源，删除跨维度拼接和重复设问。",
+        "将泛称DNApol改为具体DNA聚合酶Ⅰ，消除包含正确答案的干扰项。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-answer-audit-20261029-v1",
+      "reviewedAt": "2026-10-29",
+      "sourceGroupId": "bio-20-06"
+    },
+    {
+      "id": "bio-20-07",
+      "page": 7,
+      "title": "DNA损伤修复缺陷与疾病",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "着色性干皮病XP"
+        },
+        {
+          "key": "B",
+          "label": "遗传性非息肉病性结肠癌"
+        },
+        {
+          "key": "C",
+          "label": "遗传性乳腺癌"
+        },
+        {
+          "key": "D",
+          "label": "Cockayne综合征"
+        },
+        {
+          "key": "E",
+          "label": "毛发二硫键营养不良症"
+        },
+        {
+          "key": "F",
+          "label": "Fanconi贫血"
+        },
+        {
+          "key": "G",
+          "label": "Bloom综合征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "核苷酸切除修复",
+          "answerRaw": "D、A、E",
+          "answer": [
+            "D",
+            "A",
+            "E"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "错配修复",
+          "answerRaw": "B",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "重组修复",
+          "answerRaw": "G、C",
+          "answer": [
+            "G",
+            "C"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 4,
+          "text": "讲义第193页表中，“跨越损伤DNA合成修复”缺陷对应的疾病",
+          "answerRaw": "F",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceText": "《生化_真核基因组与DNA损伤_学成选择题》原第 7 组",
+      "reviewState": "已按用户提供的 Word 与对应思维导图核对",
+      "reviewIssues": [],
+      "reviewNotes": [
+        "题干、选项与答案按 Word 原文录入；网页选项已确定性重新打散。"
+      ],
+      "topic": "核酸",
+      "lectureIds": [
+        "lecture-20"
+      ],
+      "optionShuffleVersion": 1,
+      "lectureEvidence": {
+        "lectureId": "lecture-20",
+        "lectureNumber": 20,
+        "lectureTitle": "生化 真核基因组与 DNA 损伤",
+        "page": 2,
+        "image": "biochemistry/lecture-pages/lecture-20-page-02.webp",
+        "title": "第 20 讲《生化 真核基因组与 DNA 损伤》· 思维导图第 278 页",
+        "description": "DNA 损伤类型、碱基改变、直接修复、切除修复、重组修复及修复缺陷疾病。点击可查看对应思维导图。",
+        "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。"
+      },
+      "answerRevision": "bio-review-20261017",
+      "reviewedAt": "2026-10-17"
+    }
+  ],
+  "lectures": [
+    {
+      "id": "lecture-20",
+      "number": 20,
+      "title": "生化 真核基因组与 DNA 损伤",
+      "pageCount": 2
+    }
+  ]
+}
